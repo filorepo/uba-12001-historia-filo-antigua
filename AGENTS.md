@@ -1,0 +1,43 @@
+# AGENTS.md — Historia de la Filosofía Antigua (12001)
+
+Instrucciones mínimas para agentes que operan en este repositorio.
+
+## Qué es este repo
+
+Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA, código 12001). Espacio de trabajo del estudiante; no reemplaza el campus ni el programa oficial.
+
+## Antes de editar
+
+1. Leer `README.md` (datos de la materia, comisiones, pendientes).
+2. Usar `administracion/programa/programa.pdf` como fuente de verdad del programa y la bibliografía oficial.
+3. No inventar fechas de parciales/finales, requisitos de regularidad ni comisiones: si no está documentado, marcar pendiente.
+4. Tener en cuenta el punto operativo del teórico de lunes: puede seguirse por grabación/materiales; confirmar antes de asumir asistencia presencial.
+
+## Dónde va cada cosa
+
+| Tipo de archivo | Carpeta |
+| --- | --- |
+| Programa oficial | `administracion/programa/` |
+| Inscripción / trámites | `administracion/inscripcion/` |
+| Fichas/material de teórico | `cursada/teorico/material/` |
+| Notas de una clase teórica | `cursada/teorico/` |
+| Notas teórico-práctico | `cursada/teorico-practico/` |
+| Notas práctico | `cursada/practico/` |
+| PDFs/libros de bibliografía | `bibliografia/` |
+| Parciales / finales | `examenes/parciales/`, `examenes/finales/` |
+| Resúmenes | `resumenes/` |
+| TPs | `trabajos-practicos/` |
+
+## Convenciones
+
+- Apuntes de clase: `YYYY-MM-DD_tipo_tema.md` (usar `TEMPLATE_CLASE.md`).
+- Al agregar fichas a `cursada/teorico/material/`, actualizar `cursada/teorico/material/README.md`.
+- En bibliografía del README, distinguir: **fuentes de lectura obligatoria** vs **bibliografía secundaria de lectura obligatoria** (y, si aparece, complementaria/general).
+- La bibliografía del programa puede cambiar durante la cursada: no tratar el listado del README como inmutable sin contrastar con cátedra/campus.
+- Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
+
+## Qué no hacer
+
+- No borrar fichas de material ni el programa sin pedido explícito.
+- No mezclar apuntes de Lógica o Fundamentos en este repo.
+- No asumir que las fichas en `material/` agotan la bibliografía del programa.
