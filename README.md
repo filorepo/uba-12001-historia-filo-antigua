@@ -55,10 +55,10 @@ Fuente: [programa oficial](administracion/programa/programa.pdf). Tipos según e
 
 **Bibliografía secundaria de lectura obligatoria**
 
-- Brisson, L., “Mito y saber”, en Brunschwig, J. - Lloyd, G. (eds.), *El saber griego*, Madrid, Akal, 2000, pp. 60-68.
-- Detienne, M., *Los maestros de la verdad en la Grecia arcaica*, Madrid, Taurus, 1988, pp. 21-38, 145-147.
-- Eggers Lan, C., “Sobre el problema del comienzo histórico de la filosofía en Grecia”, *Anales de Filología Clásica* 10 (1966-1967), pp. 5-67.
-- Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 15-36.
+- Brisson, Luc, “Mito y saber”, en Brunschwig, Jacques - Lloyd, Geoffrey E. R. (eds.), *El saber griego*, Madrid, Akal, 2000, pp. 60-68.
+- Detienne, Marcel, *Los maestros de la verdad en la Grecia arcaica*, Madrid, Taurus, 1988, pp. 21-38, 145-147.
+- Eggers Lan, Conrado, “Sobre el problema del comienzo histórico de la filosofía en Grecia”, *Anales de Filología Clásica* 10 (1966-1967), pp. 5-67.
+- Guthrie, William Keith Chambers, *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 15-36.
 
 ### Unidad 2 — Los filósofos presocráticos
 
@@ -68,16 +68,16 @@ Fuente: [programa oficial](administracion/programa/programa.pdf). Tipos según e
 
 **Bibliografía secundaria de lectura obligatoria**
 
-- Bernabé, A., *Manual de crítica textual*, Madrid, Ediciones Clásicas, 1992, pp. 9-23.
-- Burnet, J., “Nota sobre las fuentes…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 5-11.
-- Eggers Lan, C. y Juliá, V., *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 9-38.
-- Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 380-433 y 438-442.
-- Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 265-310.
-- Kahn, Ch., “Lo sabio en Heráclito” y “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002, pp. 21-41.
-- Cordero, N. L., “Acerca de la inexistencia de una tercera vía…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 13-31.
-- Gómez-Lobo, A., *Parménides*, Buenos Aires, Charcas, 1985, pp. 58-76; 116-152.
-- Kirk, Raven y Schofield, *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 346-376.
-- Livov, G. y Spangenberg, P., “Palabra, persuasión y poder en Parménides”, en *La palabra y la ciudad*, Buenos Aires, La Bestia Equilátera, 2012, pp. 135-156.
+- Bernabé, Alberto, *Manual de crítica textual*, Madrid, Ediciones Clásicas, 1992, pp. 9-23.
+- Burnet, John, “Nota sobre las fuentes…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 5-11.
+- Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 9-38.
+- Guthrie, William Keith Chambers, *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 380-433 y 438-442.
+- Kirk, Geoffrey Stephen, Raven, John Earle y Schofield, Malcolm, *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 265-310.
+- Kahn, Charles H., “Lo sabio en Heráclito” y “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002, pp. 21-41.
+- Cordero, Néstor Luis, “Acerca de la inexistencia de una tercera vía…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 13-31.
+- Gómez-Lobo, Alfonso, *Parménides*, Buenos Aires, Charcas, 1985, pp. 58-76; 116-152.
+- Kirk, Geoffrey Stephen, Raven, John Earle y Schofield, Malcolm, *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 346-376.
+- Livov, Gabriel y Spangenberg, María del Pilar, “Palabra, persuasión y poder en Parménides”, en *La palabra y la ciudad*, Buenos Aires, La Bestia Equilátera, 2012, pp. 135-156.
 
 ### Unidad 3 — Sofística
 
@@ -87,15 +87,15 @@ Fuente: [programa oficial](administracion/programa/programa.pdf). Tipos según e
 
 **Bibliografía secundaria de lectura obligatoria**
 
-- Alvarez, L., “Una visión sofística del pacto social…”, en Livov y Spangenberg (eds.), *La palabra y la ciudad*, 2012, pp. 261-284.
-- Brisson, L., “Los sofistas”, en *Filosofía griega*, Buenos Aires, Docencia, 2000, vol. I, pp. 107-137.
-- Casertano, G., “Sociedad democrática y cultura sofística”, en Cordero (ed.), *El filósofo griego frente a la sociedad de su tiempo*, Buenos Aires, Rhesis, 2013, pp. 37-58.
-- Bostock, D., “La discusión con Protágoras en el *Teeteto*…”, *Lecturas sobre sofística I*, Buenos Aires, OPFyL, 2002, pp. 31-56.
-- Kerferd, G., “El relativismo sofístico”, *Lecturas sobre Sofística*, Buenos Aires, OPFyL, 2001, pp. 5-30.
-- Marcos, G. E., “¿Se auto-refuta el relativista Protágoras?…”, *Revista Latinoamericana de Filosofía* XXV (1999) 2, pp. 295-315.
-- Marcos, G. E., “Gorgias y Platón sobre lógos, persuasión y engaño”, *Hypnos* 20 (2008), 43-60.
-- Spangenberg, P., “Estudio introductorio” y “Notas”, en Gorgias, *Sobre el no ser*, Buenos Aires, Winograd, 2011, pp. 58-89, 99-106, 128-141.
-- Spangenberg, P., “Entre la poesía y la política…” (cap. VII), en *La palabra y la ciudad*, 2012, pp. 157-178.
+- Álvarez, Luis, “Una visión sofística del pacto social…”, en Livov, Gabriel y Spangenberg, María del Pilar (eds.), *La palabra y la ciudad*, 2012, pp. 261-284.
+- Brisson, Luc, “Los sofistas”, en *Filosofía griega*, Buenos Aires, Docencia, 2000, vol. I, pp. 107-137.
+- Casertano, Giovanni, “Sociedad democrática y cultura sofística”, en Cordero, Néstor Luis (ed.), *El filósofo griego frente a la sociedad de su tiempo*, Buenos Aires, Rhesis, 2013, pp. 37-58.
+- Bostock, David, “La discusión con Protágoras en el *Teeteto*…”, *Lecturas sobre sofística I*, Buenos Aires, OPFyL, 2002, pp. 31-56.
+- Kerferd, George Bruce, “El relativismo sofístico”, *Lecturas sobre Sofística*, Buenos Aires, OPFyL, 2001, pp. 5-30.
+- Marcos, Graciela E., “¿Se auto-refuta el relativista Protágoras?…”, *Revista Latinoamericana de Filosofía* XXV (1999) 2, pp. 295-315.
+- Marcos, Graciela E., “Gorgias y Platón sobre lógos, persuasión y engaño”, *Hypnos* 20 (2008), 43-60.
+- Spangenberg, María del Pilar, “Estudio introductorio” y “Notas”, en Gorgias, *Sobre el no ser*, Buenos Aires, Winograd, 2011, pp. 58-89, 99-106, 128-141.
+- Spangenberg, María del Pilar, “Entre la poesía y la política…” (cap. VII), en *La palabra y la ciudad*, 2012, pp. 157-178.
 
 ### Unidad 4 — Platón
 
@@ -106,34 +106,34 @@ Fuente: [programa oficial](administracion/programa/programa.pdf). Tipos según e
 
 **Bibliografía secundaria de lectura obligatoria** (teóricos / teórico-prácticos)
 
-- Bravo, F., *Teoría platónica de la definición*, Caracas, UCV, 1985, pp. 65-86.
-- Canto-Sperber, M., “Platón”, en *Filosofía griega*, Buenos Aires, Docencia, vol. I, pp. 201-219.
-- Eggers Lan, C., *El sol, la línea y la caverna*, Buenos Aires, Eudeba, 1975.
-- Cordero, N. L., *Platón contra Platón*, Buenos Aires, Biblos, 2016.
-- Fierro, M. A., “La philosophía según Platón”, en Nudler et al. (eds.), *La filosofía a través del espejo*, Buenos Aires, Miño & Dávila, 2012, pp. 85-114.
-- Fierro, M. A. y Lozano, M. A., “Estrategias para la ampliación de la retórica en el *Fedro*”, en Divenosa y Castello (eds.), 2020, pp. 113-136.
-- Fierro, M. A., “Sobre la concepción de philosophía en el *Fedro*”, en Suñol & Miranda (eds.), 2020, pp. 45-64.
-- Fierro, M. A., “Introducción”, en Platón, *Fedro*, Buenos Aires, Colihue, 2022, pp. vii-lix.
-- Fine, G., “Cuestiones platónicas”, *Lecturas sobre Platón y Aristóteles IV*, Buenos Aires, OPFyL, 2002, pp. 5-46.
-- Grube, G., *El pensamiento de Platón*, Madrid, Gredos, 1973, pp. 19-89.
-- Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1990, vol. IV, pp. 331-335 y 485-491.
-- Kahn, Ch., “La motivación para la doctrina de las formas de Platón” (trad. inédita).
-- Mondolfo, R., “Platón: reminiscencia y eros”, en *La comprensión del sujeto humano en la cultura antigua*, Buenos Aires, Imán, 1955, pp. 157-169.
-- Nehamas, A. (1975), “En torno a la imperfección del mundo sensible en Platón”, *Lecturas sobre Platón y Aristóteles V*, OPFyL, 2002, pp. 37-60.
-- Ross, D., *Teoría de las ideas de Platón*, Madrid, Cátedra, 1986, pp. 26-38, 55-102 y 63-88.
-- Runia, D. (1997), “El estatus literario y filosófico del proemio del *Timeo*” (trad. inédita).
-- Scott, D. (1987), “La anámnesis platónica revisada”, *Lecturas sobre Platón y Aristóteles VII*, OPFyL, 2004, pp. 5-35.
-- Smith, N., “La línea dividida de Platón”, *Lecturas sobre Platón y Aristóteles II*, OPFyL, pp. 63-88.
-- Soares, L., “Potencia emotiva, perversión psicológica y distancia epistémica…”, *RLF* 36 (2010), pp. 87-109.
-- Vlastos, G., “¿Qué podía entender Sócrates por la pregunta ‘¿Qué es F?’”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 7-17.
+- Bravo, Francisco, *Teoría platónica de la definición*, Caracas, UCV, 1985, pp. 65-86.
+- Canto-Sperber, Monique, “Platón”, en *Filosofía griega*, Buenos Aires, Docencia, vol. I, pp. 201-219.
+- Eggers Lan, Conrado, *El sol, la línea y la caverna*, Buenos Aires, Eudeba, 1975.
+- Cordero, Néstor Luis, *Platón contra Platón*, Buenos Aires, Biblos, 2016.
+- Fierro, María Angélica, “La philosophía según Platón”, en Nudler, Oscar et al. (eds.), *La filosofía a través del espejo*, Buenos Aires, Miño & Dávila, 2012, pp. 85-114.
+- Fierro, María Angélica y Lozano, Marcelo A., “Estrategias para la ampliación de la retórica en el *Fedro*”, en Divenosa, Marisa y Castello, Luis Ángel (eds.), 2020, pp. 113-136.
+- Fierro, María Angélica, “Sobre la concepción de philosophía en el *Fedro*”, en Suñol, Viviana & Miranda, Claudia (eds.), 2020, pp. 45-64.
+- Fierro, María Angélica, “Introducción”, en Platón, *Fedro*, Buenos Aires, Colihue, 2022, pp. vii-lix.
+- Fine, Gail, “Cuestiones platónicas”, *Lecturas sobre Platón y Aristóteles IV*, Buenos Aires, OPFyL, 2002, pp. 5-46.
+- Grube, George Maximilian Anthony, *El pensamiento de Platón*, Madrid, Gredos, 1973, pp. 19-89.
+- Guthrie, William Keith Chambers, *Historia de la filosofía griega*, Madrid, Gredos, 1990, vol. IV, pp. 331-335 y 485-491.
+- Kahn, Charles H., “La motivación para la doctrina de las formas de Platón” (trad. inédita).
+- Mondolfo, Rodolfo, “Platón: reminiscencia y eros”, en *La comprensión del sujeto humano en la cultura antigua*, Buenos Aires, Imán, 1955, pp. 157-169.
+- Nehamas, Alexander (1975), “En torno a la imperfección del mundo sensible en Platón”, *Lecturas sobre Platón y Aristóteles V*, OPFyL, 2002, pp. 37-60.
+- Ross, William David, *Teoría de las ideas de Platón*, Madrid, Cátedra, 1986, pp. 26-38, 55-102 y 63-88.
+- Runia, David T. (1997), “El estatus literario y filosófico del proemio del *Timeo*” (trad. inédita).
+- Scott, Dominic (1987), “La anámnesis platónica revisada”, *Lecturas sobre Platón y Aristóteles VII*, OPFyL, 2004, pp. 5-35.
+- Smith, Nicholas D., “La línea dividida de Platón”, *Lecturas sobre Platón y Aristóteles II*, OPFyL, pp. 63-88.
+- Soares, Lucas, “Potencia emotiva, perversión psicológica y distancia epistémica…”, *RLF* 36 (2010), pp. 87-109.
+- Vlastos, Gregory, “¿Qué podía entender Sócrates por la pregunta ‘¿Qué es F?’”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 7-17.
 
 **Bibliografía secundaria de lectura obligatoria** (prácticos — *Gorgias*)
 
-- Bravo, F., “¿Quién es y qué enseña el Calicles de Platón?”, en Cornelli (ed.), 2012, pp. 97-124.
-- Jaeger, W., “El *Gorgias*. El educador como estadista”, *Paideia*, México, FCE, 1957, pp. 511-548.
-- Renaud, F., “La retórica socrático-platónica en el *Gorgias*” (trad. inédita), pp. 1-18.
-- Rodríguez Adrados, F., *La democracia ateniense*, Madrid, Alianza, 1980, pp. 408-430.
-- Soares, L., *Platón y la política*, Madrid, Tecnos, 2010, caps. 4, 7 y 9.
+- Bravo, Francisco, “¿Quién es y qué enseña el Calicles de Platón?”, en Cornelli, Gabriele (ed.), 2012, pp. 97-124.
+- Jaeger, Werner, “El *Gorgias*. El educador como estadista”, *Paideia*, México, FCE, 1957, pp. 511-548.
+- Renaud, François, “La retórica socrático-platónica en el *Gorgias*” (trad. inédita), pp. 1-18.
+- Rodríguez Adrados, Francisco, *La democracia ateniense*, Madrid, Alianza, 1980, pp. 408-430.
+- Soares, Lucas, *Platón y la política*, Madrid, Tecnos, 2010, caps. 4, 7 y 9.
 
 ### Unidad 5 — Aristóteles
 
@@ -144,32 +144,32 @@ Fuente: [programa oficial](administracion/programa/programa.pdf). Tipos según e
 
 **Bibliografía secundaria de lectura obligatoria** (teóricos / teórico-prácticos)
 
-- Aubenque, P., *El problema del ser en Aristóteles*, Madrid, Escolar y Mayo, 2008, pp. 141-147.
-- Calvo, T., “Releyendo a Aristóteles…”, *Revista de Filosofía* VIII (1995) 13, pp. 75-84.
-- Canto-Sperber, M., *Filosofía griega*, Buenos Aires, Docencia, 2000, vol. I, pp. 359-363; 385-389.
-- Frede, M., “Sustancia en la *Metafísica* de Aristóteles” (trad. inédita).
-- Gómez-Lobo, A., “Exposición breve de la metafísica aristotélica”, *Estudios Públicos* 62 (1996), pp. 309-327.
-- Guthrie, W. K. C., *Historia de la Filosofía Griega*, Madrid, Gredos, 1993, vol. VI, pp. 152-159; 216-234.
-- Livov, G., textos sobre retórica aristotélica en *La palabra y la ciudad*, 2012, pp. 228-258; 310-333.
-- Moreau, J., “Aristóteles: su vida y sus escritos”, en *Aristóteles y su escuela*, Buenos Aires, Eudeba, 1993, pp. 1-13.
-- Pearson, G. (2009), “Aristóteles sobre el ser como verdad”, *Lecturas sobre Platón y Aristóteles IX*, OPFyL, pp. 71-101.
-- Racionero, Q., “Retórica y filosofía práctica. Conclusión”, en Aristóteles, *Retórica*, Madrid, Gredos, 1990, pp. 126-133.
-- Reale, G., *Guía de lectura de la “Metafísica” de Aristóteles*, Barcelona, Herder, 1999, pp. 146-170.
-- Rossitto, C., “Metafísica”, *Lecturas sobre Platón y Aristóteles I*, OPFyL, 2000, pp. 71-88.
-- Vigo, A., *Estudios Aristotélicos*, Pamplona, EUNSA, 2006, pp. 107-154.
+- Aubenque, Pierre, *El problema del ser en Aristóteles*, Madrid, Escolar y Mayo, 2008, pp. 141-147.
+- Calvo, Tomás, “Releyendo a Aristóteles…”, *Revista de Filosofía* VIII (1995) 13, pp. 75-84.
+- Canto-Sperber, Monique, *Filosofía griega*, Buenos Aires, Docencia, 2000, vol. I, pp. 359-363; 385-389.
+- Frede, Michael, “Sustancia en la *Metafísica* de Aristóteles” (trad. inédita).
+- Gómez-Lobo, Alfonso, “Exposición breve de la metafísica aristotélica”, *Estudios Públicos* 62 (1996), pp. 309-327.
+- Guthrie, William Keith Chambers, *Historia de la Filosofía Griega*, Madrid, Gredos, 1993, vol. VI, pp. 152-159; 216-234.
+- Livov, Gabriel, textos sobre retórica aristotélica en *La palabra y la ciudad*, 2012, pp. 228-258; 310-333.
+- Moreau, Joseph, “Aristóteles: su vida y sus escritos”, en *Aristóteles y su escuela*, Buenos Aires, Eudeba, 1993, pp. 1-13.
+- Pearson, Giles (2009), “Aristóteles sobre el ser como verdad”, *Lecturas sobre Platón y Aristóteles IX*, OPFyL, pp. 71-101.
+- Racionero, Quintín, “Retórica y filosofía práctica. Conclusión”, en Aristóteles, *Retórica*, Madrid, Gredos, 1990, pp. 126-133.
+- Reale, Giovanni, *Guía de lectura de la “Metafísica” de Aristóteles*, Barcelona, Herder, 1999, pp. 146-170.
+- Rossitto, Cristina, “Metafísica”, *Lecturas sobre Platón y Aristóteles I*, OPFyL, 2000, pp. 71-88.
+- Vigo, Alejandro G., *Estudios Aristotélicos*, Pamplona, EUNSA, 2006, pp. 107-154.
 
 **Bibliografía secundaria de lectura obligatoria** (prácticos — *Poética*)
 
-- Düring, I., “El escrito *Sobre el arte poético*”, en *Aristóteles*, México, UNAM, pp. 256-259; 272-282.
-- Estiú, E., “La concepción platónica-aristotélica del arte…”, *Revista de Filosofía* 24 (1982), pp. 7-26.
-- Nussbaum, M., “La fortuna y las pasiones trágicas”, en *La fragilidad del bien*, Madrid, Visor, 1995, pp. 463-487.
-- Reale, G., “La filosofía del arte…”, en *Introducción a Aristóteles*, Barcelona, Herder, 1992, pp. 125-133.
-- Ricoeur, P., “Una reaprehensión de la *Poética* de Aristóteles”, en Cassin (ed.), *Nuestros griegos y sus modernos*, Buenos Aires, Manantial, 1994, pp. 219-230.
-- Sinnott, E., “Mímesis dramática y mímesis poética”, *RLF* IV (1978), pp. 131-152.
-- Sinnott, E., “Introducción”, en Aristóteles, *Poética*, Buenos Aires, Colihue, 2006, pp. vii-xxxix.
-- Somville, P., “Poética”, en Brunschwig y Lloyd (eds.), *El saber griego*, Madrid, Akal, 2000, pp. 345-353.
-- Suñol, V., “La dimensión política de las artes miméticas en Aristóteles”, *Circe* 13 (2009), pp. 199-212.
-- Suñol, V., *Más allá del arte: mimesis en Aristóteles*, La Plata, Edulp, 2012, pp. 39-119; 121-154.
+- Düring, Ingemar, “El escrito *Sobre el arte poético*”, en *Aristóteles*, México, UNAM, pp. 256-259; 272-282.
+- Estiú, Emilio, “La concepción platónica-aristotélica del arte…”, *Revista de Filosofía* 24 (1982), pp. 7-26.
+- Nussbaum, Martha C., “La fortuna y las pasiones trágicas”, en *La fragilidad del bien*, Madrid, Visor, 1995, pp. 463-487.
+- Reale, Giovanni, “La filosofía del arte…”, en *Introducción a Aristóteles*, Barcelona, Herder, 1992, pp. 125-133.
+- Ricoeur, Paul, “Una reaprehensión de la *Poética* de Aristóteles”, en Cassin, Barbara (ed.), *Nuestros griegos y sus modernos*, Buenos Aires, Manantial, 1994, pp. 219-230.
+- Sinnott, Eduardo, “Mímesis dramática y mímesis poética”, *RLF* IV (1978), pp. 131-152.
+- Sinnott, Eduardo, “Introducción”, en Aristóteles, *Poética*, Buenos Aires, Colihue, 2006, pp. vii-xxxix.
+- Somville, Pierre, “Poética”, en Brunschwig, Jacques y Lloyd, Geoffrey E. R. (eds.), *El saber griego*, Madrid, Akal, 2000, pp. 345-353.
+- Suñol, Viviana, “La dimensión política de las artes miméticas en Aristóteles”, *Circe* 13 (2009), pp. 199-212.
+- Suñol, Viviana, *Más allá del arte: mimesis en Aristóteles*, La Plata, Edulp, 2012, pp. 39-119; 121-154.
 
 ### Unidad 6 — Plotino
 
@@ -179,12 +179,12 @@ Fuente: [programa oficial](administracion/programa/programa.pdf). Tipos según e
 
 **Bibliografía secundaria de lectura obligatoria**
 
-- Brisson, L., “Qualche aspetto della storia del platonismo”, *Elenchos* XX/1 (1999), pp. 145-169 (trad. al castellano a cargo de la cátedra).
-- Santa Cruz, M. I. (1997), “Plotino y el neoplatonismo”, en García Gual (ed.), *Historia de la Filosofía Antigua*, Madrid, Trotta, vol. 14, pp. 339-361.
-- Martino, G., “Filosofía y exégesis en las *Enéadas*…”, *Areté* XXVI (2014) 1, pp. 77-108.
-- Martino, G., “Narciso y Odiseo…”, en Magnavacca, Santa Cruz y Soares (eds.), 2017, pp. 233-256.
-- Santa Cruz, M. I., “Modos de conocimiento en Plotino”, *Estudios de Filosofía* 34 (2006), pp. 201-216.
-- Tonelli, M., “El sistema metafísico de Plotino. Una introducción”, en Di Camillo - Tonelli, *Filósofos griegos antiguos*, La Plata, Edulp, 2019, vol. I, pp. 74-98.
+- Brisson, Luc, “Qualche aspetto della storia del platonismo”, *Elenchos* XX/1 (1999), pp. 145-169 (trad. al castellano a cargo de la cátedra).
+- Santa Cruz, María Isabel (1997), “Plotino y el neoplatonismo”, en García Gual, Carlos (ed.), *Historia de la Filosofía Antigua*, Madrid, Trotta, vol. 14, pp. 339-361.
+- Martino, Gabriela, “Filosofía y exégesis en las *Enéadas*…”, *Areté* XXVI (2014) 1, pp. 77-108.
+- Martino, Gabriela, “Narciso y Odiseo…”, en Magnavacca, Silvia, Santa Cruz, María Isabel y Soares, Lucas (eds.), 2017, pp. 233-256.
+- Santa Cruz, María Isabel, “Modos de conocimiento en Plotino”, *Estudios de Filosofía* 34 (2006), pp. 201-216.
+- Tonelli, Mauro, “El sistema metafísico de Plotino. Una introducción”, en Di Camillo, Santiago - Tonelli, Mauro, *Filósofos griegos antiguos*, La Plata, Edulp, 2019, vol. I, pp. 74-98.
 
 Guardar PDFs/libros adicionales en `bibliografia/` y registrar acá versión, edición, capítulos y páginas efectivamente usados.
 
