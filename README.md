@@ -55,39 +55,39 @@ Fuente: [programa oficial](administracion/programa/programa.pdf). Tipos según e
 
 **Bibliografía secundaria de lectura obligatoria**
 
-- Brisson, Luc, “Mito y saber”, en Brunschwig, Jacques - Lloyd, Geoffrey E. R. (eds.), *El saber griego*, Madrid, Akal, 2000, pp. 60-68.
-- Detienne, Marcel, *Los maestros de la verdad en la Grecia arcaica*, Madrid, Taurus, 1988, pp. 21-38, 145-147.
-- Eggers Lan, Conrado, “Sobre el problema del comienzo histórico de la filosofía en Grecia”, *Anales de Filología Clásica* 10 (1966-1967), pp. 5-67.
-- Guthrie, William Keith Chambers, *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 15-36.
+- (imported) Brisson, Luc, “Mito y saber”, en Brunschwig, Jacques - Lloyd, Geoffrey E. R. (eds.), *Diccionario Akal de El Saber Griego*, Madrid, Akal, 2000, pp. 60-68.
+- (imported) Detienne, Marcel, *Los maestros de la verdad en la Grecia arcaica*, Madrid, Taurus, 1988, pp. 21-38, 145-147.
+- (not-found) Eggers Lan, Conrado, “Sobre el problema del comienzo histórico de la filosofía en Grecia”, *Anales de Filología Clásica* 10 (1966-1967), pp. 5-67.
+- (imported) Guthrie, William Keith Chambers, *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 15-36.
 
 ### Unidad 2 — Los filósofos presocráticos
 
 **Fuentes de lectura obligatoria**
 
-- Heráclito y Parménides, selección de fragmentos y testimonios (teóricos y teórico-prácticos).
+- (not-found) Heráclito y Parménides, selección de fragmentos y testimonios (teóricos y teórico-prácticos).
 
 **Bibliografía secundaria de lectura obligatoria**
 
-- Bernabé, Alberto, *Manual de crítica textual*, Madrid, Ediciones Clásicas, 1992, pp. 9-23.
-- Burnet, John, “Nota sobre las fuentes…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 5-11.
-- Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 9-38.
-- Guthrie, William Keith Chambers, *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 380-433 y 438-442.
-- Kirk, Geoffrey Stephen, Raven, John Earle y Schofield, Malcolm, *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 265-310.
-- Kahn, Charles H., “Lo sabio en Heráclito” y “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002, pp. 21-41.
-- Cordero, Néstor Luis, “Acerca de la inexistencia de una tercera vía…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 13-31.
-- Gómez-Lobo, Alfonso, *Parménides*, Buenos Aires, Charcas, 1985, pp. 58-76; 116-152.
-- Kirk, Geoffrey Stephen, Raven, John Earle y Schofield, Malcolm, *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 346-376.
-- Livov, Gabriel y Spangenberg, María del Pilar, “Palabra, persuasión y poder en Parménides”, en *La palabra y la ciudad*, Buenos Aires, La Bestia Equilátera, 2012, pp. 135-156.
+- (imported) Bernabé, Alberto, *Manual de crítica textual*, Madrid, Ediciones Clásicas, 1992, pp. 9-23.
+- (ask-puan) Burnet, John, “Nota sobre las fuentes…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 5-11.)
+- (imported) Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 9-38.
+- (imported) Guthrie, William Keith Chambers, *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 380-433 y 438-442.
+- (imported) Kirk, Geoffrey Stephen, Raven, John Earle y Schofield, Malcolm, *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 265-310.
+- (ask-puan) Kahn, Charles H., “Lo sabio en Heráclito” y “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002, pp. 21-41.
+- (ask-puan) Cordero, Néstor Luis, “Acerca de la inexistencia de una tercera vía…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 13-31.
+- (ask-puan) Gómez-Lobo, Alfonso, *Parménides*, Buenos Aires, Charcas, 1985, pp. 58-76; 116-152.
+- (imported) Kirk, Geoffrey Stephen, Raven, John Earle y Schofield, Malcolm, *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 346-376.
+- (imported) Livov, Gabriel y Spangenberg, María del Pilar, “Palabra, persuasión y poder en Parménides”, en *La palabra y la ciudad*, Buenos Aires, La Bestia Equilátera, 2012, pp. 135-156.
 
 ### Unidad 3 — Sofística
 
 **Fuentes de lectura obligatoria**
 
-- Sofistas (Protágoras y Gorgias), selección de fragmentos y testimonios (teóricos y teórico-prácticos).
+- (ask-puan) Sofistas (Protágoras y Gorgias), selección de fragmentos y testimonios (teóricos y teórico-prácticos).
 
 **Bibliografía secundaria de lectura obligatoria**
 
-- Álvarez, Luis, “Una visión sofística del pacto social…”, en Livov, Gabriel y Spangenberg, María del Pilar (eds.), *La palabra y la ciudad*, 2012, pp. 261-284.
+- (imported) Álvarez, Luis, “Una visión sofística del pacto social…”, en Livov, Gabriel y Spangenberg, María del Pilar (eds.), *La palabra y la ciudad*, 2012, pp. 261-284.
 - Brisson, Luc, “Los sofistas”, en *Filosofía griega*, Buenos Aires, Docencia, 2000, vol. I, pp. 107-137.
 - Casertano, Giovanni, “Sociedad democrática y cultura sofística”, en Cordero, Néstor Luis (ed.), *El filósofo griego frente a la sociedad de su tiempo*, Buenos Aires, Rhesis, 2013, pp. 37-58.
 - Bostock, David, “La discusión con Protágoras en el *Teeteto*…”, *Lecturas sobre sofística I*, Buenos Aires, OPFyL, 2002, pp. 31-56.
