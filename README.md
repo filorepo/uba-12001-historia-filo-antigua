@@ -17,16 +17,12 @@
 | Cátedra / profesor responsable | Fierro, María Angélica / Soares, Lucas |
 
 
-
-
 ## Docentes y comisiones
 
 - Teórico: Fierro, María Angélica / Soares, Lucas
 - Teórico-práctico: Díaz, María Elena / Spangenberg, María del Pilar / Muller, Gabriela Fernanda
 - Práctico tentativo elegido: Comisión 3, jueves 10-12, Macías, Julián
 - Alternativa posible: Comisión 4, jueves 16-18
-
-
 
 ## Calendario de la materia
 
@@ -36,8 +32,6 @@
 | Lunes  | 14-18   | Teórico          | Seguir por grabación/materiales si se confirma |
 | Jueves | 10-12   | Práctico         | Comisión 3 tentativa                           |
 | Jueves | 14-16   | Teórico-práctico | Comisión única                                 |
-
-
 
 
 ## Bibliografía
@@ -66,12 +60,10 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
   - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.pdf)
 - Eggers Lan, Conrado, “Sobre el problema del comienzo histórico de la filosofía en Grecia”, *Anales de Filología Clásica* 10 (1966-1967), pp. 5-67.
   - (cátedra) n/a
-  - (externo) n/a
+  - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.pdf)
 - Guthrie, William Keith Chambers, *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 15-36.
   - (cátedra) n/a
   - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/william_guthrie/historia_de_la_filosofia_griega_i.pdf)
-
-
 
 ### Unidad 2 — Los filósofos presocráticos
 
@@ -79,11 +71,11 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
 
 - Heráclito y Parménides, selección de fragmentos y testimonios (teóricos y teórico-prácticos).
   - (cátedra)
-    · [U2 1 Parménides Parte I.pdf](cursada/teorico/material/U2%201%20Parm%C3%A9nides%20Parte%20I.pdf)
-    · [U2 2 Parménides Parte II.pdf](cursada/teorico/material/U2%202%20Parm%C3%A9nides%20Parte%20II.pdf)
-    · [U2 3 Heráclito 1.pdf](cursada/teorico/material/U2%203%20Her%C3%A1clito%201.pdf)
-    · [U2 4 Heráclito 2.pdf](cursada/teorico/material/U2%204%20Her%C3%A1clito%202.pdf)
-  - (externo) n/a
+  · [U2 1 Parménides Parte I.pdf](cursada/teorico/material/U2%201%20Parm%C3%A9nides%20Parte%20I.pdf)
+  · [U2 2 Parménides Parte II.pdf](cursada/teorico/material/U2%202%20Parm%C3%A9nides%20Parte%20II.pdf)
+  · [U2 3 Heráclito 1.pdf](cursada/teorico/material/U2%203%20Her%C3%A1clito%201.pdf)
+  · [U2 4 Heráclito 2.pdf](cursada/teorico/material/U2%204%20Her%C3%A1clito%202.pdf)
+  - (externo) No Aplica.
 
 **Bibliografía secundaria de lectura obligatoria**
 
@@ -101,7 +93,7 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
   - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/william_guthrie/historia_de_la_filosofia_griega_i.pdf)
 - Kirk, Geoffrey Stephen, Raven, John Earle y Schofield, Malcolm, *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 265-310.
   - (cátedra) n/a
-  - (externo) n/a
+  - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf)
 - Kahn, Charles H., “Lo sabio en Heráclito” y “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002, pp. 21-41.
   - (cátedra) n/a
   - (externo) n/a
@@ -113,12 +105,10 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
   - (externo) n/a
 - Kirk, Geoffrey Stephen, Raven, John Earle y Schofield, Malcolm, *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 346-376.
   - (cátedra) n/a
-  - (externo) n/a
+  - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf)
 - Livov, Gabriel y Spangenberg, María del Pilar, “Palabra, persuasión y poder en Parménides”, en *La palabra y la ciudad*, Buenos Aires, La Bestia Equilátera, 2012, pp. 135-156.
   - (cátedra) n/a
   - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
-
-
 
 ### Unidad 3 — Sofística
 
@@ -158,18 +148,16 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
   - (cátedra) n/a
   - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
 
-
-
 ### Unidad 4 — Platón
 
 **Fuentes de lectura obligatoria**
 
 - Platón, selección de textos (teóricos y teórico-prácticos).
   - (cátedra)
-    · [U3 1 Platón. Influencias en su pensamiento. Bús…](cursada/teorico/material/U3%201%20Plat%C3%B3n.%20Influencias%20en%20su%20pensamiento.%20B%C3%BAsqueda%20de%20la%20definici%C3%B3n%20en%20los%20primeros%20di%C3%A1logos.pdf)
-    · [U3 2 Platón teoría clásica de las formas.pdf](cursada/teorico/material/U3%202%20Plat%C3%B3n%20teor%C3%ADa%20cl%C3%A1sica%20de%20las%20formas.pdf)
-    · [U3 3 Platón Reminiscencia en Menón y Fedón.pdf](cursada/teorico/material/U3%203%20Plat%C3%B3n%20Reminiscencia%20en%20Men%C3%B3n%20y%20Fed%C3%B3n.pdf)
-    · [U3 4 Las críticas a la teoría de las Formas en …](cursada/teorico/material/U3%204%20Las%20cr%C3%ADticas%20a%20la%20teor%C3%ADa%20de%20las%20Formas%20en%20el%20Parm%C3%A9nides%20de%20Plat%C3%B3n.pdf)
+  · [U3 1 Platón. Influencias en su pensamiento. Bús…](cursada/teorico/material/U3%201%20Plat%C3%B3n.%20Influencias%20en%20su%20pensamiento.%20B%C3%BAsqueda%20de%20la%20definici%C3%B3n%20en%20los%20primeros%20di%C3%A1logos.pdf)
+  · [U3 2 Platón teoría clásica de las formas.pdf](cursada/teorico/material/U3%202%20Plat%C3%B3n%20teor%C3%ADa%20cl%C3%A1sica%20de%20las%20formas.pdf)
+  · [U3 3 Platón Reminiscencia en Menón y Fedón.pdf](cursada/teorico/material/U3%203%20Plat%C3%B3n%20Reminiscencia%20en%20Men%C3%B3n%20y%20Fed%C3%B3n.pdf)
+  · [U3 4 Las críticas a la teoría de las Formas en …](cursada/teorico/material/U3%204%20Las%20cr%C3%ADticas%20a%20la%20teor%C3%ADa%20de%20las%20Formas%20en%20el%20Parm%C3%A9nides%20de%20Plat%C3%B3n.pdf)
   - (externo) n/a
 - Platón, *Gorgias* (prácticos).
   - (cátedra) n/a
@@ -221,7 +209,7 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
   - (externo) n/a
 - Ross, William David, *Teoría de las ideas de Platón*, Madrid, Cátedra, 1986, pp. 26-38, 55-102 y 63-88.
   - (cátedra) n/a
-  - (externo) n/a
+  - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/william_david_ross/teoria_de_las_ideas_de_platon.pdf)
 - Runia, David T. (1997), “El estatus literario y filosófico del proemio del *Timeo*” (trad. inédita).
   - (cátedra) n/a
   - (externo) n/a
@@ -233,7 +221,7 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
   - (externo) n/a
 - Soares, Lucas, “Potencia emotiva, perversión psicológica y distancia epistémica…”, *RLF* 36 (2010), pp. 87-109.
   - (cátedra) n/a
-  - (externo) n/a
+  - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/lucas_soares/potencia_emotiva_perversion_psicologica_y_distancia_epistemica.pdf)
 - Vlastos, Gregory, “¿Qué podía entender Sócrates por la pregunta ‘¿Qué es F?’”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 7-17.
   - (cátedra) n/a
   - (externo) n/a
@@ -256,19 +244,17 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
   - (cátedra) n/a
   - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/lucas_soares/platon_y_la_politica.pdf)
 
-
-
 ### Unidad 5 — Aristóteles
 
 **Fuentes de lectura obligatoria**
 
 - Aristóteles, selección de textos (teóricos y teórico-prácticos).
   - (cátedra) 
-    · [U4 1 Críticas de Aristóteles a los platónicos.pdf](cursada/teorico/material/U4%201%20Cr%C3%ADticas%20de%20Arist%C3%B3teles%20a%20los%20plat%C3%B3nicos.pdf)
-    · [U4 2 Ficha introducción a Aristóteles.pdf](cursada/teorico/material/U4%202%20Ficha%20introducci%C3%B3n%20a%20Arist%C3%B3teles.pdf)
-    · [U4 3 Ficha método diaporemático.pdf](cursada/teorico/material/U4%203%20Ficha%20m%C3%A9todo%20diaporem%C3%A1tico.pdf)
-    · [U4 4 Ousía en Categorías.pdf](cursada/teorico/material/U4%204%20Ous%C3%ADa%20en%20Categor%C3%ADas.pdf)
-    · [U4 5 Ousía en Metafísica.pdf](cursada/teorico/material/U4%205%20Ous%C3%ADa%20en%20Metaf%C3%ADsica.pdf)
+  · [U4 1 Críticas de Aristóteles a los platónicos.pdf](cursada/teorico/material/U4%201%20Cr%C3%ADticas%20de%20Arist%C3%B3teles%20a%20los%20plat%C3%B3nicos.pdf)
+  · [U4 2 Ficha introducción a Aristóteles.pdf](cursada/teorico/material/U4%202%20Ficha%20introducci%C3%B3n%20a%20Arist%C3%B3teles.pdf)
+  · [U4 3 Ficha método diaporemático.pdf](cursada/teorico/material/U4%203%20Ficha%20m%C3%A9todo%20diaporem%C3%A1tico.pdf)
+  · [U4 4 Ousía en Categorías.pdf](cursada/teorico/material/U4%204%20Ous%C3%ADa%20en%20Categor%C3%ADas.pdf)
+  · [U4 5 Ousía en Metafísica.pdf](cursada/teorico/material/U4%205%20Ous%C3%ADa%20en%20Metaf%C3%ADsica.pdf)
   - (externo) n/a
 - Aristóteles, *Poética* (prácticos).
   - (cátedra) n/a
@@ -349,8 +335,6 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
   - (cátedra) n/a
   - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/viviana_sunol/mas_alla_del_arte_mimesis_en_aristoteles.pdf)
 
-
-
 ### Unidad 6 — Plotino
 
 **Fuentes de lectura obligatoria**
@@ -380,8 +364,6 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
   - (cátedra) n/a
   - (externo) n/a
 
-
-
 ## Links útiles
 
 - [Filo UBA](https://www.filo.uba.ar/)
@@ -389,8 +371,6 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
 - [SUIGA / inscripción a materias](https://www.filo.uba.ar/)
 - [Departamento de Filosofía](https://www.filo.uba.ar/contenidos/carreras/filosofia)
 - [Contacto SUIGA / Actas](mailto:departamentodeactas@filo.uba.ar)
-
-
 
 ## Criterio de organización de apuntes
 
