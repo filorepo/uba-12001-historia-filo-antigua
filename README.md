@@ -78,7 +78,11 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
 **Fuentes de lectura obligatoria**
 
 - Heráclito y Parménides, selección de fragmentos y testimonios (teóricos y teórico-prácticos).
-  - (cátedra) [U2 1 Parménides Parte I.pdf](cursada/teorico/material/U2%201%20Parm%C3%A9nides%20Parte%20I.pdf) · [U2 2 Parménides Parte II.pdf](cursada/teorico/material/U2%202%20Parm%C3%A9nides%20Parte%20II.pdf) · [U2 3 Heráclito 1.pdf](cursada/teorico/material/U2%203%20Her%C3%A1clito%201.pdf) · [U2 4 Heráclito 2.pdf](cursada/teorico/material/U2%204%20Her%C3%A1clito%202.pdf)
+  - (cátedra)
+    · [U2 1 Parménides Parte I.pdf](cursada/teorico/material/U2%201%20Parm%C3%A9nides%20Parte%20I.pdf)
+    · [U2 2 Parménides Parte II.pdf](cursada/teorico/material/U2%202%20Parm%C3%A9nides%20Parte%20II.pdf)
+    · [U2 3 Heráclito 1.pdf](cursada/teorico/material/U2%203%20Her%C3%A1clito%201.pdf)
+    · [U2 4 Heráclito 2.pdf](cursada/teorico/material/U2%204%20Her%C3%A1clito%202.pdf)
   - (externo) n/a
 
 **Bibliografía secundaria de lectura obligatoria**
@@ -161,7 +165,11 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
 **Fuentes de lectura obligatoria**
 
 - Platón, selección de textos (teóricos y teórico-prácticos).
-  - (cátedra) [U3 1 Platón. Influencias en su pensamiento. Bús…](cursada/teorico/material/U3%201%20Plat%C3%B3n.%20Influencias%20en%20su%20pensamiento.%20B%C3%BAsqueda%20de%20la%20definici%C3%B3n%20en%20los%20primeros%20di%C3%A1logos.pdf) · [U3 2 Platón teoría clásica de las formas.pdf](cursada/teorico/material/U3%202%20Plat%C3%B3n%20teor%C3%ADa%20cl%C3%A1sica%20de%20las%20formas.pdf) · [U3 3 Platón Reminiscencia en Menón y Fedón.pdf](cursada/teorico/material/U3%203%20Plat%C3%B3n%20Reminiscencia%20en%20Men%C3%B3n%20y%20Fed%C3%B3n.pdf) · [U3 4 Las críticas a la teoría de las Formas en …](cursada/teorico/material/U3%204%20Las%20cr%C3%ADticas%20a%20la%20teor%C3%ADa%20de%20las%20Formas%20en%20el%20Parm%C3%A9nides%20de%20Plat%C3%B3n.pdf)
+  - (cátedra)
+    · [U3 1 Platón. Influencias en su pensamiento. Bús…](cursada/teorico/material/U3%201%20Plat%C3%B3n.%20Influencias%20en%20su%20pensamiento.%20B%C3%BAsqueda%20de%20la%20definici%C3%B3n%20en%20los%20primeros%20di%C3%A1logos.pdf)
+    · [U3 2 Platón teoría clásica de las formas.pdf](cursada/teorico/material/U3%202%20Plat%C3%B3n%20teor%C3%ADa%20cl%C3%A1sica%20de%20las%20formas.pdf)
+    · [U3 3 Platón Reminiscencia en Menón y Fedón.pdf](cursada/teorico/material/U3%203%20Plat%C3%B3n%20Reminiscencia%20en%20Men%C3%B3n%20y%20Fed%C3%B3n.pdf)
+    · [U3 4 Las críticas a la teoría de las Formas en …](cursada/teorico/material/U3%204%20Las%20cr%C3%ADticas%20a%20la%20teor%C3%ADa%20de%20las%20Formas%20en%20el%20Parm%C3%A9nides%20de%20Plat%C3%B3n.pdf)
   - (externo) n/a
 - Platón, *Gorgias* (prácticos).
   - (cátedra) n/a
@@ -255,7 +263,12 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
 **Fuentes de lectura obligatoria**
 
 - Aristóteles, selección de textos (teóricos y teórico-prácticos).
-  - (cátedra) [U4 1 Críticas de Aristóteles a los platónicos.pdf](cursada/teorico/material/U4%201%20Cr%C3%ADticas%20de%20Arist%C3%B3teles%20a%20los%20plat%C3%B3nicos.pdf) · [U4 2 Ficha introducción a Aristóteles.pdf](cursada/teorico/material/U4%202%20Ficha%20introducci%C3%B3n%20a%20Arist%C3%B3teles.pdf) · [U4 3 Ficha método diaporemático.pdf](cursada/teorico/material/U4%203%20Ficha%20m%C3%A9todo%20diaporem%C3%A1tico.pdf) · [U4 4 Ousía en Categorías.pdf](cursada/teorico/material/U4%204%20Ous%C3%ADa%20en%20Categor%C3%ADas.pdf) · [U4 5 Ousía en Metafísica.pdf](cursada/teorico/material/U4%205%20Ous%C3%ADa%20en%20Metaf%C3%ADsica.pdf)
+  - (cátedra) 
+    · [U4 1 Críticas de Aristóteles a los platónicos.pdf](cursada/teorico/material/U4%201%20Cr%C3%ADticas%20de%20Arist%C3%B3teles%20a%20los%20plat%C3%B3nicos.pdf)
+    · [U4 2 Ficha introducción a Aristóteles.pdf](cursada/teorico/material/U4%202%20Ficha%20introducci%C3%B3n%20a%20Arist%C3%B3teles.pdf)
+    · [U4 3 Ficha método diaporemático.pdf](cursada/teorico/material/U4%203%20Ficha%20m%C3%A9todo%20diaporem%C3%A1tico.pdf)
+    · [U4 4 Ousía en Categorías.pdf](cursada/teorico/material/U4%204%20Ous%C3%ADa%20en%20Categor%C3%ADas.pdf)
+    · [U4 5 Ousía en Metafísica.pdf](cursada/teorico/material/U4%205%20Ous%C3%ADa%20en%20Metaf%C3%ADsica.pdf)
   - (externo) n/a
 - Aristóteles, *Poética* (prácticos).
   - (cátedra) n/a
