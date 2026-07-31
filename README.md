@@ -6,14 +6,18 @@
 
 ## Datos generales
 
-| Campo | Dato |
-| --- | --- |
-| Materia | Historia de la Filosofía Antigua |
-| Código | 12001 |
-| Carrera | Licenciatura en Filosofía, FI |
-| Período lectivo | 2º Cuatrimestre 2026 |
-| Modalidad / régimen | Regular / Examen final |
+
+| Campo                          | Dato                                   |
+| ------------------------------ | -------------------------------------- |
+| Materia                        | Historia de la Filosofía Antigua       |
+| Código                         | 12001                                  |
+| Carrera                        | Licenciatura en Filosofía, FI          |
+| Período lectivo                | 2º Cuatrimestre 2026                   |
+| Modalidad / régimen            | Regular / Examen final                 |
 | Cátedra / profesor responsable | Fierro, María Angélica / Soares, Lucas |
+
+
+
 
 ## Docentes y comisiones
 
@@ -22,13 +26,18 @@
 - Práctico tentativo elegido: Comisión 3, jueves 10-12, Macías, Julián
 - Alternativa posible: Comisión 4, jueves 16-18
 
+
+
 ## Calendario de la materia
 
-| Día | Horario | Tipo | Observaciones |
-| --- | --- | --- | --- |
-| Lunes | 14-18 | Teórico | Seguir por grabación/materiales si se confirma |
-| Jueves | 10-12 | Práctico | Comisión 3 tentativa |
-| Jueves | 14-16 | Teórico-práctico | Comisión única |
+
+| Día    | Horario | Tipo             | Observaciones                                  |
+| ------ | ------- | ---------------- | ---------------------------------------------- |
+| Lunes  | 14-18   | Teórico          | Seguir por grabación/materiales si se confirma |
+| Jueves | 10-12   | Práctico         | Comisión 3 tentativa                           |
+| Jueves | 14-16   | Teórico-práctico | Comisión única                                 |
+
+
 
 
 ## Bibliografía
@@ -38,6 +47,7 @@ Fuente: [programa oficial](administracion/programa/programa.pdf). Tipos según e
 Índice de fichas de cátedra: [cursada/teorico/material/README.md](cursada/teorico/material/README.md).
 
 Para cada lectura:
+
 - **(cátedra)** — PDF/ficha provisto por la cátedra en `cursada/teorico/material/`
 - **(externo)** — copia personal en `/Users/jcancela/My Drive/books`
 - **n/a** — no disponible en esa fuente
@@ -60,6 +70,8 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
 - Guthrie, William Keith Chambers, *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 15-36.
   - (cátedra) n/a
   - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/william_guthrie/historia_de_la_filosofia_griega_i.pdf)
+
+
 
 ### Unidad 2 — Los filósofos presocráticos
 
@@ -102,6 +114,8 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
   - (cátedra) n/a
   - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
 
+
+
 ### Unidad 3 — Sofística
 
 **Fuentes de lectura obligatoria**
@@ -139,6 +153,8 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
 - Spangenberg, María del Pilar, “Entre la poesía y la política…” (cap. VII), en *La palabra y la ciudad*, 2012, pp. 157-178.
   - (cátedra) n/a
   - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
+
+
 
 ### Unidad 4 — Platón
 
@@ -232,6 +248,8 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
   - (cátedra) n/a
   - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/lucas_soares/platon_y_la_politica.pdf)
 
+
+
 ### Unidad 5 — Aristóteles
 
 **Fuentes de lectura obligatoria**
@@ -318,6 +336,8 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
   - (cátedra) n/a
   - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/viviana_sunol/mas_alla_del_arte_mimesis_en_aristoteles.pdf)
 
+
+
 ### Unidad 6 — Plotino
 
 **Fuentes de lectura obligatoria**
@@ -347,6 +367,8 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
   - (cátedra) n/a
   - (externo) n/a
 
+
+
 ## Links útiles
 
 - [Filo UBA](https://www.filo.uba.ar/)
@@ -354,6 +376,8 @@ Las fichas de teórico no agotan la bibliografía del programa: solo se enlazan 
 - [SUIGA / inscripción a materias](https://www.filo.uba.ar/)
 - [Departamento de Filosofía](https://www.filo.uba.ar/contenidos/carreras/filosofia)
 - [Contacto SUIGA / Actas](mailto:departamentodeactas@filo.uba.ar)
+
+
 
 ## Criterio de organización de apuntes
 
