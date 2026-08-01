@@ -65,7 +65,7 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 
 ## Bibliografía
 
-> En Cursor, colapsá con el chevron del gutter junto a `###` / `####`, o Command Palette → “Fold Level 2/3”. El botón Preview del editor no respeta `<details>` (limitación conocida).
+> Listas colapsables con HTML details/summary **planos** (sin anidar). Funcionan en **GitHub** y en Cursor con **Markdown: Open Preview** (`⌘⇧V` o `⌘K V`). El botón Preview del toolbar de Cursor no los respeta ([limitación conocida](https://forum.cursor.com/t/cursor-md-preview-do-not-respect-details-summary-tags/163278)).
 
 · Fuente de verdad: [programa oficial 2ºc 2026](administracion/programa/programa_2026.pdf).
 · Referencia previa: [programa_2024.pdf](administracion/programa/programa_2024.pdf) (2ºc 2024).
@@ -84,7 +84,8 @@ Las fichas de teórico no agotan la bibliografía del programa.
 
 ### Unidad 1 — Introducción
 
-#### Bibliografía secundaria de lectura obligatoria
+<details>
+<summary>U1 · Bibliografía secundaria de lectura obligatoria</summary>
 
 - Brisson, Luc, “Mito y saber”, en Brunschwig, J. - Lloyd, G. (eds.), *El saber griego*, Madrid, Akal, 2000, pp. 60-68.
   - (cátedra) n/a
@@ -99,7 +100,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (cátedra) n/a
   - (externo) [pdf](file:///Users/jcancela/My%20Drive/books/william_guthrie/historia_de_la_filosofia_griega_i.pdf)
 
-#### Bibliografía complementaria
+</details>
+
+<details>
+<summary>U1 · Bibliografía complementaria</summary>
 
 - Berti, E., En el principio era la maravilla. Las grandes preguntas de la filosofía antigua, Madrid, Gredos, 2009.
 - Castoriadis, C., Lo que hace a Grecia 1. De Homero a Heráclito, Buenos Aires, Fondo de Cultura Económica, 2006.
@@ -117,15 +121,21 @@ Las fichas de teórico no agotan la bibliografía del programa.
 - Vernant, J.-P., Los orígenes del pensamiento griego, Buenos Aires, Eudeba, 1991.
 - Windelband, W., Historia de la filosofía antigua, Buenos Aires, Nova, 1955.
 
+</details>
+
 ### Unidad 2 — Conocimiento y opinión en la filosofía presocrática
 
-#### Fuentes de lectura obligatoria
+<details>
+<summary>U2 · Fuentes de lectura obligatoria</summary>
 
 - Heráclito, Parménides y Demócrito, selección de fragmentos y testimonios (teóricos y teórico-prácticos).
   - (cátedra) [U2 1 Parménides Parte I.pdf](cursada/teorico/material/U2%201%20Parm%C3%A9nides%20Parte%20I.pdf) · [U2 2 Parménides Parte II.pdf](cursada/teorico/material/U2%202%20Parm%C3%A9nides%20Parte%20II.pdf) · [U2 3 Heráclito 1.pdf](cursada/teorico/material/U2%203%20Her%C3%A1clito%201.pdf) · [U2 4 Heráclito 2.pdf](cursada/teorico/material/U2%204%20Her%C3%A1clito%202.pdf)
   - (externo) n/a
 
-#### Bibliografía secundaria de lectura obligatoria
+</details>
+
+<details>
+<summary>U2 · Bibliografía secundaria de lectura obligatoria</summary>
 
 - Bernabé, Alberto, *Manual de crítica textual*, Madrid, Ediciones Clásicas, 1992, pp. 9-23.
   - (cátedra) n/a
@@ -173,7 +183,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (cátedra) n/a
   - (externo) [pdf](file:///Users/jcancela/My%20Drive/books/gredos/filosofos_presocraticos_iii_biblioteca_clasica_gredos.pdf)
 
-#### Bibliografía complementaria
+</details>
+
+<details>
+<summary>U2 · Bibliografía complementaria</summary>
 
 - **(b)**
   - Bieda, E., “Escuchar, comprender, opinar el lógos. Distintos niveles de conocimiento en algunos fragmentos de Heráclito de Éfeso”, Ordia Prima. Revista de Estudios Clásicos 8-9 (2009-2010), pp. 45-74.
@@ -206,15 +219,21 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - Canto-Sperber, M., Filosofía griega, Buenos Aires, Docencia, 2000, vol. I, pp. 84-90.
   - Guthrie, W. K. C., Historia de la filosofía griega, Madrid, Gredos, 1984, vol. I, pp. 393-513.
 
+</details>
+
 ### Unidad 3 — Conocimiento y opinión en la sofística
 
-#### Fuentes de lectura obligatoria
+<details>
+<summary>U3 · Fuentes de lectura obligatoria</summary>
 
 - Sofistas (Protágoras y Gorgias), selección de fragmentos y testimonios (teóricos y teórico-prácticos).
   - (cátedra) n/a
   - (externo) n/a
 
-#### Bibliografía secundaria de lectura obligatoria
+</details>
+
+<details>
+<summary>U3 · Bibliografía secundaria de lectura obligatoria</summary>
 
 - Álvarez, Luis, “Una visión sofística del pacto social…”, en Livov, G. y Spangenberg, P. (eds.), *La palabra y la ciudad*, 2012, pp. 261-284.
   - (cátedra) n/a
@@ -244,7 +263,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (cátedra) n/a
   - (externo) [pdf](file:///Users/jcancela/My%20Drive/books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
 
-#### Bibliografía complementaria
+</details>
+
+<details>
+<summary>U3 · Bibliografía complementaria</summary>
 
 - **(a)**
   - Bravo, F., “La antítesis sofística nómos - phúsis”, Estudios de filosofía griega, Venezuela, CEF, 2001, pp. 15-41.
@@ -272,9 +294,12 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - Mársico, C. T., “Argumentar por caminos extremos: I. La imposibilidad de pensar lo que es. Gorgias y la instauración del criterio de verdad como coherencia de enunciados, en Castello, L. y Mársico, C. (eds.), El lenguaje como problema entre los griegos ¿Cómo decir lo real?, Buenos Aires, Altamira, 2005, pp. 87-108.
   - Untersteiner, M. (1949), “La gnoseología de Gorgias”, en Lecturas sobre sofística I, Buenos Aires, OPFyL, 2002, pp. 57-90.
 
+</details>
+
 ### Unidad 4 — Conocimiento y opinión en la filosofía platónica
 
-#### Fuentes de lectura obligatoria
+<details>
+<summary>U4 · Fuentes de lectura obligatoria</summary>
 
 - Platón, selección de textos (teóricos y teórico-prácticos).
   - (cátedra) 
@@ -287,7 +312,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (cátedra) n/a
   - (externo) n/a
 
-**Bibliografía secundaria de lectura obligatoria** (teóricos / teórico-prácticos)
+</details>
+
+<details>
+<summary>U4 · Bibliografía secundaria de lectura obligatoria (teóricos / teórico-prácticos)</summary>
 
 - Bravo, Francisco, *Teoría platónica de la definición*, Caracas, Ucv, 1985, pp. 65-86.
   - (cátedra) n/a
@@ -347,7 +375,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (cátedra) n/a
   - (externo) n/a
 
-**Bibliografía secundaria de lectura obligatoria** (prácticos — *Menón*)
+</details>
+
+<details>
+<summary>U4 · Bibliografía secundaria de lectura obligatoria (prácticos — Menón)</summary>
 
 - Bravo, Francisco, “Prioridad de la cuestión ‘¿qué es x?’”, “Método platónico”, *Teoría platónica de la definición*, Caracas, Ucv, 1985, pp. 65-86, 157-166; “La distinción entre dóxa y epistêmê…”, *Apuntes Filosóficos* 34 (2009), pp. 27-44; “Menón: la ontología de la definición…”, *Hypnos* 13 (2004), pp. 40-5.
   - (cátedra) n/a
@@ -383,7 +414,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (cátedra) n/a
   - (externo) n/a
 
-#### Bibliografía complementaria
+</details>
+
+<details>
+<summary>U4 · Bibliografía complementaria</summary>
 
 - Bieda, E., Platón y la voluntad. Acción, razón y deseo en la obra platónica, Buenos Aires, Miño y Dávila, 2021.
 - Boeri, M. D, “¿Serías capaz de hablar si nadie te respondiera?”. Filosofía y drama en Platón, Berlín, Logos, 2023.
@@ -414,9 +448,12 @@ Las fichas de teórico no agotan la bibliografía del programa.
 - Vallejo Campos, Á. (ed.), Guía Comares de Platón, Granada, Comares, 2022.
 - White, N., “La epistemología metafísica de Platón”, en Lecturas sobre Platón y Aristóteles V, Buenos Aires, OPFyL, 2002, pp. 5-35.
 
+</details>
+
 ### Unidad 5 — Conocimiento y opinión en la filosofía aristotélica
 
-#### Fuentes de lectura obligatoria
+<details>
+<summary>U5 · Fuentes de lectura obligatoria</summary>
 
 - Aristóteles, selección de textos (teóricos y teórico-prácticos).
   - (cátedra) 
@@ -430,7 +467,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (cátedra) n/a
   - (externo) n/a
 
-**Bibliografía secundaria de lectura obligatoria** (teóricos / teórico-prácticos)
+</details>
+
+<details>
+<summary>U5 · Bibliografía secundaria de lectura obligatoria (teóricos / teórico-prácticos)</summary>
 
 - Aubenque, Pierre, *El problema del ser en Aristóteles*, Madrid, Escolar y Mayo, 2008, pp. 141-147.
   - (cátedra) n/a
@@ -472,7 +512,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (cátedra) n/a
   - (externo) n/a
 
-**Bibliografía secundaria de lectura obligatoria** (prácticos — dialéctica / opinión / Pnc)
+</details>
+
+<details>
+<summary>U5 · Bibliografía secundaria de lectura obligatoria (prácticos — dialéctica / opinión / Pnc)</summary>
 
 - Berti, Enrico, “La dialéctica en Aristóteles”, *Lecturas sobre Platón y Aristóteles II*, OPFyL, 2001, pp. 101-113; “Apodíctica y dialéctica”, en *Las razones de Aristóteles*, Buenos Aires, Oinos, 2008, pp. 23-57.
   - (cátedra) n/a
@@ -502,7 +545,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (cátedra) n/a
   - (externo) n/a
 
-#### Bibliografía complementaria
+</details>
+
+<details>
+<summary>U5 · Bibliografía complementaria</summary>
 
 - Ackrill, J., La filosofía de Aristóteles, Caracas, Monte Avila, 1984.
 - Aguirre Santos, J., La aporía en Aristóteles. Libros B y K de Metafísica, Madrid, Dykinson, 2007.
@@ -528,15 +574,21 @@ Las fichas de teórico no agotan la bibliografía del programa.
 - Soares, L. y Díaz, M. E., “El pensamiento político de Aristóteles. Reflexiones en torno a algunos conceptos básicos de la Política”, en Aa.Vv, Lecturas sobre Platón y Aristóteles. Pensamiento político, Buenos Aires, OPFYL, 2005, vol. VIII, pp. 71-94.
 - Stone Haring, E., “Forma sustancial en Aristóteles, Metafísica Z”, en Lecturas sobre Platón y Aristóteles V, Buenos Aires, OPFyL, pp. 61-82.
 
+</details>
+
 ### Unidad 6 — Conocimiento y opinión en la filosofía helenística (Epicuro)
 
-#### Fuentes de lectura obligatoria
+<details>
+<summary>U6 · Fuentes de lectura obligatoria</summary>
 
 - Epicuro, selección de textos (teóricos y teórico-prácticos).
   - (cátedra) n/a
   - (externo) n/a
 
-#### Bibliografía secundaria de lectura obligatoria
+</details>
+
+<details>
+<summary>U6 · Bibliografía secundaria de lectura obligatoria</summary>
 
 - Hadot, Pierre, *¿Qué es la filosofía antigua?*, México, FCE, 1998, pp. 105-162.
   - (cátedra) n/a
@@ -557,7 +609,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (cátedra) n/a
   - (externo) n/a
 
-#### Bibliografía complementaria
+</details>
+
+<details>
+<summary>U6 · Bibliografía complementaria</summary>
 
 - **(b)**
   - Bieda, E., “El placer de ser feliz. Notas sobre los posibles antecedentes peripatéticos del hedonismo epicúreo”, Nova Tellus XXIII-1, 2005, pp. 99-148.
@@ -572,7 +627,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - Otto, W., Epicuro, Madrid, Sextopiso, 2006.
   - Schofield, M. y G. Striker (eds.), Las normas de la naturaleza. Estudios de ética helenística, Buenos Aires, Manantial, 1993.
 
-### Bibliografía general (todas las unidades)
+</details>
+
+<details>
+<summary>Bibliografía general (todas las unidades)</summary>
 
 Según el programa: materiales en español (incluidas traducciones). Disponible en Biblioteca Central, Biblioteca del Instituto de Filosofía (Sección Filosofía Antigua) y/o OPFyL.
 
@@ -605,6 +663,8 @@ Según el programa: materiales en español (incluidas traducciones). Disponible 
 - Vigo, A. G. y Vallejo Campos, Á., Filósofos griegos: de los sofistas a Aristóteles, Pamplona, EUNSA, 2017.
 - Windelband, W., Historia de la filosofía antigua, Buenos Aires, Nova, 1955.
 - Zeller, E., Fundamentos de la filosofía griega, Buenos Aires, Siglo XX, 1965.
+
+</details>
 
 ## Links útiles
 
