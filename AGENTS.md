@@ -9,9 +9,9 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 ## Antes de editar
 
 1. Leer `README.md` (datos de la materia, comisiones, pendientes).
-2. Usar `administracion/programa/programa.pdf` como fuente de verdad del programa y la bibliografía oficial.
+2. Usar `administracion/programa/programa_2026.pdf` como fuente de verdad del programa y la bibliografía oficial (2ºc 2026). El archivo `programa_2024.pdf` es solo referencia histórica (2ºc 2024).
 3. No inventar fechas de parciales/finales, requisitos de regularidad ni comisiones: si no está documentado, marcar pendiente.
-4. Tener en cuenta el punto operativo del teórico de lunes: puede seguirse por grabación/materiales; confirmar antes de asumir asistencia presencial.
+4. Teórico y teórico-práctico son de asistencia optativa; prácticos son obligatorios (75%).
 
 ## Dónde va cada cosa
 
