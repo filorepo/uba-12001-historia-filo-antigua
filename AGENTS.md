@@ -25,8 +25,16 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | Notas práctico | `cursada/practico/` |
 | PDFs/libros de bibliografía | `bibliografia/` |
 | Parciales / finales | `examenes/parciales/`, `examenes/finales/` |
-| Resúmenes | `resumenes/` |
+| Resúmenes (raíz estándar) | `resumenes/` |
+| Resúmenes por libro/ficha | `resumenes/<nombre_archivo_libro_snake>/` |
 | TPs | `trabajos-practicos/` |
+
+## Resúmenes de bibliografía
+
+- Carpeta raíz **siempre** `resumenes/` (todas las materias).
+- Estructura: `resumenes/<nombre_archivo_libro>/archivo.md`
+- Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB.md`.
+- Preferir fichas/PDFs del repo. Skill: `uba-filo-resumen-bib`.
 
 ## Convenciones
 

@@ -45,23 +45,23 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 
 **Prácticos** (asistencia obligatoria):
 
-| Comisión | Día / horario | Docentes | Inicio |
-| --- | --- | --- | --- |
-| 1 | Lunes 12-14 | Martino – Gardella | 10/08/2026 |
-| 2 | Lunes 18-20 | Seggiaro | 10/08/2026 |
-| 3 | Jueves 10-12 | Macías | 13/08/2026 |
-| 4 | Jueves 16-18 | Forciniti | 13/08/2026 |
+| Comisión | Día / horario | Aula | Docentes | Inicio |
+| --- | --- | --- | --- | --- |
+| 1 | Lunes 12-14 | 344 | Martino – Gardella | 10/08/2026 |
+| 2 | Lunes 18-20 | 347 | Seggiaro | 10/08/2026 |
+| 3 | Jueves 10-12 | 228 | Macías | 13/08/2026 |
+| 4 | Jueves 16-18 | 234 | Forciniti | 13/08/2026 |
 
-- Práctico tentativo elegido: Comisión 3, jueves 10-12 (Macías).
-- Alternativa: Comisión 4, jueves 16-18 (Forciniti).
+- Práctico tentativo elegido: **Comisión 3**, jueves 10-12, aula 228 (Macías).
+- Alternativa: Comisión 4, jueves 16-18, aula 234 (Forciniti).
 
 ## Calendario de la materia
 
-| Día | Horario | Tipo | Observaciones |
-| --- | --- | --- | --- |
-| Lunes | 14-18 | Teórico | Asistencia optativa |
-| Jueves | 14-16 | Teórico-práctico | Asistencia optativa |
-| Jueves | 10-12 | Práctico | Comisión 3 tentativa (obligatoria) |
+| Día | Horario | Tipo | Aula | Observaciones |
+| --- | --- | --- | --- | --- |
+| Lunes | 14-18 | Teórico | 347 | Asistencia optativa |
+| Jueves | 10-12 | Práctico | 228 | Comisión 3 tentativa (obligatoria) |
+| Jueves | 14-16 | Teórico-práctico | 347 | Asistencia optativa |
 
 ## Bibliografía
 
