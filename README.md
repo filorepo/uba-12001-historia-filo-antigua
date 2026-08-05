@@ -52,15 +52,15 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 | 3 | Jueves 10-12 | 228 | Macías | 13/08/2026 |
 | 4 | Jueves 16-18 | 234 | Forciniti | 13/08/2026 |
 
-- Práctico tentativo elegido: **Comisión 3**, jueves 10-12, aula 228 (Macías).
-- Alternativa: Comisión 4, jueves 16-18, aula 234 (Forciniti).
+- **Práctico elegido:** **Comisión 3**, jueves 10-12, aula 228 (Macías). Confirmado.
+- Alternativa (no cursada): Comisión 4, jueves 16-18, aula 234 (Forciniti).
 
 ## Calendario de la materia
 
 | Día | Horario | Tipo | Aula | Observaciones |
 | --- | --- | --- | --- | --- |
 | Lunes | 14-18 | Teórico | 347 | Asistencia optativa |
-| Jueves | 10-12 | Práctico | 228 | Comisión 3 tentativa (obligatoria) |
+| Jueves | 10-12 | Práctico | 228 | Comisión 3 (Macías; obligatoria) |
 | Jueves | 14-16 | Teórico-práctico | 347 | Asistencia optativa |
 
 ## Bibliografía

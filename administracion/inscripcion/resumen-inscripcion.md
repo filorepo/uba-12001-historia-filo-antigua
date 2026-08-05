@@ -8,4 +8,4 @@
 
 ## Estado
 
-Inscripción realizada. Confirmar comisión real y acceso al campus.
+Inscripción realizada. Comisión confirmada: **Práctico Comisión 3** (jueves 10-12, aula 228, Macías). Acceso al campus activo.
