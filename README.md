@@ -77,7 +77,7 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 Para cada lectura **obligatoria**:
 
 - **(cátedra)** — pdf/ficha en `cursada/teorico/material/`
-- **(externo)** — path absoluto en `/Users/jcancela/My Drive/books` (abre en Cursor con `⌘⇧M`; no funciona en GitHub).
+- **(externo)** — ruta relativa `books/…` (symlink local a `/Users/jcancela/My Drive/books`, gitignored). Abre en el preview igual que los PDFs del repo; no funciona en GitHub.
 - **n/a** — no disponible en esa fuente
 
 Las fichas de teórico no agotan la bibliografía del programa.
@@ -89,16 +89,16 @@ Las fichas de teórico no agotan la bibliografía del programa.
 
 - Brisson, Luc, “Mito y saber”, en Brunschwig, J. - Lloyd, G. (eds.), *El saber griego*, Madrid, Akal, 2000, pp. 60-68.
   - (cátedra) n/a
-  - (externo) [jacques\_brunschwig/dicionario\_akal\_de\_el\_saber\_griego.pdf](/Users/jcancela/My%20Drive/books/jacques_brunschwig/dicionario_akal_de_el_saber_griego.pdf)
+  - (externo) [jacques\_brunschwig/dicionario\_akal\_de\_el\_saber\_griego.pdf](books/jacques_brunschwig/dicionario_akal_de_el_saber_griego.pdf)
 - Detienne, Marcel, *Los maestros de la verdad en la Grecia arcaica*, Madrid, Taurus, 1988, pp. 21-38, 145-147.
   - (cátedra) n/a
-  - (externo) [marcel\_detienne/los\_maestros\_de\_la\_verdad\_en\_la\_grecia\_arcaica.pdf](/Users/jcancela/My%20Drive/books/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.pdf)
+  - (externo) [marcel\_detienne/los\_maestros\_de\_la\_verdad\_en\_la\_grecia\_arcaica.pdf](books/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.pdf)
 - Eggers Lan, Conrado, “Sobre el problema del comienzo histórico de la filosofía en Grecia”, *Anales de Filología Clásica* 10 (1966-1967), pp. 5-67.
   - (cátedra) n/a
-  - (externo) [conrado\_eggers\_lan/sobre\_el\_problema\_del\_comienzo\_historico\_de\_la\_filosofia\_en\_grecia.pdf](/Users/jcancela/My%20Drive/books/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.pdf)
+  - (externo) [conrado\_eggers\_lan/sobre\_el\_problema\_del\_comienzo\_historico\_de\_la\_filosofia\_en\_grecia.pdf](books/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.pdf)
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 15-36.
   - (cátedra) n/a
-  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_i.pdf](/Users/jcancela/My%20Drive/books/william_guthrie/historia_de_la_filosofia_griega_i.pdf)
+  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_i.pdf](books/william_guthrie/historia_de_la_filosofia_griega_i.pdf)
 
 </details>
 
@@ -143,22 +143,22 @@ Las fichas de teórico no agotan la bibliografía del programa.
 
 - Bernabé, Alberto, *Manual de crítica textual*, Madrid, Ediciones Clásicas, 1992, pp. 9-23.
   - (cátedra) n/a
-  - (externo) [alberto\_bernabe/manual\_de\_critica\_textual\_y\_edicion\_de\_textos\_griegos.pdf](/Users/jcancela/My%20Drive/books/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.pdf)
+  - (externo) [alberto\_bernabe/manual\_de\_critica\_textual\_y\_edicion\_de\_textos\_griegos.pdf](books/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.pdf)
 - Burnet, John, “Nota sobre las fuentes…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 5-11.
   - (cátedra) n/a
   - (externo) n/a
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 9-38.
   - (cátedra) n/a
-  - (externo) [gredos/los\_filosofos\_presocraticos\_i\_biblioteca\_clasica\_gredos.pdf](/Users/jcancela/My%20Drive/books/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.pdf)
+  - (externo) [gredos/los\_filosofos\_presocraticos\_i\_biblioteca\_clasica\_gredos.pdf](books/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.pdf)
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 380-433 y 438-442.
   - (cátedra) n/a
-  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_i.pdf](/Users/jcancela/My%20Drive/books/william_guthrie/historia_de_la_filosofia_griega_i.pdf)
+  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_i.pdf](books/william_guthrie/historia_de_la_filosofia_griega_i.pdf)
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 309-397.
   - (cátedra) n/a
-  - (externo) [gredos/los\_filosofos\_presocraticos\_i\_biblioteca\_clasica\_gredos.pdf](/Users/jcancela/My%20Drive/books/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.pdf)
+  - (externo) [gredos/los\_filosofos\_presocraticos\_i\_biblioteca\_clasica\_gredos.pdf](books/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.pdf)
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 265-310.
   - (cátedra) n/a
-  - (externo) [geoffrey\_stephen\_kirk/los\_filosofos\_presocraticos.pdf](/Users/jcancela/My%20Drive/books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf)
+  - (externo) [geoffrey\_stephen\_kirk/los\_filosofos\_presocraticos.pdf](books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf)
 - Kahn, Charles H., “Lo sabio en Heráclito” y “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002, pp. 21-41.
   - (cátedra) n/a
   - (externo) n/a
@@ -167,25 +167,25 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (externo) n/a
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 399-484.
   - (cátedra) n/a
-  - (externo) [gredos/los\_filosofos\_presocraticos\_i\_biblioteca\_clasica\_gredos.pdf](/Users/jcancela/My%20Drive/books/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.pdf)
+  - (externo) [gredos/los\_filosofos\_presocraticos\_i\_biblioteca\_clasica\_gredos.pdf](books/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.pdf)
 - Gómez-Lobo, Alfonso, *Parménides*, Buenos Aires, Charcas, 1985, pp. 58-76; 116-152.
   - (cátedra) n/a
   - (externo) n/a
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 346-376.
   - (cátedra) n/a
-  - (externo) [geoffrey\_stephen\_kirk/los\_filosofos\_presocraticos.pdf](/Users/jcancela/My%20Drive/books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf)
+  - (externo) [geoffrey\_stephen\_kirk/los\_filosofos\_presocraticos.pdf](books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf)
 - Livov, Gabriel y Spangenberg, Pilar, “Palabra, persuasión y poder en Parménides”, en *La palabra y la ciudad*, Buenos Aires, La Bestia Equilátera, 2012, pp. 135-156.
   - (cátedra) n/a
-  - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](/Users/jcancela/My%20Drive/books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
+  - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
 - Cordero, Néstor Luis, *La invención de la filosofía*, Buenos Aires, Biblos, 2008, pp. 105-112.
   - (cátedra) n/a
   - (externo) n/a
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 560-602.
   - (cátedra) n/a
-  - (externo) [geoffrey\_stephen\_kirk/los\_filosofos\_presocraticos.pdf](/Users/jcancela/My%20Drive/books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf)
+  - (externo) [geoffrey\_stephen\_kirk/los\_filosofos\_presocraticos.pdf](books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf)
 - Poratti, A. et alia, *Los filósofos presocráticos*, Madrid, Gredos, 1986, vol. III, pp. 139-422.
   - (cátedra) n/a
-  - (externo) [gredos/filosofos\_presocraticos\_iii\_biblioteca\_clasica\_gredos.pdf](/Users/jcancela/My%20Drive/books/gredos/filosofos_presocraticos_iii_biblioteca_clasica_gredos.pdf)
+  - (externo) [gredos/filosofos\_presocraticos\_iii\_biblioteca\_clasica\_gredos.pdf](books/gredos/filosofos_presocraticos_iii_biblioteca_clasica_gredos.pdf)
 
 </details>
 
@@ -241,10 +241,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
 
 - Álvarez, Luis, “Una visión sofística del pacto social…”, en Livov, G. y Spangenberg, P. (eds.), *La palabra y la ciudad*, 2012, pp. 261-284.
   - (cátedra) n/a
-  - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](/Users/jcancela/My%20Drive/books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
+  - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
 - Brisson, Luc, “Los sofistas”, en *Filosofía griega*, Buenos Aires, Docencia, 2000, vol. I, pp. 107-137.
   - (cátedra) n/a
-  - (externo) [monique\_canto\_sperber/piquilini.pdf](/Users/jcancela/My%20Drive/books/monique_canto_sperber/piquilini.pdf)
+  - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
 - Casertano, G., “Sociedad democrática y cultura sofística”, en Cordero, N. L. (ed.), *El filósofo griego frente a la sociedad de su tiempo*, Buenos Aires, Rhesis, 2013, pp. 37-58.
   - (cátedra) n/a
   - (externo) n/a
@@ -265,7 +265,7 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (externo) n/a
 - Spangenberg, Pilar, “Entre la poesía y la política…” (cap. VII), en *La palabra y la ciudad*, 2012, pp. 157-178.
   - (cátedra) n/a
-  - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](/Users/jcancela/My%20Drive/books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
+  - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
 
 </details>
 
@@ -311,10 +311,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
     - [U3 2 Platón teoría clásica de las formas.pdf](cursada/teorico/material/U3%202%20Plat%C3%B3n%20teor%C3%ADa%20cl%C3%A1sica%20de%20las%20formas.pdf)
     - [U3 3 Platón Reminiscencia en Menón y Fedón.pdf](cursada/teorico/material/U3%203%20Plat%C3%B3n%20Reminiscencia%20en%20Men%C3%B3n%20y%20Fed%C3%B3n.pdf)
     - [U3 4 Las críticas a la teoría de las Formas e…](cursada/teorico/material/U3%204%20Las%20cr%C3%ADticas%20a%20la%20teor%C3%ADa%20de%20las%20Formas%20en%20el%20Parm%C3%A9nides%20de%20Plat%C3%B3n.pdf)
-  - (externo) n/a
+  - (externo) [platon/dialogos\_iii.epub](books/platon/dialogos_iii.epub) (*Fedón*, *Banquete*, *Fedro*)
 - Platón, *Menón* (prácticos).
   - (cátedra) n/a
-  - (externo) n/a
+  - (externo) [platon/platon\_ii\_gredos.epub](books/platon/platon_ii_gredos.epub)
 
 </details>
 
@@ -326,13 +326,13 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (externo) n/a
 - Canto-Sperber, Monique, “Platón”, en *Filosofía griega*, Buenos Aires, Docencia, vol. I, pp. 201-219.
   - (cátedra) n/a
-  - (externo) [monique\_canto\_sperber/piquilini.pdf](/Users/jcancela/My%20Drive/books/monique_canto_sperber/piquilini.pdf)
+  - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
 - Eggers Lan, Conrado, *El sol, la línea y la caverna*, Buenos Aires, Eudeba, 1975.
   - (cátedra) n/a
-  - (externo) [conrado\_eggers\_lan/el\_sol\_la\_linea\_y\_la\_caverna.pdf](/Users/jcancela/My%20Drive/books/conrado_eggers_lan/el_sol_la_linea_y_la_caverna.pdf)
+  - (externo) [conrado\_eggers\_lan/el\_sol\_la\_linea\_y\_la\_caverna.pdf](books/conrado_eggers_lan/el_sol_la_linea_y_la_caverna.pdf)
 - Cordero, Néstor Luis, *Platón contra Platón*, Buenos Aires, Biblos, 2016.
   - (cátedra) n/a
-  - (externo) [nestor\_luis\_cordero/platon\_contra\_platon\_la\_autocritica\_del\_parmenides\_y\_la\_ontologia\_del\_sofista.pdf](/Users/jcancela/My%20Drive/books/nestor_luis_cordero/platon_contra_platon_la_autocritica_del_parmenides_y_la_ontologia_del_sofista.pdf)
+  - (externo) [nestor\_luis\_cordero/platon\_contra\_platon\_la\_autocritica\_del\_parmenides\_y\_la\_ontologia\_del\_sofista.pdf](books/nestor_luis_cordero/platon_contra_platon_la_autocritica_del_parmenides_y_la_ontologia_del_sofista.pdf)
 - Fierro, María Angélica, “La philosophía según Platón”, en Nudler et al. (eds.), *La filosofía a través del espejo*, Buenos Aires, Miño & Dávila, 2012, pp. 85-114.
   - (cátedra) n/a
   - (externo) n/a
@@ -344,10 +344,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (externo) n/a
 - Grube, G. M. A., *El pensamiento de Platón*, Madrid, Gredos, 1973, pp. 19-89.
   - (cátedra) n/a
-  - (externo) [g\_m\_a\_grube/el\_pensamiento\_de\_platon.pdf](/Users/jcancela/My%20Drive/books/g_m_a_grube/el_pensamiento_de_platon.pdf)
+  - (externo) [g\_m\_a\_grube/el\_pensamiento\_de\_platon.pdf](books/g_m_a_grube/el_pensamiento_de_platon.pdf)
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1990, vol. IV, pp. 331-335 y 485-491.
   - (cátedra) n/a
-  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_iv.pdf](/Users/jcancela/My%20Drive/books/william_guthrie/historia_de_la_filosofia_griega_iv.pdf)
+  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_iv.pdf](books/william_guthrie/historia_de_la_filosofia_griega_iv.pdf)
 - Kahn, Charles H., “La motivación para la doctrina de las formas de Platón” (trad. inédita).
   - (cátedra) n/a
   - (externo) n/a
@@ -359,7 +359,7 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (externo) n/a
 - Ross, William David, *Teoría de las ideas de Platón*, Madrid, Cátedra, 1986, pp. 26-38, 55-102 y 63-88.
   - (cátedra) n/a
-  - (externo) [william\_david\_ross/teoria\_de\_las\_ideas\_de\_platon.pdf](/Users/jcancela/My%20Drive/books/william_david_ross/teoria_de_las_ideas_de_platon.pdf)
+  - (externo) [william\_david\_ross/teoria\_de\_las\_ideas\_de\_platon.pdf](books/william_david_ross/teoria_de_las_ideas_de_platon.pdf)
 - Runia, David T. (1997), “El estatus literario y filosófico del proemio del *Timeo*” (trad. inédita).
   - (cátedra) n/a
   - (externo) n/a
@@ -374,7 +374,7 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (externo) n/a
 - Soares, Lucas, “Potencia emotiva, perversión psicológica y distancia epistémica…”, *RLF* 36 (2010), pp. 87-109.
   - (cátedra) n/a
-  - (externo) [lucas\_soares/potencia\_emotiva\_perversion\_psicologica\_y\_distancia\_epistemica.pdf](/Users/jcancela/My%20Drive/books/lucas_soares/potencia_emotiva_perversion_psicologica_y_distancia_epistemica.pdf)
+  - (externo) [lucas\_soares/potencia\_emotiva\_perversion\_psicologica\_y\_distancia\_epistemica.pdf](books/lucas_soares/potencia_emotiva_perversion_psicologica_y_distancia_epistemica.pdf)
 - Vlastos, Gregory, “¿Qué podía entender Sócrates por la pregunta ‘¿Qué es F?’”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 7-17.
   - (cátedra) n/a
   - (externo) n/a
@@ -395,7 +395,7 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (externo) n/a
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1990, vol. IV, pp. 251-260 (“Conocimiento y creencia verdadera”).
   - (cátedra) n/a
-  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_iv.pdf](/Users/jcancela/My%20Drive/books/william_guthrie/historia_de_la_filosofia_griega_iv.pdf)
+  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_iv.pdf](books/william_guthrie/historia_de_la_filosofia_griega_iv.pdf)
 - Mondolfo, Rodolfo, “Platón: reminiscencia y eros”, en *La comprensión del sujeto humano…*, Buenos Aires, Eudeba, 1979, pp. 110-119.
   - (cátedra) n/a
   - (externo) n/a
@@ -477,13 +477,13 @@ Las fichas de teórico no agotan la bibliografía del programa.
 
 - Aubenque, Pierre, *El problema del ser en Aristóteles*, Madrid, Escolar y Mayo, 2008, pp. 141-147.
   - (cátedra) n/a
-  - (externo) [pierre\_aubenque/el\_problema\_del\_ser\_en\_aristoteles.pdf](/Users/jcancela/My%20Drive/books/pierre_aubenque/el_problema_del_ser_en_aristoteles.pdf)
+  - (externo) [pierre\_aubenque/el\_problema\_del\_ser\_en\_aristoteles.pdf](books/pierre_aubenque/el_problema_del_ser_en_aristoteles.pdf)
 - Calvo, Tomás, “Releyendo a Aristóteles…”, *Revista de Filosofía* VIII (1995) 13, pp. 75-84.
   - (cátedra) n/a
   - (externo) n/a
 - Canto-Sperber, Monique, *Filosofía griega*, Buenos Aires, Docencia, 2000, vol. I, pp. 359-363; 385-389.
   - (cátedra) n/a
-  - (externo) [monique\_canto\_sperber/piquilini.pdf](/Users/jcancela/My%20Drive/books/monique_canto_sperber/piquilini.pdf)
+  - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
 - Frede, Michael, “Sustancia en la *Metafísica* de Aristóteles” (trad. inédita).
   - (cátedra) n/a
   - (externo) n/a
@@ -492,10 +492,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (externo) n/a
 - Guthrie, W. K. C., *Historia de la Filosofía Griega*, Madrid, Gredos, 1993, vol. VI, pp. 152-159; 216-234.
   - (cátedra) n/a
-  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_vi.pdf](/Users/jcancela/My%20Drive/books/william_guthrie/historia_de_la_filosofia_griega_vi.pdf)
+  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_vi.pdf](books/william_guthrie/historia_de_la_filosofia_griega_vi.pdf)
 - Livov, Gabriel, textos sobre retórica aristotélica en *La palabra y la ciudad*, 2012, pp. 228-258; 310-333.
   - (cátedra) n/a
-  - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](/Users/jcancela/My%20Drive/books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
+  - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
 - Moreau, Joseph, “Aristóteles: su vida y sus escritos”, en *Aristóteles y su escuela*, Buenos Aires, Eudeba, 1993, pp. 1-13.
   - (cátedra) n/a
   - (externo) n/a
@@ -507,7 +507,7 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (externo) n/a
 - Reale, Giovanni, *Guía de lectura de la “Metafísica” de Aristóteles*, Barcelona, Herder, 1999, pp. 146-155 (“Categorías”) y 155-170 (“Metafísica”).
   - (cátedra) n/a
-  - (externo) [giovanni\_reale/guia\_de\_lectura\_de\_la\_metafisica\_de\_aristoteles.pdf](/Users/jcancela/My%20Drive/books/giovanni_reale/guia_de_lectura_de_la_metafisica_de_aristoteles.pdf)
+  - (externo) [giovanni\_reale/guia\_de\_lectura\_de\_la\_metafisica\_de\_aristoteles.pdf](books/giovanni_reale/guia_de_lectura_de_la_metafisica_de_aristoteles.pdf)
 - Rossitto, Cristina, “Metafísica”, *Lecturas sobre Platón y Aristóteles I*, OPFyL, 2000, pp. 71-88.
   - (cátedra) n/a
   - (externo) n/a
@@ -537,7 +537,7 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (externo) n/a
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1993, vol. VI, pp. 163-169 (“La dialéctica”).
   - (cátedra) n/a
-  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_vi.pdf](/Users/jcancela/My%20Drive/books/william_guthrie/historia_de_la_filosofia_griega_vi.pdf)
+  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_vi.pdf](books/william_guthrie/historia_de_la_filosofia_griega_vi.pdf)
 - Ross, W. D., *Aristóteles*, Buenos Aires, Charcas, 1981, pp. 229-235 (“Los primeros principios de la demostración”).
   - (cátedra) n/a
   - (externo) n/a
@@ -604,7 +604,7 @@ Las fichas de teórico no agotan la bibliografía del programa.
   - (externo) n/a
 - Brunschwig, Jacques, “Epicuro”, en *Filosofía griega*, Buenos Aires, Docencia, 2000, pp. 483-564.
   - (cátedra) n/a
-  - (externo) [monique\_canto\_sperber/piquilini.pdf](/Users/jcancela/My%20Drive/books/monique_canto_sperber/piquilini.pdf)
+  - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
 - Long, A. A., *La filosofía helenística. Estoicos, epicúreos, escépticos*, Madrid, Alianza, 1975, pp. 25-80.
   - (cátedra) n/a
   - (externo) n/a

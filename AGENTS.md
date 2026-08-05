@@ -41,6 +41,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Apuntes de clase: `YYYY-MM-DD_tipo_tema.md` (usar `TEMPLATE_CLASE.md`).
 - Al agregar fichas a `cursada/teorico/material/`, actualizar `cursada/teorico/material/README.md`.
 - En bibliografía del README, distinguir: **fuentes de lectura obligatoria** vs **bibliografía secundaria de lectura obligatoria** (y, si aparece, complementaria/general).
+- Links **(externo)**: usar `books/…` (symlink local gitignored a My Drive/books). No usar paths absolutos `/Users/…` (el preview de Cursor los resuelve mal).
 - La bibliografía del programa puede cambiar durante la cursada: no tratar el listado del README como inmutable sin contrastar con cátedra/campus.
 - Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
 
