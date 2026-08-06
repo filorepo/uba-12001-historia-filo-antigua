@@ -167,6 +167,7 @@ Reducir:
 | Tipo de clase | |
 | Unidad | |
 | Bibliografía | |
+| Link a la ficha | |
 
 ---
 
