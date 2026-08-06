@@ -63,6 +63,20 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 | Jueves | 10-12 | Práctico | 228 | Comisión 3 (Macías; obligatoria) |
 | Jueves | 14-16 | Teórico-práctico | 347 | Asistencia optativa |
 
+### Fechas clave (ficha de presentación + notificación campus)
+
+| Instancia | Fecha | Fuente |
+| --- | --- | --- |
+| Fichas iniciales (presentación + periodización) | Lun 3/08/2026 | Campus / [presentación](administracion/ficha_presentacion_materia_2c2026.pdf) · [periodización](cursada/teorico/material/ficha_periodizacion_filosofia_antigua_2c2026.pdf) |
+| Inscripción a comisiones de prácticos (formulario Campus) | Lun 3 – jue 6/08/2026 (ficha: hasta mié 5) | Notificación Fierro / ficha presentación |
+| Resultados inscripción a prácticos | Vie 7/08/2026 | Notificación Fierro |
+| Teórico-práctico: unidad “Fuentes…” + llevar selección preplatónica | Jue 6/08/2026, 14-18 | Notificación Fierro · [selección](bibliografia/seleccion_textos_preplatonicos_2c2026.pdf) |
+| Inicio prácticos lun / jue | 10/08 y 13/08/2026 | Ficha presentación |
+| 1º parcial | Sáb 19/09/2026, 10-13 | Ficha presentación |
+| 2º parcial | Sáb 31/10/2026, 10-13 | Ficha presentación |
+
+Organización de la cursada: [administracion/ficha_presentacion_materia_2c2026.pdf](administracion/ficha_presentacion_materia_2c2026.pdf). Las fichas de teórico son el material de estudio de las clases teóricas: índice en [cursada/teorico/material/README.md](cursada/teorico/material/README.md).
+
 ## Bibliografía
 
 > Listas colapsables con HTML details/summary **planos** (sin anidar). Funcionan en **GitHub** y en Cursor con **Markdown: Open Preview** (`⌘⇧V` o `⌘K V`). El botón Preview del toolbar de Cursor no los respeta ([limitación conocida](https://forum.cursor.com/t/cursor-md-preview-do-not-respect-details-summary-tags/163278)).
@@ -70,13 +84,14 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 · Fuente de verdad: [programa oficial 2ºc 2026](administracion/programa/programa_2026.pdf).
 · Referencia previa: [programa_2024.pdf](administracion/programa/programa_2024.pdf) (2ºc 2024).
 · Tipos: **fuentes**, **secundaria obligatoria** (puede cambiar en la cursada), **complementaria** y **general**.
-· Los links (cátedra)/(externo) se mantienen solo en obligatoria.
+· Pack inicial de campus (periodización + selección): [`bibliografia/README.md`](bibliografia/README.md).
 
 Índice de fichas de cátedra: [cursada/teorico/material/README.md](cursada/teorico/material/README.md).
 
-Para cada lectura **obligatoria**:
+Para cada lectura **obligatoria** (y, cuando hay copia local, también complementaria):
 
 - **(cátedra)** — pdf/ficha en `cursada/teorico/material/`
+- **(bibliografia)** — PDF en `bibliografia/` (copias del campus / programa)
 - **(externo)** — ruta relativa `books/…` (symlink local a `/Users/jcancela/My Drive/books`, gitignored). Abre en el preview igual que los PDFs del repo; no funciona en GitHub.
 - **n/a** — no disponible en esa fuente
 
@@ -85,10 +100,23 @@ Las fichas de teórico no agotan la bibliografía del programa.
 ### Unidad 1 — Introducción
 
 <details>
+<summary>U1 · Fichas / material de inicio (campus)</summary>
+
+- Ficha de clase: presentación de la materia (3/8/2026).
+  - (admin) [PDF](administracion/ficha_presentacion_materia_2c2026.pdf)
+- Ficha de clase: periodización de la filosofía antigua (3/8/2026).
+  - (cátedra) [PDF](cursada/teorico/material/ficha_periodizacion_filosofia_antigua_2c2026.pdf)
+- Bibliografía sobre periodización (cronologías; Brisson; Vernant) — ver ítems abajo y [`bibliografia/README.md`](bibliografia/README.md).
+  - (bibliografia) [cronología](bibliografia/periodizacion_cronologia_epoca_antigua.pdf) · [Hadot cronología](bibliografia/hadot_que_es_la_filosofia_antigua_cronologia.pdf)
+
+</details>
+
+<details>
 <summary>U1 · Bibliografía secundaria de lectura obligatoria</summary>
 
 - Brisson, Luc, “Mito y saber”, en Brunschwig, J. - Lloyd, G. (eds.), *El saber griego*, Madrid, Akal, 2000, pp. 60-68.
   - (cátedra) n/a
+  - (bibliografia) [PDF](bibliografia/brisson_mito_y_saber_el_saber_griego.pdf)
   - (externo) [jacques\_brunschwig/dicionario\_akal\_de\_el\_saber\_griego.pdf](books/jacques_brunschwig/dicionario_akal_de_el_saber_griego.pdf)
 - Detienne, Marcel, *Los maestros de la verdad en la Grecia arcaica*, Madrid, Taurus, 1988, pp. 21-38, 145-147.
   - (cátedra) n/a
@@ -114,11 +142,13 @@ Las fichas de teórico no agotan la bibliografía del programa.
 - Frankfort, H. y H. A., El pensamiento prefilosófico I, México, Fondo de Cultura Económica, 1954.
 - Gigon, O., Los orígenes de la filosofía griega. De Hesíodo a Parménides, Madrid, Gredos, 1980.
 - Hadot, P., ¿Qué es la filosofía antigua?, México, Fondo de Cultura Económica, 1998.
+  - (bibliografia) [cronología · PDF](bibliografia/hadot_que_es_la_filosofia_antigua_cronologia.pdf)
 - Jaeger, W., Paideía: los ideales de la cultura griega, México, Fondo de Cultura Económica, 1957.
 - Martínez Nieto, R., La aurora del pensamiento griego, Madrid, Trotta, 2000.
 - Prada, G. A., “Rumbo a una metafísica homérica. Algunas aproximaciones filosóficas a la lectura de la Ilíada”, Classica, 36 (2023), pp. 1-14.
 - Soares, L., “La pregunta va por delante. Resonancias de la concepción griega de la filosofía como interrogación problematizante”, Avatares Filosóficos, nº 4, 2017, pp. 3-18.
 - Vernant, J.-P., Los orígenes del pensamiento griego, Buenos Aires, Eudeba, 1991.
+  - (bibliografia) [PDF](bibliografia/vernant_los_origenes_del_pensamiento_griego.pdf) — publicado por campus en el pack de periodización (lectura de inicio)
 - Windelband, W., Historia de la filosofía antigua, Buenos Aires, Nova, 1955.
 
 </details>
@@ -128,6 +158,8 @@ Las fichas de teórico no agotan la bibliografía del programa.
 <details>
 <summary>U2 · Fuentes de lectura obligatoria</summary>
 
+- Selección de textos preplatónicos (campus, 2ºc 2026) — llevar al teórico-práctico del jue 6/08 (unidad “Fuentes…”).
+  - (bibliografia) [PDF](bibliografia/seleccion_textos_preplatonicos_2c2026.pdf)
 - Heráclito, Parménides y Demócrito, selección de fragmentos y testimonios (teóricos y teórico-prácticos).
   - (cátedra)
     - [U2 1 Parménides Parte I.pdf](cursada/teorico/material/U2%201%20Parm%C3%A9nides%20Parte%20I.pdf)
