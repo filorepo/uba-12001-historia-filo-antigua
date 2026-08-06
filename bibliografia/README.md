@@ -4,7 +4,7 @@ Copias del pack campus (ago 2026) y lecturas del programa. Convención: `autor_t
 
 Fuente de verdad del listado: [programa 2026](../administracion/programa/programa_2026.pdf) · índices en el [README](../README.md#bibliografía).
 
-## Pack campus completo (todo lo de `Downloads/antigua`)
+## Pack campus completo (ago 2026)
 
 | Archivo | Contenido | Ubicación canónica adicional |
 | --- | --- | --- |
@@ -16,4 +16,5 @@ Fuente de verdad del listado: [programa 2026](../administracion/programa/program
 | [ficha_periodizacion_filosofia_antigua_2c2026.pdf](ficha_periodizacion_filosofia_antigua_2c2026.pdf) | Ficha de clase: periodización (3/8) | también en [`cursada/teorico/material/`](../cursada/teorico/material/) |
 | [ficha_presentacion_materia_2c2026.pdf](ficha_presentacion_materia_2c2026.pdf) | Ficha: presentación de la materia (3/8) | también en [`administracion/`](../administracion/) |
 
-No hay links a rutas absolutas de `Downloads/`; usar siempre estos paths relativos del repo.
+Todos los links del README apuntan a paths relativos de este repo (`bibliografia/…`, `administracion/…`, `cursada/…`).
+

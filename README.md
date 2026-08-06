@@ -67,7 +67,7 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 
 | Instancia | Fecha | Fuente |
 | --- | --- | --- |
-| Fichas iniciales (presentación + periodización) | Lun 3/08/2026 | Campus / [presentación](administracion/ficha_presentacion_materia_2c2026.pdf) · [periodización](cursada/teorico/material/ficha_periodizacion_filosofia_antigua_2c2026.pdf) |
+| Fichas iniciales (presentación + periodización) | Lun 3/08/2026 | Campus / [presentación](bibliografia/ficha_presentacion_materia_2c2026.pdf) · [periodización](bibliografia/ficha_periodizacion_filosofia_antigua_2c2026.pdf) |
 | Inscripción a comisiones de prácticos (formulario Campus) | Lun 3 – jue 6/08/2026 (ficha: hasta mié 5) | Notificación Fierro / ficha presentación |
 | Resultados inscripción a prácticos | Vie 7/08/2026 | Notificación Fierro |
 | Teórico-práctico: unidad “Fuentes…” + llevar selección preplatónica | Jue 6/08/2026, 14-18 | Notificación Fierro · [selección](bibliografia/seleccion_textos_preplatonicos_2c2026.pdf) |
