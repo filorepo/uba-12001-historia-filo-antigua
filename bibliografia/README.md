@@ -4,6 +4,8 @@ PDFs del campus / programa. Nombres en `snake_case` derivados del nombre origina
 
 Fuente de verdad del listado: [programa 2026](../administracion/programa/programa_2026.pdf) · índices en el [README](../README.md#bibliografía).
 
+La ficha de **presentación de la materia** vive solo en administración: [`../administracion/ficha_presentacion_materia_2c2026.pdf`](../administracion/ficha_presentacion_materia_2c2026.pdf) (no hay copia en `bibliografia/`).
+
 | Contenido | Archivo |
 | --- | --- |
 | Bibliografía sobre periodización (Brisson) | [bibliografia_sobre_periodizacion_brisson.pdf](bibliografia_sobre_periodizacion_brisson.pdf) |
@@ -11,5 +13,4 @@ Fuente de verdad del listado: [programa 2026](../administracion/programa/program
 | Bibliografía sobre periodización (cronología) | [bibliografia_sobre_periodizacion_cronologia.pdf](bibliografia_sobre_periodizacion_cronologia.pdf) |
 | Bibliografía sobre periodización (cronología_Hadot) | [bibliografia_sobre_periodizacion_cronologia_hadot.pdf](bibliografia_sobre_periodizacion_cronologia_hadot.pdf) |
 | Periodización de la filosofía antigua (2ºc 2026) | [periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf](periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) |
-| Presentación de la materia (2c. 2026) | [presentacion_de_la_materia_2c_2026.pdf](presentacion_de_la_materia_2c_2026.pdf) |
 | Selección de textos preplatónicos (2-2026) | [seleccion_de_textos_preplatonicos_2_2026.pdf](seleccion_de_textos_preplatonicos_2_2026.pdf) |

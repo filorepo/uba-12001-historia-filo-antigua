@@ -67,7 +67,7 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 
 | Instancia | Fecha | Fuente |
 | --- | --- | --- |
-| Fichas iniciales (presentación + periodización) | Lun 3/08/2026 | Campus / [presentación](bibliografia/presentacion_de_la_materia_2c_2026.pdf) · [periodización](bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) |
+| Fichas iniciales (presentación + periodización) | Lun 3/08/2026 | Campus / [presentación](administracion/ficha_presentacion_materia_2c2026.pdf) · [periodización](bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) |
 | Inscripción a comisiones de prácticos (formulario Campus) | Lun 3 – jue 6/08/2026 (ficha: hasta mié 5) | Notificación Fierro / ficha presentación |
 | Resultados inscripción a prácticos | Vie 7/08/2026 | Notificación Fierro |
 | Teórico-práctico: unidad “Fuentes…” + llevar selección preplatónica | Jue 6/08/2026, 14-18 | Notificación Fierro · [selección](bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf) |
@@ -75,7 +75,7 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 | 1º parcial | Sáb 19/09/2026, 10-13 | Ficha presentación |
 | 2º parcial | Sáb 31/10/2026, 10-13 | Ficha presentación |
 
-Organización de la cursada: [administracion/ficha_presentacion_materia_2c2026.pdf](administracion/ficha_presentacion_materia_2c2026.pdf) · copia en [bibliografia/](bibliografia/presentacion_de_la_materia_2c_2026.pdf). Índice de PDFs locales: [`bibliografia/README.md`](bibliografia/README.md).
+Organización de la cursada: [administracion/ficha_presentacion_materia_2c2026.pdf](administracion/ficha_presentacion_materia_2c2026.pdf). Índice de PDFs locales: [`bibliografia/README.md`](bibliografia/README.md).
 
 ## Bibliografía
 
@@ -102,7 +102,6 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 
 - Ficha de clase: presentación de la materia (3/8/2026).
   - (admin) [PDF](administracion/ficha_presentacion_materia_2c2026.pdf)
-  - (bibliografia) [PDF](bibliografia/presentacion_de_la_materia_2c_2026.pdf)
 - Ficha de clase: periodización de la filosofía antigua (3/8/2026).
   - (bibliografia) [PDF](bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf)
 - Bibliografía sobre periodización (cronologías; Brisson; Vernant) — ver ítems abajo y [`bibliografia/README.md`](bibliografia/README.md).
@@ -610,6 +609,6 @@ Según el programa: materiales en español (incluidas traducciones). Disponible 
 
 ## Criterio de organización de apuntes
 
-Formato sugerido para archivos de clase: `YYYY-MM-DD_tipo_tema.md`, por ejemplo `2026-08-12_teorico_intro.md`.
+Los apuntes de clase van **solo** en `cursada/<teorico|practico|teorico-practico>/YYYY-MM-DD_tipo_tema.md` (p. ej. `cursada/teorico/2026-08-12_teorico_intro.md`). No hay carpeta `apuntes/` en la raíz.
 
-Cada apunte debería incluir: objetivo de la clase, conceptos centrales, autores/textos, dudas, citas relevantes, tareas para la próxima clase y vínculo con parciales/final.
+Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md). Cada apunte: objetivo de la clase, conceptos centrales, autores/textos, dudas, citas relevantes, tareas para la próxima clase y vínculo con parciales/final.

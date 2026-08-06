@@ -19,10 +19,10 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | --- | --- |
 | Programa oficial | `administracion/programa/` |
 | Inscripción / trámites | `administracion/inscripcion/` |
-| Fichas organizacionales (p. ej. presentación) | `administracion/` |
-| Notas de una clase teórica | `cursada/teorico/` |
-| Notas teórico-práctico | `cursada/teorico-practico/` |
-| Notas práctico | `cursada/practico/` |
+| Fichas organizacionales (p. ej. presentación) | `administracion/` (presentación: `ficha_presentacion_materia_2c2026.pdf`; no en `bibliografia/`) |
+| Notas de una clase teórica | `cursada/teorico/YYYY-MM-DD_tipo_tema.md` |
+| Notas teórico-práctico | `cursada/teorico-practico/YYYY-MM-DD_tipo_tema.md` |
+| Notas práctico | `cursada/practico/YYYY-MM-DD_tipo_tema.md` |
 | PDFs de campus / bibliografía del programa | `bibliografia/` |
 | Fichas de teórico de cursada (si se publican aparte) | `cursada/teorico/material/` (hoy vacío; ver su README) |
 | Parciales / finales | `examenes/parciales/`, `examenes/finales/` |
@@ -41,12 +41,12 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 
 - Carpeta raíz **siempre** `resumenes/` (todas las materias).
 - Estructura: `resumenes/<nombre_archivo_libro>/archivo.md`
-- Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB.md`.
-- Preferir PDFs de `bibliografia/`. Skill: `uba-filo-resumen-bib`.
+- Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB_FILO.md` (no el molde de Lógica).
+- Preferir PDFs de `bibliografia/`. Skill: `uba-filo-resumen-bib` (elige perfil por materia).
 
 ## Convenciones
 
-- Apuntes de clase: `YYYY-MM-DD_tipo_tema.md` (usar `TEMPLATE_CLASE.md`).
+- Apuntes de clase **solo** en `cursada/<teorico|practico|teorico-practico>/YYYY-MM-DD_tipo_tema.md` (usar `TEMPLATE_CLASE.md`). No hay carpeta `apuntes/` en la raíz.
 - Al agregar o renombrar PDFs en `bibliografia/`, actualizar `bibliografia/README.md` y los links del `README.md` raíz.
 - En bibliografía del README, distinguir: **fuentes de lectura obligatoria** vs **bibliografía secundaria de lectura obligatoria** (y, si aparece, complementaria/general).
 - Links **(externo)**: usar `books/…` (symlink local gitignored a My Drive/books). No usar paths absolutos `/Users/…` (el preview de Cursor los resuelve mal).
