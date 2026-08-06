@@ -67,15 +67,15 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 
 | Instancia | Fecha | Fuente |
 | --- | --- | --- |
-| Fichas iniciales (presentación + periodización) | Lun 3/08/2026 | Campus / [presentación](bibliografia/ficha_presentacion_materia_2c2026.pdf) · [periodización](bibliografia/ficha_periodizacion_filosofia_antigua_2c2026.pdf) |
+| Fichas iniciales (presentación + periodización) | Lun 3/08/2026 | Campus / [presentación](bibliografia/presentacion_de_la_materia_2c_2026.pdf) · [periodización](bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) |
 | Inscripción a comisiones de prácticos (formulario Campus) | Lun 3 – jue 6/08/2026 (ficha: hasta mié 5) | Notificación Fierro / ficha presentación |
 | Resultados inscripción a prácticos | Vie 7/08/2026 | Notificación Fierro |
-| Teórico-práctico: unidad “Fuentes…” + llevar selección preplatónica | Jue 6/08/2026, 14-18 | Notificación Fierro · [selección](bibliografia/seleccion_textos_preplatonicos_2c2026.pdf) |
+| Teórico-práctico: unidad “Fuentes…” + llevar selección preplatónica | Jue 6/08/2026, 14-18 | Notificación Fierro · [selección](bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf) |
 | Inicio prácticos lun / jue | 10/08 y 13/08/2026 | Ficha presentación |
 | 1º parcial | Sáb 19/09/2026, 10-13 | Ficha presentación |
 | 2º parcial | Sáb 31/10/2026, 10-13 | Ficha presentación |
 
-Organización de la cursada: [administracion/ficha_presentacion_materia_2c2026.pdf](administracion/ficha_presentacion_materia_2c2026.pdf). Las fichas de teórico son el material de estudio de las clases teóricas: índice en [cursada/teorico/material/README.md](cursada/teorico/material/README.md).
+Organización de la cursada: [administracion/ficha_presentacion_materia_2c2026.pdf](administracion/ficha_presentacion_materia_2c2026.pdf) · copia en [bibliografia/](bibliografia/presentacion_de_la_materia_2c_2026.pdf). Índice de PDFs locales: [`bibliografia/README.md`](bibliografia/README.md).
 
 ## Bibliografía
 
@@ -84,18 +84,16 @@ Organización de la cursada: [administracion/ficha_presentacion_materia_2c2026.p
 · Fuente de verdad: [programa oficial 2ºc 2026](administracion/programa/programa_2026.pdf).
 · Referencia previa: [programa_2024.pdf](administracion/programa/programa_2024.pdf) (2ºc 2024).
 · Tipos: **fuentes**, **secundaria obligatoria** (puede cambiar en la cursada), **complementaria** y **general**.
-· Pack inicial de campus (periodización + selección): [`bibliografia/README.md`](bibliografia/README.md).
-
-Índice de fichas de cátedra: [cursada/teorico/material/README.md](cursada/teorico/material/README.md).
+· PDFs locales del campus: [`bibliografia/README.md`](bibliografia/README.md) (nombres `snake_case` del archivo original).
 
 Para cada lectura **obligatoria** (y, cuando hay copia local, también complementaria):
 
-- **(cátedra)** — pdf/ficha en `cursada/teorico/material/`
-- **(bibliografia)** — PDF en `bibliografia/` (copias del campus / programa)
+- **(bibliografia)** — PDF en `bibliografia/` (campus / programa)
+- **(admin)** — PDF organizacional en `administracion/`
 - **(externo)** — ruta relativa `books/…` (symlink local a `/Users/jcancela/My Drive/books`, gitignored). Abre en el preview igual que los PDFs del repo; no funciona en GitHub.
 - **n/a** — no disponible en esa fuente
 
-Las fichas de teórico no agotan la bibliografía del programa.
+Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 
 ### Unidad 1 — Introducción
 
@@ -104,12 +102,11 @@ Las fichas de teórico no agotan la bibliografía del programa.
 
 - Ficha de clase: presentación de la materia (3/8/2026).
   - (admin) [PDF](administracion/ficha_presentacion_materia_2c2026.pdf)
-  - (bibliografia) [PDF](bibliografia/ficha_presentacion_materia_2c2026.pdf)
+  - (bibliografia) [PDF](bibliografia/presentacion_de_la_materia_2c_2026.pdf)
 - Ficha de clase: periodización de la filosofía antigua (3/8/2026).
-  - (cátedra) [PDF](cursada/teorico/material/ficha_periodizacion_filosofia_antigua_2c2026.pdf)
-  - (bibliografia) [PDF](bibliografia/ficha_periodizacion_filosofia_antigua_2c2026.pdf)
+  - (bibliografia) [PDF](bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf)
 - Bibliografía sobre periodización (cronologías; Brisson; Vernant) — ver ítems abajo y [`bibliografia/README.md`](bibliografia/README.md).
-  - (bibliografia) [cronología](bibliografia/periodizacion_cronologia_epoca_antigua.pdf) · [Hadot cronología](bibliografia/hadot_que_es_la_filosofia_antigua_cronologia.pdf) · [Brisson](bibliografia/brisson_mito_y_saber_el_saber_griego.pdf) · [Vernant](bibliografia/vernant_los_origenes_del_pensamiento_griego.pdf) · [selección preplatónica](bibliografia/seleccion_textos_preplatonicos_2c2026.pdf)
+  - (bibliografia) [cronología](bibliografia/bibliografia_sobre_periodizacion_cronologia.pdf) · [Hadot cronología](bibliografia/bibliografia_sobre_periodizacion_cronologia_hadot.pdf) · [Brisson](bibliografia/bibliografia_sobre_periodizacion_brisson.pdf) · [Vernant](bibliografia/bibliografia_sobre_periodizacion_vernant.pdf) · [selección preplatónica](bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf)
 
 </details>
 
@@ -117,17 +114,13 @@ Las fichas de teórico no agotan la bibliografía del programa.
 <summary>U1 · Bibliografía secundaria de lectura obligatoria</summary>
 
 - Brisson, Luc, “Mito y saber”, en Brunschwig, J. - Lloyd, G. (eds.), *El saber griego*, Madrid, Akal, 2000, pp. 60-68.
-  - (cátedra) n/a
-  - (bibliografia) [PDF](bibliografia/brisson_mito_y_saber_el_saber_griego.pdf)
+  - (bibliografia) [PDF](bibliografia/bibliografia_sobre_periodizacion_brisson.pdf)
   - (externo) [jacques\_brunschwig/dicionario\_akal\_de\_el\_saber\_griego.pdf](books/jacques_brunschwig/dicionario_akal_de_el_saber_griego.pdf)
 - Detienne, Marcel, *Los maestros de la verdad en la Grecia arcaica*, Madrid, Taurus, 1988, pp. 21-38, 145-147.
-  - (cátedra) n/a
   - (externo) [marcel\_detienne/los\_maestros\_de\_la\_verdad\_en\_la\_grecia\_arcaica.pdf](books/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.pdf)
 - Eggers Lan, Conrado, “Sobre el problema del comienzo histórico de la filosofía en Grecia”, *Anales de Filología Clásica* 10 (1966-1967), pp. 5-67.
-  - (cátedra) n/a
   - (externo) [conrado\_eggers\_lan/sobre\_el\_problema\_del\_comienzo\_historico\_de\_la\_filosofia\_en\_grecia.pdf](books/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.pdf)
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 15-36.
-  - (cátedra) n/a
   - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_i.pdf](books/william_guthrie/historia_de_la_filosofia_griega_i.pdf)
 
 </details>
@@ -144,13 +137,13 @@ Las fichas de teórico no agotan la bibliografía del programa.
 - Frankfort, H. y H. A., El pensamiento prefilosófico I, México, Fondo de Cultura Económica, 1954.
 - Gigon, O., Los orígenes de la filosofía griega. De Hesíodo a Parménides, Madrid, Gredos, 1980.
 - Hadot, P., ¿Qué es la filosofía antigua?, México, Fondo de Cultura Económica, 1998.
-  - (bibliografia) [cronología · PDF](bibliografia/hadot_que_es_la_filosofia_antigua_cronologia.pdf)
+  - (bibliografia) [cronología · PDF](bibliografia/bibliografia_sobre_periodizacion_cronologia_hadot.pdf)
 - Jaeger, W., Paideía: los ideales de la cultura griega, México, Fondo de Cultura Económica, 1957.
 - Martínez Nieto, R., La aurora del pensamiento griego, Madrid, Trotta, 2000.
 - Prada, G. A., “Rumbo a una metafísica homérica. Algunas aproximaciones filosóficas a la lectura de la Ilíada”, Classica, 36 (2023), pp. 1-14.
 - Soares, L., “La pregunta va por delante. Resonancias de la concepción griega de la filosofía como interrogación problematizante”, Avatares Filosóficos, nº 4, 2017, pp. 3-18.
 - Vernant, J.-P., Los orígenes del pensamiento griego, Buenos Aires, Eudeba, 1991.
-  - (bibliografia) [PDF](bibliografia/vernant_los_origenes_del_pensamiento_griego.pdf) — publicado por campus en el pack de periodización (lectura de inicio)
+  - (bibliografia) [PDF](bibliografia/bibliografia_sobre_periodizacion_vernant.pdf) — publicado por campus en el pack de periodización (lectura de inicio)
 - Windelband, W., Historia de la filosofía antigua, Buenos Aires, Nova, 1955.
 
 </details>
@@ -161,13 +154,9 @@ Las fichas de teórico no agotan la bibliografía del programa.
 <summary>U2 · Fuentes de lectura obligatoria</summary>
 
 - Selección de textos preplatónicos (campus, 2ºc 2026) — llevar al teórico-práctico del jue 6/08 (unidad “Fuentes…”).
-  - (bibliografia) [PDF](bibliografia/seleccion_textos_preplatonicos_2c2026.pdf)
+  - (bibliografia) [PDF](bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf)
 - Heráclito, Parménides y Demócrito, selección de fragmentos y testimonios (teóricos y teórico-prácticos).
-  - (cátedra)
-    - [U2 1 Parménides Parte I.pdf](cursada/teorico/material/U2%201%20Parm%C3%A9nides%20Parte%20I.pdf)
-    - [U2 2 Parménides Parte II.pdf](cursada/teorico/material/U2%202%20Parm%C3%A9nides%20Parte%20II.pdf)
-    - [U2 3 Heráclito 1.pdf](cursada/teorico/material/U2%203%20Her%C3%A1clito%201.pdf)
-    - [U2 4 Heráclito 2.pdf](cursada/teorico/material/U2%204%20Her%C3%A1clito%202.pdf)
+  - (bibliografia) n/a (pendiente de publicación en campus)
   - (externo) n/a
 
 </details>
@@ -176,49 +165,34 @@ Las fichas de teórico no agotan la bibliografía del programa.
 <summary>U2 · Bibliografía secundaria de lectura obligatoria</summary>
 
 - Bernabé, Alberto, *Manual de crítica textual*, Madrid, Ediciones Clásicas, 1992, pp. 9-23.
-  - (cátedra) n/a
   - (externo) [alberto\_bernabe/manual\_de\_critica\_textual\_y\_edicion\_de\_textos\_griegos.pdf](books/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.pdf)
 - Burnet, John, “Nota sobre las fuentes…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 5-11.
-  - (cátedra) n/a
   - (externo) n/a
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 9-38.
-  - (cátedra) n/a
   - (externo) [gredos/los\_filosofos\_presocraticos\_i\_biblioteca\_clasica\_gredos.pdf](books/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.pdf)
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 380-433 y 438-442.
-  - (cátedra) n/a
   - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_i.pdf](books/william_guthrie/historia_de_la_filosofia_griega_i.pdf)
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 309-397.
-  - (cátedra) n/a
   - (externo) [gredos/los\_filosofos\_presocraticos\_i\_biblioteca\_clasica\_gredos.pdf](books/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.pdf)
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 265-310.
-  - (cátedra) n/a
   - (externo) [geoffrey\_stephen\_kirk/los\_filosofos\_presocraticos.pdf](books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf)
 - Kahn, Charles H., “Lo sabio en Heráclito” y “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002, pp. 21-41.
-  - (cátedra) n/a
   - (externo) n/a
 - Cordero, Néstor Luis, “Acerca de la inexistencia de una tercera vía…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 13-31.
-  - (cátedra) n/a
   - (externo) n/a
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 399-484.
-  - (cátedra) n/a
   - (externo) [gredos/los\_filosofos\_presocraticos\_i\_biblioteca\_clasica\_gredos.pdf](books/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.pdf)
 - Gómez-Lobo, Alfonso, *Parménides*, Buenos Aires, Charcas, 1985, pp. 58-76; 116-152.
-  - (cátedra) n/a
   - (externo) n/a
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 346-376.
-  - (cátedra) n/a
   - (externo) [geoffrey\_stephen\_kirk/los\_filosofos\_presocraticos.pdf](books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf)
 - Livov, Gabriel y Spangenberg, Pilar, “Palabra, persuasión y poder en Parménides”, en *La palabra y la ciudad*, Buenos Aires, La Bestia Equilátera, 2012, pp. 135-156.
-  - (cátedra) n/a
   - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
 - Cordero, Néstor Luis, *La invención de la filosofía*, Buenos Aires, Biblos, 2008, pp. 105-112.
-  - (cátedra) n/a
   - (externo) n/a
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 560-602.
-  - (cátedra) n/a
   - (externo) [geoffrey\_stephen\_kirk/los\_filosofos\_presocraticos.pdf](books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf)
 - Poratti, A. et alia, *Los filósofos presocráticos*, Madrid, Gredos, 1986, vol. III, pp. 139-422.
-  - (cátedra) n/a
   - (externo) [gredos/filosofos\_presocraticos\_iii\_biblioteca\_clasica\_gredos.pdf](books/gredos/filosofos_presocraticos_iii_biblioteca_clasica_gredos.pdf)
 
 </details>
@@ -265,7 +239,6 @@ Las fichas de teórico no agotan la bibliografía del programa.
 <summary>U3 · Fuentes de lectura obligatoria</summary>
 
 - Sofistas (Protágoras y Gorgias), selección de fragmentos y testimonios (teóricos y teórico-prácticos).
-  - (cátedra) n/a
   - (externo) n/a
 
 </details>
@@ -274,31 +247,22 @@ Las fichas de teórico no agotan la bibliografía del programa.
 <summary>U3 · Bibliografía secundaria de lectura obligatoria</summary>
 
 - Álvarez, Luis, “Una visión sofística del pacto social…”, en Livov, G. y Spangenberg, P. (eds.), *La palabra y la ciudad*, 2012, pp. 261-284.
-  - (cátedra) n/a
   - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
 - Brisson, Luc, “Los sofistas”, en *Filosofía griega*, Buenos Aires, Docencia, 2000, vol. I, pp. 107-137.
-  - (cátedra) n/a
   - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
 - Casertano, G., “Sociedad democrática y cultura sofística”, en Cordero, N. L. (ed.), *El filósofo griego frente a la sociedad de su tiempo*, Buenos Aires, Rhesis, 2013, pp. 37-58.
-  - (cátedra) n/a
   - (externo) n/a
 - Bostock, David, “La discusión con Protágoras en el *Teeteto*…”, *Lecturas sobre sofística I*, Buenos Aires, OPFyL, 2002, pp. 31-56.
-  - (cátedra) n/a
   - (externo) n/a
 - Kerferd, George Bruce, “El relativismo sofístico”, *Lecturas sobre Sofística*, Buenos Aires, OPFyL, 2001, pp. 5-30.
-  - (cátedra) n/a
   - (externo) n/a
 - Marcos, Graciela E., “¿Se auto-refuta el relativista Protágoras?…”, *RLF* XXV (1999) 2, pp. 295-315.
-  - (cátedra) n/a
   - (externo) n/a
 - Marcos, Graciela E., “Gorgias y Platón sobre lógos, persuasión y engaño”, *Hypnos* 20 (2008), 43-60.
-  - (cátedra) n/a
   - (externo) n/a
 - Spangenberg, Pilar, “Estudio introductorio” y “Notas”, en Gorgias, *Sobre el no ser*, Buenos Aires, Winograd, 2011, pp. 58-89, 99-106, 128-141.
-  - (cátedra) n/a
   - (externo) n/a
 - Spangenberg, Pilar, “Entre la poesía y la política…” (cap. VII), en *La palabra y la ciudad*, 2012, pp. 157-178.
-  - (cátedra) n/a
   - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
 
 </details>
@@ -340,14 +304,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
 <summary>U4 · Fuentes de lectura obligatoria</summary>
 
 - Platón, selección de textos (teóricos y teórico-prácticos).
-  - (cátedra)
-    - [U3 1 Platón. Influencias en su pensamiento. B…](cursada/teorico/material/U3%201%20Plat%C3%B3n.%20Influencias%20en%20su%20pensamiento.%20B%C3%BAsqueda%20de%20la%20definici%C3%B3n%20en%20los%20primeros%20di%C3%A1logos.pdf)
-    - [U3 2 Platón teoría clásica de las formas.pdf](cursada/teorico/material/U3%202%20Plat%C3%B3n%20teor%C3%ADa%20cl%C3%A1sica%20de%20las%20formas.pdf)
-    - [U3 3 Platón Reminiscencia en Menón y Fedón.pdf](cursada/teorico/material/U3%203%20Plat%C3%B3n%20Reminiscencia%20en%20Men%C3%B3n%20y%20Fed%C3%B3n.pdf)
-    - [U3 4 Las críticas a la teoría de las Formas e…](cursada/teorico/material/U3%204%20Las%20cr%C3%ADticas%20a%20la%20teor%C3%ADa%20de%20las%20Formas%20en%20el%20Parm%C3%A9nides%20de%20Plat%C3%B3n.pdf)
+  - (bibliografia) n/a (pendiente de publicación en campus)
   - (externo) [platon/dialogos\_iii.epub](books/platon/dialogos_iii.epub) (*Fedón*, *Banquete*, *Fedro*)
 - Platón, *Menón* (prácticos).
-  - (cátedra) n/a
+  - (bibliografia) n/a
   - (externo) [platon/platon\_ii\_gredos.epub](books/platon/platon_ii_gredos.epub)
 
 </details>
@@ -356,61 +316,42 @@ Las fichas de teórico no agotan la bibliografía del programa.
 <summary>U4 · Bibliografía secundaria de lectura obligatoria (teóricos / teórico-prácticos)</summary>
 
 - Bravo, Francisco, *Teoría platónica de la definición*, Caracas, Ucv, 1985, pp. 65-86.
-  - (cátedra) n/a
   - (externo) n/a
 - Canto-Sperber, Monique, “Platón”, en *Filosofía griega*, Buenos Aires, Docencia, vol. I, pp. 201-219.
-  - (cátedra) n/a
   - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
 - Eggers Lan, Conrado, *El sol, la línea y la caverna*, Buenos Aires, Eudeba, 1975.
-  - (cátedra) n/a
   - (externo) [conrado\_eggers\_lan/el\_sol\_la\_linea\_y\_la\_caverna.pdf](books/conrado_eggers_lan/el_sol_la_linea_y_la_caverna.pdf)
 - Cordero, Néstor Luis, *Platón contra Platón*, Buenos Aires, Biblos, 2016.
-  - (cátedra) n/a
   - (externo) [nestor\_luis\_cordero/platon\_contra\_platon\_la\_autocritica\_del\_parmenides\_y\_la\_ontologia\_del\_sofista.pdf](books/nestor_luis_cordero/platon_contra_platon_la_autocritica_del_parmenides_y_la_ontologia_del_sofista.pdf)
 - Fierro, María Angélica, “La philosophía según Platón”, en Nudler et al. (eds.), *La filosofía a través del espejo*, Buenos Aires, Miño & Dávila, 2012, pp. 85-114.
-  - (cátedra) n/a
   - (externo) n/a
 - Fierro, María Angélica, “Sobre la concepción de philosophía en el *Fedro*”, en Suñol, V. y Miranda, R. (eds.), 2020, pp. 45-64.
-  - (cátedra) n/a
   - (externo) n/a
 - Fine, Gail, “Cuestiones platónicas”, *Lecturas sobre Platón y Aristóteles IV*, Buenos Aires, OPFyL, 2002, pp. 5-46.
-  - (cátedra) n/a
   - (externo) n/a
 - Grube, G. M. A., *El pensamiento de Platón*, Madrid, Gredos, 1973, pp. 19-89.
-  - (cátedra) n/a
   - (externo) [g\_m\_a\_grube/el\_pensamiento\_de\_platon.pdf](books/g_m_a_grube/el_pensamiento_de_platon.pdf)
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1990, vol. IV, pp. 331-335 y 485-491.
-  - (cátedra) n/a
   - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_iv.pdf](books/william_guthrie/historia_de_la_filosofia_griega_iv.pdf)
 - Kahn, Charles H., “La motivación para la doctrina de las formas de Platón” (trad. inédita).
-  - (cátedra) n/a
   - (externo) n/a
 - Mondolfo, Rodolfo, “Platón: reminiscencia y eros”, en *La comprensión del sujeto humano en la cultura antigua*, Buenos Aires, Imán, 1955, pp. 157-169.
-  - (cátedra) n/a
   - (externo) n/a
 - Nehamas, Alexander (1975), “En torno a la imperfección del mundo sensible en Platón”, *Lecturas sobre Platón y Aristóteles V*, OPFyL, 2002, pp. 37-60.
-  - (cátedra) n/a
   - (externo) n/a
 - Ross, William David, *Teoría de las ideas de Platón*, Madrid, Cátedra, 1986, pp. 26-38, 55-102 y 63-88.
-  - (cátedra) n/a
   - (externo) [william\_david\_ross/teoria\_de\_las\_ideas\_de\_platon.pdf](books/william_david_ross/teoria_de_las_ideas_de_platon.pdf)
 - Runia, David T. (1997), “El estatus literario y filosófico del proemio del *Timeo*” (trad. inédita).
-  - (cátedra) n/a
   - (externo) n/a
 - Scott, Dominic (1987), “La anámnesis platónica revisada”, *Lecturas sobre Platón y Aristóteles VII*, OPFyL, 2004, pp. 5-35.
-  - (cátedra) n/a
   - (externo) n/a
 - Smith, Nicholas D., “La línea dividida de Platón”, *Lecturas sobre Platón y Aristóteles II*, OPFyL, pp. 63-88.
-  - (cátedra) n/a
   - (externo) n/a
 - Soares, Lucas, “La utilidad religiosa y ético-política de la mentira…”, *Signos filosóficos* 22 (2009), pp. 101-121.
-  - (cátedra) n/a
   - (externo) n/a
 - Soares, Lucas, “Potencia emotiva, perversión psicológica y distancia epistémica…”, *RLF* 36 (2010), pp. 87-109.
-  - (cátedra) n/a
   - (externo) [lucas\_soares/potencia\_emotiva\_perversion\_psicologica\_y\_distancia\_epistemica.pdf](books/lucas_soares/potencia_emotiva_perversion_psicologica_y_distancia_epistemica.pdf)
 - Vlastos, Gregory, “¿Qué podía entender Sócrates por la pregunta ‘¿Qué es F?’”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 7-17.
-  - (cátedra) n/a
   - (externo) n/a
 
 </details>
@@ -419,37 +360,26 @@ Las fichas de teórico no agotan la bibliografía del programa.
 <summary>U4 · Bibliografía secundaria de lectura obligatoria (prácticos — Menón)</summary>
 
 - Bravo, Francisco, “Prioridad de la cuestión ‘¿qué es x?’”, “Método platónico”, *Teoría platónica de la definición*, Caracas, Ucv, 1985, pp. 65-86, 157-166; “La distinción entre dóxa y epistêmê…”, *Apuntes Filosóficos* 34 (2009), pp. 27-44; “Menón: la ontología de la definición…”, *Hypnos* 13 (2004), pp. 40-5.
-  - (cátedra) n/a
   - (externo) n/a
 - Crombie, I. A., “Hipótesis y dialéctica”, en *Análisis de las doctrinas de Platón*, Madrid, Alianza, 1979, vol. 2, pp. 521-540.
-  - (cátedra) n/a
   - (externo) n/a
 - Devereux, D. T., “Naturaleza y enseñanza en el *Menón* de Platón” (trad. cátedra), *Phronesis* 23 (1978) 2, pp. 118-126.
-  - (cátedra) n/a
   - (externo) n/a
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1990, vol. IV, pp. 251-260 (“Conocimiento y creencia verdadera”).
-  - (cátedra) n/a
   - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_iv.pdf](books/william_guthrie/historia_de_la_filosofia_griega_iv.pdf)
 - Mondolfo, Rodolfo, “Platón: reminiscencia y eros”, en *La comprensión del sujeto humano…*, Buenos Aires, Eudeba, 1979, pp. 110-119.
-  - (cátedra) n/a
   - (externo) n/a
 - Nehamas, Alexander, “La paradoja del *Menón* y Sócrates como maestro”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 49-75.
-  - (cátedra) n/a
   - (externo) n/a
 - Polanyi, Michael, “La dimensión tácita”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 22-25.
-  - (cátedra) n/a
   - (externo) n/a
 - Scott, Dominic, “La anámnesis platónica revisada”, *Lecturas sobre Platón y Aristóteles VII*, OPFyL, 2004, pp. 5-35.
-  - (cátedra) n/a
   - (externo) n/a
 - Shanon, Benny, “El *Menón*: una concepción de psicología cognitiva”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 28-44.
-  - (cátedra) n/a
   - (externo) n/a
 - Vlastos, Gregory, “¿Qué podía entender Sócrates por la pregunta ‘¿qué es F?’”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 7-17.
-  - (cátedra) n/a
   - (externo) n/a
 - Wilkes, K. V., “Conclusiones en el *Menón*”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 77-88.
-  - (cátedra) n/a
   - (externo) n/a
 
 </details>
@@ -494,14 +424,10 @@ Las fichas de teórico no agotan la bibliografía del programa.
 <summary>U5 · Fuentes de lectura obligatoria</summary>
 
 - Aristóteles, selección de textos (teóricos y teórico-prácticos).
-  - (cátedra)
-    - [U4 1 Críticas de Aristóteles a los platónicos…](cursada/teorico/material/U4%201%20Cr%C3%ADticas%20de%20Arist%C3%B3teles%20a%20los%20plat%C3%B3nicos.pdf)
-    - [U4 2 Ficha introducción a Aristóteles.pdf](cursada/teorico/material/U4%202%20Ficha%20introducci%C3%B3n%20a%20Arist%C3%B3teles.pdf)
-    - [U4 3 Ficha método diaporemático.pdf](cursada/teorico/material/U4%203%20Ficha%20m%C3%A9todo%20diaporem%C3%A1tico.pdf)
-    - [U4 4 Ousía en Categorías.pdf](cursada/teorico/material/U4%204%20Ous%C3%ADa%20en%20Categor%C3%ADas.pdf)
-    - [U4 5 Ousía en Metafísica.pdf](cursada/teorico/material/U4%205%20Ous%C3%ADa%20en%20Metaf%C3%ADsica.pdf)  - (externo) n/a
+  - (bibliografia) n/a (pendiente de publicación en campus)
+  - (externo) n/a
 - Aristóteles, selección de *Tópicos*, *Refutaciones sofísticas*, *Ética Nicomáquea* y *Metafísica* (prácticos).
-  - (cátedra) n/a
+  - (bibliografia) n/a
   - (externo) n/a
 
 </details>
@@ -510,43 +436,30 @@ Las fichas de teórico no agotan la bibliografía del programa.
 <summary>U5 · Bibliografía secundaria de lectura obligatoria (teóricos / teórico-prácticos)</summary>
 
 - Aubenque, Pierre, *El problema del ser en Aristóteles*, Madrid, Escolar y Mayo, 2008, pp. 141-147.
-  - (cátedra) n/a
   - (externo) [pierre\_aubenque/el\_problema\_del\_ser\_en\_aristoteles.pdf](books/pierre_aubenque/el_problema_del_ser_en_aristoteles.pdf)
 - Calvo, Tomás, “Releyendo a Aristóteles…”, *Revista de Filosofía* VIII (1995) 13, pp. 75-84.
-  - (cátedra) n/a
   - (externo) n/a
 - Canto-Sperber, Monique, *Filosofía griega*, Buenos Aires, Docencia, 2000, vol. I, pp. 359-363; 385-389.
-  - (cátedra) n/a
   - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
 - Frede, Michael, “Sustancia en la *Metafísica* de Aristóteles” (trad. inédita).
-  - (cátedra) n/a
   - (externo) n/a
 - Gómez-Lobo, Alfonso, “Exposición breve de la metafísica aristotélica”, *Estudios Públicos* 62 (1996), pp. 309-327.
-  - (cátedra) n/a
   - (externo) n/a
 - Guthrie, W. K. C., *Historia de la Filosofía Griega*, Madrid, Gredos, 1993, vol. VI, pp. 152-159; 216-234.
-  - (cátedra) n/a
   - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_vi.pdf](books/william_guthrie/historia_de_la_filosofia_griega_vi.pdf)
 - Livov, Gabriel, textos sobre retórica aristotélica en *La palabra y la ciudad*, 2012, pp. 228-258; 310-333.
-  - (cátedra) n/a
   - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
 - Moreau, Joseph, “Aristóteles: su vida y sus escritos”, en *Aristóteles y su escuela*, Buenos Aires, Eudeba, 1993, pp. 1-13.
-  - (cátedra) n/a
   - (externo) n/a
 - Pearson, Giles (2009), “Aristóteles sobre el ser como verdad”, *Lecturas sobre Platón y Aristóteles IX*, OPFyL, pp. 71-101.
-  - (cátedra) n/a
   - (externo) n/a
 - Racionero, Quintín, “Retórica y filosofía práctica. Conclusión”, en Aristóteles, *Retórica*, Madrid, Gredos, 1990, pp. 126-133.
-  - (cátedra) n/a
   - (externo) n/a
 - Reale, Giovanni, *Guía de lectura de la “Metafísica” de Aristóteles*, Barcelona, Herder, 1999, pp. 146-155 (“Categorías”) y 155-170 (“Metafísica”).
-  - (cátedra) n/a
   - (externo) [giovanni\_reale/guia\_de\_lectura\_de\_la\_metafisica\_de\_aristoteles.pdf](books/giovanni_reale/guia_de_lectura_de_la_metafisica_de_aristoteles.pdf)
 - Rossitto, Cristina, “Metafísica”, *Lecturas sobre Platón y Aristóteles I*, OPFyL, 2000, pp. 71-88.
-  - (cátedra) n/a
   - (externo) n/a
 - Vigo, Alejandro G., *Estudios Aristotélicos*, Pamplona, EUNSA, 2006, pp. 107-154.
-  - (cátedra) n/a
   - (externo) n/a
 
 </details>
@@ -555,31 +468,22 @@ Las fichas de teórico no agotan la bibliografía del programa.
 <summary>U5 · Bibliografía secundaria de lectura obligatoria (prácticos — dialéctica / opinión / Pnc)</summary>
 
 - Berti, Enrico, “La dialéctica en Aristóteles”, *Lecturas sobre Platón y Aristóteles II*, OPFyL, 2001, pp. 101-113; “Apodíctica y dialéctica”, en *Las razones de Aristóteles*, Buenos Aires, Oinos, 2008, pp. 23-57.
-  - (cátedra) n/a
   - (externo) n/a
 - Calvo Martínez, Tomás, “El principio de no-contradicción en Aristóteles…”, *Méthexis* I (1988), pp. 53-69.
-  - (cátedra) n/a
   - (externo) n/a
 - Cassin, Barbara, “El sentido de ‘Gamma’…”, *Lecturas sobre Platón y Aristóteles III*, OPFyL, 2001, pp. 65-86.
-  - (cátedra) n/a
   - (externo) n/a
 - Cassini, Alejandro, “La justificación aristotélica del principio de no contradicción…”, *RLF* XIV (1988) 3, pp. 339-345.
-  - (cátedra) n/a
   - (externo) n/a
 - Costa, Ivana, “Formas de la racionalidad en Aristóteles”, *Synthesis* 17 (2010), pp. 141-149.
-  - (cátedra) n/a
   - (externo) n/a
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1993, vol. VI, pp. 163-169 (“La dialéctica”).
-  - (cátedra) n/a
   - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_vi.pdf](books/william_guthrie/historia_de_la_filosofia_griega_vi.pdf)
 - Ross, W. D., *Aristóteles*, Buenos Aires, Charcas, 1981, pp. 229-235 (“Los primeros principios de la demostración”).
-  - (cátedra) n/a
   - (externo) n/a
 - Mie, Fabián, “Definición por división y principios…”, en Lozano-Vásquez, A. (ed.), 2016, pp. 19-42.
-  - (cátedra) n/a
   - (externo) n/a
 - Vigo, Alejandro, *Aristóteles. Una introducción*, Santiago de Chile, Ies, 2007, pp. 133-142 (“Los significados del ser”).
-  - (cátedra) n/a
   - (externo) n/a
 
 </details>
@@ -619,7 +523,6 @@ Las fichas de teórico no agotan la bibliografía del programa.
 <summary>U6 · Fuentes de lectura obligatoria</summary>
 
 - Epicuro, selección de textos (teóricos y teórico-prácticos).
-  - (cátedra) n/a
   - (externo) n/a
 
 </details>
@@ -628,22 +531,16 @@ Las fichas de teórico no agotan la bibliografía del programa.
 <summary>U6 · Bibliografía secundaria de lectura obligatoria</summary>
 
 - Hadot, Pierre, *¿Qué es la filosofía antigua?*, México, FCE, 1998, pp. 105-162.
-  - (cátedra) n/a
   - (externo) n/a
 - Long, A. A., *La filosofía helenística*, Madrid, Alianza, 1977, pp. 13-24.
-  - (cátedra) n/a
   - (externo) n/a
 - Bieda, Esteban, *Epicuro* (estudio preliminar, selección y traducción), Buenos Aires, Galerna, 2015, pp. 36-45, 99-123.
-  - (cátedra) n/a
   - (externo) n/a
 - Brunschwig, Jacques, “Epicuro”, en *Filosofía griega*, Buenos Aires, Docencia, 2000, pp. 483-564.
-  - (cátedra) n/a
   - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
 - Long, A. A., *La filosofía helenística. Estoicos, epicúreos, escépticos*, Madrid, Alianza, 1975, pp. 25-80.
-  - (cátedra) n/a
   - (externo) n/a
 - Hossenfelder, Malte, “Epicuro – hedonista malgré lui”, en Schofield, M. y Striker, G. (eds.), *Las normas de la naturaleza*, Buenos Aires, Manantial, 1993, pp. 251-268.
-  - (cátedra) n/a
   - (externo) n/a
 
 </details>

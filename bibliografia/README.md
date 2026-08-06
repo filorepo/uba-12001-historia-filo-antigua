@@ -1,20 +1,15 @@
 # Bibliografía (PDFs en el repo)
 
-Copias del pack campus (ago 2026) y lecturas del programa. Convención: `autor_titulo_snake.pdf` o `ficha_…`.
+PDFs del campus / programa. Nombres en `snake_case` derivados del nombre original del archivo (sin inventar títulos).
 
 Fuente de verdad del listado: [programa 2026](../administracion/programa/programa_2026.pdf) · índices en el [README](../README.md#bibliografía).
 
-## Pack campus completo (ago 2026)
-
-| Archivo | Contenido | Ubicación canónica adicional |
-| --- | --- | --- |
-| [brisson_mito_y_saber_el_saber_griego.pdf](brisson_mito_y_saber_el_saber_griego.pdf) | Brisson, “Mito y saber” (*El saber griego*) | — |
-| [vernant_los_origenes_del_pensamiento_griego.pdf](vernant_los_origenes_del_pensamiento_griego.pdf) | Vernant, *Los orígenes del pensamiento griego* | — |
-| [hadot_que_es_la_filosofia_antigua_cronologia.pdf](hadot_que_es_la_filosofia_antigua_cronologia.pdf) | Hadot — cronología | — |
-| [periodizacion_cronologia_epoca_antigua.pdf](periodizacion_cronologia_epoca_antigua.pdf) | Cronología / intro época antigua | — |
-| [seleccion_textos_preplatonicos_2c2026.pdf](seleccion_textos_preplatonicos_2c2026.pdf) | Selección de textos preplatónicos | — |
-| [ficha_periodizacion_filosofia_antigua_2c2026.pdf](ficha_periodizacion_filosofia_antigua_2c2026.pdf) | Ficha de clase: periodización (3/8) | también en [`cursada/teorico/material/`](../cursada/teorico/material/) |
-| [ficha_presentacion_materia_2c2026.pdf](ficha_presentacion_materia_2c2026.pdf) | Ficha: presentación de la materia (3/8) | también en [`administracion/`](../administracion/) |
-
-Todos los links del README apuntan a paths relativos de este repo (`bibliografia/…`, `administracion/…`, `cursada/…`).
-
+| Contenido | Archivo |
+| --- | --- |
+| Bibliografía sobre periodización (Brisson) | [bibliografia_sobre_periodizacion_brisson.pdf](bibliografia_sobre_periodizacion_brisson.pdf) |
+| Bibliografía sobre periodización (Vernant) | [bibliografia_sobre_periodizacion_vernant.pdf](bibliografia_sobre_periodizacion_vernant.pdf) |
+| Bibliografía sobre periodización (cronología) | [bibliografia_sobre_periodizacion_cronologia.pdf](bibliografia_sobre_periodizacion_cronologia.pdf) |
+| Bibliografía sobre periodización (cronología_Hadot) | [bibliografia_sobre_periodizacion_cronologia_hadot.pdf](bibliografia_sobre_periodizacion_cronologia_hadot.pdf) |
+| Periodización de la filosofía antigua (2ºc 2026) | [periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf](periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) |
+| Presentación de la materia (2c. 2026) | [presentacion_de_la_materia_2c_2026.pdf](presentacion_de_la_materia_2c_2026.pdf) |
+| Selección de textos preplatónicos (2-2026) | [seleccion_de_textos_preplatonicos_2_2026.pdf](seleccion_de_textos_preplatonicos_2_2026.pdf) |

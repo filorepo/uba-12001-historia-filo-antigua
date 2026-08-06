@@ -19,27 +19,35 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | --- | --- |
 | Programa oficial | `administracion/programa/` |
 | Inscripción / trámites | `administracion/inscripcion/` |
-| Fichas/material de teórico | `cursada/teorico/material/` |
+| Fichas organizacionales (p. ej. presentación) | `administracion/` |
 | Notas de una clase teórica | `cursada/teorico/` |
 | Notas teórico-práctico | `cursada/teorico-practico/` |
 | Notas práctico | `cursada/practico/` |
-| PDFs/libros de bibliografía | `bibliografia/` |
+| PDFs de campus / bibliografía del programa | `bibliografia/` |
+| Fichas de teórico de cursada (si se publican aparte) | `cursada/teorico/material/` (hoy vacío; ver su README) |
 | Parciales / finales | `examenes/parciales/`, `examenes/finales/` |
 | Resúmenes (raíz estándar) | `resumenes/` |
 | Resúmenes por libro/ficha | `resumenes/<nombre_archivo_libro_snake>/` |
 | TPs | `trabajos-practicos/` |
+
+## Bibliografía en el repo
+
+- Los PDFs del campus van **solo** a `bibliografia/` (índice: `bibliografia/README.md`).
+- Nombres: `snake_case` derivado del **nombre original del archivo** (respetar el rótulo del campus; no inventar títulos a partir del contenido). Quitar ruido de descarga tipo `(1)`.
+- No dejar copias duplicadas en `cursada/teorico/material/`.
+- No mezclar fichas históricas de programas anteriores en `material/` ni en `bibliografia/`.
 
 ## Resúmenes de bibliografía
 
 - Carpeta raíz **siempre** `resumenes/` (todas las materias).
 - Estructura: `resumenes/<nombre_archivo_libro>/archivo.md`
 - Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB.md`.
-- Preferir fichas/PDFs del repo. Skill: `uba-filo-resumen-bib`.
+- Preferir PDFs de `bibliografia/`. Skill: `uba-filo-resumen-bib`.
 
 ## Convenciones
 
 - Apuntes de clase: `YYYY-MM-DD_tipo_tema.md` (usar `TEMPLATE_CLASE.md`).
-- Al agregar fichas a `cursada/teorico/material/`, actualizar `cursada/teorico/material/README.md`.
+- Al agregar o renombrar PDFs en `bibliografia/`, actualizar `bibliografia/README.md` y los links del `README.md` raíz.
 - En bibliografía del README, distinguir: **fuentes de lectura obligatoria** vs **bibliografía secundaria de lectura obligatoria** (y, si aparece, complementaria/general).
 - Links **(externo)**: usar `books/…` (symlink local gitignored a My Drive/books). No usar paths absolutos `/Users/…` (el preview de Cursor los resuelve mal).
 - La bibliografía del programa puede cambiar durante la cursada: no tratar el listado del README como inmutable sin contrastar con cátedra/campus.
@@ -47,6 +55,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 
 ## Qué no hacer
 
-- No borrar fichas de material ni el programa sin pedido explícito.
+- No borrar el programa ni PDFs de `bibliografia/` sin pedido explícito.
+- No reintroducir fichas históricas (prefijos `U1`/`U2`/…) en `cursada/teorico/material/`.
 - No mezclar apuntes de Lógica o Fundamentos en este repo.
-- No asumir que las fichas en `material/` agotan la bibliografía del programa.
+- No asumir que los PDFs en `bibliografia/` agotan la bibliografía del programa.
