@@ -104,10 +104,12 @@ Las fichas de teórico no agotan la bibliografía del programa.
 
 - Ficha de clase: presentación de la materia (3/8/2026).
   - (admin) [PDF](administracion/ficha_presentacion_materia_2c2026.pdf)
+  - (bibliografia) [PDF](bibliografia/ficha_presentacion_materia_2c2026.pdf)
 - Ficha de clase: periodización de la filosofía antigua (3/8/2026).
   - (cátedra) [PDF](cursada/teorico/material/ficha_periodizacion_filosofia_antigua_2c2026.pdf)
+  - (bibliografia) [PDF](bibliografia/ficha_periodizacion_filosofia_antigua_2c2026.pdf)
 - Bibliografía sobre periodización (cronologías; Brisson; Vernant) — ver ítems abajo y [`bibliografia/README.md`](bibliografia/README.md).
-  - (bibliografia) [cronología](bibliografia/periodizacion_cronologia_epoca_antigua.pdf) · [Hadot cronología](bibliografia/hadot_que_es_la_filosofia_antigua_cronologia.pdf)
+  - (bibliografia) [cronología](bibliografia/periodizacion_cronologia_epoca_antigua.pdf) · [Hadot cronología](bibliografia/hadot_que_es_la_filosofia_antigua_cronologia.pdf) · [Brisson](bibliografia/brisson_mito_y_saber_el_saber_griego.pdf) · [Vernant](bibliografia/vernant_los_origenes_del_pensamiento_griego.pdf) · [selección preplatónica](bibliografia/seleccion_textos_preplatonicos_2c2026.pdf)
 
 </details>
 
