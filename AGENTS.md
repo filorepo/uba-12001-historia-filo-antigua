@@ -23,6 +23,8 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | Notas de una clase teórica | `cursada/teorico/YYYY-MM-DD_tipo_tema.md` |
 | Notas teórico-práctico | `cursada/teorico-practico/YYYY-MM-DD_tipo_tema.md` |
 | Notas práctico | `cursada/practico/YYYY-MM-DD_tipo_tema.md` |
+| Transcripción cruda (Whisper) | `cursada/<tipo>/desgrabado/YYYY-MM-DD_tipo_tema.txt` |
+| Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
 | PDFs de campus / bibliografía del programa | `bibliografia/` |
 | Fichas de teórico de cursada (si se publican aparte) | `cursada/teorico/material/` (hoy vacío; ver su README) |
 | Parciales / finales | `examenes/parciales/`, `examenes/finales/` |
@@ -44,9 +46,17 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB_FILO.md` (no el molde de Lógica).
 - Preferir PDFs de `bibliografia/`. Skill: `uba-filo-resumen-bib` (elige perfil por materia).
 
+## Desgrabaciones (`sk transcribe`)
+
+- CLI: `sk transcribe` (repo `~/Documents/personal/sk`).
+- Prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md).
+- Estructura del apunte = la del prompt (no hay `TEMPLATE_CLASE.md`).
+- Naming: `YYYY-MM-DD_<tipo>_<tema>.{txt,md}` · crudo en `desgrabado/`.
+- Skill: `sk-transcribe`.
+
 ## Convenciones
 
-- Apuntes de clase **solo** en `cursada/<teorico|practico|teorico-practico>/YYYY-MM-DD_tipo_tema.md` (usar `TEMPLATE_CLASE.md`). No hay carpeta `apuntes/` en la raíz.
+- Apuntes de clase **solo** en `cursada/<teorico|practico|teorico-practico>/YYYY-MM-DD_tipo_tema.md`. Preferir `sk transcribe`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
 - Al agregar o renombrar PDFs en `bibliografia/`, actualizar `bibliografia/README.md` y los links del `README.md` raíz.
 - En bibliografía del README, distinguir: **fuentes de lectura obligatoria** vs **bibliografía secundaria de lectura obligatoria** (y, si aparece, complementaria/general).
 - Links **(externo)**: usar `books/…` (symlink local gitignored a My Drive/books). No usar paths absolutos `/Users/…` (el preview de Cursor los resuelve mal).
