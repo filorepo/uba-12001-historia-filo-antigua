@@ -9,14 +9,16 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 ## Antes de editar
 
 1. Leer `README.md` (datos de la materia, comisiones, pendientes).
-2. Usar `administracion/programa/programa_2026.pdf` como fuente de verdad del programa y la bibliografía oficial (2ºc 2026). El archivo `programa_2024.pdf` es solo referencia histórica (2ºc 2024).
-3. No inventar fechas de parciales/finales, requisitos de regularidad ni comisiones: si no está documentado, marcar pendiente.
-4. Teórico y teórico-práctico son de asistencia optativa; prácticos son obligatorios (75%).
+2. Si el usuario pregunta **qué hay que hacer**, **qué está pendiente** o el estado de tareas de la materia: leer y actualizar [`TODO.md`](TODO.md).
+3. Usar `administracion/programa/programa_2026.pdf` como fuente de verdad del programa y la bibliografía oficial (2ºc 2026). El archivo `programa_2024.pdf` es solo referencia histórica (2ºc 2024).
+4. No inventar fechas de parciales/finales, requisitos de regularidad ni comisiones: si no está documentado, marcar pendiente (y preferir registrarlo en `TODO.md`).
+5. Teórico y teórico-práctico son de asistencia optativa; prácticos son obligatorios (75%).
 
 ## Dónde va cada cosa
 
 | Tipo de archivo | Carpeta |
 | --- | --- |
+| Pendientes / TODO de la materia | [`TODO.md`](TODO.md) |
 | Programa oficial | `administracion/programa/` |
 | Inscripción / trámites | `administracion/inscripcion/` |
 | Fichas organizacionales (p. ej. presentación) | `administracion/` (presentación: `ficha_presentacion_materia_2c2026.pdf`; no en `bibliografia/`) |

@@ -2,6 +2,8 @@
 
 > Repositorio personal de cursada. Actualizar con programa oficial, bibliografía definitiva, links del campus, notas de clase y evaluaciones a medida que avance el cuatrimestre.
 
+Pendientes de la cursada: [`TODO.md`](TODO.md).
+
 Tema del programa (2º cuatrimestre 2026): **conocimiento y opinión en la filosofía griega**. El curso está organizado en seis unidades y sigue ese eje desde los presocráticos hasta el helenismo (Epicuro). En teórico y teórico-práctico se trabajan Heráclito, Parménides, Demócrito, Protágoras, Gorgias, Platón, Aristóteles y Epicuro; los prácticos se concentran en textos de Platón (*Menón*) y Aristóteles (selección de *Tópicos*, *Refutaciones sofísticas*, *Ética Nicomáquea* y *Metafísica*).
 
 ## Datos generales
