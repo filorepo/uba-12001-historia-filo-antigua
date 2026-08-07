@@ -11,12 +11,12 @@ Los agentes deben leer este archivo cuando se pregunte qué hay que hacer, qué 
 
 Criterio “bibliografía faltante”: **fuentes** o **secundaria de lectura obligatoria** sin copia usable (`bibliografia` / `externo` = n/a). Fuente: `README.md` § Bibliografía. (La selección preplatónica del campus ya está en `bibliografia/`; el ítem de “llevar” es llevarla a clase.)
 
-## Pendientes
+## Items
 
 - [ ] Llevar textos preplatónicos · 2026-08-10
-  - PDF: `bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf`
+  - PDF: [bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf](bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf)
 - [ ] Leer la ficha de periodización · 2026-08-10
-  - PDF: `bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf`
+  - PDF: [bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf](bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf)
 - [ ] Bibliografía obligatoria faltante · 2026-08-10
   - [ ] U2 · Fuentes: Heráclito, Parménides y Demócrito (selección fragmentos/testimonios; pendiente campus)
   - [ ] U2 · Burnet, “Nota sobre las fuentes…” (*Lecturas sobre presocráticos III*)
@@ -77,7 +77,3 @@ Criterio “bibliografía faltante”: **fuentes** o **secundaria de lectura obl
   - [ ] U6 · Bieda, *Epicuro* (pp. 36–45, 99–123)
   - [ ] U6 · Long, *La filosofía helenística…* (pp. 25–80)
   - [ ] U6 · Hossenfelder, “Epicuro – hedonista malgré lui”
-
-## Hecho
-
-<!-- Mover acá al completar; dejar la fecha -->
