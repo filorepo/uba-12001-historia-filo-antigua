@@ -22,12 +22,14 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | Programa oficial | `administracion/programa/` |
 | Inscripción / trámites | `administracion/inscripcion/` |
 | Fichas organizacionales (p. ej. presentación) | `administracion/` (presentación: `ficha_presentacion_materia_2c2026.pdf`; no en `bibliografia/`) |
+| Cronograma práctico com. 3 (Macías) | `administracion/cronograma_practicos_macias_hfa_2026.pdf` |
 | Notas de una clase teórica | `cursada/teorico/YYYY-MM-DD_tipo_tema.md` |
 | Notas teórico-práctico | `cursada/teorico-practico/YYYY-MM-DD_tipo_tema.md` |
 | Notas práctico | `cursada/practico/YYYY-MM-DD_tipo_tema.md` |
 | Transcripción cruda (Whisper) | `cursada/<tipo>/desgrabado/YYYY-MM-DD_tipo_tema.txt` |
 | Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
 | PDFs de campus / bibliografía del programa | `bibliografia/` |
+| Pack práctico Macías (fuente / secundaria / guías) | `bibliografia/practica/{primario,secundario,complementario}/` |
 | Fichas de teórico de cursada (si se publican aparte) | `cursada/teorico/material/` (hoy vacío; ver su README) |
 | Parciales / finales | `examenes/parciales/`, `examenes/finales/` |
 | Resúmenes (raíz estándar) | `resumenes/` |
@@ -37,6 +39,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 ## Bibliografía en el repo
 
 - Los PDFs del campus van **solo** a `bibliografia/` (índice: `bibliografia/README.md`).
+- Pack del práctico Macías: `bibliografia/practica/primario|secundario|complementario/` (índice: `bibliografia/practica/README.md`).
 - Nombres: `snake_case` derivado del **nombre original del archivo** (respetar el rótulo del campus; no inventar títulos a partir del contenido). Quitar ruido de descarga tipo `(1)`.
 - No dejar copias duplicadas en `cursada/teorico/material/`.
 - No mezclar fichas históricas de programas anteriores en `material/` ni en `bibliografia/`.

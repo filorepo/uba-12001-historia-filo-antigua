@@ -51,11 +51,12 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 | --- | --- | --- | --- | --- |
 | 1 | Lunes 12-14 | 344 | Martino – Gardella | 10/08/2026 |
 | 2 | Lunes 18-20 | 347 | Seggiaro | 10/08/2026 |
-| 3 | Jueves 10-12 | 228 | Macías | 13/08/2026 |
+| 3 | Jueves 10-12 | 228 | Mg. Julián Macías ([jmacias@uba.ar](mailto:jmacias@uba.ar)) | 13/08/2026 |
 | 4 | Jueves 16-18 | 234 | Forciniti | 13/08/2026 |
 
-- **Práctico elegido:** **Comisión 3**, jueves 10-12, aula 228 (Macías). Confirmado.
+- **Práctico elegido:** **Comisión 3**, jueves 10-12, aula 228 — **Mg. Julián Macías** ([jmacias@uba.ar](mailto:jmacias@uba.ar)). Confirmado.
 - Alternativa (no cursada): Comisión 4, jueves 16-18, aula 234 (Forciniti).
+- Cronograma del práctico (Macías): [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf). Textos: [`bibliografia/practica/`](bibliografia/practica/).
 
 ## Calendario de la materia
 
@@ -65,7 +66,9 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 | Jueves | 10-12 | Práctico | 228 | Comisión 3 (Macías; obligatoria) |
 | Jueves | 14-16 | Teórico-práctico | 347 | Asistencia optativa |
 
-### Fechas clave (ficha de presentación + notificación campus)
+Cronograma práctico com. 3: [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf) (14 clases; Bloque I *Menón*, Bloque II *Tópicos* / *Met.* IV).
+
+### Fechas clave (ficha de presentación + notificación campus + cronograma Macías)
 
 | Instancia | Fecha | Fuente |
 | --- | --- | --- |
@@ -73,11 +76,16 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 | Inscripción a comisiones de prácticos (formulario Campus) | Lun 3 – jue 6/08/2026 (ficha: hasta mié 5) | Notificación Fierro / ficha presentación |
 | Resultados inscripción a prácticos | Vie 7/08/2026 | Notificación Fierro |
 | Teórico-práctico: unidad “Fuentes…” + llevar selección preplatónica | Jue 6/08/2026, 14-18 | Notificación Fierro · [selección](bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf) |
-| Inicio prácticos lun / jue | 10/08 y 13/08/2026 | Ficha presentación |
-| 1º parcial | Sáb 19/09/2026, 10-13 | Ficha presentación |
-| 2º parcial | Sáb 31/10/2026, 10-13 | Ficha presentación |
+| Inicio prácticos lun / jue | 10/08 y 13/08/2026 | Ficha presentación · cronograma Macías (clase 1: 13/08) |
+| 1º parcial | Sáb 19/09/2026, 10-13 | Ficha presentación · cronograma Macías |
+| Entrega notas 1º parcial | Lun 28/09 – jue 1/10/2026 | Cronograma Macías |
+| 2º parcial | Sáb 31/10/2026, 10-13 | Ficha presentación · cronograma Macías |
+| Entrega notas 2º parcial | Vie 6/11/2026 | Cronograma Macías |
+| Recuperatorios | Mar 10/11/2026 | Cronograma Macías |
+| Entrega notas recuperatorios | Lun 17/11/2026 | Cronograma Macías |
+| Cierre de actas | 18–20/11/2026 | Cronograma Macías |
 
-Organización de la cursada: [administracion/ficha_presentacion_materia_2c2026.pdf](administracion/ficha_presentacion_materia_2c2026.pdf). Índice de PDFs locales: [`bibliografia/README.md`](bibliografia/README.md).
+Organización de la cursada: [administracion/ficha_presentacion_materia_2c2026.pdf](administracion/ficha_presentacion_materia_2c2026.pdf). Índice de PDFs locales: [`bibliografia/README.md`](bibliografia/README.md) · práctico: [`bibliografia/practica/README.md`](bibliografia/practica/README.md).
 
 ## Bibliografía
 
@@ -86,11 +94,12 @@ Organización de la cursada: [administracion/ficha_presentacion_materia_2c2026.p
 · Fuente de verdad: [programa oficial 2ºc 2026](administracion/programa/programa_2026.pdf).
 · Referencia previa: [programa_2024.pdf](administracion/programa/programa_2024.pdf) (2ºc 2024).
 · Tipos: **fuentes**, **secundaria obligatoria** (puede cambiar en la cursada), **complementaria** y **general**.
-· PDFs locales del campus: [`bibliografia/README.md`](bibliografia/README.md) (nombres `snake_case` del archivo original).
+· PDFs locales: [`bibliografia/README.md`](bibliografia/README.md). Pack práctico Macías: [`bibliografia/practica/`](bibliografia/practica/) (`primario` / `secundario` / `complementario`).
+· Guías de lectura del práctico (listas + preguntas; muchas obras citadas **no** están como PDF en el repo): [Platón](bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.pdf) · [Aristóteles](bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.pdf).
 
 Para cada lectura **obligatoria** (y, cuando hay copia local, también complementaria):
 
-- **(bibliografia)** — PDF en `bibliografia/` (campus / programa)
+- **(bibliografia)** — PDF en `bibliografia/` (campus / programa / práctico)
 - **(admin)** — PDF organizacional en `administracion/`
 - **(externo)** — ruta relativa `books/…` (symlink local a `/Users/jcancela/My Drive/books`, gitignored). Abre en el preview igual que los PDFs del repo; no funciona en GitHub.
 - **n/a** — no disponible en esa fuente
@@ -308,8 +317,9 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
   - (bibliografia) n/a (pendiente de publicación en campus)
   - (externo) [platon/dialogos\_iii.epub](books/platon/dialogos_iii.epub) (*Fedón*, *Banquete*, *Fedro*)
 - Platón, *Menón* (prácticos).
-  - (bibliografia) n/a
+  - (bibliografia) [PDF · Losada / Divenosa](bibliografia/practica/primario/platon_menon_laques_losada.pdf)
   - (externo) [platon/platon\_ii\_gredos.epub](books/platon/platon_ii_gredos.epub)
+  - Nota: cronograma Macías recomienda también Boeri (Losada 2009) u Olivieri (Gredos).
 
 </details>
 
@@ -360,11 +370,16 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 <details>
 <summary>U4 · Bibliografía secundaria de lectura obligatoria (prácticos — Menón)</summary>
 
+> Pack Macías (com. 3): artículos en [`bibliografia/practica/secundario/`](bibliografia/practica/secundario/). Guía / lista: [guia_de_lectura_bibliografia_platon.pdf](bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.pdf). Cronograma: [cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf).
+
 - Bravo, Francisco, “Prioridad de la cuestión ‘¿qué es x?’”, “Método platónico”, *Teoría platónica de la definición*, Caracas, Ucv, 1985, pp. 65-86, 157-166; “La distinción entre dóxa y epistêmê…”, *Apuntes Filosóficos* 34 (2009), pp. 27-44; “Menón: la ontología de la definición…”, *Hypnos* 13 (2004), pp. 40-5.
+  - (bibliografia) [definición en Menón (2009)](bibliografia/practica/secundario/bravo_f_2009_la_teoria_de_la_definicion_en_menon.pdf) · [dóxa / epistêmê (2009)](bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf)
   - (externo) n/a
+  - Nota: Bravo (2004) “ontología de la definición” (clase 1 Macías) **no** vino en el pack.
 - Crombie, I. A., “Hipótesis y dialéctica”, en *Análisis de las doctrinas de Platón*, Madrid, Alianza, 1979, vol. 2, pp. 521-540.
   - (externo) n/a
 - Devereux, D. T., “Naturaleza y enseñanza en el *Menón* de Platón” (trad. cátedra), *Phronesis* 23 (1978) 2, pp. 118-126.
+  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf)
   - (externo) n/a
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1990, vol. IV, pp. 251-260 (“Conocimiento y creencia verdadera”).
   - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_iv.pdf](books/william_guthrie/historia_de_la_filosofia_griega_iv.pdf)
@@ -382,6 +397,10 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
   - (externo) n/a
 - Wilkes, K. V., “Conclusiones en el *Menón*”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 77-88.
   - (externo) n/a
+- Benavides, C. (2025), “La memoria como saber olvidado…” (cronograma Macías, clase 2; no figura en el programa 2026).
+  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf)
+- Correa Rosell, J. P. (2025), “Recordar lo eterno…” (cronograma Macías, clase 3; no figura en el programa 2026).
+  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.pdf)
 
 </details>
 
@@ -468,6 +487,8 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 <details>
 <summary>U5 · Bibliografía secundaria de lectura obligatoria (prácticos — dialéctica / opinión / Pnc)</summary>
 
+> Pack Macías (com. 3): artículos en [`bibliografia/practica/secundario/`](bibliografia/practica/secundario/). Guía / lista: [guia_de_lectura_bibliografia_aristoteles.pdf](bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.pdf).
+
 - Berti, Enrico, “La dialéctica en Aristóteles”, *Lecturas sobre Platón y Aristóteles II*, OPFyL, 2001, pp. 101-113; “Apodíctica y dialéctica”, en *Las razones de Aristóteles*, Buenos Aires, Oinos, 2008, pp. 23-57.
   - (externo) n/a
 - Calvo Martínez, Tomás, “El principio de no-contradicción en Aristóteles…”, *Méthexis* I (1988), pp. 53-69.
@@ -484,8 +505,15 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
   - (externo) n/a
 - Mie, Fabián, “Definición por división y principios…”, en Lozano-Vásquez, A. (ed.), 2016, pp. 19-42.
   - (externo) n/a
+  - Nota: Mié (2016) está en el cronograma Macías (clase 9) pero **no** vino en el pack; sí está Mié (2009): [PDF](bibliografia/practica/secundario/mie_f_2009_dialectica_y_ciencia_en_aristoteles.pdf).
 - Vigo, Alejandro, *Aristóteles. Una introducción*, Santiago de Chile, Ies, 2007, pp. 133-142 (“Los significados del ser”).
   - (externo) n/a
+- Zanatta, M. (2002), “Dialéctica y ciencia en Aristóteles” (cronograma Macías, clase 7).
+  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/zanatta_m_2002_dialectica_y_ciencia_en_aristoteles.pdf)
+- Zagal Arreguín, H. (1992), “La defensa pragmática del principio de no contradicción…” (cronograma Macías, clase 10).
+  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/zagal_arreguin_h_1992_la_defensa_pragmatica_del_principio_de_no_contradiccion_comentarios_a_metafisica_iv.pdf)
+- Marcos de Pinotti, G. E. (2013), “Persuasión y coerción…” (cronograma Macías, clase 11).
+  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/marcos_de_pinotti_g_e_2013_persuasion_y_coercion_a_proposito_de_la_estrategia_aristotelica_en_defensa_del_principio_de_no_contradiccion_en_metafisica_iv.pdf)
 
 </details>
 
