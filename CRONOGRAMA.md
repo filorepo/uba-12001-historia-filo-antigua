@@ -1,0 +1,60 @@
+# Cronograma
+
+Pendientes: [`TODO.md`](TODO.md) · datos: [`README.md`](README.md) · bibliografía: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
+
+## Horario semanal y fechas
+
+| Día | Horario | Tipo | Aula | Observaciones |
+| --- | --- | --- | --- | --- |
+| Lunes | 14-18 | Teórico | 347 | Asistencia optativa |
+| Jueves | 10-12 | Práctico | 228 | Comisión 3 (Macías; obligatoria) |
+| Jueves | 14-16 | Teórico-práctico | 347 | Asistencia optativa |
+
+Cronograma práctico com. 3: [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf) (14 clases; Bloque I *Menón*, Bloque II *Tópicos* / *Met.* IV).
+
+### Fechas clave (ficha de presentación + notificación campus + cronograma Macías)
+
+| Instancia | Fecha | Fuente |
+| --- | --- | --- |
+| Fichas iniciales (presentación + periodización) | Lun 3/08/2026 | Campus / [presentación](administracion/ficha_presentacion_materia_2c2026.pdf) · [periodización](bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) |
+| Inscripción a comisiones de prácticos (formulario Campus) | Lun 3 – jue 6/08/2026 (ficha: hasta mié 5) | Notificación Fierro / ficha presentación |
+| Resultados inscripción a prácticos | Vie 7/08/2026 | Notificación Fierro |
+| Teórico-práctico: unidad “Fuentes…” + llevar selección preplatónica | Jue 6/08/2026, 14-18 | Notificación Fierro · [selección](bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf) |
+| Inicio prácticos lun / jue | 10/08 y 13/08/2026 | Ficha presentación · cronograma Macías (clase 1: 13/08) |
+| 1º parcial | Sáb 19/09/2026, 10-13 | Ficha presentación · cronograma Macías |
+| Entrega notas 1º parcial | Lun 28/09 – jue 1/10/2026 | Cronograma Macías |
+| 2º parcial | Sáb 31/10/2026, 10-13 | Ficha presentación · cronograma Macías |
+| Entrega notas 2º parcial | Vie 6/11/2026 | Cronograma Macías |
+| Recuperatorios | Mar 10/11/2026 | Cronograma Macías |
+| Entrega notas recuperatorios | Lun 17/11/2026 | Cronograma Macías |
+| Cierre de actas | 18–20/11/2026 | Cronograma Macías |
+
+Organización de la cursada: [administracion/ficha_presentacion_materia_2c2026.pdf](administracion/ficha_presentacion_materia_2c2026.pdf). Índice de PDFs: [`bibliografia/README.md`](bibliografia/README.md) · práctico: [`bibliografia/practica/README.md`](bibliografia/practica/README.md) · listado: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
+
+## Práctico com. 3 (Macías) — clases
+
+Fuente: [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf). Contacto: Mg. Julián Macías · [jmacias@uba.ar](mailto:jmacias@uba.ar). Pack: [`bibliografia/practica/`](bibliografia/practica/).
+
+### Bloque I — Platón (*Menón*)
+
+| Clase | Fecha | Tema | Texto fuente | Material complementario |
+| --- | --- | --- | --- | --- |
+| 1 | Jue 13/08/2026 | Pregunta por la virtud; definición | *Menón* 70a–79e | Bravo (2004) ontología de la definición *(falta en pack)* |
+| 2 | Jue 20/08/2026 | Aporía / paradoja del conocimiento | *Menón* 79e–84d | Benavides (2025) |
+| 3 | Jue 27/08/2026 | Reminiscencia; esclavo | *Menón* 81a–86c | Correa Rosell (2025) |
+| 4 | Jue 03/09/2026 | Naturaleza y enseñanza | *Menón* 86c–96d | Devereux (1978) |
+| 5 | Jue 10/09/2026 | Dóxa y epistêmê | *Menón* 96d–100b | Bravo (2009) dóxa/epistêmê |
+| 6 | Jue 17/09/2026 | Repaso 1º parcial | — | — |
+
+### Bloque II — Aristóteles (*Tópicos* / *Metafísica* IV)
+
+| Clase | Fecha | Tema | Texto fuente | Material complementario |
+| --- | --- | --- | --- | --- |
+| 7 | Jue 24/09/2026 | Dialéctica: objeto y utilidad | *Tópicos* I, 1–2 | Zanatta (2002) |
+| 8 | Jue 01/10/2026 | Proposición, problema, tesis | *Tópicos* I, 10–11 | Mié (2009) |
+| 9 | Jue 08/10/2026 | Inducción (epagogé) | *Tópicos* I, 12 | Mié (2016) *(falta en pack)* |
+| 10 | Jue 15/10/2026 | PNC: ser, lenguaje, ciencia | *Met.* IV, 1–2 | Zagal (1992) |
+| 11 | Jue 22/10/2026 | Defensa elenctiva del PNC | *Met.* IV, 3–4 | Marcos de Pinotti (2013) |
+| 12 | Jue 29/10/2026 | Repaso 2º parcial | — | — |
+| 13 | Jue 05/11/2026 | Síntesis Platón / Aristóteles | — | — |
+| 14 | Jue 12/11/2026 | Cierre | — | — |

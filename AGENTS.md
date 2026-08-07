@@ -8,10 +8,10 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 
 ## Antes de editar
 
-1. Leer `README.md` (datos de la materia, comisiones, pendientes).
+1. Leer `README.md` (datos, comisiones). Cronograma → [`CRONOGRAMA.md`](CRONOGRAMA.md). Bibliografía → [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
 2. Si el usuario pregunta **qué hay que hacer**, **qué está pendiente** o el estado de tareas de la materia: leer y actualizar [`TODO.md`](TODO.md).
 3. Usar `administracion/programa/programa_2026.pdf` como fuente de verdad del programa y la bibliografía oficial (2ºc 2026). El archivo `programa_2024.pdf` es solo referencia histórica (2ºc 2024).
-4. No inventar fechas de parciales/finales, requisitos de regularidad ni comisiones: si no está documentado, marcar pendiente (y preferir registrarlo en `TODO.md`).
+4. No inventar fechas de parciales/finales, requisitos de regularidad ni comisiones: si no está documentado, marcar pendiente (y preferir registrarlo en `TODO.md` / `CRONOGRAMA.md`).
 5. Teórico y teórico-práctico son de asistencia optativa; prácticos son obligatorios (75%).
 
 ## Dónde va cada cosa
@@ -19,6 +19,9 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | Tipo de archivo | Carpeta |
 | --- | --- |
 | Pendientes / TODO de la materia | [`TODO.md`](TODO.md) |
+| Datos / evaluación / comisiones | [`README.md`](README.md) |
+| Horario, fechas, clases (teórico / TP / práctico) | [`CRONOGRAMA.md`](CRONOGRAMA.md) |
+| Listado bibliográfico del programa | [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md) |
 | Programa oficial | `administracion/programa/` |
 | Inscripción / trámites | `administracion/inscripcion/` |
 | Fichas organizacionales (p. ej. presentación) | `administracion/` (presentación: `ficha_presentacion_materia_2c2026.pdf`; no en `bibliografia/`) |
@@ -62,10 +65,11 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 ## Convenciones
 
 - Apuntes de clase **solo** en `cursada/<teorico|practico|teorico-practico>/YYYY-MM-DD_tipo_tema.md`. Preferir `sk transcribe`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
-- Al agregar o renombrar PDFs en `bibliografia/`, actualizar `bibliografia/README.md` y los links del `README.md` raíz.
-- En bibliografía del README, distinguir: **fuentes de lectura obligatoria** vs **bibliografía secundaria de lectura obligatoria** (y, si aparece, complementaria/general).
+- Al agregar o renombrar PDFs en `bibliografia/`, actualizar `bibliografia/README.md` y los links de [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
+- Al cambiar cronogramas PDF: actualizar [`CRONOGRAMA.md`](CRONOGRAMA.md).
+- En bibliografía, distinguir: **fuentes de lectura obligatoria** vs **bibliografía secundaria de lectura obligatoria** (y, si aparece, complementaria/general).
 - Links **(externo)**: usar `books/…` (symlink local gitignored a My Drive/books). No usar paths absolutos `/Users/…` (el preview de Cursor los resuelve mal).
-- La bibliografía del programa puede cambiar durante la cursada: no tratar el listado del README como inmutable sin contrastar con cátedra/campus.
+- La bibliografía del programa puede cambiar durante la cursada: no tratar el listado de `BIBLIOGRAFIA.md` como inmutable sin contrastar con cátedra/campus.
 - Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
 
 ## Qué no hacer

@@ -9,7 +9,7 @@ Pendientes de la cursada. Formato journal / checklist:
 
 Los agentes deben leer este archivo cuando se pregunte qué hay que hacer, qué está pendiente o el estado de la materia.
 
-Criterio “bibliografía faltante”: **fuentes** o **secundaria de lectura obligatoria** sin copia usable (`bibliografia` / `externo` = n/a). Fuente: `README.md` § Bibliografía. (La selección preplatónica del campus ya está en `bibliografia/`; el ítem de “llevar” es llevarla a clase.)
+Criterio “bibliografía faltante”: **fuentes** o **secundaria de lectura obligatoria** sin copia usable (`bibliografia` / `externo` = n/a). Fuente: `BIBLIOGRAFIA.md`. (La selección preplatónica del campus ya está en `bibliografia/`; el ítem de “llevar” es llevarla a clase.)
 
 ## Items
 
