@@ -26,10 +26,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | Inscripción / trámites | `administracion/inscripcion/` |
 | Fichas organizacionales (p. ej. presentación) | `administracion/` (presentación: `ficha_presentacion_materia_2c2026.pdf`; no en `bibliografia/`) |
 | Cronograma práctico com. 3 (Macías) | `administracion/cronograma_practicos_macias_hfa_2026.pdf` |
-| Notas de una clase teórica | `cursada/teorico/YYYY-MM-DD_tipo_tema.md` |
-| Notas teórico-práctico | `cursada/teorico-practico/YYYY-MM-DD_tipo_tema.md` |
-| Notas práctico | `cursada/practico/YYYY-MM-DD_tipo_tema.md` |
-| Transcripción cruda (Whisper) | `cursada/<tipo>/desgrabado/YYYY-MM-DD_tipo_tema.txt` |
+| Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/YYYY-MM-DD_<tipo>_<tema>.{md,txt,mp4}` |
 | Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
 | PDFs de campus / bibliografía del programa | `bibliografia/` |
 | Pack práctico Macías (fuente / secundaria / guías) | `bibliografia/practica/{primario,secundario,complementario}/` |
@@ -59,12 +56,13 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - CLI: `sk transcribe` (repo `~/Documents/personal/sk`).
 - Prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md).
 - Estructura del apunte = la del prompt (no hay `TEMPLATE_CLASE.md`).
-- Naming: `YYYY-MM-DD_<tipo>_<tema>.{txt,md}` · crudo en `desgrabado/`.
-- Skill: `sk-transcribe`.
+- Naming: `YYYY-MM-DD_<tipo>_<tema>.{txt,md,mp4}`.
+- Por clase: `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` crudo, `.md` apunte, `.mp4` lecture).
+- Skill: `sk-transcribe` / `sk-lecture`.
 
 ## Convenciones
 
-- Apuntes de clase **solo** en `cursada/<teorico|practico|teorico-practico>/YYYY-MM-DD_tipo_tema.md`. Preferir `sk transcribe`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
+- Artefactos de clase **solo** en `cursada/<teorico|practico|teorico-practico>/<YYYY-MM-DD>/…`. Preferir `sk transcribe` / `sk lecture`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
 - Al agregar o renombrar PDFs en `bibliografia/`, actualizar `bibliografia/README.md` y los links de [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
 - Al cambiar cronogramas PDF: actualizar [`CRONOGRAMA.md`](CRONOGRAMA.md).
 - En bibliografía, distinguir: **fuentes de lectura obligatoria** vs **bibliografía secundaria de lectura obligatoria** (y, si aparece, complementaria/general).
