@@ -13,7 +13,7 @@ Criterio “bibliografía faltante”: **fuentes** o **secundaria de lectura obl
 
 ## Items
 
-- [ ] Llevar textos preplatónicos · 2026-08-10
+- [X] Llevar textos preplatónicos · 2026-08-10
   - PDF: [bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf](bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf)
 - [ ] Leer la ficha de periodización · 2026-08-10
   - PDF: [bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf](bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf)
