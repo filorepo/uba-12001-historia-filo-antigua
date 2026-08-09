@@ -44,6 +44,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Nombres: `snake_case` derivado del **nombre original del archivo** (respetar el rótulo del campus; no inventar títulos a partir del contenido). Quitar ruido de descarga tipo `(1)`.
 - No dejar copias duplicadas en `cursada/teorico/material/`.
 - No mezclar fichas históricas de programas anteriores en `material/` ni en `bibliografia/`.
+- **`bibliografia/` = solo fuentes originales** (PDFs/libros/fichas de cátedra). **Nunca** guardar ahí artefactos generados (`sk say` → `.mp3`/`.say.txt`, `sk summary` → `.md`, `sk lecture` → `.mp4`, etc.): van en `resumenes/<stem_fuente>/`.
 
 ## Resúmenes de bibliografía
 
@@ -52,6 +53,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB_FILO.md` (no el molde de Lógica).
 - Preferir PDFs de `bibliografia/`. Skill: `uba-filo-resumen-bib` (elige perfil por materia).
 - CLI preferida: `sk summary PATH` (OpenAI vía sk). Prompt: [`prompts/SUMMARY_PROMPT.md`](prompts/SUMMARY_PROMPT.md) + `--instruction`. Salida default: `resumenes/<stem>/YYYY-MM-DD_<slug>.md`. Skill: `sk-summary`.
+- Artefactos generados del mismo libro (audio `sk say`, video `sk lecture`, guiones `.say.txt`, etc.) también viven bajo `resumenes/<stem>/`, no en `bibliografia/`.
 
 ## Desgrabaciones (`sk transcribe`)
 
