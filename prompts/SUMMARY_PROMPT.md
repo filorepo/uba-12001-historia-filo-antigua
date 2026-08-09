@@ -43,7 +43,7 @@ capitulo_o_seccion: ""
 
 Sin `#` (H1). Título `## Resumen — …`.
 
-1. **Meta** — fuente en `bibliografia/` + README / BIBLIOGRAFIA / CRONOGRAMA / programa.
+1. **Meta** — fuente en `bibliografia/` + links clickeables a [README](../../README.md), [BIBLIOGRAFIA](../../BIBLIOGRAFIA.md), [CRONOGRAMA](../../CRONOGRAMA.md), programa (paths relativos desde `resumenes/<libro>/`; no nombres sueltos sin link).
 2. **Objetivo**
 3. **Frase-síntesis (examen)**
 4. **Prioridad para aprobar**
@@ -58,8 +58,10 @@ Sin `#` (H1). Título `## Resumen — …`.
 
 ## Hipermedia
 
-- PDF: `[rótulo · PDF N]` con nº de página en el texto + `#page=N`.
+- PDF: `[rótulo · PDF N]` con nº de página en el texto + definición al final `../../bibliografia/<archivo>.pdf#page=N`.
 - Fragmentos DK / Stephanus: locus estable.
+- Links de cursada clickeables (README, BIBLIOGRAFIA, CRONOGRAMA, programa).
+- Español en todo el cuerpo; sin plantillas en inglés (`from…infer…`, etc.).
 
 ## Anti-alucinación
 
