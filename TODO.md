@@ -6,6 +6,7 @@
   - PDF: [bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf](bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf)
 - [ ] Leer la ficha de periodización · 2026-08-10
   - PDF: [bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf](bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf)
+  - Resumen: [resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/2026-08-08_periodizacion.md](resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/2026-08-08_periodizacion.md)
 - [x] Confirmación práctico com. 3 Macías + pack cronograma/biblio · 2026-08-07
   - Cronograma: [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf)
   - Pack: [`bibliografia/practica/`](bibliografia/practica/) · guías: [Platón](bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.pdf) · [Aristóteles](bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.pdf)

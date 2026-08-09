@@ -30,6 +30,7 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
   - (admin) [PDF](administracion/ficha_presentacion_materia_2c2026.pdf)
 - Ficha de clase: periodización de la filosofía antigua (3/8/2026).
   - (bibliografia) [PDF](bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf)
+  - (resumen) [2026-08-08_periodizacion.md](resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/2026-08-08_periodizacion.md)
 - Bibliografía sobre periodización (cronologías; Brisson; Vernant) — ver ítems abajo y [`bibliografia/README.md`](bibliografia/README.md).
   - (bibliografia) [cronología](bibliografia/bibliografia_sobre_periodizacion_cronologia.pdf) · [Hadot cronología](bibliografia/bibliografia_sobre_periodizacion_cronologia_hadot.pdf) · [Brisson](bibliografia/bibliografia_sobre_periodizacion_brisson.pdf) · [Vernant](bibliografia/bibliografia_sobre_periodizacion_vernant.pdf) · [selección preplatónica](bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf)
 

@@ -28,6 +28,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | Cronograma práctico com. 3 (Macías) | `administracion/cronograma_practicos_macias_hfa_2026.pdf` |
 | Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/YYYY-MM-DD_<tipo>_<tema>.{md,txt,mp4}` |
 | Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
+| Prompt de resumen (`sk summary`) | `prompts/SUMMARY_PROMPT.md` |
 | PDFs de campus / bibliografía del programa | `bibliografia/` |
 | Pack práctico Macías (fuente / secundaria / guías) | `bibliografia/practica/{primario,secundario,complementario}/` |
 | Fichas de teórico de cursada (si se publican aparte) | `cursada/teorico/material/` (hoy vacío; ver su README) |
@@ -50,6 +51,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Estructura: `resumenes/<nombre_archivo_libro>/archivo.md`
 - Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB_FILO.md` (no el molde de Lógica).
 - Preferir PDFs de `bibliografia/`. Skill: `uba-filo-resumen-bib` (elige perfil por materia).
+- CLI preferida: `sk summary PATH` (OpenAI vía sk). Prompt: [`prompts/SUMMARY_PROMPT.md`](prompts/SUMMARY_PROMPT.md) + `--instruction`. Salida default: `resumenes/<stem>/YYYY-MM-DD_<slug>.md`. Skill: `sk-summary`.
 
 ## Desgrabaciones (`sk transcribe`)
 
