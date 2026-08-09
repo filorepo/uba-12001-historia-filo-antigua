@@ -9,7 +9,7 @@ Skill: `uba-filo-resumen-bib` · CLI: `sk summary` / `sk lecture` (prompt [`../p
 
 **Regla:** `bibliografia/` = fuentes originales; aquí van los artefactos generados (`.md`, `.mp3`, `.say.txt`, `.mp4`, …).
 
-**Formato:** Meta con links `../../…`; Prioridad/No confundir en tablas; `anclas.md` si hay varios loci; tablas/mermaid/Commons cuando aporte (ver contrato + `SUMMARY_PROMPT.md`).
+**Formato:** Meta con links `../../…`; Prioridad/No confundir en tablas; `anclas.md` si hay varios loci; tablas de mapa / Commons cuando aporte (sin mermaid: Cursor preview no lo renderiza; ver contrato + `SUMMARY_PROMPT.md`).
 
 ## Índice
 

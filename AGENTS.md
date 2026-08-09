@@ -53,7 +53,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB_FILO.md` (no el molde de Lógica).
 - Preferir PDFs de `bibliografia/`. Skill: `uba-filo-resumen-bib` (elige perfil por materia).
 - CLI preferida: `sk summary PATH` (OpenAI vía sk). Prompt: [`prompts/SUMMARY_PROMPT.md`](prompts/SUMMARY_PROMPT.md) + `--instruction`. Salida default: `resumenes/<stem>/YYYY-MM-DD_<slug>.md`. Skill: `sk-summary`.
-- Formato: Meta con links `../../…` clickeables; Prioridad/No confundir en **tablas**; `anclas.md` si hay varios loci; densificar con tablas de mapa / mermaid / Commons estable cuando aporte (ver contrato `resumenes-bib.md`).
+- Formato: Meta con links `../../…` clickeables; Prioridad/No confundir en **tablas**; `anclas.md` si hay varios loci; densificar con tablas de mapa / Commons estable cuando aporte (evitar mermaid: el preview de Cursor no lo renderiza; ver contrato `resumenes-bib.md`).
 - Artefactos generados del mismo libro (audio `sk say`, video `sk lecture`, guiones `.say.txt`, etc.) también viven bajo `resumenes/<stem>/`, no en `bibliografia/`.
 
 ## Desgrabaciones (`sk transcribe`)

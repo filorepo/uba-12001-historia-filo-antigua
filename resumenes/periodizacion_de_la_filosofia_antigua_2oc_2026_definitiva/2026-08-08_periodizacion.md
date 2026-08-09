@@ -76,14 +76,11 @@ Sin esos criterios, la periodización se vuelve lista cronológica vacía o tele
 | Helenístico-romano | Terapia / vida buena individual (cosmópolis) | Escuelas helenísticas → Roma | Estoicos, epicúreos, escépticos |
 | Neoplatónico (s. III d. C.…) | Continuidad metafísico-mística | Alejandría / Roma / Atenas | Plotino |
 
-```mermaid
-flowchart LR
-  A[Arcaico<br/>mito-poético] --> B[Cosmológico<br/>Mileto / Jonia]
-  B --> C[Antropológico<br/>Atenas]
-  C --> D[Sistemático<br/>Platón / Aristóteles]
-  D --> E[Helenístico-romano<br/>terapia]
-  E --> F[Neoplatónico<br/>Plotino]
-```
+**Secuencia (mapa mental):**
+
+| 1 | → | 2 | → | 3 | → | 4 | → | 5 | → | 6 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Arcaico (mito-poético) | | Cosmológico (Mileto / Jonia) | | Antropológico (Atenas) | | Sistemático (Platón / Aristóteles) | | Helenístico-romano (terapia) | | Neoplatónico (Plotino) |
 
 #### Parte 4 — Arcaico y cosmológico: mito, *arché*, Mileto ([PDF 7][p7]–[PDF 16][p16])
 
@@ -171,17 +168,11 @@ La ficha insiste: en períodos “racionales” sigue habiendo mito (p.ej. alma 
 | *dóxa* | *epistéme* | Eje del curso |
 | *pólis* | cosmópolis | Explica el giro terapéutico helenístico |
 
-```mermaid
-flowchart TB
-  subgraph criterios [Criterios]
-    I[Intereses filosóficos]
-    C[Centros intelectuales]
-  end
-  I --> P[Periodización pedagógica]
-  C --> P
-  P --> R[Mapa de períodos]
-  R --> T[Trampas a evitar]
-```
+**De criterios a trampas:**
+
+| Criterios (juntos) | → | Resultado | → | Uso en examen |
+| --- | --- | --- | --- | --- |
+| Intereses filosóficos **×** centros intelectuales | | Periodización pedagógica + mapa de períodos | | Detectar trampas (teleología, jerarquías, confusiones de rótulo) |
 
 ### Puente a lo que sigue
 

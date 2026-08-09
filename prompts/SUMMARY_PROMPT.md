@@ -48,10 +48,10 @@ Sin `#` (H1). Título `## Resumen — …`. Secciones `###` / `####`.
 2. **Objetivo**
 3. **Frase-síntesis (examen)**
 4. **Prioridad para aprobar** — **tabla** Markdown (Prioridad | Qué retener | Por qué).
-5. **Recorrido** — partes `####` narrativo-dialécticas; tablas de periodos/autores cuando ayuden; 1 diagrama mermaid si clarifica (timeline / mapa de criterios).
+5. **Recorrido** — partes `####` narrativo-dialécticas; tablas de periodos/autores / secuencias cuando ayuden.
 6. **Conceptos clave (4 niveles)** — términos griegos transliterados (+ alfabeto la 1ª vez si la fuente lo trae).
 7. **No confundir** — **tabla** (A | B | Trampa).
-8. **Esquemas argumentales (accesorio)** — prosa/listas + tablas de polaridades; mermaid opcional.
+8. **Esquemas argumentales (accesorio)** — prosa/listas + tablas de polaridades / flujo.
 9. **Puente a lo que sigue**
 10. **Autotest**
 11. **Una página para el examen**
@@ -89,10 +89,11 @@ Definiciones de anclas **al final** del archivo.
 
 ## Densidad visual (obligatorio si aporta)
 
-- Preferí **tablas** (prioridad, periodos × interés/centro, no confundir, polaridades) frente a listas largas.
-- Al menos **un** recurso visual cuando el tramo lo amerite: ` ```mermaid ` (timeline / flowchart) **o** imagen Wikimedia Commons **estable** (mapa, retrato) con caption + link a la página Commons / licencia.
-- No rellenar con decoración: cada tabla/diagrama debe enseñar una distinción o un mapa mental.
-- No embeds frágiles (URLs de buscador, hotlinks que expiran). Preferí `upload.wikimedia.org/…` o omití la imagen.
+- Preferí **tablas** (prioridad, periodos × interés/centro, secuencias “1 → 2 → …”, no confundir, polaridades) frente a listas largas.
+- Al menos **una** tabla de mapa mental cuando el tramo lo amerite; opcional: imagen Wikimedia Commons **estable** (mapa, retrato) con caption + link a Commons / licencia.
+- **No uses ` ```mermaid `** en resúmenes: el preview Markdown de Cursor muestra el código crudo (sin extensión). GitHub sí lo renderiza, pero el estudio local es en Cursor → tablas.
+- No rellenar con decoración: cada tabla/imagen debe enseñar una distinción o un mapa mental.
+- No embeds frágiles. Preferí `upload.wikimedia.org/…` o omití la imagen.
 
 ## Lenguaje
 
