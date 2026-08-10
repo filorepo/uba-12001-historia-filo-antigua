@@ -19,7 +19,7 @@ Cronograma práctico com. 3: [administracion/cronograma_practicos_macias_hfa_202
 | Fichas iniciales (presentación + periodización) | Lun 3/08/2026 | Campus / [presentación](administracion/ficha_presentacion_materia_2c2026.pdf) · [periodización](bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) |
 | Inscripción a comisiones de prácticos (formulario Campus) | Lun 3 – jue 6/08/2026 (ficha: hasta mié 5) | Notificación Fierro / ficha presentación |
 | Resultados inscripción a prácticos | Vie 7/08/2026 | Notificación Fierro |
-| Teórico-práctico: unidad “Fuentes…” + llevar selección preplatónica | Jue 6/08/2026, 14-18 | Notificación Fierro · [selección](bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf) |
+| Teórico-práctico: unidad “Fuentes…” + llevar selección preplatónica | Jue 6/08/2026, 14-16 | Notificación Fierro · [selección](bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf) · [ficha Fuentes](bibliografia/ficha_de_clase_fuentes_2c_2026.pdf) · [Canto-Sperber/Brisson](bibliografia/bibliografia_sobre_fuentes_y_transmision_canto_sperber_y_brisson.pdf) · [Avena/Gardella · PPT](bibliografia/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt) |
 | Inicio prácticos lun / jue | 10/08 y 13/08/2026 | Ficha presentación · cronograma Macías (clase 1: 13/08) |
 | 1º parcial | Sáb 19/09/2026, 10-13 | Ficha presentación · cronograma Macías |
 | Entrega notas 1º parcial | Lun 28/09 – jue 1/10/2026 | Cronograma Macías |

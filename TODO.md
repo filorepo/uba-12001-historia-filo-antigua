@@ -2,15 +2,11 @@
 
 ## Items
 
-- [] add
-- [] add
-- [] add
-- [] add
-- [] add
-- [] add
-- [] add
-- [] add
-- [] add
+- [ ] Leer ficha + biblio Fuentes y transmisión (teórico-práctico 6/8) · due pendiente
+  - Ficha: [bibliografia/ficha_de_clase_fuentes_2c_2026.pdf](bibliografia/ficha_de_clase_fuentes_2c_2026.pdf)
+  - Canto-Sperber / Brisson: [bibliografia/bibliografia_sobre_fuentes_y_transmision_canto_sperber_y_brisson.pdf](bibliografia/bibliografia_sobre_fuentes_y_transmision_canto_sperber_y_brisson.pdf)
+  - Avena / Gardella (PPT campus): [bibliografia/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt](bibliografia/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt)
+  - Apunte clase: [cursada/practico/2026-08-06/…](cursada/practico/2026-08-06/2026-08-06_practico_transmision_traduccion_textos_antiguos.md)
 - [x] Llevar textos preplatónicos · 2026-08-10
   - PDF: [bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf](bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf)
 - [x] Leer la ficha de periodización · 2026-08-10

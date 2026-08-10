@@ -18,6 +18,9 @@ La ficha de **presentación de la materia** vive solo en administración: [`../a
 | Bibliografía sobre periodización (cronología_Hadot) | [bibliografia_sobre_periodizacion_cronologia_hadot.pdf](bibliografia_sobre_periodizacion_cronologia_hadot.pdf) |
 | Periodización de la filosofía antigua (2ºc 2026) | [periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf](periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) |
 | Selección de textos preplatónicos (2-2026) | [seleccion_de_textos_preplatonicos_2_2026.pdf](seleccion_de_textos_preplatonicos_2_2026.pdf) |
+| Ficha de clase: Fuentes y transmisión (6/8 · 2ºc 2026) | [ficha_de_clase_fuentes_2c_2026.pdf](ficha_de_clase_fuentes_2c_2026.pdf) |
+| Bibliografía sobre fuentes y transmisión (Canto-Sperber y Brisson) | [bibliografia_sobre_fuentes_y_transmision_canto_sperber_y_brisson.pdf](bibliografia_sobre_fuentes_y_transmision_canto_sperber_y_brisson.pdf) |
+| Bibliografía sobre fuentes y transmisión (Avena y Gardella) | [bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt](bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt) *(campus: PPT; sin PDF local)* |
 
 ## Práctico Macías
 

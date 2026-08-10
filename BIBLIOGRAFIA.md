@@ -77,6 +77,21 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 ### Unidad 2 — Conocimiento y opinión en la filosofía presocrática
 
 <details>
+<summary>U2 · Fichas / material campus (Fuentes y transmisión · teórico-práctico 6/8)</summary>
+
+Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y Bibliografía obligatoria” — lectura obligatoria sobre temas del jue 6/08/2026.
+
+- Ficha de clase: Fuentes y transmisión de los textos antiguos (6/8).
+  - (bibliografia) [PDF](bibliografia/ficha_de_clase_fuentes_2c_2026.pdf)
+  - (apunte clase) [2026-08-06_practico_transmision…](cursada/practico/2026-08-06/2026-08-06_practico_transmision_traduccion_textos_antiguos.md)
+- Bibliografía sobre fuentes y transmisión (Canto-Sperber y Brisson).
+  - (bibliografia) [PDF](bibliografia/bibliografia_sobre_fuentes_y_transmision_canto_sperber_y_brisson.pdf)
+- Bibliografía sobre fuentes y transmisión (Avena y Gardella).
+  - (bibliografia) [PPT](bibliografia/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt) — el campus lo publicó como PowerPoint (no hay PDF en el repo)
+
+</details>
+
+<details>
 <summary>U2 · Fuentes de lectura obligatoria</summary>
 
 - Selección de textos preplatónicos (campus, 2ºc 2026) — llevar al teórico-práctico del jue 6/08 (unidad “Fuentes…”).

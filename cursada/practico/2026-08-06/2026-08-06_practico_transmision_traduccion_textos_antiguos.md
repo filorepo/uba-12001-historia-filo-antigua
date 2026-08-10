@@ -9,7 +9,7 @@
 | Tipo de clase | Teórico-práctica: fuentes, transmisión y crítica textual |
 | Unidad | Fuentes y transmisión de los textos filosóficos antiguos |
 | Bibliografía (citada en clase) | - Selección de textos de la cátedra (traducciones modernas).  - Ediciones históricas y de referencia: Aldo Manuzio (ediciones príncipeces), la edición de Platón con paginación Stephanus (1578), la tradición de edición crítica decimonónica y contemporánea (ejemplo citado: ediciones filológicas del s. XIX y ediciones críticas modernas).  - Diels–Kranz (ed. de fragmentos presocráticos) y tradición doxográfica (mencionada como referencia para fragmentos y testimonia). |
-| Link a la ficha | |
+| Link a la ficha | [bibliografia/ficha_de_clase_fuentes_2c_2026.pdf](../../../bibliografia/ficha_de_clase_fuentes_2c_2026.pdf) · [Canto-Sperber/Brisson](../../../bibliografia/bibliografia_sobre_fuentes_y_transmision_canto_sperber_y_brisson.pdf) · [Avena/Gardella · PPT](../../../bibliografia/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt) |
 
 ---
 
