@@ -2,6 +2,15 @@
 
 ## Items
 
+- [] add
+- [] add
+- [] add
+- [] add
+- [] add
+- [] add
+- [] add
+- [] add
+- [] add
 - [x] Llevar textos preplatónicos · 2026-08-10
   - PDF: [bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf](bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf)
 - [x] Leer la ficha de periodización · 2026-08-10
