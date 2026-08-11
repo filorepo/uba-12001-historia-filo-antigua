@@ -296,7 +296,11 @@ $$
 \boxed{\text{día} \leftrightarrow \text{noche} \;=\; \text{uno}}
 $$
 
-Prueba puntual de B40: *polymathíē* = muchos ítems; *sophía* ≈ captar la unidad relacional \(A \leftrightarrow B\).
+Prueba puntual de B40: *polymathíē* = muchos ítems; *sophía* ≈ captar la unidad relacional
+
+$$
+\boxed{\text{A} \leftrightarrow \text{B}}
+$$
 
 ### DK 22 B81 — Pitágoras
 
