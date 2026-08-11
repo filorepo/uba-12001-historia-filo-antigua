@@ -26,7 +26,8 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | Inscripción / trámites | `administracion/inscripcion/` |
 | Fichas organizacionales (p. ej. presentación) | `administracion/` (presentación: `ficha_presentacion_materia_2c2026.pdf`; no en `bibliografia/`) |
 | Cronograma práctico com. 3 (Macías) | `administracion/cronograma_practicos_macias_hfa_2026.pdf` |
-| Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/YYYY-MM-DD_<tipo>_<tema>.{md,txt,mp4}` |
+| Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/YYYY-MM-DD_<tipo>_<tema>.{md,txt,mp4}` + opcional `notas.md` |
+| Índice de clases | [`cursada/README.md`](cursada/README.md) |
 | Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
 | Prompt de resumen (`sk summary`) | `prompts/SUMMARY_PROMPT.md` |
 | PDFs de campus / bibliografía del programa | `bibliografia/` |
@@ -69,7 +70,9 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 ## Convenciones
 
 - Artefactos de clase **solo** en `cursada/<teorico|practico|teorico-practico>/<YYYY-MM-DD>/…`. Preferir `sk transcribe` / `sk lecture`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
+- Opcional por fecha: `notas.md` + `assets/` (imágenes). Indexar en [`cursada/README.md`](cursada/README.md).
 - En apuntes: **tablas** para mapas/relaciones; **no Mermaid** (Cursor preview no lo renderiza). Ver `prompts/TRANSCRIPT_PROMPT.md`.
+- En resúmenes-bib: imagen pedagógica en `resumenes/<stem>/assets/` (o Commons) cuando aporte; ver `resumenes-bib.md`.
 - Al agregar o renombrar PDFs en `bibliografia/`, actualizar `bibliografia/README.md` y los links de [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
 - Al cambiar cronogramas PDF: actualizar [`CRONOGRAMA.md`](CRONOGRAMA.md).
 - En bibliografía, distinguir: **fuentes de lectura obligatoria** vs **bibliografía secundaria de lectura obligatoria** (y, si aparece, complementaria/general).

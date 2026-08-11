@@ -90,10 +90,11 @@ Definiciones de anclas **al final** del archivo.
 ## Densidad visual (obligatorio si aporta)
 
 - Preferí **tablas** (prioridad, periodos × interés/centro, secuencias “1 → 2 → …”, no confundir, polaridades) frente a listas largas.
-- Al menos **una** tabla de mapa mental cuando el tramo lo amerite; opcional: imagen Wikimedia Commons **estable** (mapa, retrato) con caption + link a Commons / licencia.
-- **No uses ` ```mermaid `** en resúmenes: el preview Markdown de Cursor muestra el código crudo (sin extensión). GitHub sí lo renderiza, pero el estudio local es en Cursor → tablas.
+- Al menos **una** tabla de mapa mental cuando el tramo lo amerite.
+- **Imágenes** cuando enseñan una distinción: `resumenes/<stem>/assets/` + caption, o Wikimedia Commons **estable** con caption + licencia.
+- **No uses ` ```mermaid `** en resúmenes: el preview Markdown de Cursor muestra el código crudo (sin extensión). GitHub sí lo renderiza, pero el estudio local es en Cursor → tablas o imagen estática.
 - No rellenar con decoración: cada tabla/imagen debe enseñar una distinción o un mapa mental.
-- No embeds frágiles. Preferí `upload.wikimedia.org/…` o omití la imagen.
+- No inventes URLs: Commons verificable, asset local, o ninguna.
 
 ## Lenguaje
 
