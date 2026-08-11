@@ -5,7 +5,7 @@ Apunte desgrabado: TBD
 Lecture: TBD  
 Ficha de clase: TBD  
 
-Estas notas **no** reemplazan el apunte: cruzan la selección preplatónica con glosas DK de los fragmentos trabajados.
+Estas notas **no** reemplazan el apunte: cruzan la selección preplatónica con glosas y un desarrollo más denso de la crítica a los «presuntos sabios».
 
 ---
 
@@ -20,183 +20,158 @@ Estas notas **no** reemplazan el apunte: cruzan la selección preplatónica con 
 | Ficha Fuentes (TP 6/8) | [`bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf`](../../../bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf) |
 | Periodización (U1) | [`bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf`](../../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) |
 
-Numeración: **DK 22 B…** (Diels–Kranz). Lectura estándar: KRS, Kahn, Marcovich. Se marca cuando hay disputa.
+Numeración: **DK 22 B…**. Lectura estándar: KRS, Kahn, Marcovich.
 
 ---
 
-## Ejes de la discusión (muy importantes)
+## Ejes de la discusión
 
 ### Inmanente vs trascendente
 
-El logos / lo sabio no es un dios personal “afuera” del mundo al modo mitológico ordinario: aparece imbricado en los procesos (unidad de opuestos, medida, fuego) → lectura **inmanentista**. Pero B108 dice que lo sabio está *separado* (*kechōrisménon*) de todas las cosas: permea todo sin reducirse a ninguna cosa particular. Esa tensión (inmanencia / trascendencia relativa) es clave para no aplanar a Heráclito en un “panteísmo fácil”.
+El logos / lo sabio no es un dios personal “afuera” del mundo: aparece imbricado en los procesos (opuestos, medida, fuego) → lectura **inmanentista**. Pero B108 dice que lo sabio está *separado* (*kechōrisménon*) de todas las cosas: permea todo sin reducirse a ninguna cosa particular. Esa tensión evita el “panteísmo fácil”.
 
-### Por qué lo sabio “no quiere ser llamado Zeus” (B32)
+### B32 — por qué lo sabio “no quiere ser llamado Zeus”
 
-“No quiere y quiere”: rechaza que lo Uno sabio sea un dios **particular** del panteón (Zeus como personaje entre otros); acepta el nombre solo si cifra aquello que rige/da vida a **todo**. La sabiduría no es un ente más: es distinta de todas las cosas —incluida la sabiduría “particular” de los dioses tradicionales.
+“No quiere y quiere”: rechaza que lo Uno sabio sea un dios **particular** del panteón; acepta el nombre solo si cifra lo que rige/da vida a **todo**. La sabiduría no es un ente más — ni siquiera “un dios más”.
 
-### “Lo sabio” (*to sophón*) ≈ otra vía de nombrar el logos
+### “Lo sabio” (*to sophón*) ≈ vía de nombrar el logos
 
-En B32, B41, B108 el vocabulario es *to sophón*; en B1, B2, B50 es *logos*. El referente suele leerse como el mismo principio ordenador único/común — no dos entidades distintas.
+B32, B41, B108 usan *to sophón*; B1, B2, B50 usan *logos*. Suele leerse el mismo principio ordenador único/común — no dos entidades.
 
-### Dimensión cosmológica del logos
+### Logos cosmológico · divino/humano · *physis* / *êthos*
 
-No es solo “discurso”: es la estructura según la cual “todo sucede” (B1), patrón de opuestos y medidas; B114 lo liga al *nomos* (legalidad humana nutrida de lo divino/común).
-
-### Conocimiento divino vs humano
-
-Bloque B78, B79, B82–83, B102: el *êthos* humano no tiene el discernimiento pleno de lo divino; el hombre es “niño” frente al dios; la excelencia humana es ínfima comparada con lo divino; lo que a los hombres les parece injusto puede ser, desde la totalidad divina, parte de un orden bueno/justo.
-
-### *Physis* / *êthos* (carácter)
-
-*Phýsis*: constitución real que “ama esconderse” (B123). *Êthos* (B78): carácter/disposición —humana o divina— que porta (o no) el discernimiento. En ambos casos: no confundir apariencia inmediata con constitución profunda.
-
-### Crítica a otros “sabios”
-
-Polymathía ≠ *nóos* (B40); ataques a Homero, Hesíodo, Pitágoras, etc. (B42, B56, B57, B81, B129).
+- Logos: no solo discurso; estructura según la cual “todo sucede” (B1); B114 lo liga al *nomos*.
+- Divino/humano (B78, B79, B82–83, B102): asimetría de discernimiento; lo “injusto” humano puede ser, desde la totalidad divina, parte del orden.
+- *Phýsis* “ama esconderse” (B123); *êthos* (B78) = carácter que porta (o no) el discernimiento.
 
 ---
 
-## Glosas de los fragmentos trabajados
+## Crítica a los «presuntos sabios» (B40 · B42 · B56)
 
-> Base: DK; lectura estándar KRS / Kahn / Marcovich. Glosas breves para estudio, no aparato crítico completo.
+Estos tres fragmentos funcionan muy bien juntos: gente prestigiosa o culta que **sabe muchas cosas** (o es venerada) pero no necesariamente comprende el *lógos* ni la estructura común de lo real.
 
-### Logos y “lo sabio”
+$$
+\boxed{\text{B40: saber muchas cosas} \neq \text{comprender}}
+$$
 
-#### DK 22 B50
-**Sentido:** “No a mí, sino al logos, escuchando, es sabio reconocer que todo es uno.”  
-**Clave:** el logos es impersonal/objetivo; la unidad de lo real no depende de la voz de Heráclito.
+$$
+\boxed{\text{B42: autoridad poética} \neq \text{sabiduría}}
+$$
 
-#### DK 22 B32
-**Sentido:** “Lo uno, lo único sabio, no quiere y quiere ser llamado con el nombre de Zeus.”  
-**Clave:** resignificación crítica del lenguaje religioso (ver arriba).
+$$
+\boxed{\text{B56: incluso el más célebre puede fallar ante lo manifiesto}}
+$$
 
-#### DK 22 B41
-**Sentido:** “Lo sabio es una sola cosa: conocer el pensamiento (*gnṓmē*) que gobierna todo a través de todo.”  
-**Clave:** definición programática de *to sophón* ≈ conocimiento del principio director (vs polymathía).
+### DK 22 B40 — *polymathíē* vs *nóos*
 
-#### DK 22 B108
-**Sentido:** Ningún discurso oído reconoce que lo sabio está *separado* de todas las cosas.  
-**Clave:** tensión inmanencia/trascendencia; crítica a la tradición previa.
+> «La mucha erudición no enseña inteligencia; de otro modo se la habría enseñado a Hesíodo y Pitágoras, y también a Jenófanes y Hecateo.»
 
-### Logos común e incomprensión
+Palabra decisiva: **πολυμαθίη** (*polymathíē*) — acumulación de saberes. Contrapuesta a **νόος / νοῦς** — comprensión.
 
-#### DK 22 B1
-**Sentido:** Proemio: el logos es siempre así; los hombres no lo comprenden ni antes ni después de oírlo; todo acontece según él.  
-**Clave:** brecha entre validez objetiva del logos e incomprensión humana.
+$$
+\boxed{\text{cantidad de conocimientos} \neq \text{sabiduría}}
+$$
 
-#### DK 22 B2
-**Sentido:** Hay que seguir lo común (*xynón*); el logos es común, pero la mayoría vive como con pensamiento privado.  
-**Clave:** dimensión ético-política del logos.
+Uno puede conocer genealogías, mitos, astronomía, historia, rituales, matemáticas… y aun así no captar **qué estructura común articula todo eso**. Heráclito no ataca el conocer en sí (cf. B55: valora ver, oír, aprender); ataca la inferencia inválida:
 
-#### DK 22 B17
-**Sentido:** La mayoría no piensa las cosas como las encuentra ni las conoce aunque las haya “aprendido”.  
-**Clave:** autoengaño; experiencia ≠ comprensión.
+$$
+\text{acumulación} \;\Rightarrow\; \text{comprensión}
+$$
 
-#### DK 22 B34
-**Sentido:** Quienes no comprenden, aun oyendo, son como sordos: “presentes, están ausentes”.  
-**Clave:** oír el logos sin captarlo.
+**¿Por qué esos nombres?** Distintos prestigios: Hesíodo (poeta-teólogo), Pitágoras (saber religioso/matemático), Jenófanes (crítico de dioses tradicionales), Hecateo (logógrafo/geógrafo). La tesis: una colección impresionante de conocimientos no garantiza entender lo fundamental — lo **común detrás de la multiplicidad** (puente a B2 y B114).
 
-#### DK 22 B114
-**Sentido:** Hablar con inteligencia = apoyarse en lo común, como la ciudad en su ley; las leyes humanas se nutren de una sola divina.  
-**Clave:** puente cosmología ↔ ética-política (*nomos*).
+**B57 aclara B40:** Hesíodo “enseña a muchos” pero no comprendió que día y noche son **uno**. *Polymathíē* = muchos ítems \(A, B, C, D…\); *sophía* ≈ captar \(A \leftrightarrow B \leftrightarrow C\) — la unidad relacional.
 
-### Sueño / vigilia
+### DK 22 B42 — Homero y Arquíloco
 
-#### DK 22 B75
-**Sentido:** (paráfrasis vía Marco Aurelio) los que duermen también “trabajan” en lo que sucede en el cosmos.  
-**Clave:** matiza el sueño como ignorancia total; formulación exacta incierta.
+> «Homero merece ser expulsado de los certámenes y azotado; y Arquíloco también.»
 
-#### DK 22 B89
-**Sentido:** Despiertos: un mundo común; dormidos: cada uno un mundo propio.  
-**Clave:** metáfora de saber objetivo vs opinión privada (con B1–B2).
+Ataque a Homero = máxima autoridad cultural (educación, modelo moral, mitos, dioses/héroes). La provocación cuestiona:
 
-### Divino / humano
+$$
+\boxed{\text{prestigio cultural} \;\Rightarrow\; \text{sabiduría}}
+$$
 
-#### DK 22 B78
-**Sentido:** El *êthos* humano no tiene verdadero discernimiento; el divino sí.  
-**Clave:** asimetría de comprensión.
+Junto a B40: ni la erudición ni la veneración tradicional garantizan comprensión del *lógos*. El criterio se desplaza: no “¿quién lo dijo?”, sino “¿capta la estructura común de lo real?”.
 
-#### DK 22 B79
-**Sentido:** El hombre es “niño” para la divinidad, como el niño para el hombre.  
-**Clave:** analogía de distancia jerárquica de saber.
+**¿Por qué Homero?** En otros lugares Heráclito insiste en la **unidad de los opuestos**. Si Homero (o la tradición que lo educa) desea eliminar toda discordia, desde la perspectiva heraclítea puede ser ingenuo: la armonía (arco/lira) vive de la **tensión**. Experiencia abundante de conflictos ≠ comprensión filosófica del conflicto.
 
-#### DK 22 B82–B83
-**Sentido:** El mono más hermoso es feo frente al humano; el humano más sabio es “mono” frente al dios.  
-**Clave:** relativización radical de la sabiduría humana.
+### DK 22 B56 — Homero y los piojos
 
-#### DK 22 B102
-**Sentido:** Para el dios todo es bello/bueno/justo; los hombres distinguen justo/injusto.  
-**Clave:** perspectiva totalizadora divina vs juicio parcial humano (unidad de opuestos + ética).
+> Los hombres se engañan respecto del conocimiento de **las cosas manifiestas**, como Homero —“el más sabio de los griegos”— ante el acertijo de los niños que mataban piojos: *lo que vimos y agarramos lo dejamos; lo que ni vimos ni agarramos, lo llevamos*.
 
-### Nomos, physis, sabiduría práctica
+Homero no entiende. La inversión es deliberada: máxima autoridad vencida por un enigma infantil.
 
-#### DK 22 B33
-**Sentido:** “También es ley obedecer el consejo de uno / del Uno.”  
-**Clave:** *disputado* (político vs metafísico); en lectura metafísica, conecta con B114 / lo Uno sabio.
+$$
+\boxed{\text{reputación} = \text{sabiduría}} \quad\text{queda demolida}
+$$
 
-#### DK 22 B112
-**Sentido:** Sensatez como virtud mayor; sabiduría = decir verdad y actuar según *phýsis*.  
-**Clave:** ética de la physis; autenticidad a veces discutida (Estobeo).
+**Profundidad epistemológica:** el problema no es solo lo oculto. Ni siquiera lo **manifiesto** está garantizado. Con B123 (“la *phýsis* ama ocultarse”): lo visible ≠ lo comprendido. Con B107 (ojos/oídos malos testigos si el alma es “bárbara”): Homero puede oír y ver sin interpretar — oír ≠ entender. Ironía extra: Homero es maestro de **palabras** y queda atrapado por palabras.
 
-#### DK 22 B123
-**Sentido:** “A la naturaleza le gusta esconderse.”  
-**Clave:** epistemología: el logos/physis no es transparente (armonía oculta).
+### Los tres juntos
 
-### Habla divina / estilo
+| Fragmento | Presunto sabio | Credencial | Fracaso |
+| --- | --- | --- | --- |
+| B40 | Hesíodo, Pitágoras, Jenófanes, Hecateo | Mucho saber | *Polymathíē* ≠ comprensión |
+| B42 | Homero, Arquíloco | Autoridad poética | Prestigio ≠ verdad |
+| B56 | Homero | “El más sabio de los griegos” | Falla ante lo manifiesto / un enigma |
 
-#### DK 22 B93
-**Sentido:** El dios de Delfos ni dice ni oculta: **señala** (*sēmaínei*).  
-**Clave:** modelo del decir enigmático (y del propio Heráclito).
+Desmonta sucesivamente: cantidad de conocimiento, prestigio, tradición, habilidad verbal, fama. Propone otro criterio:
 
-#### DK 22 B92 — muy importante en clase
-**Sentido:** La Sibila, con boca enfurecida, sin adorno, alcanza con su voz mil años gracias al dios.  
-**Clave:** palabra austera de origen divino; paralelo al estilo “oscuro” heraclíteo (junto a B93).
+$$
+\boxed{\text{comprensión del lógos}}
+$$
 
-### Sentidos y comprensión
+**No es antiintelectual:** no dice “saber es malo” (choca con B55). Dice: saber muchas cosas **no basta**. Hace falta captar el *lógos* que articula los datos.
 
-#### DK 22 B55
-**Sentido:** Prefiere lo que es de vista, oído y aprendizaje.  
-**Clave:** valoración de la experiencia (no antiempirismo puro); condicionada por B107.
+**Crítica social:** la fama de Homero/Hesíodo/Pitágoras suele apoyarse en *hoi polloí* — justamente quienes, para Heráclito, suelen no comprender. Verdad ≠ consenso.
 
-#### DK 22 B101a
-**Sentido:** Los ojos son testigos más exactos que los oídos.  
-**Clave:** jerarquía perceptiva; limitada por B107.
+**Objeción seria (y respuesta vía B50):** si rechaza autoridad, fama, tradición y acumulación, ¿por qué creerle a él? Su gesto: no por ser Heráclito, sino si el discurso hace visible la estructura común — “no escuchándome a mí, sino al *lógos*” (B50).
 
-#### DK 22 B107
-**Sentido:** Ojos y oídos son malos testigos para quienes tienen almas “bárbaras” (sin comprender).  
-**Clave:** el problema no es el sentido físico sino el alma sin logos.
+$$
+\boxed{\text{prestigio} + \text{erudición} + \text{tradición} \neq \text{sabiduría}}
+$$
 
-### Crítica a otros sabios
+El “presunto sabio” confunde alguno de esos atributos con *sophía*. El auténtico no tiene la biblioteca más grande en la cabeza: ve la estructura común que los demás experimentan sin comprender.
 
-#### DK 22 B40
-**Sentido:** La erudición (*polymathíē*) no enseña entendimiento (*nóos*): Hesíodo, Pitágoras, Jenófanes, Hecateo.  
-**Clave:** programa antipolymathía.
+### Preguntas (pocas)
 
-#### DK 22 B42
-**Sentido:** Homero (y Arquíloco) merecerían ser expulsados de los certámenes y azotados.  
-**Clave:** ataque a autoridades poéticas.
-
-#### DK 22 B56
-**Sentido:** Homero, “el más sabio”, se engaña ante un acertijo infantil (piojos).  
-**Clave:** apariencias engañosas + crítica a Homero (con B123).
-
-#### DK 22 B57
-**Sentido:** Hesíodo no sabía que día y noche son uno.  
-**Clave:** unidad de opuestos vs autoridad de Hesíodo.
-
-#### DK 22 B81
-**Sentido:** Pitágoras como “jefe de embaucadores”.  
-**Clave:** crítica antipitagórica (con B40, B129).
-
-#### DK 22 B129
-**Sentido:** Pitágoras hizo de escritos ajenos una “sabiduría” propia: mucha erudición, mala artimaña.  
-**Clave:** autenticidad **fuertemente discutida**; cierra el tríptico antipitagórico si se acepta.
+1. ¿Qué transformación convierte información en comprensión, si la *polymathíē* no basta?
+2. ¿Se puede saber muchas verdades particulares y ser ignorante del conjunto? (¿*sophía* = contenidos o relaciones?)
+3. ¿B56 y B123 son complementarios? (ni lo oculto ni lo manifiesto bastan sin interpretación)
+4. Si rechaza fama y tradición, ¿cómo evita Heráclito que su propio discurso sea otra opinión privada? (B50)
 
 ---
 
-## Checklist post-clase
+## Glosas rápidas del resto (trabajados en clase)
 
-- ¿Puedo explicar B32 sin reducir a “Heráclito odia a Zeus”?
-- ¿En qué sentido *to sophón* y *logos* apuntan al mismo problema?
-- ¿Qué añade B92–B93 al estilo de verdad heraclíteo?
-- ¿Cómo se articulan B55 / B101a / B107 (sentidos + alma)?
+> Base DK; KRS / Kahn / Marcovich. Breves.
+
+| DK | Sentido / clave |
+| --- | --- |
+| **B50** | No a mí sino al logos: todo es uno — logos impersonal |
+| **B32** | Lo uno sabio no quiere/quiere llamarse Zeus — ver ejes |
+| **B41** | Lo sabio = conocer la *gnṓmē* que gobierna todo a través de todo |
+| **B108** | Lo sabio está *separado* de todas las cosas |
+| **B1** | Logos siempre; hombres incomprensivos antes y después de oírlo |
+| **B2** | Seguir lo común; mayoría vive como con pensamiento privado |
+| **B17** | Aprender ≠ comprender; autoengaño |
+| **B34** | Presentes pero ausentes — oír sin captar |
+| **B114** | Hablar con inteligencia = apoyarse en lo común / *nomos* divino |
+| **B75** | (paráfrasis) dormidos también “trabajan” en el cosmos — formulación incierta |
+| **B89** | Despiertos: mundo común; dormidos: mundo propio |
+| **B78** | *Êthos* humano sin discernimiento pleno; el divino sí |
+| **B79** | Hombre = niño frente a la divinidad |
+| **B82–83** | Sabiduría humana “mono” frente al dios |
+| **B102** | Para el dios todo bello/bueno/justo; hombres distiguen justo/injusto |
+| **B33** | Ley = obedecer el consejo de uno/del Uno — *disputado* |
+| **B112** | Sabiduría = decir verdad y actuar según *phýsis* — autenticidad a veces discutida |
+| **B123** | La *phýsis* ama ocultarse |
+| **B93** | Delfos ni dice ni oculta: **señala** |
+| **B92** | Sibila austera; alcance milenario — estilo “oscuro” (muy importante en clase) |
+| **B55** | Prefiere vista, oído, aprendizaje |
+| **B101a** | Ojos más exactos que oídos |
+| **B107** | Sentidos malos testigos si el alma no comprende |
+| **B57** | Hesíodo no comprendió unidad día/noche — aclara B40 |
+| **B81** | Pitágoras “jefe de embaucadores” |
+| **B129** | Pitágoras: erudición + mala artimaña — autenticidad **discutida** |
