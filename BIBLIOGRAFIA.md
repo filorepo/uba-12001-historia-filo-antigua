@@ -9,12 +9,12 @@ Pendientes: [`TODO.md`](TODO.md) · datos: [`README.md`](README.md) · cronogram
 · Fuente de verdad: [programa oficial 2ºc 2026](administracion/programa/programa_2026.pdf).
 · Referencia previa: [programa_2024.pdf](administracion/programa/programa_2024.pdf) (2ºc 2024).
 · Tipos: **fuentes**, **secundaria obligatoria** (puede cambiar en la cursada), **complementaria** y **general**.
-· PDFs locales: [`bibliografia/README.md`](bibliografia/README.md). Pack práctico Macías: [`bibliografia/practica/`](bibliografia/practica/) (`primario` / `secundario` / `complementario`).
+· PDFs locales: [`bibliografia/README.md`](bibliografia/README.md) — layout `practica/` · `teorico/unidad_N/` · `teorico-practico/`. Pack práctico Macías: [`bibliografia/practica/`](bibliografia/practica/) (`primario` / `secundario` / `complementario`).
 · Guías de lectura del práctico (listas + preguntas; muchas obras citadas **no** están como PDF en el repo): [Platón](bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.pdf) · [Aristóteles](bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.pdf).
 
 Para cada lectura **obligatoria** (y, cuando hay copia local, también complementaria):
 
-- **(bibliografia)** — PDF en `bibliografia/` (campus / programa / práctico)
+- **(bibliografia)** — PDF en `bibliografia/{practica,teorico,teorico-practico}/` (campus / programa / práctico)
 - **(admin)** — PDF organizacional en `administracion/`
 - **(externo)** — ruta relativa `books/…` (symlink local a `/Users/jcancela/My Drive/books`, gitignored). Abre en el preview igual que los PDFs del repo; no funciona en GitHub.
 - **n/a** — no disponible en esa fuente
