@@ -1,6 +1,6 @@
 # Anclas PDF — Periodización de la filosofía antigua
 
-Fuente: [`bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf`](../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf)
+Fuente: [`bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf`](../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf)
 
 Páginas = **número de página del archivo PDF** (1-based).
 
@@ -9,7 +9,7 @@ Páginas = **número de página del archivo PDF** (1-based).
 El visor PDF interno de Cursor **ignora** `#page=N`. Usá el nº del link y saltá a mano, o abrí en Chrome:
 
 ```bash
-open -a "Google Chrome" "file:///Users/jcancela/Documents/education/uba-12001-historia-filo-antigua/bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=5"
+open -a "Google Chrome" "file:///Users/jcancela/Documents/education/uba-12001-historia-filo-antigua/bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=5"
 ```
 
 ## Mapa

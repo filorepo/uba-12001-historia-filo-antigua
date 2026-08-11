@@ -1,7 +1,7 @@
 ---
 materia: "12001"
 perfil: filosofia
-fuente: bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf
+fuente: bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf
 paginas: "1-26"
 unidad: null
 tipo: resumen-bib
@@ -176,7 +176,7 @@ La ficha insiste: en períodos “racionales” sigue habiendo mito (p.ej. alma 
 
 ### Puente a lo que sigue
 
-- Fuentes: Homero/Hesíodo; [selección preplatónica](../../bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf); Platón (*Fedro*, *Apología*…); Aristóteles (*Metafísica* I).
+- Fuentes: Homero/Hesíodo; [selección preplatónica](../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf); Platón (*Fedro*, *Apología*…); Aristóteles (*Metafísica* I).
 - Pack práctico: [`bibliografia/practica/`](../../bibliografia/practica/README.md).
 - Esta ficha orienta **dónde** poner cada lectura; no reemplaza el trabajo con el texto.
 
@@ -208,26 +208,26 @@ Periodizar ≈ cruzar **interés** + **centro**. Arcaico (poesía educativa) →
 - **Próximo paso:** trabajar un fragmento preplatónico + un pasaje de *Fedro* con el vocabulario de este resumen.
 - **Pendientes:** contrastar con bibliografía secundaria del pack de periodización (Brisson, Vernant, cronologías) si la cátedra lo pide.
 
-[pdf]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf
-[p1]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=1
-[p2]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=2
-[p3]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=3
-[p4]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=4
-[p5]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=5
-[p6]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=6
-[p7]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=7
-[p11]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=11
-[p12]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=12
-[p13]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=13
-[p14]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=14
-[p15]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=15
-[p16]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=16
-[p17]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=17
-[p19]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=19
-[p20]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=20
-[p21]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=21
-[p22]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=22
-[p24]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=24
-[p25]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=25
-[p26]: ../../bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=26
+[pdf]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf
+[p1]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=1
+[p2]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=2
+[p3]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=3
+[p4]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=4
+[p5]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=5
+[p6]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=6
+[p7]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=7
+[p11]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=11
+[p12]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=12
+[p13]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=13
+[p14]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=14
+[p15]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=15
+[p16]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=16
+[p17]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=17
+[p19]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=19
+[p20]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=20
+[p21]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=21
+[p22]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=22
+[p24]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=24
+[p25]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=25
+[p26]: ../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf#page=26
 [fedro]: https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Phdr.+274e

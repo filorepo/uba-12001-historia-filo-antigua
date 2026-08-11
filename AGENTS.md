@@ -39,8 +39,9 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 
 ## Bibliografía en el repo
 
-- Los PDFs del campus van **solo** a `bibliografia/` (índice: `bibliografia/README.md`).
+- Layout **target**: `bibliografia/{practica,teorico,teorico-practico}/` (teórico por `unidad_N/` según programa). Índice: `bibliografia/README.md`.
 - Pack del práctico Macías: `bibliografia/practica/primario|secundario|complementario/` (índice: `bibliografia/practica/README.md`).
+- Teórico: `bibliografia/teorico/unidad_N/`. Teórico-práctico (p.ej. Fuentes): `bibliografia/teorico-practico/`.
 - Nombres: `snake_case` derivado del **nombre original del archivo** (respetar el rótulo del campus; no inventar títulos a partir del contenido). Quitar ruido de descarga tipo `(1)`.
 - No dejar copias duplicadas en `cursada/teorico/material/`.
 - No mezclar fichas históricas de programas anteriores en `material/` ni en `bibliografia/`.

@@ -29,10 +29,10 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 - Ficha de clase: presentación de la materia (3/8/2026).
   - (admin) [PDF](administracion/ficha_presentacion_materia_2c2026.pdf)
 - Ficha de clase: periodización de la filosofía antigua (3/8/2026).
-  - (bibliografia) [PDF](bibliografia/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf)
+  - (bibliografia) [PDF](bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf)
   - (resumen) [2026-08-08_periodizacion.md](resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/2026-08-08_periodizacion.md)
 - Bibliografía sobre periodización (cronologías; Brisson; Vernant) — ver ítems abajo y [`bibliografia/README.md`](bibliografia/README.md).
-  - (bibliografia) [cronología](bibliografia/bibliografia_sobre_periodizacion_cronologia.pdf) · [Hadot cronología](bibliografia/bibliografia_sobre_periodizacion_cronologia_hadot.pdf) · [Brisson](bibliografia/bibliografia_sobre_periodizacion_brisson.pdf) · [Vernant](bibliografia/bibliografia_sobre_periodizacion_vernant.pdf) · [selección preplatónica](bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf)
+  - (bibliografia) [cronología](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.pdf) · [Hadot cronología](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.pdf) · [Brisson](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.pdf) · [Vernant](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.pdf) · [selección preplatónica](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf)
 
 </details>
 
@@ -40,7 +40,7 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 <summary>U1 · Bibliografía secundaria de lectura obligatoria</summary>
 
 - Brisson, Luc, “Mito y saber”, en Brunschwig, J. - Lloyd, G. (eds.), *El saber griego*, Madrid, Akal, 2000, pp. 60-68.
-  - (bibliografia) [PDF](bibliografia/bibliografia_sobre_periodizacion_brisson.pdf)
+  - (bibliografia) [PDF](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.pdf)
   - (externo) [jacques\_brunschwig/dicionario\_akal\_de\_el\_saber\_griego.pdf](books/jacques_brunschwig/dicionario_akal_de_el_saber_griego.pdf)
 - Detienne, Marcel, *Los maestros de la verdad en la Grecia arcaica*, Madrid, Taurus, 1988, pp. 21-38, 145-147.
   - (externo) [marcel\_detienne/los\_maestros\_de\_la\_verdad\_en\_la\_grecia\_arcaica.pdf](books/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.pdf)
@@ -63,13 +63,13 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 - Frankfort, H. y H. A., El pensamiento prefilosófico I, México, Fondo de Cultura Económica, 1954.
 - Gigon, O., Los orígenes de la filosofía griega. De Hesíodo a Parménides, Madrid, Gredos, 1980.
 - Hadot, P., ¿Qué es la filosofía antigua?, México, Fondo de Cultura Económica, 1998.
-  - (bibliografia) [cronología · PDF](bibliografia/bibliografia_sobre_periodizacion_cronologia_hadot.pdf)
+  - (bibliografia) [cronología · PDF](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.pdf)
 - Jaeger, W., Paideía: los ideales de la cultura griega, México, Fondo de Cultura Económica, 1957.
 - Martínez Nieto, R., La aurora del pensamiento griego, Madrid, Trotta, 2000.
 - Prada, G. A., “Rumbo a una metafísica homérica. Algunas aproximaciones filosóficas a la lectura de la Ilíada”, Classica, 36 (2023), pp. 1-14.
 - Soares, L., “La pregunta va por delante. Resonancias de la concepción griega de la filosofía como interrogación problematizante”, Avatares Filosóficos, nº 4, 2017, pp. 3-18.
 - Vernant, J.-P., Los orígenes del pensamiento griego, Buenos Aires, Eudeba, 1991.
-  - (bibliografia) [PDF](bibliografia/bibliografia_sobre_periodizacion_vernant.pdf) — publicado por campus en el pack de periodización (lectura de inicio)
+  - (bibliografia) [PDF](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.pdf) — publicado por campus en el pack de periodización (lectura de inicio)
 - Windelband, W., Historia de la filosofía antigua, Buenos Aires, Nova, 1955.
 
 </details>
@@ -82,12 +82,12 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y Bibliografía obligatoria” — lectura obligatoria sobre temas del jue 6/08/2026.
 
 - Ficha de clase: Fuentes y transmisión de los textos antiguos (6/8).
-  - (bibliografia) [PDF](bibliografia/ficha_de_clase_fuentes_2c_2026.pdf)
+  - (bibliografia) [PDF](bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf)
   - (apunte clase) [2026-08-06_practico_transmision…](cursada/practico/2026-08-06/2026-08-06_practico_transmision_traduccion_textos_antiguos.md)
 - Bibliografía sobre fuentes y transmisión (Canto-Sperber y Brisson).
-  - (bibliografia) [PDF](bibliografia/bibliografia_sobre_fuentes_y_transmision_canto_sperber_y_brisson.pdf)
+  - (bibliografia) [PDF](bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_canto_sperber_y_brisson.pdf)
 - Bibliografía sobre fuentes y transmisión (Avena y Gardella).
-  - (bibliografia) [PPT](bibliografia/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt) — el campus lo publicó como PowerPoint (no hay PDF en el repo)
+  - (bibliografia) [PPT](bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt) — el campus lo publicó como PowerPoint (no hay PDF en el repo)
 
 </details>
 
@@ -95,7 +95,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 <summary>U2 · Fuentes de lectura obligatoria</summary>
 
 - Selección de textos preplatónicos (campus, 2ºc 2026) — llevar al teórico-práctico del jue 6/08 (unidad “Fuentes…”).
-  - (bibliografia) [PDF](bibliografia/seleccion_de_textos_preplatonicos_2_2026.pdf)
+  - (bibliografia) [PDF](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf)
 - Heráclito, Parménides y Demócrito, selección de fragmentos y testimonios (teóricos y teórico-prácticos).
   - (bibliografia) n/a (pendiente de publicación en campus)
   - (externo) n/a

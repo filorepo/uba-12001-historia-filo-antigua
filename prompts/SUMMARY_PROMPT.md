@@ -63,8 +63,8 @@ El resumen vive en `resumenes/<libro_snake>/…`. **Todos** los links deben reso
 
 | Qué | Ejemplo |
 | --- | --- |
-| PDF fuente | `[ficha PDF][pdf]` + al final `[pdf]: ../../bibliografia/<archivo>.pdf` |
-| Página PDF | `[PDF 5][p5]` + `[p5]: ../../bibliografia/<archivo>.pdf#page=5` |
+| PDF fuente | `[ficha PDF][pdf]` + al final `[pdf]: ../../bibliografia/teorico/unidad_N/<archivo>.pdf` (o `practica/` / `teorico-practico/` según corresponda) |
+| Página PDF | `[PDF 5][p5]` + `[p5]: ../../bibliografia/teorico/unidad_N/<archivo>.pdf#page=5` |
 | README | `[README Historia Antigua](../../README.md)` |
 | Bibliografía | `[Bibliografía](../../BIBLIOGRAFIA.md)` |
 | Cronograma | `[Cronograma](../../CRONOGRAMA.md)` |
