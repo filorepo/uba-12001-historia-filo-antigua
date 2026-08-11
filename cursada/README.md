@@ -13,9 +13,10 @@ Contrato: [`uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../../uba-filo
 ```text
 cursada/<tipo>/<YYYY-MM-DD>/
   YYYY-MM-DD_<tipo>_<tema>.{txt,md,mp4}
-  notas.md          # opcional (cabecera: ficha de clase o TBD)
-  assets/           # opcional (imágenes de notas.md)
+  notas.md          # suplemento corto (tema + two-liners + links + espacio libre); ficha o TBD
+  assets/           # opcional
 ```
 
+`notas.md` **no** duplica el apunte ni un resumen-bib. Plantilla: `uba-filo-base/templates/TEMPLATE_NOTAS_CLASE.md`.  
 Fichas de teórico publicadas aparte (si aplica): [`teorico/material/`](teorico/material/).  
 Actualizar esta tabla al agregar una clase o `notas.md`.
