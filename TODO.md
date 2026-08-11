@@ -2,7 +2,8 @@
 
 ## Items
 
-- [ ] Leer ficha + biblio Fuentes y transmisión (teórico-práctico 6/8) · due pendiente
+- [] Leer contenido de preplatónicos y textos preplatónicos
+- [x] Leer ficha + biblio Fuentes y transmisión (teórico-práctico 6/8) · due pendiente
   - Ficha: [bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf](bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf)
   - Canto-Sperber / Brisson: [bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_canto_sperber_y_brisson.pdf](bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_canto_sperber_y_brisson.pdf)
   - Avena / Gardella (PPT campus): [bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt](bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt)
