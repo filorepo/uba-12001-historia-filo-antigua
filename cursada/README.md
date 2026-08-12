@@ -18,5 +18,5 @@ cursada/<tipo>/<YYYY-MM-DD>/
 ```
 
 `notas.md` **no** duplica el apunte ni un resumen-bib. Plantilla: `uba-filo-base/templates/TEMPLATE_NOTAS_CLASE.md`.  
-Fichas de teórico publicadas aparte (si aplica): [`teorico/material/`](teorico/material/).  
+Fichas / bibliografía de campus: [`bibliografia/`](../bibliografia/).  
 Actualizar esta tabla al agregar una clase o `notas.md`.

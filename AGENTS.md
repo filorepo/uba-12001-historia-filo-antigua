@@ -32,7 +32,6 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | Prompt de resumen (`sk summary`) | `prompts/SUMMARY_PROMPT.md` |
 | PDFs de campus / bibliografía del programa | `bibliografia/` |
 | Pack práctico Macías (fuente / secundaria / guías) | `bibliografia/practica/{primario,secundario,complementario}/` |
-| Fichas de teórico de cursada (si se publican aparte) | `cursada/teorico/material/` (hoy vacío; ver su README) |
 | Parciales / finales | `examenes/parciales/`, `examenes/finales/` |
 | Resúmenes (raíz estándar) | `resumenes/` |
 | Resúmenes por libro/ficha | `resumenes/<nombre_archivo_libro_snake>/` |
@@ -44,8 +43,8 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Pack del práctico Macías: `bibliografia/practica/primario|secundario|complementario/` (índice: `bibliografia/practica/README.md`).
 - Teórico: `bibliografia/teorico/unidad_N/`. Teórico-práctico (p.ej. Fuentes): `bibliografia/teorico-practico/`.
 - Nombres: `snake_case` derivado del **nombre original del archivo** (respetar el rótulo del campus; no inventar títulos a partir del contenido). Quitar ruido de descarga tipo `(1)`.
-- No dejar copias duplicadas en `cursada/teorico/material/`.
-- No mezclar fichas históricas de programas anteriores en `material/` ni en `bibliografia/`.
+- No dejar PDFs de campus fuera de `bibliografia/` (no hay `cursada/.../material/`).
+- No mezclar fichas históricas de programas anteriores en `bibliografia/`.
 - **`bibliografia/` = solo fuentes originales** (PDFs/libros/fichas de cátedra; si el campus entrega PPT/EPUB, se guarda el formato original). **Nunca** guardar ahí artefactos generados (`sk say` → `.mp3`/`.say.txt`, `sk summary` → `.md`, `sk lecture` → `.mp4`, etc.): van en `resumenes/<stem_fuente>/`.
 
 ## Resúmenes de bibliografía
@@ -84,6 +83,6 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 ## Qué no hacer
 
 - No borrar el programa ni PDFs de `bibliografia/` sin pedido explícito.
-- No reintroducir fichas históricas (prefijos `U1`/`U2`/…) en `cursada/teorico/material/`.
+- No reintroducir carpetas legacy `cursada/**/material/`.
 - No mezclar apuntes de Lógica o Fundamentos en este repo.
 - No asumir que los PDFs en `bibliografia/` agotan la bibliografía del programa.
