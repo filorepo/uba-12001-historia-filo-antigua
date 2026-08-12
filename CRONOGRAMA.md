@@ -14,6 +14,8 @@ Cronograma práctico com. 3: [administracion/cronograma_practicos_macias_hfa_202
 
 ### Fechas clave (ficha de presentación + notificación campus + cronograma Macías)
 
+Fuente parseable (viewer HOME): [`examenes/fechas.md`](examenes/fechas.md).
+
 | Instancia | Fecha | Fuente |
 | --- | --- | --- |
 | Fichas iniciales (presentación + periodización) | Lun 3/08/2026 | Campus / [presentación](administracion/ficha_presentacion_materia_2c2026.pdf) · [periodización](bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) |
