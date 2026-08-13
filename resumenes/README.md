@@ -17,3 +17,4 @@ Skill: `uba-filo-resumen-bib` · CLI: `sk summary` / `sk lecture` (prompt [`../p
 | --- | --- |
 | Periodización de la filosofía antigua (2ºc 2026) | [`periodizacion_…/periodizacion.md`](periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/periodizacion.md) · [`anclas.md`](periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/anclas.md) · audio/say en la misma carpeta |
 | Platón, *Menón* (Losada) | [`menon_185_210.md`](platon_menon_laques_losada/menon_185_210.md) (70b–80a · PDF pp. 185–210) · extracto/audio [`menon_185_266.*`](platon_menon_laques_losada/) (pp. 185–266) |
+| Canto-Sperber / Brisson (anexo fuentes) | [`787_a_805.md`](canto_sperber_y_brisson/787_a_805.md) · [`819_a_826.md`](canto_sperber_y_brisson/819_a_826.md) · [`anclas.md`](canto_sperber_y_brisson/anclas.md) |

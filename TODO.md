@@ -5,7 +5,7 @@
 - [] Leer contenido de preplatónicos y textos preplatónicos
 - [x] Leer ficha + biblio Fuentes y transmisión (teórico-práctico 6/8) · due pendiente
   - Ficha: [bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf](bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf)
-  - Canto-Sperber / Brisson: [PDF](bibliografia/teorico-practico/canto_sperber_y_brisson.pdf) · extractos: [787–805](bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [819–826](bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md)
+  - Canto-Sperber / Brisson: [PDF](bibliografia/teorico-practico/canto_sperber_y_brisson.pdf) · extractos: [787–805](bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [819–826](bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md) · resúmenes: [787–805](resumenes/canto_sperber_y_brisson/787_a_805.md) · [819–826](resumenes/canto_sperber_y_brisson/819_a_826.md)
   - Avena / Gardella (PPT campus): [bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt](bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt)
   - Apunte clase: [cursada/practico/2026-08-06/…](cursada/practico/2026-08-06/practico_transmision_traduccion_textos_antiguos.md)
 - [x] Llevar textos preplatónicos · 2026-08-10

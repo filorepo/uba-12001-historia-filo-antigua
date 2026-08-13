@@ -4,7 +4,8 @@ Clase: teórico · fuentes + Heráclito (lógos, lo sabio, divino–humano)
 Apunte desgrabado: TBD  
 Lecture: [`parte 1`](teorico_fuentes_y_heraclito_parte1.mp4) (fuentes, ~21 min) · [`parte 2`](teorico_fuentes_y_heraclito_parte2.mp4) (Heráclito, ~20 min)  
 Ficha de clase: [`ficha_de_clase_fuentes_2c_2026.pdf`](../../../bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf)  
-Biblio secundaria obligatoria (Canto-Sperber / Brisson): [`pp. 787–805`](../../../bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [`pp. 819–826`](../../../bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md) · [PDF](../../../bibliografia/teorico-practico/canto_sperber_y_brisson.pdf)
+Biblio secundaria obligatoria (Canto-Sperber / Brisson): [`pp. 787–805`](../../../bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [`pp. 819–826`](../../../bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md) · [PDF](../../../bibliografia/teorico-practico/canto_sperber_y_brisson.pdf)  
+Resúmenes: [`787–805`](../../../resumenes/canto_sperber_y_brisson/787_a_805.md) · [`819–826`](../../../resumenes/canto_sperber_y_brisson/819_a_826.md)
 
 La grabación cubre **solo las últimas ~2 h** (Heráclito). Las primeras ~2 h (fuentes / transmisión) se reponen con la ficha + estos dos extractos (no con audio). Transcript combinado: [`teorico_fuentes_y_heraclito_completo.txt`](teorico_fuentes_y_heraclito_completo.txt) · Whisper crudo: [`teorico_fuentes_y_heraclito.txt`](teorico_fuentes_y_heraclito.txt).
 
@@ -24,6 +25,7 @@ Numeración: **DK 22 B…**. Lectura: KRS, Kahn, Marcovich.
 | Kirk–Raven–Schofield | [`books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf`](../../../books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf) |
 | Ficha Fuentes (TP 6/8) | [`bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf`](../../../bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf) |
 | Canto-Sperber / Brisson (secundaria obligatoria) | [`787–805`](../../../bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [`819–826`](../../../bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md) · [PDF](../../../bibliografia/teorico-practico/canto_sperber_y_brisson.pdf) |
+| Resúmenes Canto-Sperber / Brisson | [`787–805`](../../../resumenes/canto_sperber_y_brisson/787_a_805.md) · [`819–826`](../../../resumenes/canto_sperber_y_brisson/819_a_826.md) |
 | Periodización (U1) | [`bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf`](../../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) |
 
 ---

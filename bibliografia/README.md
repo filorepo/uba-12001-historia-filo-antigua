@@ -45,7 +45,7 @@ Pack campus “Fuentes y transmisión” (teórico-práctico 6/8/2026).
 | Contenido | Archivo |
 | --- | --- |
 | Ficha de clase: Fuentes y transmisión (6/8 · 2ºc 2026) | [ficha_de_clase_fuentes_2c_2026.pdf](teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf) |
-| Canto-Sperber y Brisson (fuentes y transmisión) | [canto_sperber_y_brisson.pdf](teorico-practico/canto_sperber_y_brisson.pdf) · extractos obligatorios: [787–805](teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [819–826](teorico-practico/canto_sperber_y_brisson_819_a_826.md) |
+| Canto-Sperber y Brisson (fuentes y transmisión) | [canto_sperber_y_brisson.pdf](teorico-practico/canto_sperber_y_brisson.pdf) · extractos: [787–805](teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [819–826](teorico-practico/canto_sperber_y_brisson_819_a_826.md) · resúmenes: [787–805](../resumenes/canto_sperber_y_brisson/787_a_805.md) · [819–826](../resumenes/canto_sperber_y_brisson/819_a_826.md) |
 | Bibliografía sobre fuentes y transmisión (Avena y Gardella) | [bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt](teorico-practico/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt) *(campus: PPT)* |
 
 ## Práctico Macías

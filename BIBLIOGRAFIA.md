@@ -87,6 +87,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Canto-Sperber, Monique y Brisson, Luc, “Qué es necesario saber antes de abordar el estudio del pensamiento antiguo”, en *Filosofía griega*, Buenos Aires, Docencia, 2000 (anexo; pack campus Fuentes). Segmentos de lectura **obligatoria secundaria**: pp. 787–805 y 819–826.
   - (bibliografia) [PDF](bibliografia/teorico-practico/canto_sperber_y_brisson.pdf)
   - (extracto) [pp. 787–805](bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [pp. 819–826](bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md)
+  - (resumen) [787–805](resumenes/canto_sperber_y_brisson/787_a_805.md) · [819–826](resumenes/canto_sperber_y_brisson/819_a_826.md)
   - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
 - Bibliografía sobre fuentes y transmisión (Avena y Gardella).
   - (bibliografia) [PPT](bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt) — el campus lo publicó como PowerPoint (no hay PDF en el repo)
@@ -110,6 +111,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Canto-Sperber, Monique y Brisson, Luc, “Qué es necesario saber antes de abordar el estudio del pensamiento antiguo”, en *Filosofía griega*, Buenos Aires, Docencia, 2000 (anexo). Segmentos obligatorios: pp. 787–805 (soportes, copias, problemas de lectura) y 819–826 (colecciones de fragmentos / doxografía).
   - (bibliografia) [PDF](bibliografia/teorico-practico/canto_sperber_y_brisson.pdf)
   - (extracto) [pp. 787–805](bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [pp. 819–826](bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md)
+  - (resumen) [787–805](resumenes/canto_sperber_y_brisson/787_a_805.md) · [819–826](resumenes/canto_sperber_y_brisson/819_a_826.md)
   - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
 - Bernabé, Alberto, *Manual de crítica textual*, Madrid, Ediciones Clásicas, 1992, pp. 9-23.
   - (externo) [alberto\_bernabe/manual\_de\_critica\_textual\_y\_edicion\_de\_textos\_griegos.pdf](books/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.pdf)
