@@ -6,7 +6,7 @@ Contrato: [`uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../../uba-filo
 | Fecha | Tipo | Apunte / lecture | Notas |
 | --- | --- | --- | --- |
 | 2026-08-06 | práctico | [transmisión / traducción](practico/2026-08-06/practico_transmision_traduccion_textos_antiguos.md) · [mp4](practico/2026-08-06/practico_transmision_traduccion_textos_antiguos.mp4) | — |
-| 2026-08-10 | teórico | TBD (apunte / lecture) | [notas.md](teorico/2026-08-10/notas.md) |
+| 2026-08-10 | teórico | [mp4](teorico/2026-08-10/teorico_fuentes_y_heraclito.mp4) (apunte TBD) | [notas.md](teorico/2026-08-10/notas.md) |
 
 ## Convención
 
