@@ -74,9 +74,12 @@ Definiciones `[pdf]:` / `[pN]:` **al final**.
 ## Densidad visual
 
 - Tablas para Prioridad, No confundir, y **un mapa conceptual** (flujo, polaridades, criterios).
-- Imagen en `assets/` o Commons estable solo si enseña una distinción.
-- **No mermaid** (ni Cursor ni el viewer local lo renderizan). Preferí tabla.
-- No decorar: cada tabla tiene que enseñar algo.
+- **Imágenes de internet cuando aporten** (mapa, esquema, retrato de cátedra, contraste visual):
+  - Preferí Wikimedia Commons estable (`upload.wikimedia.org/…`) con caption + link a la ficha Commons / licencia.
+  - Si otra imagen pedagógica de internet es claramente útil: descargala a `resumenes/<stem>/assets/` y embebéla con caption + URL de origen (no hotlink frágil).
+  - Cada imagen debe **enseñar una distinción**. Si no aporta, omitila.
+- **No mermaid** (ni Cursor ni el viewer local lo renderizan). Preferí tabla o imagen.
+- No decorar: cada tabla o imagen tiene que enseñar algo.
 
 ## Anti-alucinación
 
@@ -86,7 +89,8 @@ Definiciones `[pdf]:` / `[pN]:` **al final**.
 
 ## Contrato de salida
 
-Respondé **solo** con el Markdown final. Sin preámbulos ni fences.
+Respondé **solo** con el Markdown final. Sin preámbulos ni fences. **Sin YAML.**  
+**Prohibido:** secciones sobre cómo se generó el resumen, pipeline, `sk`, o «restricciones cumplidas».
 
 ## Fuente
 

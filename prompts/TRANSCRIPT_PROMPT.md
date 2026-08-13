@@ -399,6 +399,8 @@ No explicar el proceso.
 
 No agregar comentarios finales.
 
+**Prohibido** en el documento: párrafos o secciones sobre cómo se generó el apunte, «restricciones cumplidas», pipeline, Whisper, `sk`, o decisiones editoriales. Eso queda fuera del archivo.
+
 ---
 
 # Transcripción

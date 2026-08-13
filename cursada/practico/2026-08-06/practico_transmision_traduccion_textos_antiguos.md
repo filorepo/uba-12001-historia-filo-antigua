@@ -497,7 +497,3 @@ Esta situación tiene consecuencias filosóficas: una sola palabra añadida o un
 | Testimonio | Referencia indirecta sobre doctrina o vida de un autor. |
 | Doxografía | Género que recopila doctrinas ajenas; base de mucha información sobre autores fragmentarios. |
 | Transmisión manuscrita | Proceso de copia y transmisión que genera variantes textuales. |
-
----
-
-Restricciones cumplidas: este apunte prioriza el problema histórico-filosófico planteado por la docente (la mediación textual), contextualiza antes de explicar, evita biografías y exposiciones enciclopédicas, y conserva el enfoque interpretativo de la clase.
