@@ -8,7 +8,7 @@
 
 ## Estado
 
-Inscripción a la materia realizada. Comisión preferida/confirmada en repo: **Práctico Comisión 3** (jueves 10-12, aula 228, Macías). Acceso al campus activo.
+Inscripción a la materia realizada. Comisión preferida/confirmada en repo: **Práctico Comisión 3** (jueves 10-12, aula B-402, Macías). Acceso al campus activo.
 
 ## Formulario de comisiones de prácticos (Campus)
 

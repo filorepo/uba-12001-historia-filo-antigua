@@ -51,10 +51,10 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 | --- | --- | --- | --- | --- |
 | 1 | Lunes 12-14 | 344 | Martino – Gardella | 10/08/2026 |
 | 2 | Lunes 18-20 | 347 | Seggiaro | 10/08/2026 |
-| 3 | Jueves 10-12 | 228 | Mg. Julián Macías ([jmacias@uba.ar](mailto:jmacias@uba.ar)) | 13/08/2026 |
+| 3 | Jueves 10-12 | B-402 | Mg. Julián Macías ([jmacias@uba.ar](mailto:jmacias@uba.ar)) | 13/08/2026 |
 | 4 | Jueves 16-18 | 234 | Forciniti | 13/08/2026 |
 
-- **Práctico elegido:** **Comisión 3**, jueves 10-12, aula 228 — **Mg. Julián Macías** ([jmacias@uba.ar](mailto:jmacias@uba.ar)). Confirmado.
+- **Práctico elegido:** **Comisión 3**, jueves 10-12, aula B-402 — **Mg. Julián Macías** ([jmacias@uba.ar](mailto:jmacias@uba.ar)). Confirmado.
 - Alternativa (no cursada): Comisión 4, jueves 16-18, aula 234 (Forciniti).
 - Cronograma del práctico (Macías): [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf). Textos: [`bibliografia/practica/`](bibliografia/practica/).
 

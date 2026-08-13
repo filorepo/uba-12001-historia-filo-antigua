@@ -7,7 +7,7 @@ Pendientes: [`TODO.md`](TODO.md) · datos: [`README.md`](README.md) · bibliogra
 | Día | Horario | Tipo | Aula | Observaciones |
 | --- | --- | --- | --- | --- |
 | Lunes | 14-18 | Teórico | 347 | Asistencia optativa |
-| Jueves | 10-12 | Práctico | 228 | Comisión 3 (Macías; obligatoria) |
+| Jueves | 10-12 | Práctico | B-402 | Comisión 3 (Macías; obligatoria) |
 | Jueves | 14-16 | Teórico-práctico | 347 | Asistencia optativa |
 
 Cronograma práctico com. 3: [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf) (14 clases; Bloque I *Menón*, Bloque II *Tópicos* / *Met.* IV).
