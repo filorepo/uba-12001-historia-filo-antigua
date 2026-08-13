@@ -55,7 +55,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB_FILO.md` (no el molde de Lógica).
 - Preferir PDFs de `bibliografia/`. Skill: `uba-filo-resumen-bib` (elige perfil por materia).
 - CLI preferida: `sk summary PATH` (OpenAI vía sk). Prompt: [`prompts/SUMMARY_PROMPT.md`](prompts/SUMMARY_PROMPT.md) + `--instruction`. Salida default: `resumenes/<stem>/<slug>.md`. Skill: `sk-summary`.
-- Formato: cabecera `##` + Fuente/Cursada (links `../../…`, **sin YAML**); Prioridad/No confundir y mapas en **tablas**; loci PDF **en el mismo resumen** (no hay `anclas.md`); densificar con tablas de mapa / Commons estable cuando aporte (evitar mermaid: el preview de Cursor no lo renderiza; ver contrato `resumenes-bib.md`).
+- Formato: cabecera `##` + Fuente/Cursada (**sin YAML**); tesis en prosa continua **por secciones del PDF** (modelo: `resumenes/bravo_f_2004_…/resumen.md`); loci en el mismo resumen; tablas solo si conceptualizan; Commons/`assets/` si aportan (sin mermaid).
 - Artefactos generados del mismo libro (audio `sk say`, video `sk lecture`, guiones `.say.txt`, etc.) también viven bajo `resumenes/<stem>/`, no en `bibliografia/`.
 
 ## Desgrabaciones (`sk transcribe`)
@@ -71,6 +71,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 
 - Artefactos de clase **solo** en `cursada/<teorico|practico|teorico-practico>/<YYYY-MM-DD>/…`. Preferir `sk transcribe` / `sk lecture`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
 - Opcional por fecha: `notas.md` = **suplemento corto** (de qué se trató + ideas en two-liners + links + espacio libre). Cabecera con **ficha** o `TBD`. Plantilla: `uba-filo-base/templates/TEMPLATE_NOTAS_CLASE.md`. Indexar en [`cursada/README.md`](cursada/README.md).
+- **No** crear `notas.md` vacío. Si la fecha no tiene contenido, dejar la carpeta (`.gitkeep` si hace falta); el viewer no muestra carpetas vacías.
 - **No** usar `notas.md` como segundo apunte ni como resumen-bib; no reescribir notas legacy largas salvo pedido.
 - En apuntes: **tablas** para mapas/relaciones; **no Mermaid** (Cursor preview no lo renderiza). Ver `prompts/TRANSCRIPT_PROMPT.md`.
 - En resúmenes-bib: imagen pedagógica en `resumenes/<stem>/assets/` (o Commons) cuando aporte; ver `resumenes-bib.md`.

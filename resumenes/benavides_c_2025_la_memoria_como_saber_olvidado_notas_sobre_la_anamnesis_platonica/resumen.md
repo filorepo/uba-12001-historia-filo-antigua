@@ -1,123 +1,65 @@
 ## Resumen — Benavides (2025), «La memoria como saber olvidado: notas sobre la anámnesis platónica»
 
-Fuente: [artículo PDF][pdf] · pp. [PDF 1][p1]–[PDF 19][p19].  
+Fuente: [artículo PDF][pdf] · [PDF 1][p1].  
 Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
-Guía docente / práctica: [clase 02 — preguntas y guía][guia].  
-Anterior: [Bravo 2004](../bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md) · Siguiente: [Correa Rosell](../correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica/resumen.md).
+Guía: [preguntas clase 2][guia].  
+Anterior: [Bravo 2004](../bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md).  
+Siguiente: [Correa Rosell 2025](../correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica/resumen.md).
 
 ### Objetivo
-Benavides lee la anámnesis (*ἀνάμνησις*) en *Menón*, *Fedón* y *Fedro* como un mismo gesto: buscar y aprender son recordar un saber latente, no implantar datos. El artículo reconstruye la paradoja erística, el experimento del esclavo, la distinción simple/compuesto y la crítica a la escritura como *hypómnēsis*, y sostiene que el olvido (saber latente o extravío) es condición del recuerdo.
+
+El artículo se propone reconstruir el sentido profundo de la ἀνάμνησις (anámnesis) en la obra de Platón, atendiendo tanto a lo explícito como a lo implícito en tres diálogos donde el tema está más desarrollado: Menón, Fedón y Fedro. Benavides no busca sistematizar una teoría unitaria de la memoria —advierte las variaciones textuales— sino extraer cómo la idea de recordar conecta, en cada texto, las nociones de saber, olvido y la condición del alma, y por qué esas conexiones importan para la comprensión del saber platónico.
 
 ### Frase-síntesis (examen)
-La búsqueda y el aprendizaje no son sino ἀνάμνησις: recordar un saber latente en el alma (no aprendido ahora) que la indagación y la pregunta despiertan; por ello el olvido y la rememoración configuran dos momentos del mismo saber.
+
+La tesis central de Benavides puede formularse así: **la anámnesis no es simple recuperación pasiva de datos aprendidos sino re‑conocimiento activo de un saber preexistente en el alma**, de modo que aprender equivale a despertar un saber latente que la alma ya posee por su preexistencia inmortal. Esta reconstrucción resuelve la paradoja socrática del investigar (τὸ ζητεῖν) mostrando que la búsqueda es posible porque lo buscado está, aunque oscurecido por el olvido; por eso la anámnesis ocupa simultáneamente el lugar de diagnóstico (indica la inmortalidad del alma) y de método (la mayéutica). En segundo lugar, Benavides subraya la distinción entre ἀνάμνησις y ὑπόμνησις: la primera es conocimiento interior, duradero y vinculado a las Ideas; la segunda, mero recordatorio exterior y frágil (mito de Theuth) —esto reorienta la crítica platónica a la escritura y a una retórica desarraigada de la verdad.
 
 ### Prioridad para aprobar
 
-| Prioridad | Qué retener | Por qué |
-| --- | ---: | --- |
-| Alta | ἀνάμνησις (anámnēsis) como recuerdo de un saber latente y activo —la búsqueda es rememoración— | Es la tesis central que responde la paradoja erística y articula la epistemología platónica; pregunta de parcial. |
-| Media | Experimento del esclavo en Menón y su función argumental (ignorancia → aporía → rememoración) | Es la prueba empírica socrática que Benavides usa para mostrar la tesis; entender el procedimiento mayéutico es requerido. |
-| Media | Relación ἀνάμνησις ↔ Ideas (Fedón) y compuesto/simple (lo que se descompone vs lo que permanece) | Explica qué se rememora (lo no compuesto / las Ideas) y por qué los sentidos no bastan. |
-| Baja | ὑπόμνησις vs ἀνάμνησις; mito del fármaco (Fedro) y crítica a la escritura | Buena para comentario breve y para la cuestión de técnica educativa, menos probable en preguntas teóricas centrales. |
-
-### Recorrido
-El artículo se lee como un recorrido por tres escenas platónicas que avanzan la misma respuesta desde ángulos distintos. Primero Benavides sitúa la necesidad: la paradoja erística (Menón) —¿cómo buscar lo que ignoramos?, ¿cómo reconocerlo si aparece?— demanda una solución que supere la mera aporía socrática. La analogía inicial que propone el autor (y que conviene usar en el aula) es esta: imaginar que sabemos una ciudad pero hemos perdido el mapa; la búsqueda es volver a reconocer calles ya andadas por el alma. Técnica primero, término después: anámnēsis (ἀνάμνησις) significa exactamente ese «volver a traer a la memoria» un saber que el alma posee de antemano.
-
-En Menón, Benavides subraya la artimaña didáctica del diálogo: Sócrates provoca que el esclavo pase de creer saber a darse cuenta de que no sabe (ignorancia que se reconoce → aporía). Esa aporía es el motor de la búsqueda: las preguntas socráticas no implantan datos desde fuera sino que extraen respuestas «de sí mismo» (αὐτὸς ἐξ αὑτοῦ). El autor insiste en que este experimento no sólo muestra capacidades latentes, sino que, si no se obtuvo instrucción en esta vida, sugiere la preexistencia del alma y su conocimiento anterior (apoyo de tradición órfica/pitagórica citado por Benavides).
-
-En el Fedón, la discusión se corre hacia una fundamentación metafísica: lo rememorado no son meras percepciones sensibles sino las Ideas (εἴδη). Benavides reconstruye cómo Platón usa la teoría de los contrarios y la distinción compuesto/simple para sostener la inmortalidad del alma (palingenesia) y para explicar qué cabe recordar: lo permanente (lo simple, lo inmutable). Aquí la anámnēsis se enlaza con la epistemología: el verdadero conocimiento (ἐπιστήμη) es el que da razón (δοῦναι λόγον) y no puede derivar de lo sensible, que es siempre múltiple y mutable (δόξα vs ἐπιστήμη).
-
-El Fedro aporta la estética mítica y una reflexión retórica: la memoria aparece ligada al movimiento del alma (automovimiento = vida) y a la visión celeste del Ser. Benavides enfatiza el contraste entre ἀνάμνησις y ὑπόμνησις (recordatorio exterior): la escritura, según el mito de Theuth, puede ser un «fármaco» que cura o envenena la memoria; la escritura produce mera apariencia de sabiduría si separa el signo del recuerdo interior, mientras que la anámnēsis es actividad del alma y exige esfuerzo, valor y disciplina.
-
-Finalmente, Benavides interpreta la anámnēsis como práctica: no es pasividad receptiva sino trabajo continuo del alma para desenterrar lo que lleva adentro. El olvido (λήθη) no es sólo fallo circunstancial, sino el extravío ontológico que precisa rememoración para reencontrar la Verdad. El autor cierra proponiendo que la ἀνάμνησις es un sello de la inmortalidad: rememorar es recobrar la continuidad del ser del alma.
-
-### Conceptos clave (4 niveles)
-
-#### Anámnesis (ἀνάμνησις)
-
-1. **Intuición:** No es “me acordé dónde dejé las llaves”. Es más bien: el alma ya pasó por esas calles, perdió el mapa, y la pregunta socrática hace que reconozca de nuevo el barrio. Buscar y aprender *son* ese reencuentro.
-2. **Definición precisa:** Benavides lee la fórmula del *Menón* (81d): buscar y aprender no son otra cosa que anámnesis. El saber no se implanta desde fuera; se despierta. Por eso se distingue del conocimiento “común” (acumular datos sensibles) y de la *hypómnēsis* (recordatorio externo: una nota, un escrito).
-3. **Ejemplos / contraejemplos:** El esclavo no recibe la duplicación del cuadrado como un dato: las preguntas lo hacen pasar de creer que sabe → saber que no sabe (aporía / “ignorancia sapiente”) → opiniones verdaderas. Contraejemplo: copiar la respuesta del pizarrón (*hypómnēsis*) no es anámnesis.
-4. **En el examen:** No digas “Platón cree en la reencarnación y punto”. El argumento de Benavides es que la anámnesis *explica* la búsqueda y, de ahí, sostiene la inmortalidad; el mito no reemplaza al experimento.
-
-#### Dar razón (*dounai logon*) y opinión verdadera
-
-1. **Intuición:** Acertar una vez no es saber. Saber es poder explicar *por qué* esa respuesta vale y volver a ella si te la discuten.
-2. **Definición precisa:** Platón (vía Benavides) prefiere la anámnesis frente a un “saber de nacimiento ya listo y sin olvido” porque solo el trabajo de dar razón convierte opiniones verdaderas en algo estable. El olvido, en sentido positivo, es saber *latente*; en sentido negativo, extravío del alma.
-3. **Ejemplos / contraejemplos:** El esclavo llega a opiniones verdaderas, no aún a *epistēmē*. En el *Fedón*, lo que se rememora es lo *simple* (Ideas), no lo *compuesto* (cuerpos que se deshacen).
-4. **En el examen:** Distinguí los tres tramos del esclavo y no trates el último como ciencia acabada.
-
-#### Escritura como fármaco (*Fedro*)
-
-1. **Intuición:** Un apunte puede salvarte o atontarte: si sustituye el trabajo del alma, tenés la apariencia de saber.
-2. **Definición precisa:** El mito de Theuth: la escritura es *phármakon* (remedio/veneno). El discurso vivo se “escribe” en el alma del que aprende; el escrito es *hypómnēsis*, no anámnesis.
-3. **Ejemplos / contraejemplos:** Estudiar de memoria un PDF de Bravo sin poder reconstruir el argumento = fármaco-veneno. El diálogo que obliga a responder = discurso vivo.
-4. **En el examen:** Benavides insiste en que la anámnesis no es pasiva: hay deseo, esfuerzo, “habitar cerca de lo divino” como *trabajo*, no como descarga de un archivo prenatal.
-
-### No confundir
-
-| A | B | Trampa |
-| --- | --- | --- |
-| ἀνάμνησις (anámnēsis) | ὑπόμνησις (hypómnēsis) | Confundir rememoración activa (saber interior despertado) con simple recordatorio externo (notas, escritura). |
-| Saber latente en el alma | Aprendizaje empírico por instrucción | Creer que la anámnēsis elimina la enseñanza; en Platón, el maestro ayuda (mayéutica) pero no implanta el saber. |
-| Opinión verdadera (ἀληθεῖς δόξαι) | Conocimiento epistémico (ἐπιστήμη) | Tomar un acierto del esclavo como conocimiento final; Benavides subraya la diferencia: paso de opinión a ciencia mediante rememoración y razón. |
-| Mito como argumento | Prueba lógica | Leer los mitos (palingenesia, Theuth) como simples adornos; Benavides los usa como apoyo cultural y heurístico, pero también presenta argumentos dialécticos (experimento del esclavo, teoría de los contrarios). |
-
-### Esquemas argumentales (accesorio)
-
-Flujo central (prosa):
-La paradoja erística (no se puede buscar lo que se ignora ni reconocerlo si aparece) se resuelve porque la búsqueda es rememoración: el alma ha contemplado en otro estado las Ideas; la aporía provoca el despertar del saber latente (experimento del esclavo); la rememoración exige trabajo (tenacidad, valor); de ello sigue la conclusión metafísica (inmortalidad del alma) y epistemológica (el verdadero conocimiento es retorno del saber inmanente).
-
-Tabla de polaridades clave
-
-| Polo A | Polo B |
+| Contenido | Prioridad |
 | --- | --- |
-| Sensible / múltiple | Intelectual / Uno (Ideas) |
-| Olvido (λήθη) como extravío | Recuerdo (μανθάνω/ἀνάμνησις) como reposición del saber |
-| ὑπόμνησις (texto externo) | ἀνάμνησις (actividad interior) |
-| Opinión / dóxa | Ciencia / epistēmē |
+| Resolución de la paradoja del Menón mediante la ἀνάμνησις (paradigma mayéutico) | Alta |
+| Relación anámnesis — Teoría de las Ideas (Fedón) y su argumento de la preexistencia | Alta |
+| Alegoría del carro y principio del movimiento (Fedro); crítica de la escritura como ὑπόμνησις | Media |
+| Matices sobre olvido, saber latente vs patente y referencias comparativas (otros diálogos) | Baja |
 
-Mapa mental (resumido en tabla — vehicula la idea)
-| Centro | Nudos |
-| --- | --- |
-| Paradoja erística → Menón | Aporía; experimento del esclavo; mayéutica |
-| Ontología → Fedón | Contrarios; compuesto vs simple; teoría de las Ideas; palingenesia |
-| Retórica/ética → Fedro | Alma como carro alado; escritura vs memoria; fármaco de Theuth |
+### Introducción — marco y límites
+Benavides abre recordando que, en Platón, la memoria aparece de modo plurívoco: a veces central, a veces de trasfondo. Por ello explica su decisión metodológica: centrarse en la noción de ἀνάμνησις, término que, aunque plasmado por otros autores, Platón institucionaliza en el Menón y lo somete a variaciones en distintos contextos. La advertencia inicial es importante: no se pretende crear una «teoría» monolítica de la memoria sino identificar cómo, en contextos concretos, anámnesis articula saber, olvido y la condición del alma, y cómo esos usos dialogan entre sí.
 
-### Puente a lo que sigue
-- Leer la objeción aristotélica contra la anámnēsis (Aristóteles sobre inducción): entender la alternativa inductiva.  
-- Profundizar en Teeteto y República V para el estatuto epistemológico de epistēmē vs doxa.  
-- Practicar la guía docente: [clase 02 — guía preguntas Benavides 2025][guia] (sus preguntas están pensadas para recrear la aporía y conducir al experimento del esclavo).  
-- Sugerencia de próximo resumen en la cursada: [Correa Rosell](../correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica/resumen.md).
+### Toda búsqueda y aprendizaje es ἀνάμνησις (Menón)
+Benavides despliega el nudo del Menón: la paradoja de la búsqueda —si se sabe, no es necesario buscar; si no se sabe, no se sabe qué buscar— (cf. Men. 80a‑e). Frente a ese aporía, Platón introduce la ἀνάμνησις como solución: el alma ha vivido muchas vidas y ha contemplado las cosas, por lo que el «buscar» no parte del vacío ontológico sino de un saber olvidado que se puede recuperar. El autor explica con detalle cómo Platón combina elementos míticos (tradiciones órficas/pitagóricas sobre la inmortalidad del alma) con un procedimiento dialectico‑experiencial: la experiencia del esclavo interrogado. En ese episodio mayéutico, el esclavo pasa de una apariencia de saber a reconocer su ignorancia y, gracias al interrogatorio socrático —sin transmisión didáctica externa— recupera «opiniones verdaderas» (ἀληθεῖς δόξαι) que el texto interpreta como activación de un saber interior (cf. Men. 84‑85). Benavides insiste en dos consecuencias: (1) la anámnesis no es aprendizaje ex nihilo sino recolocación de un saber preexistente; (2) esa recolocación exige condiciones activas: perseverancia frente a la aporía y coraje frente al miedo (el trabajo de búsqueda). La célebre fórmula —«τὸ γὰρ ζητεῖν ἄρα καὶ τὸ μανθάνειν ἀνάμνησις ὅλον ἐστίν» (Men. 81d)— se interpreta así no como una metáfora puramente mítica, sino como la articulación de una antropología epistemológica: el saber humano es un re‑encontrarse con lo que el alma ya conoce.
+
+### La ἀνάμνησις y las Ideas (Fedón)
+Al pasar al Fedón, Benavides muestra que la misma noción de anámnesis se inserta ahora en la teoría ontológica de las Ideas. Allí la anámnesis exige que el alma, libre de las perturbaciones corporales, pueda «ver» lo real mediante la razón (διανοίας λογισμῷ): las Ideas (εἶδος) son inmutables y no accesibles por los sentidos (cf. Fedón 65c y ss.). Benavides reconstruye el argumento en dos movimientos: primero, la inmortalidad del alma mediante la palingenesia y la teoría de los contrarios (la vida nace de la muerte y viceversa), lo que abre la posibilidad de que el alma haya contemplado las Formas en otra existencia (cf. Fedón 70b‑72e); segundo, la observación epistemológica: recordar presupone haber sabido antes; la percepción sensible suscita intuiciones (ἔννοιαι) que remiten a lo Igual en sí (τὸ ἴσον), y esa remisión presupone una visión previa de lo Igual. Benavides distingue las dos explicaciones posibles que Platón considera para explicar el acceso al conocimiento universal —saber desde siempre vs saber adquirido antes del nacimiento— y subraya por qué Platón opta por la segunda: sólo así se explica que el saber dialéctico pueda «dar razón» (δοῦναι λόγον) de las Ideas (cf. Fedón 75d). El autor dedica atención a la distinción entre lo semejante y lo Igual absoluto: la percepción sensible aproxima imperfectamente a lo Igual porque parte de lo múltiple; la anámnesis, en cambio, restaura la conexión del alma con la unidad inteligible.
+
+### Meditación, intelecto y purificación: condiciones de la rememoración
+Benavides apunta que, en el Fedón, la rememoración no es un acto inmediato ni mágico: requiere meditación (φρόνησις), calma corporal y dominio sobre las pasiones; sólo así el alma puede «elevarse» y ejercitar la razón en su propia naturaleza. Esa purificación es la praxis que permite que el saber latente se haga consciente; de aquí que la anámnesis funda una ética epistemológica: recordar es también purificarse de la dependencia sensorial.
+
+### La diferencia entre memoria y recordatorio (Fedro)
+En el Fedro la exposición adquiere un tono alegórico y retórico. Benavides examina el argumento que vincula inmortalidad con automovimiento: lo que se mueve por sí mismo es inmortal; el alma, como principio semoviente, es perenne (cf. Fedro 245c‑246a). A partir de ello Platón ofrece la alegoría del carro alado (cf. Fedro 246a), que Benavides lee con atención: el auriga (la razón) debe conducir dos corceles (uno noble, otro indómito) para ascender y contemplar las realidades supracelestes; sólo las almas que lograron esa visión traen consigo recuerdos que, en esta vida, pueden manifestarse como experiencias extáticas frente a la belleza. Benavides destaca cómo este marco explica la asimetría en la capacidad de recordar: pocas almas conservan las «alas» necesarias para la visión, muchas sólo quedan con δόξα (opinión) o con olvido.
+
+En la segunda parte del Fedro la anámnesis reaparece en la crítica de la escritura: al narrar el mito de Theuth y Thamus (Fedro 274b ss.), Platón —según Benavides— distingue ἀνάμνησις de ὑπόμνησις. El texto egipcio sirve para afirmar que la escritura, lejos de curar la memoria, favorece el olvido, porque introduce recordatorios exteriores que recortan la voluntad de rememorar «desde dentro». Benavides subraya la doble conclusión: la escritura ofrece herramientas útiles para la transmisión pero, en tanto dependencia externa, puede empobrecer la capacidad activa del alma para recordar y para «dar razón». En clave pedagógica, esto condiciona la crítica platónica a una retórica desarraigada de la verdad: la τέχνη retórica debe conservar la verdad como su norte, no limitarse a producir verosimilitud.
+
+### Consideraciones finales — olvido, latencia y saber
+Benavides resume la relación circular entre inmortalidad y anámnesis: la creencia en la inmortalidad explica por qué recordar es posible; a su vez, la constatación de que el alma recuerda (por ejemplo, en el Menón) sirve como argumento a favor de la preexistencia. El autor insiste en un matiz clave: la anámnesis no es mero hecho pasivo; es actividad del alma sobre sí misma, impulso que transforma un saber confuso (olvido) en conocimiento manifiesto. Aquí reaparece la idea de dos saberes: uno latente —olvidado pero real— y otro patente, actualizado por la rememoración. Benavides añade que el olvido no es sólo ausencia de recuerdo sino condición necesaria del recuerdo: sin lēthē (λύπη/olvido) no habría nada que rememorar; el olvido aparece así como «saber que no se sabe aún», un estado intermedio que habilita la búsqueda. Finalmente, la ἀνάμνησις se presenta como puente entre temporalidad e intemporalidad: recordar es resistir al devenir, volver a situar el alma en proximidad de lo divino y del conocimiento eterno (cf. Banquete, Filebo, Teeteto).
 
 ### Autotest
-Responde brevemente (1–3 líneas):  
-1) ¿En qué consiste la paradoja erística que abre el Menón y por qué exige una solución distinta a la ignorancia socrática?  
-2) ¿Cómo funciona, paso a paso, el experimento del esclavo y qué muestra respecto de la anámnēsis?  
-3) ¿Qué diferencia establece Platón (según Benavides) entre ἀνάμνησις y conocimiento común o sensible?  
-4) ¿Cómo se usa en el Fedón la distinción compuesto/simple para señalar qué es rememorado?  
-5) ¿Qué significa el mito de Theuth (Fedro) respecto de la escritura y por qué Platón la califica de fármaco?  
-6) ¿De qué modo Benavides insiste en que la anámnēsis no es pasiva?
-
-(Autorevisá las respuestas contra [PDF 3][p3]–[PDF 12][p12] y la guía [guia][guia].)
+- ¿Cómo resuelve Platón la paradoja de la búsqueda en el Menón? (pista: el estatus del saber)  
+- ¿Qué dos vías explicativas contempla Platón en el Fedón sobre el conocimiento de lo Igual y cuál elige?  
+- ¿Qué diferencia hace Platón entre ἀνάμνησις y ὑπόμνησις en el Fedro? ¿Qué mito ilustra esa distinción?  
+- ¿Por qué la alegoría del carro alado es relevante para la teoría de la anámnesis?  
+- ¿En qué sentido el olvido funciona como condición del recuerdo según Benavides?  
+- ¿Qué implicaciones pedagógicas tiene la crítica platónica de la escritura?
 
 ### Una página para el examen
-- Tesis esencial: la anámnēsis (ἀνάμνησις) es rememoración de un saber que el alma posee por su preexistencia; la búsqueda es reencuentro con ese saber.  
-- Menón: paradoja → aporía → experimento del esclavo → mayéutica como despertar del saber latente; inferencia: alma inmortal.  
-- Fedón: lo rememorado son las Ideas (lo simple, inmutable); teoría de los contrarios y palingenesia refuerzan la inmortalidad del alma y la posibilidad de rememoración.  
-- Fedro: alegoría del carro, escritura como ὑπόμνησις (fármaco) y memoria como actividad espiritual que requiere esfuerzo.  
-- Clave para responder en el parcial: conectar la operación didáctica (pregunta → aporía → rememoración) con la conclusión metafísica (preexistencia/inmortalidad) y distinguir siempre ἀνάμνησις de mera opinión o de recordatorio escrito.
+La anámnesis platónica, según Benavides, debe entenderse como un doble gesto: antropológico y epistemológico. Antropológicamente, presupone la **preexistencia e inmortalidad del alma** (ψυχή (*psychē*, «alma»)), que ha contemplado en otra existencia las Ideas (εἶδος) y por eso posee internamente un repertorio intelectivo que la encamina hacia la verdad; epistemológicamente, aprender es activar ese repertorio: la búsqueda (τὸ ζητεῖν) no parte del vacío porque el alma recuerda lo que ha visto, aunque lo olvido lo mantenga en estado confuso. La mayéutica del Menón muestra cómo el interrogatorio despierta opiniones verdaderas que emergen «desde sí mismo» (αὐτὸς ἐξ αὑτοῦ), confirmando que el saber es latente; el Fedón conecta esa latencia con la ontología de las Ideas, y el Fedro complejiza el cuadro mediante la alegoría del carro y la crítica de la escritura: solo la rememoración acompañada de purificación racional conduce al saber duradero, en tanto que el recurso a soportes exteriores —la ὑπόμνησις— ofrece un consuelo ilusorio que favorece el olvido. En conjunto, la anámnesis no es nostalgia de savoir déjà vu sino la operación por la cual el alma transforma su saber dormido en ciencia presente y defendible.
 
 ### Comentario / dudas
-Comentario tutor: Benavides realiza una lectura equilibrada: no reduce la anámnēsis a mito ni la mitifica sin sostén dialéctico. En la clase conviene marcar la voz de Platón (diálogos y experimentos) frente a la voz interpretativa de Benavides (reconstrucciones, referencias órficas/pitagóricas). Dudas frecuentes a plantear en la tutoría: ¿la anámnēsis obliga a aceptar la metempsicosis? ¿Es la inmortalidad argumentada o postulada por tradición? Benavides ofrece ambos recursos: argumento socrático + apoyo mítico; discutir la suficiencia de cada uno.
+Lectura útil para clase 2 (Macías): cómo Platón articula método (mayéutica), ontología (Ideas) y antropología (inmortalidad del alma). Distinguí «olvido» como ausencia contingente de memoria y «olvido» como condición ontológica (λήθη) que habilita la anámnesis. Pasajes: Menón 81d; Fedón 72e; Fedro 246a; mito de Theuth en Fedro 274b. Guía: [preguntas clase 2][guia]. Anterior: [Bravo 2004](../bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md). Siguiente: [Correa Rosell 2025](../correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica/resumen.md).
 
-Vínculo con la cursada y materiales: revisá la [guía de práctica][guia] para las preguntas de aula; compará con el debate aristotélico recomendado en la bibliografía para el próximo parcial.
-
-Bibliografía citada en el artículo (selección tomada de Benavides): Platón (Menón, Fedón, Fedro, Teeteto, República); estudios modernos: Cambiano, Farieta, Lledó, Nikulin, Molina.
-
-[pdf]: ../../bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf
-[p1]: ../../bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf#page=1
-[p3]: ../../bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf#page=3
-[p12]: ../../bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf#page=12
-[p19]: ../../bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf#page=19
+[pdf]: ../../bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf  
+[p1]: ../../bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf#page=1  
+[p3]: ../../bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf#page=3  
+[p6]: ../../bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf#page=6  
+[p10]: ../../bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf#page=10  
 [guia]: ../../bibliografia/practica/complementario/clase_02_guia_preguntas_benavides_2025.pdf

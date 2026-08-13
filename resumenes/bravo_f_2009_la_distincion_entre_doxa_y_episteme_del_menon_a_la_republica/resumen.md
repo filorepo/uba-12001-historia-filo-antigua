@@ -1,132 +1,69 @@
-## Resumen — Bravo (2009), “La distinción entre dóxa y epistêmê. Del Menón a la República”
+## Resumen — Francisco Bravo (2009), «La distinción entre doxa y epistêmê. Del Menón a la República»
 
-Fuente: [artículo PDF][pdf] · pp. [PDF 1][p1]–[PDF 17][p17].  
-Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf). · Guía: [clase 05: preguntas sobre Bravo (2009)][guide].  
-Siguiente: Teeteto · Timeo · Filebo (página de lectura sugerida en "Puente a lo que sigue").
+Fuente: [artículo PDF][pdf] · [PDF 1][p1].  
+Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
+Guía: [preguntas clase 5][guía].  
+Anterior: [Devereux 1978](../devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad/resumen.md).
 
 ### Objetivo
-Bravo sostiene que *dóxa* y *epistêmê* no se distinguen igual en el *Menón* y en *República* V. En el primero el criterio es lógico: la ciencia está *atada* (*desmós*, *aitías logismós*); en el segundo es ontológico: ciencia y opinión tienen *objetos* distintos. Esa diferencia, para Bravo, se debe a que en el *Menón* aún no opera la Teoría de las Formas; de ahí también su crítica al «mal argumento» sobre los sensibles.
 
-### Frase‑síntesis (examen)
-En el Menón la diferencia entre opinión y ciencia se explica lógicamente: la ciencia es una concatenación estable (desmós) de proposiciones; en la República V la diferencia es ontológica: la ciencia aprehende Formas (ser absoluto) y la opinión aprehende particulares intermedios; la incoherencia entre ambos criterios se debe a la ausencia de la Teoría de las Formas en el Menón y a un argumento defectuoso de Platón sobre la naturaleza de lo sensible.
+Bravo retoma la clásica distinción platónica entre δόξα (*dóxa*, «opinión/apariencia») y ἐπιστήμη (*epistêmê*, «conocimiento científico»), atendiendo no sólo a la afirmación general de que «no son lo mismo», sino a los criterios concretos que Platón emplea en dos textos decisivos —Menón y República V— y a la tensión entre ellos. El autor estudia cómo en el Menón predomina un criterio lógico‑epistemológico (la estabilidad viene de la concatenación o δεσμός, *desmós*), mientras que en la República aparece un criterio ontológico (cada facultad tiene su objeto: las Formas para la ciencia, los particulares para la opinión). Bravo concluye que la diferencia de criterios es real y rastreable históricamente en la evolución platónica: la ausencia de la Teoría de las Formas en el Menón explica por qué los criterios no coinciden, y al mismo tiempo objeta que Platón no demuestra satisfactoriamente su división tripartita de la realidad.
+
+### Frase-síntesis (examen)
+
+La tesis central de Bravo puede formularse así: **en el Menón y en la República V Platón distingue igualmente entre doxa y epistêmê, pero no por la misma razón**. En el Menón lo distintivo es un criterio lógico‑epistemológico: la ἐπιστήμη es carácter estable, asegurado por la concatenación de juicios (δεσμός, *desmós*), mientras que la δόξα —aun cuando sea verdadera— es inestable y nace desconectada de otras creencias (ásper ônar, «como un sueño»; Men. 85c–98a). En la República V, en cambio, el criterio decisivo es ontológico: la distinción depende de los objetos cognoscibles —las Formas (εἶδος, *eîdos*) son propias de la ciencia; los particulares, objetos intermedios, son propios de la opinión—; a partir de esa división Platón infiere que «la misma cosa no puede ser objeto de ciencia y de opinión» (Rep. 478b–479e). Bravo subraya que esta reorientación no es una mera terminología distinta, sino que implica consecuencias interpretativas: el salto del Menón (opinión verdadera → ciencia) se comprende como un paso lógico por el cual la opinión, una vez atada por el razonamiento causal (αὐτὸς λόγισμός), se convierte en ciencia; en la República, en cambio, hay un salto ontológico que rompe esa continuidad. Finalmente, Bravo objeta que Platón no demuestra la división ontológica tripartita y que, por tanto, la justificación de la diferencia en la República queda debilitada.
 
 ### Prioridad para aprobar
-| Prioridad | Qué retener | Por qué |
-| --- | ---: | --- |
-| Alta | Menón: epistêmé = concatenación (desmós) vs dóxa = inestable (sueño) | Es el criterio lógico que explica por qué la ciencia es estable y la opinión, no — núcleo del argumento de Bravo. |
-| Alta | República V: criterio ontológico — ciencia→Formas (ser absoluto); opinión→particulares (metaxú) | Cambia la base de la distinción: ahora es el objeto lo que diferencia, no la estructura lógica. |
-| Media | Analogía de Dédalo y la aítia / aítias logismós (razonamiento causal) | Explica cómo en el Menón la rememoración + razonamiento transforma opinión en ciencia. |
-| Media | Crítica de Bravo al “argumento malo” sobre los sensibles (predicados relacionales ≠ contradicción ontológica) | Evita aceptar la tripartición ontológica de Platón sin cuestionarla — clave para evaluación crítica. |
-| Baja | Timeo y Filebo: matices sobre origen, estructura y persuasión de epistêmé/dóxa | Contexto de apoyo que muestra continuidad/variaciones en la obra platónica. |
+| Ítem | Prioridad |
+| --- | ---: |
+| Entender el criterio lógico del Menón: inestabilidad de la doxa vs. δεσμός (concatenación) de la epistêmê | Alta |
+| Comprender el criterio ontológico de la República V: objetos distintos para ciencia y opinión (Formas vs. particulares) | Alta |
+| Reconocer la polisemia de δόξα y ἐπιστήμη y cómo el contexto fija el sentido | Media |
+| Saber las objeciones a la demostración platónica de la división ontológica (Cross‑Woozley) | Baja |
 
-### Recorrido (narrativo‑dialéctico)
-#### I. Polisemia inicial: qué significan dóxa y epistêmê
-Bravo arranca recordando la polisemia de ambos términos en Platón y en el griego: dóxa puede significar “lo que aparece” (tò dokeîn) y, más frecuentemente en el Menón, la “opinión/creencia” (to doxázein). Epistêmê tiene un campo semántico más amplio que va del saber técnico o pericia hasta la ciencia en sentido estricto. La relación dóxa/epistêmê debe interpretarse en contexto: Menón es un texto epistemológico; la República despliega una ontología que permite un uso distinto de las mismas palabras.
+### I. La polisemia de ‘δόξα’ y ‘ἐπιστήμη’
+Bravo abre recordando que tanto δόξα como ἐπιστήμη son términos plurívocos en la lengua y en Platón, y que una lectura atenta debe fijar el sentido según el contexto. Para δόξα estudia propuestas etimológicas históricas: derivaciones de διόξις o de τόξον (ideas móviles; Cratilo), pero favorece la derivación de δοκέω (*dokéô*, «parecer, pensar») que conecta δόξα con doxázein (creer, sostener una opinión). A partir de ahí distingue dos núcleos semánticos: (a) el sentido objetivo —«lo que aparece» (τὸ δόκειν)— y (b) el sentido subjetivo —opinión, creencia—; Platón utiliza varios de estos matices a lo largo de los diálogos (cf. Banquete, Fedro, Leyes). En cuanto a ἐπιστήμη, Bravo recuerda su amplitud semántica: puede significar desde conocimiento en general o pericia (téchne) hasta ciencia en sentido estricto; esa ambigüedad ha ocasionado interpretaciones divergentes de la fórmula socrática ¢ρετὴ ἐπιστήμη ἐστίν. La lección aquí es metodológica: antes de adjudicar a Platón una tesis terminológica hay que fijar cuál acepción juega en cada contexto.
 
-#### II. Menón: epistemología de la rememoración y el criterio lógico (desmós)
-En el Menón la discusión se sitúa en el plano de la reminiscencia (anámnēsis). Sócrates distingue dos estadios en la rememoración: el que deja una opinión verdadera (“sueño” del esclavo) y el que logra la ciencia. La característica esencial de la opinión, incluso la verdadera, es su inestabilidad: nace sin red de apoyo y puede escapar del alma. La epistêmê, por contraste, es una concatenación de proposiciones —desmós—, un encadenamiento que garantiza estabilidad. El movimiento que transforma una dóxa en epistêmê es un razonamiento causal o aítias logismós: una fundamentación que ata las opiniones entre sí y revela el porqué de la verdad. Bravo subraya que, en el Menón, la diferencia es, por tanto, primordialmente lógica: continuidad en objetos, discontinuidad en el modo de aprehensión (grado de articulación argumental).
+### II. La dóxa y la epistêmê que se hallan en juego
+Bravo plantea que el Menón opera en un registro epistemológico: la doctrina de la ἀνάμνησις (*anámnēsis*, «rememoración») y el ejemplo geométrico sitúan la discusión en el terreno del conocimiento teórico (Men. 81d–87b, 85c–98a). La «opinión verdadera» que encuentra el esclavo es un resultado de investigación y puede orientar la acción, pero nace sin que el sujeto conozca sus fundamentos (nace «como un sueño», 85c9). En la República V, por contraste, la discusión se inscribe en una teoría de la realidad: la oposición entre el filósofo (amante de la verdad) y el amante de espectáculos (φιλόδοξος, amante de apariencias) remite a una ontología según la cual hay objetos propiamente cognoscibles (las Formas) y objetos «entre» el ser y el no‑ser. Bravo concluye que en ambos diálogos δόξα ≈ opinión y ἐπιστήμη ≈ ciencia, pero el plano de confrontación es distinto (teórico en Menón; ontológico en República).
 
-#### III. La imagen de Dédalo y la explicación del desmós
-Bravo explica con calma la imagen de las estatuas de Dédalo: esculturas “liberadas” que parecen moverse y deben ser atadas para sostenerlas. La analogía ilumina la tesis socrática: las opiniones son como estatuas sueltas (no están “atadas” por demostración), y sólo cuando quedan atadas por el razonamiento causal (desmós) adquieren la firmeza del conocimiento. El aítias logismós en el Menón no remite todavía a una Teoría de las Formas: es un procedimiento de fundamentación (tipo geométrico) que transforma opiniones verdaderas en conocimiento mediante explicación causal y deducción. Bravo insiste en que en el Menón el objeto permanece el mismo durante la transición: la diferencia es de grado (qué y por qué).
+### III. La tesis de la diferencia (tradición presocrática y primeros recursos platónicos)
+Bravo rastrea antecedentes: Parménides ya distingue la vía de la ἀλήθεια y la vía τῆς δόξης; Jenófanes y Protágoras contribuyen a la polaridad entre lo opinable y lo cognoscible. En el Gorgias Platón reconoce la diferencia: la creencia puede ser verdadera o falsa mientras que la ἐπιστήμη es siempre verdadera (Gorg. 454d). En el Menón la diferencia es aceptada con seguridad (Men. 98b), pero Platón se muestra inseguro sobre el criterio exacto que la separa; ahí queda una «cuestión abierta» que dará lugar a la reelaboración ontológica de la República.
 
-#### IV. República V: giro al criterio ontológico (objetos distintos)
-En la República V Platón introduce la división tripartita de la realidad: ser absoluto (Formas), no‑ser absoluto (nada) y lo intermedio (particulares). De esta tripartición deriva un principio clave: la misma cosa no puede ser objeto de ciencia y de opinión al mismo tiempo; cada facultad tiene su objeto. Aquí la distinción se apoya en un criterio ontológico: la epistêmê corresponde a lo que es en sí (Formas), la dóxa a los seres intermedios que “oscilan” entre ser y no‑ser. Bravo señala que Platón conecta además un criterio psicológico/efectual (infalibilidad vs falibilidad; resistencia a la persuasión) pero que el núcleo novedoso es la separación por objetos. El resultado es que aquello que en el Menón podía ser primero objeto de opinión y luego de ciencia (mismo objeto) ahora se divide: ciencia y opinión no comparten objeto.
+### IV. Los fundamentos de la distinción
+Bravo organiza el análisis en dos subapartados: los criterios del Menón y los de la República V, y muestra cómo divergen.
 
-#### V. Críticas y tensionamientos: por qué Platón no demuestra la división tripartita
-Bravo retoma la discusión exegetica: el argumento de República V para identificar los sensibles como “entre el ser y el no‑ser” se apoya en que los particulares participan de predicados contrarios (bello/feo, grande/pequeño). Bravo y los exégetas citados (Cross‑Woozley) dicen que ese paso es un argumento débil: la participación en predicados relacionales no convierte a X en “ser y no‑ser” en sentido ontológico. En consecuencia, la correlación estricta entre tres órdenes del ser y tres estados cognitivos (ciencia / ignorancia / opinión) no queda demostrada. Bravo concluye que la diferencia de criterios entre Menón y República se explica, sobre todo, porque en el Menón no está desarrollada la Teoría de las Formas; así, lo que en Menón es un problema lógico‑epistemológico, en la República se presenta ya como un problema ontológico.
+- Los criterios del Menón: estabilidad lógica y δεσμός  
+  En el Menón la clave es que la ἐπιστήμη posee estabilidad y concatenación de proposiciones (δεσμός, *desmós*): el conocimiento va acompañado de demostración (Timeo 51e) y se funda en un «razonamiento causal» (αὐτὸς λόγισμός). La δόξα, incluso la verdadera, aparece desconectada, inestable (ásper ônar, «como un sueño», Men. 85c9), y por ello susceptible de escapar del alma (Men. 98a–98b). No obstante, Bravo subraya la sofisticación del Menón: en el ámbito práctico la opinión verdadera puede ser tan eficaz como la ciencia para guiar la acción (Men. 97b–c), y Sócrates admite que una opinión verdadera, si se mantiene, acierta siempre (Men. 97c9). El Menón plantea, en consecuencia, una continuidad metodológica: la interrogación dialéctica ata las opiniones verdaderas y las convierte en ciencia; la diferencia es, en gran medida, de grado y de estructura lógica.
 
-#### VI. Matices: Timeo, Filebo, auxiliares y guardianes
-Bravo añade matices que muestran continuidad y saltos. El Timeo enfatiza origen (didaskalía vs peíthein), estructura (demostración vs ausencia de demostración) y comportamiento ante la persuasión (inconmovible vs modificable), ampliando los criterios psicológicos. En la República, la distinción política (Guardianes = ciencia; Auxiliares = opinión respecto al mantenimiento del Estado) muestra la aplicación práctica de la separación ontológica. Bravo recuerda que el Filebo recupera elementos del Menón cuando distingue ciencias que tratan lo perecedero y lo eterno, lo que relativiza la exclusividad del dominio de la ciencia sobre las Formas.
+  Bravo examina las interpretaciones que leen en Menón ya la Teoría de las Formas (Ihm, Hoerber), y contrasta esa lectura con otras (Bluck, Lafrance) que entienden el horizonte epistemológico del diálogo como geométrico y matemático: la αὐτὸς λόγισμός no apunta necesariamente a la Forma sino al proceso de fundamentación que transforma una serie de opiniones en conocimiento. Bravo se inclina por esta lectura: en el Menón aún no hay la ontología transcendente de la República.
 
-### Conceptos clave (4 niveles)
+- Los criterios de la República V: efectos psicológicos y criterio ontológico  
+  En la República Bravo distingue dos recursos argumentales. Primero, el criterio de los efectos: estados mentales distintos (tὰ πάθη τῆς ψυχῆς) —la ciencia sería ἀναμάρτητον (infalible), la opinión no necesariamente; el Timeo matiza origen y resistencia a la persuasión (Rep. V, Timeo 51e). Bravo observa que estas diferencias psicológicas no son irrelevantes y que no contradicen necesariamente el Menón, pues ambos reconocen rasgos de estabilidad/fragilidad.
 
-#### *Dóxa*: polisemia y estatuas de Dédalo
+  Segundo, y decisivo en la República, el criterio ontológico: Platón divide la realidad en tres órdenes —lo que existe absolutamente (τὸ παντελὲς ὄν), lo que no es (μὴ ὄν), y lo intermedio (ἐν μέσῳ) que oscila entre ser y no‑ser (Rep. V, 477a–479e)—. De ahí se obtiene la correlación: las Formas son objetos de ciencia (γνῶσις), los particulares objetos de opinión (δόξα). Bravo reproduce la formulación famosa: «la misma cosa no puede ser a la vez objeto de ciencia y de opinión» (Rep. 478b). 
 
-1. **Intuición:** *Dóxa* a veces es “lo que aparece” (objetivo) y a veces “lo que yo opino” (subjetivo). En el *Menón* manda el segundo. Las opiniones verdaderas son como estatuas de Dédalo: si no las atás, se escapan.
-2. **Definición precisa:** Bravo: en el *Menón* el rasgo que diferencia opinión verdadera y ciencia no es el objeto (puede ser el mismo: el camino, el cuadrado) sino la *estabilidad*. El *desmós* (concatenación) y el *aitías logismós* (razonamiento de la causa) atan la opinión. Criterio *lógico*.
-3. **Ejemplos / contraejemplos:** El esclavo tiene opiniones verdaderas “como en sueño”. El guía a Larisa que acierta sin poder explicar. Contraejemplo: tratar ya el *Menón* como si cada facultad tuviera *objetos* distintos (*República*).
-4. **En el examen:** Si te piden Dédalo, hablá de atadura, no de “las opiniones son falsas”.
+  Aquí Bravo despliega sus objeciones: (1) la prueba que Platón ofrece para identificar los particulares con seres «entre» el ser y el no‑ser (participación en predicados contrarios) es endeble: muchos predicados son relacionales y no afectan el ser de los objetos; Cross y Woozley han señalado que el argumento en 479a–b es pobre. (2) Platón infiere el criterio ontológico a partir del criterio psicológico (efectos sobre la mente) sin argumentar explícitamente la inferencia; esto deja la correlación débil. (3) hay una tensión interna: en el Menón un mismo objeto geométrico puede ser objeto primero de opinión y luego de conocimiento; en la República la identidad del objeto impide esa doble pertenencia. Bravo atribuye la discrepancia a la evolución ontológica de Platón: la Teoría de las Formas, plenamente desarrollada en la República, no figura aún con ese estatuto en el Menón.
 
-#### Criterio ontológico (*República* V)
+### V. Conclusión argumentativa del autor
+Bravo concluye que la evolución de criterios —del lógico/epistémico en el Menón al ontológico en la República— es explicable por la aparición y consolidación de la Teoría de las Formas en la obra platónica. Sin embargo, insiste en una crítica práctica: Platón no demuestra de modo convincente su división tripartita de la realidad ni la exclusividad radical de objetos para la ciencia y la opinión; por tanto, la separación ontológica entre doxa y epistêmê queda teóricamente insuficiente. En otras palabras: la explicación epistemológica del Menón (concatenación, δεσμός) y la explicación ontológica de la República no son simplemente dos maneras compatibles de decir lo mismo, sino que obedecen a presupuestos distintos y a momentos distintos de la doctrina platónica.
 
-1. **Intuición:** Ya no es “el mismo cuadrado, ahora atado”. Es: la ciencia mira un tipo de cosa (Formas / ser absoluto); la opinión, otra (particulares a medio camino entre ser y no-ser); la ignorancia, el no-ser.
-2. **Definición precisa:** “La misma cosa no puede ser a la vez objeto de ciencia y de opinión” (478b). Tripartición: ser → ciencia; no-ser → ignorancia; *metaxú* → opinión. Bravo atribuye el cambio de criterio a que en el *Menón* **no** está (aún) la Teoría de las Formas.
-3. **Ejemplos / contraejemplos:** Forma de lo Bello vs cosas bellas-y-feas. Auxiliares: opinión sobre cómo conservar la ciudad; guardianes: ciencia. *Filebo*: parece volver al *Menón* al dejar que la ciencia se ocupe también de lo que nace y muere.
-4. **En el examen:** El giro de criterio es el hueso del artículo. Sin “lógico vs ontológico” no hay respuesta.
-
-#### El “mal argumento” de los sensibles
-
-1. **Intuición:** Que Simón sea alto respecto de uno y bajo respecto de otro no prueba que Simón “sea y no sea” en sentido fuerte. Son predicados *relacionales*, no una contradicción ontológica.
-2. **Definición precisa:** Bravo (con Cross-Woozley) objeta que Platón no demuestra la tripartición: de “los sensibles admiten contrarios” no se sigue que *sean y no sean*. Por eso la correlación estricta facultades/objetos queda sin prueba.
-3. **Ejemplos / contraejemplos:** *Timeo*: ciencia y opinión difieren por origen (enseñanza vs persuasión), estructura (con/sin demostración) y resistencia a ser convencido. Eso es psicológico, no demuestra la ontología tripartita.
-4. **En el examen:** Podés reconstruir la tesis de Platón *y* la crítica de Bravo. No las fusiones.
-
-### No confundir
-| A | B | Trampa |
-| --- | --- | --- |
-| Menón: epistêmê = concatenación lógica | República: epistêmê = aprehensión de Formas | Confundir el criterio lógico (estructura del saber) con el criterio ontológico (naturaleza del objeto). |
-| Opinión verdadera (Menón) | Opinión inestable (Rep.) | Pensar que “verdadera = científicamente asentada” automáticamente; en Menón una opinión verdadera puede ser útil y estable mientras se mantenga pero no es explicación. |
-| Predicados contrarios (relacionales) | Contradicción ontológica (ser y no‑ser) | Afirmar que la presencia de predicados opuestos prueba que lo sensible “no es” es una inferencia inválida según Bravo. |
-| Rememoración + razonamiento geométrico | Teoría madura de las Formas | Leer el Menón ya con la ontología de la República es anacrónico: falta la tesis de Formas en el Menón. |
-
-### Esquemas argumentales (accesorio)
-Prosa: El Menón plantea la diferencia dóxa/epistêmê en términos de estructura cognitiva: la opinión es suelta, la ciencia está “atada” por demostración. El procedimiento que transforma una dóxa en epistêmê es el interrogatorio socrático que desata la rememoración y produce un aítias logismós. En la República, la argumentación se desplaza: lo decisivo no es si las proposiciones están atadas, sino qué tipo de entidad se aprehende; la epistêmê trata Formas, la dóxa trata los particulares metaxú.
-
-Tabla de polaridades (Menón → República):
-| Razón / Rasgo | Menón (criterio lógico) | República V (criterio ontológico) |
-| --- | --- | --- |
-| Objeto | mismo objeto (p. ej. problema geométrico) | objetos distintos (Formas vs particulares) |
-| Estructura | desmós / demostración necesaria para epistêmê | ciencia como acceso a ser absoluto (Formas) |
-| Psicología | opinión inestable, útil en acción | opinión intermedia, ligada a lo que oscila entre ser y no‑ser |
-| Ejemplo | línea del cuadrado duplicador | Forma de la Belleza vs bellas cosas particulares |
-
-Mapa mental (periodos × centro de interés)
-| Texto | Centro intelectual | Problema central |
-| --- | --- | --- |
-| Menón | Epistemología (modelo geométrico) | ¿Cómo pasar de la opinión verdadera a la ciencia? (desmós / aítias logismós) |
-| Timeo | Psicología epistemológica | Origen y resistencia: enseñanza vs persuasión; demostración vs ausencia de demostración |
-| República V | Ontología | ¿Qué objetos corresponden a ciencia y opinión? (tripartición ser/metaxú/no‑ser) |
-
-### Puente a lo que sigue
-Leer el Teeteto para confrontar cómo Platón interroga “qué es la ciencia” (epistêmê autó ti estin) y validar la separación epistemológica; leer el Timeo para ver desarrollo de los criterios de origen y estructura; leer el Filebo para observar el retorno al problema de ciencias aplicadas a lo que nace y muere. Consultar la guía de la clase: [clase 05: preguntas sobre Bravo (2009)][guide]. Para repasar el Menón desde la óptica de Devereux y el resumen previo: [Devereux (Menón)][devereux] · [Resumen Menón][menon_res]. Preparar ejercicios del parcial: [Parcial 1][parcial1].
-
-### Autotest (preguntas para practicar)
-1. ¿Qué significa dóxa en el Menón: objetivamente (“lo que aparece”) o subjetivamente (opinión)? ¿Por qué importa la distinción?  
-2. Explica la analogía de las estatuas de Dédalo y cómo ilustra la inestabilidad de la opinión.  
-3. ¿Qué es el desmós según el Menón y cómo funciona el aítias logismós para convertir una opinión verdadera en ciencia?  
-4. ¿Cómo define la República V los objetos de la ciencia y de la opinión? Enumera la tripartición ontológica y su correlato cognitivo.  
-5. ¿Cuál es la crítica principal de Bravo al argumento platónico que identifica a los sensibles con seres “entre” ser y no‑ser?  
-6. ¿Cómo se reconcilian (si es que se reconcilian) los criterios de Menón y República? ¿Qué papel juega la Teoría de las Formas?  
-7. ¿Qué aportes del Timeo y del Filebo ayudan a matizar la distinción dóxa/epistêmê?
-
-(Usá estas preguntas como base para responder en formato ensayo de 10–15 líneas por pregunta.)
+### Autotest
+- ¿Qué sentidos fundamentales de δόξα distingue Bravo y cuál predomina en el Menón?  
+- ¿Qué significa δεσμός (*desmós*) en el Menón y por qué lo asocia Platón con ἐπιστήμη? Cite Men. 98a.  
+- ¿Por qué la opinión verdadera puede ser tan útil como la ciencia en el Menón? ¿Qué límite práctico le atribuye Menón? (Men. 97b–c)  
+- Explique el argumento de la República V que vincula los objetos (Formas / particulares) con los estados cognitivos (ciencia / opinión). ¿Qué objeción le hace Bravo?  
+- ¿Cómo justifica Bravo la diferencia entre los criterios de Menón y República?  
+- ¿En qué punto Bravo considera que Platón fracasa al fundamentar su doctrina ontológica?
 
 ### Una página para el examen
-La distinción platónica entre dóxa y epistêmê cambia de criterio entre Menón y República. En el Menón la diferencia es lógica‑epistemológica: la epistêmê es desmós (concatenación demostrativa) y la dóxa es inestable, un producto mental que puede ser verdadera pero no fundamentada. La memoria y el interrogatorio socrático (anámnēsis + aítias logismós) convierten opiniones en conocimiento sin cambiar el objeto. En la República V Platón propone un criterio ontológico: la ciencia aprehende Formas (ser absoluto), la opinión aprehende particulares metaxú; por ello “la misma cosa no puede ser a la vez objeto de ciencia y de opinión”. Bravo señala que la defensa ontológica de Platón (la tripartición del ser) no está demostrada —el argumento que invoca predicados contrarios en los sensibles es débil— y que la discrepancia entre Menón y República responde a la ausencia de la Teoría de las Formas en el Menón. Timeo y Filebo ofrecen matices (origen, demostración, persuasión; y ciencias de lo perecedero y lo eterno). Clave para el parcial: distinguir criterio lógico vs criterio ontológico y poder criticar el argumento sobre los sensibles.
+Bravo sostiene que Platón mantiene la distinción entre δόξα y ἐπιστήμη pero cambia el fundamento de la separación entre el Menón y la República: en el Menón la diferencia es principalmente lógica‑epistemológica —la ἐπιστήμη es una cadena (δεσμός) de proposiciones articuladas por un razonamiento causal que asegura estabilidad; la δόξα, aun siendo verdadera, nace desconectada y por eso es inestable—; en la República la distinción se vuelve ontológica: la ciencia tiene por objeto los seres absolutos (las Formas), la opinión los seres intermedios (los particulares), de modo que la «misma cosa» no puede ser simultáneamente objeto de ciencia y de opinión; Bravo concluye que esta reelaboración obedece a la emergencia de la Teoría de las Formas en la etapa republicana, pero que Platón no demuestra satisfactoriamente la tripartición de la realidad ni la correlación estricta entre objetos y estados cognitivos, con lo que la separación formal de doxa y epistêmê queda argumentativamente frágil.
 
-### Comentario / dudas + Vínculo con la cursada
-Comentario: Bravo ofrece una lectura clara y didáctica que obliga a separar fases del pensamiento platónico: no hiperespecializar el Menón con las categorías ontológicas maduras de la República. Duda frecuente en alumnos: ¿puede una opinión organizada (por ejemplo, heurística profesional) alcanzar estatus de epistêmê sin referirse a Formas? La discusión lleva a instrumentos comparativos de la cátedra: comparar con Ryle y Russell (citados por Bravo) y con la lectura próxima del Teeteto. Material de apoyo: [clase 05: preguntas sobre Bravo (2009)][guide] · [README Historia Antigua](../../README.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).
+### Comentario / dudas
+Bravo sirve para la clase 5 (Macías) porque plantea si la diferencia doxa/epistêmê es de grado (Menón) o de naturaleza (República). Guía: [preguntas clase 5][guía]. Anterior: [Devereux 1978](../devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad/resumen.md). Duda para seminario: si el Menón admite que una opinión verdadera «acierta siempre mientras siga siendo verdadera», ¿cómo se entiende la infalibilidad exclusiva de la ciencia en la República? ¿Cambio de vocabulario o cambio ontológico? Pasajes: Men. 97c–98a y Rep. V 477–479.
 
+[guía]: ../../bibliografia/practica/complementario/clase_05_guia_preguntas_bravo_2009.pdf  
 [pdf]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf
 [p1]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=1
-[p2]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=2
-[p3]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=3
-[p4]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=4
-[p5]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=5
-[p6]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=6
-[p7]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=7
-[p8]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=8
-[p9]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=9
-[p10]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=10
-[p11]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=11
-[p12]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=12
-[p13]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=13
-[p14]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=14
-[p15]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=15
-[p16]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=16
-[p17]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=17
 
-[guide]: ../../bibliografia/practica/complementario/clase_05_guia_preguntas_bravo_2009.pdf
-[devereux]: ../devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad/resumen.md
-[menon_res]: ../platon_menon_laques_losada/menon_185_210.md
-[parcial1]: ../../examenes/parciales/
+[p5]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=5

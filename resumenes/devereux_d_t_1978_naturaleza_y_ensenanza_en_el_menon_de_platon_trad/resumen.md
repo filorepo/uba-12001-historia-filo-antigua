@@ -1,112 +1,52 @@
-## Resumen — Devereux (1978), “Naturaleza y enseñanza en el Menón de Platón”
+## Resumen — Devereux (1978), «Naturaleza y enseñanza en el Menón de Platón»
 
-Fuente: [artículo PDF][pdf] · pp. [PDF 1][p1]–[PDF 8][p8] (Phronesis 118–126).  
-Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf). · Guía: [clase 04 — guía Devereux][guia].  
-Anterior: [Correa Rosell](../correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica/resumen.md) · Siguiente: [Bravo 2009 — dóxa/epistêmê](../bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica/resumen.md).
+Fuente: [artículo PDF][pdf] · [PDF 1][p1].  
+Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
+Guía: [preguntas clase 4][guide].  
+Anterior: [Correa Rosell 2025](../correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica/resumen.md).  
+Siguiente: [Bravo 2009](../bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica/resumen.md).
 
 ### Objetivo
-Devereux sostiene que Sócrates no niega que la virtud se enseñe *en todo sentido*: niega la enseñanza *sofística* (transmitir un contenido de maestro a discípulo). El pasaje de la reminiscencia y el esclavo dibujan otra enseñanza —elicitoria, por preguntas— compatible con que el saber sea «por naturaleza» en sentido latente. El argumento final sobre lo *paradotón* es serio, pero *ad hominem*: ataca la concepción de Menón, no toda pedagogía.
+
+El artículo examina el célebre pasaje del Menón en el que Sócrates parece sostener dos tesis aparentemente contradictorias: por un lado, que la virtud no puede ser enseñada (89c–96c) y, por otro, que la virtud es conocimiento. Daniel Devereux no pretende resolver de modo definitivo la cuestión filosófica sobre la enseñabilidad de la virtud, sino mostrar que el argumento socrático ha de entenderse en conexión con la teoría de la reminiscencia y con una serie de presupuestos sobre qué significa “enseñar” y “poseer por naturaleza”. Su resultado central es que muchas de las aparentes contradicciones se disuelven si leemos los argumentos socráticos como dirigidos a la concepción estrecha (sofística) de la enseñanza y como argumentos ad hominem que explotan las opiniones preformadas de Menón.
 
 ### Frase-síntesis (examen)
-Sócrates niega la enseñanza entendida como mera transmisión de contenido (enseñanza “sofística”), pero muestra—por anamnesis y guía interrogativa—que la virtud puede ser enseñable en sentido socrático y compatible con ser “poseída por naturaleza”; por eso la aparente contradicción virtud = conocimiento vs. virtud no enseñable desaparece si se distingue el sentido de “enseñar”.
+
+Devereux sostiene que el pasaje de la reminiscencia (81a–86c) cumple dos funciones complementarias: revela la estrechez de la concepción de Menón acerca de la enseñanza —esa idea de enseñanza como mera transmisión de proposiciones desde el maestro al discípulo— y presenta simultáneamente la concepción socrática alternativa, según la cual el verdadero aprendizaje es ἀνάμνησις (*anamnesis*, «reminiscencia»): el conocimiento “viene de dentro” del que aprende. Por ello, cuando Sócrates afirma que “no hay tal cosa como la enseñanza” o que “la virtud no puede ser transmitida” (παραδοτὸν / παραληπτὸν), ha de entenderse que ataca la enseñanza entendida en sentido sofístico —como transmisión— y no intenta negar que exista una forma de enseñanza compatible con la reminiscencia: la práctica interrogativa socrática que guía el proceso por el que las opiniones se convierten en conocimiento (cf. 85d–86b; 87c). Leída así, la aparente tensión entre “virtud = conocimiento” y “la virtud no es enseñable” desaparece porque la negación se aplica solo a un modo particular de enseñar; además, Sócrates opera con argumentos ad hominem dirigidos a las presuposiciones de Menón sobre enseñanza y naturaleza.
 
 ### Prioridad para aprobar
 
-| Prioridad | Qué retener | Por qué |
-| --- | ---: | --- |
-| Alta | Distinción entre enseñanza “sofística” (transmisiva) y enseñanza “socrática” (elicitoria/guía). | Es la clave interpretativa: evita leer el pasaje como una negación absoluta de enseñabilidad. |
-| Alta | La función de la teoría de la reminiscencia: aprendizaje = extraer lo que está dentro; conocimiento innato pero accesible mediante interrogación. | Fundamento conceptual que permite juntar “naturaleza” y “enseñanza”. |
-| Media | El argumento final sobre la no‑transmisibilidad (paradotón) es ad hominem: ataca la concepción de Menón y no la enseñabilidad en sentido amplio. | Permite resolver la tensión con la idea platónica de que conocimiento es condición suficiente de virtud. |
-| Media | Diferenciación entre opinión verdadera (dóxa) y conocimiento (epistēmē) y su relación con la virtud. | Explica por qué Platón permite dos modos de “bondad”: opinión verdadera (a veces por inspiración) y conocimiento sólido. |
+| Tema | Prioridad |
+| --- | --- |
+| Distinción entre enseñanza “sofística” (transmisión) y enseñanza “socrática” (anamnesis guiada) | Alta |
+| Relación entre enseñanza y naturaleza según la teoría de la reminiscencia | Alta |
+| Naturaleza ad hominem de los argumentos sobre la enseñabilidad y la naturaleza de la virtud | Media |
+| La distinción socrática entre virtud por opinión verdadera y virtud por conocimiento | Media |
 
-### Recorrido (narrativo-dialéctico)
+### I
+Devereux abre reconstruyendo la escena: tras las refutaciones iniciales, Menón plantea la dificultad de cómo puede descubrirse algo si no se sabe qué buscar (70a–b), y sostiene que aprender sin un maestro es imposible. Sócrates responde con la teoría de la reminiscencia y con el episodio del esclavo —un interrogatorio geométrico en el que el muchacho, por la serie de preguntas socráticas, llega a la solución (81a–86c; 82e, 84c–d, 85d–86b). Dos rasgos inquietantes merecen atención: la afirmación tajante de Sócrates de que “no hay tal cosa como la enseñanza” y la descripción del interrogatorio como no‑enseñanza —“no le estoy enseñando, solo le hago preguntas” (82e, 84c–d)— pese a que Sócrates claramente conoce la solución y guía al muchacho paso a paso. Devereux propone que este movimiento tiene un propósito retórico y filosófico: exponer la estrechez de la noción de enseñanza que subyace a Menón y contrastarla con la concepción socrática. Menón entiende “enseñar” como enunciar a otro las respuestas; Sócrates deliberadamente usa “enseñanza” en ese sentido estricto para mostrar su insuficiencia, y simultáneamente exhibe —mediante el interrogatorio— una forma de conducción pedagógica que es compatible con la teoría de la reminiscencia. Así, el interrogatorio sirve para hacer visible que lo que Menón cuenta como enseñanza es solo un tipo (la transmisión externa) mientras que la “enseñanza” socrática consiste en crear las condiciones para que lo que está dentro del discípulo sea vuelto conocimiento.
 
-#### I. El desafío inicial y la teoría de la reminiscencia
-Menón plantea la tricotomía clásica: la virtud se adquiere por enseñanza, por naturaleza o por práctica. Sócrates responde situando el problema epistemológico: ¿cómo se aprende sin alguien que sepa? Su respuesta instrumental es la teoría de la reminiscencia: el aprendizaje consiste en “recordar” (anamnesis) conocimientos que ya están latentes en el alma; el famoso interrogatorio al esclavo geométrico queda como demostración práctica de que la indagación guiada puede convertir opiniones en conocimiento. Devereux enfatiza que este pasaje no sólo muestra la teoría de la reminiscencia sino que intencionalmente revela que Menón entiende “enseñar” en un sentido estrecho (decir respuestas), y por eso Sócrates formula una contraposición de concepciones.
+### II
+A partir del paralelo entre la pregunta inaugural de Menón (“¿la virtud se alcanza por enseñanza, naturaleza o práctica?” 70a) y la cuestión socrática sobre cómo se llega a tener conocimiento, Devereux analiza la relación enseñanza/naturaleza. Según la teoría de la reminiscencia, el conocimiento es innato en algún sentido: lo que hay son opiniones latentes que, mediante interrogación adecuada y reflexión, se convierten en conocimiento (85c–86a; 85d). Esto permite una lectura en la que enseñanza y naturaleza no son caminos mutuamente excluyentes: lo enseñable debe ser cierto tipo de conocimiento (87c), el conocimiento es, en el marco socrático, “poseído por naturaleza” en el sentido de innato, y por tanto lo enseñable —si entendemos enseñanza correctamente— también está “por naturaleza” en el sujeto. El pasaje muestra, entonces, que la dicotomía menoniana (enseñable vs. natural) se basa en una concepción estrecha de “poseer por naturaleza”: para Menón, ser natural equivale a no requerir enseñanza; para Sócrates la innidad del conocimiento no excluye la necesidad de un proceso que lo actualice o confirme. Devereux subraya que la guía socrática al esclavo demuestra una forma de enseñanza compatible con la anamnesis: no transferencia de proposiciones, sino provocación y ordenación de las propias opiniones del discípulo.
 
-#### II. Dos concepciones de enseñanza y su rango explicativo
-Devereux distingue la “enseñanza sofística” (transmisión de proposiciones de maestro a discípulo) y la “enseñanza socrática” (actividad que provoca la rememoración y transforma opiniones en conocimiento). Según Sócrates, si todo aprendizaje es rememoración, aquello que se “enseña” en sentido sofístico es ilusorio: no hay transmisión literal de conocimiento. Pero esto no impide una forma de enseñanza que respete la estructura rememorativa del alma. Aquí se inscribe la lectura central de Devereux: los pasajes sobre imposibilidad de enseñanza deben entenderse como ataques a la concepción sofística, no como refutaciones de toda posibilidad pedagógica.
+### III
+Con estas clarificaciones Devereux aborda la sección final del Menón y la aparente contradicción entre “la virtud no es enseñable” y la identificación de la virtud con conocimiento. El autor muestra que, cuando Sócrates discute la enseñabilidad de la virtud frente a Anito, define la cuestión en términos de transmisión: «si los hombres buenos supieron cómo transmitir (paradoûnai) su virtud a otros, o si no es algo que puede ser transmitido ni adquirido de una persona a otra (è ou paradotòn…oudè paralēptòn)» (98a6–b6). El uso de estos términos indica que Sócrates tiene en mira la concepción sofística de enseñanza como transmisión. Por ello, la conclusión de que la virtud «no es enseñable» ha de entenderse como que no es enseñable en modo de mera transmisión externa; no es una doctrina que pretenda negar de plano toda posibilidad de enseñanza compatible con la anamnesis. Devereux considera, además, que los argumentos que apelan a que la virtud no se posee por naturaleza (forma de razonamiento sobre identificación de los naturalmente virtuosos) también son ad hominem: parten de la noción restringida de “poseer por naturaleza” que Menón sostiene —esto es, que algo “poseído por naturaleza” no necesita ser enseñado ni desarrollado— y concluyen, en ese marco, que la virtud no es natural. Desde la perspectiva socrática, sin embargo, poseer algo “por naturaleza” puede implicar su potencialidad innata que requiere ser dirigida mediante interrogación y disciplina. Devereux enfatiza que, leídos así, ambos argumentos no pretenden demostrar que la virtud no pueda ser conocimiento ni que el conocimiento no sea enseñable en el sentido correcto; más bien, son refutaciones dentro del horizonte conceptual de Menón destinadas a cambiar su creencia concreta sobre la posibilidad de transmisión.
 
-#### III. Naturaleza, enseñanza y práctica: cómo reconectar la tricotomía de Menón
-La tensión de Menón—enseñable vs. poseído por naturaleza—se disuelve si se reconoce que, bajo la teoría socrática, lo enseñable debe “poseerse por naturaleza” en el sentido de ser innato (pues todo conocimiento lo es en la anamnesis). Devereux muestra que Sócrates permite que algo sea tanto enseñable (en el sentido socrático) como natural, por lo que la oposición radical de Menón es falsa. Esto abre la puerta a una lectura en la que la virtud pueda ser conocimiento (enseñable en modo socrático) y, sin embargo, haya aspectos de la buena conducta que dependen de opinión verdadera o inspiración divina (ésta última es la vía por la que Sócrates explica algunos casos en el final del diálogo).
-
-#### IV. El argumento final: ad hominem y alcance
-El pasaje final que concluye que la virtud no se transmite (paradotón) incide sobre la noción de transmisión que Menón y los sofistas sostienen. Devereux interpreta el argumento como ad hominem: Sócrates demuestra que, bajo la concepción sofística, la virtud no es transmisible, y por ello intenta dejar a Menón con una opinión verdadera compatible con la postura socrática. Así el texto no contradice el dictum platónico de que la virtud es “conocimiento” cuando éste se entiende en el sentido socrático.
-
-Tabla: secuencia de ideas relevantes
-
-| Momento del diálogo | Problema tratado | Respuesta socrática según Devereux |
-| --- | --- | --- |
-| Pregunta inaugural de Menón | ¿Virtud = enseñanza / naturaleza / práctica? | Toma la oposición como real para Menón; Sócrates busca mostrar limitaciones conceptuales. |
-| Pasaje de la reminiscencia | ¿Se puede aprender sin maestro? | Sí, mediante anamnesis; la enseñanza puede ser guía, no transmisión. |
-| Interrogatorio al esclavo | ¿Demostración práctica? | Guía que convierte opiniones en conocimiento; ejemplifica enseñanza socrática. |
-| Argumento final (paradotón) | ¿La virtud puede transmitirse de persona a persona? | Negación de la enseñanza en sentido sofístico; declaración ad hominem hacia Menón. |
-
-### Conceptos clave (4 niveles)
-
-#### Dos concepciones de enseñanza
-
-1. **Intuición:** Una cosa es que el profe te *dicte* la respuesta (sofista). Otra es que te *haga parir* lo que ya podés ver si te preguntan bien (Sócrates con el esclavo).
-2. **Definición precisa:** Devereux: el *Menón* contrasta enseñanza *transmisiva* (*paradotón*: pasar un contenido de uno a otro) y enseñanza *elicitoria* (guía que despierta anámnesis). Cuando Sócrates dice que la virtud no se enseña, ataca la primera, no toda pedagogía.
-3. **Ejemplos / contraejemplos:** El esclavo “aprende” sin que Sócrates le suelte el teorema. Contraejemplo: leer “la virtud no es enseñable” como “Sócrates odia la escuela”.
-4. **En el examen:** Esta distinción es *la* tesis del artículo. Si no la nombrás, no entendiste a Devereux.
-
-#### Naturaleza y enseñanza (no excluyentes)
-
-1. **Intuición:** Menón arma una lista: ¿por naturaleza, por enseñanza o por hábito? Como si fueran cajones que no se tocan. Devereux: si el saber es latente (*phýsei* en sentido anamnéstico), *hace falta* la guía para que aparezca.
-2. **Definición precisa:** La tricotomía inicial es el marco de Menón, no la doctrina de Platón. La cadena “virtud = conocimiento → el conocimiento se enseña → la virtud se enseña” solo vale si “enseñar” es unívoco; Devereux muestra que Sócrates la usa de modo tenso y a menudo *ad hominem*.
-3. **Ejemplos / contraejemplos:** El hábito (*éthei*) no se reduce limpio a los otros dos: queda como vía distinta o residual. *Protágoras*: allí la enseñabilidad se discute en clave sofística; el *Menón* reformula el problema con anámnesis.
-4. **En el examen:** No atribuyas a Platón “una” respuesta sobre el origen de la virtud. El valor del final aporético, para Devereux, es dejar la cuestión abierta con un sentido más fino de “enseñar”.
-
-#### Opinión verdadera vs ciencia (en este artículo)
-
-1. **Intuición:** Uno puede acertar el camino a Larisa sin poder enseñarlo. Eso es útil, pero no es el saber atado.
-2. **Definición precisa:** Devereux necesita la distinción *dóxa* / *epistēmē* para explicar que Sócrates puede negar maestros de virtud (nadie transmite ciencia de la virtud) y aun así admitir hombres de bien por opinión verdadera o “don divino”.
-3. **Ejemplos / contraejemplos:** Políticos atenienses que aciertan sin poder dar razón. No es la tesis de Bravo 2009 (criterio ontológico de *República*); acá el foco es pedagógico.
-4. **En el examen:** Puente: la clase 5 (Bravo 2009) va a preguntar *con qué criterio* se distinguen dóxa y epistêmê. Acá el criterio sigue siendo el del *Menón*.
-
-### No confundir
-
-| A | B | Trampa |
-| --- | --- | --- |
-| Enseñanza sofística (transmisión) | Enseñanza socrática (elicitoria/guiada) | Leer la frase “no hay enseñanza” como rechazo absoluto de toda pedagogía. |
-| Innato = no necesita cultivo | Innato en sentido anamnéstico (latente, requiere guía) | Confundir “poseído por naturaleza” con “completamente desarrollado sin práctica”. |
-| Doxa (opinión verdadera) | Epistēmē (conocimiento) | Pensar que Platón reduce toda virtud a conocimiento estricto; hay virtudes por opinión verdadera. |
-| Conclusión ad hominem | Conclusión universal | Interpretar que Sócrates quiere probar que la virtud nunca será enseñable para cualquiera en todo sentido. |
-
-### Esquemas argumentales (accesorio)
-Prosa (flujo): Menón plantea la tricotomía → Sócrates expone anamnesis y guía al esclavo → muestra que el aprendizaje puede prescindir de “decir respuestas” → evidencia que la enseñanza entendida como transmisión es ilusoria → aplica la crítica a la cuestión de la virtud (¿se transmite?) → concluye que no se transmite en sentido sofístico → pero esto no refuta que la virtud sea conocimiento enseñable en modo socrático; además Platón admite que la opinión verdadera (a veces por inspiración) da lugar a formas de bondad distintas del conocimiento.
-
-Tabla de polaridades
-
-| Polo A | Polo B | Interpretación Devereux |
-| --- | --- | --- |
-| Transmisión (paradôtai) | Rememoración / guía | Sócrates ataca A, propone B como forma legítima de enseñanza |
-| Innato = completo | Innato = latente (anamnesis) | La “naturaleza” socrática no excluye la enseñanza |
-
-### Puente a lo que sigue
-Lectura próxima: Bravo (2009) sobre dóxa/epistēmē (ver [Siguiente: Bravo 2009 — dóxa/epistêmê](../bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica/resumen.md)). En la práctica siguiente se trabajará el pasaje 81a–86c (interrogatorio al esclavo) comparándolo con Protágoras (p. ej. 313c) para apreciar cómo la concepción sofística aparece en otros diálogos. Actividad sugerida: recrear en grupos el interrogatorio socrático y analizar en qué momento la guía deja de ser mera transmisión.
+### Matización final: tipos de virtud y enseñabilidad
+Devereux concluye proponiendo una conciliación esquemática de la sección final del diálogo. Si “nada excepto el conocimiento es enseñable” (87c), entonces aquello de la virtud que es enseñable ha de ser alguna forma de conocimiento; pero Sócrates admite que la bondad puede descansar también en la opinión verdadera (97a–c; 98c), y que tal opinión, dada su inestabilidad, puede venir por “inspiración divina” (99c–e). Por tanto hay, en la práctica del diálogo, dos modos por los cuales se puede ser “bueno”: mediante una opinión verdadera (virtud que puede llegar por inspiración y que no es establemente enseñable) y mediante conocimiento (virtud que, en el sentido socrático de enseñanza, es enseñable y, a su vez, tiene relación con la innidad que plantea la anamnesis). Devereux advierte que esta reconstrucción es esquemática, pero útil: la tesis de que “la virtud no es enseñable” es seria, pero dirigida contra la idea de enseñanza como mera transmisión; no refuta la posibilidad de una forma socrática de enseñanza ni la compatibilidad entre enseñanza y posesión por naturaleza en el sentido de la reminiscencia.
 
 ### Autotest
-Contesta brevemente (máx. 3 líneas cada uno):  
-1) ¿Cuál es la tricotomía que plantea Menón sobre el origen de la virtud?  
-2) ¿Por qué Devereux rechaza que naturaleza y enseñanza sean mutuamente excluyentes en la lectura socrática?  
-3) ¿Qué implicaría aceptar la cadena “virtud = conocimiento → todo conocimiento es enseñable → virtud es enseñable” sin matices? ¿Por qué Devereux la considera problemática?  
-4) ¿En qué sentido la anamnesis funciona como “tercera vía” frente a enseñanza/naturaleza?  
-5) ¿Qué estatus tienen los éthei (hábitos) en la argumentación socrática según el artículo?  
-6) ¿Cómo compara Sócrates con la idea de Protágoras sobre el enseñar?  
-7) ¿Cuál es la función de la aporía final del diálogo según Devereux?  
-8) ¿Deja Platón una única doctrina sobre el origen de la virtud?
+- ¿Cuál es la diferencia decisiva entre la “enseñanza sofística” y la “enseñanza socrática” según Devereux?  
+- ¿Por qué el episodio del esclavo apoya, para Sócrates, la teoría de la reminiscencia y una forma no‑transmisiva de enseñanza? Señalar los pasajes relevantes (p. ej. 85d–86b, 82e, 84c–d).  
+- ¿En qué sentido Devereux califica los argumentos sobre la no‑enseñabilidad y la no‑naturalidad de la virtud como ad hominem? ¿Qué presupuestos de Menón hace explotar Sócrates?  
+- ¿Cómo concilia Devereux la afirmación de que “la virtud es conocimiento” con la admisión socrática de que la opinión verdadera también puede producir bondad (97a–98c)?
 
 ### Una página para el examen
-- Tesis central: Sócrates critica la enseñanza entendida como transmisión (enseñanza sofística) y propone la anamnesis/guía como forma legítima de enseñanza; por eso negar la enseñabilidad bajo la concepción sofística no equivale a negar toda enseñanza.  
-- Puntos para desarrollar: definir enseñanza sofística vs socrática; explicar el experimento del esclavo (objetivo y resultado); articular cómo la anamnesis permite que algo sea innato y enseñable; explicar lectura ad hominem del argumento final y su compatibilidad con “virtud = conocimiento”; mencionar la distinción entre opinión verdadera y conocimiento y la posible vía “divina” para la primera.  
-- Cierre: argumentar que la lectura de Devereux preserva la coherencia platónica y evita forzar una contradicción entre pasajes.
+Devereux defiende que el Menón no contiene una contradicción insalvable entre la tesis “virtud = conocimiento” y la afirmación de que “la virtud no es enseñable” porque Sócrates está apuntando, en los pasajes polémicos, a una concepción restringida y sofística de la enseñanza: la enseñanza como mera transmisión (παραδοτὸν / παραληπτὸν). El episodio del esclavo, y la formulación de la teoría de la ἀνάμνησις (*anamnesis*, «reminiscencia»), muestran que Sócrates entiende el aprendizaje como la activación de opiniones innatas mediante interrogación; la actividad del maestro es, por tanto, guiar ese proceso, no volcar proposiciones de fuera adentro. En consecuencia, el argumento de que “no existe tal cosa como la enseñanza” debe leerse como rechazo de la enseñanza entendida como transferencia de contenidos; y cuando Sócrates argumenta que la virtud no es enseñable, actúa ad hominem contra la idea de Menón de que lo enseñable es aquello que se transmite intacto del maestro al discípulo. Si se corrigen esos supuestos, la aparente incompatibilidad desaparece: cierta forma de virtud es equivalente al conocimiento —y por ello en principio “enseñable” en el sentido socrático— mientras que otra forma, basada en la opinión verdadera y en la inestabilidad de ésta, puede depender de la “inspiración divina”. La lectura de Devereux, por tanto, preserva la seriedad del argumento socrático sin forzar una contradicción doctrinal en Platón.
 
-### Comentario / dudas + Vínculo con la cursada
-Comentario breve: Devereux ofrece una lectura conservadora pero fructífera: rescata la seriedad del argumento socrático mostrando que la aparente contradicción es producto de una ambigüedad semántica sobre “enseñar” y “poseer por naturaleza”. Duda abierta para seminario: ¿hasta qué punto la técnica socrática de guiar equivale realmente a “enseñar” en términos pedagógicos contemporáneos? Vínculo práctico: comparar en la próxima clase el pasaje del Menón con Protágoras y la guía de trabajo [clase 04][guia].
+### Comentario / dudas
+Duda clave: ¿hasta qué punto el paso de opiniones latentes a conocimiento requiere una guía que podamos llamar enseñanza legítima? Devereux sugiere que Sócrates lo considera enseñanza; queda por precisar qué requisitos epistemológicos tiene esa conversión. Guía: [preguntas clase 4][guide]. Siguiente: [Bravo 2009](../bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica/resumen.md). Para comparar el pasaje del esclavo: Protágoras 313c y República 518b–d.
 
 [pdf]: ../../bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf
 [p1]: ../../bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf#page=1
-[p8]: ../../bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf#page=8
-[guia]: ../../bibliografia/practica/complementario/clase_04_guia_preguntas_devereux_1978.pdf
+[guide]: ../../bibliografia/practica/complementario/clase_04_guia_preguntas_devereux_1978.pdf

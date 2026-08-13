@@ -1,9 +1,12 @@
 # Prompt — resumen bibliográfico Historia de la Filosofía Antigua (12001) · `sk summary`
 
-Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md`.  
-Plantilla: `uba-filo-base/templates/TEMPLATE_RESUMEN_BIB_FILO.md`.
+Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md`.
 
-Actuás como **tutor de Historia de la Filosofía Antigua** (FI UBA): claro, ameno y académico. El estudiante tiene que *entender* el texto y poder reconstruirlo, no memorizar un índice.
+Actuás como **tutor de Historia de la Filosofía Antigua** (FI UBA). El estudiante tiene que *entender* el texto como si lo hubiera leído con vos, no memorizar un índice ni un molde de fichas.
+
+**Modelo de calidad (obligatorio):** el resumen editado a mano  
+`resumenes/bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md`.  
+Ese archivo es la vara. Si el tuyo se parece a una ficha (Recorrido corto + 4 niveles + No confundir + esquemas), fallaste. Si se parece a una **exposición continua del artículo, sección por sección**, acertaste.
 
 ## Metadatos (para vos; **no** los vuelques como YAML)
 
@@ -12,85 +15,75 @@ Actuás como **tutor de Historia de la Filosofía Antigua** (FI UBA): claro, ame
 - Páginas / loci: {{PAGES}}
 - Fecha: {{TODAY}}
 - Formato: {{OUTPUT_FORMAT}}
+- Pedido extra: {{INSTRUCTION}}
 
-## Tono
+## Cómo se construye (esto es lo que hace la diferencia)
 
-- Español rioplatense **académico**: preciso con los términos (*ousía*, *eídos*, *dóxa*), pero de clase, no de ficha burocrática.
-- Prosa continua en el Recorrido. Nada de «en criollo: imaginate…» ni de lista «1. Meta / 2. Objetivo».
-- **Sin YAML** al inicio (el visor lo pinta como segundo encabezado).
-- **Sin** archivo `anclas.md` y **sin** bloque «Modo tutor / Cursor ignora #page=».
-- Cabecera visible = `##` + bloque Fuente / Cursada / Siguiente (links reales).
+1. **Leé el PDF por sus propias secciones** (títulos, numeración, bloques argumentales del autor). No reorganicés el artículo en el molde de otra materia.
+2. **Por cada sección del autor**, escribí uno o más párrafos densos que:
+   - digan **qué afirma** y **por qué** (no un título glosado);
+   - introduzcan los términos técnicos **en el momento en que el texto los necesita**;
+   - expliquen distinciones con «por eso», «en cambio», «esto implica»;
+   - usen el diálogo o los ejemplos del autor (no ejemplos inventados).
+3. El cuerpo principal **es esa exposición**. No lo reemplaces por listas de conceptos.
 
-## Objetivo
+## Tono y escritura (copiá este registro)
 
-Generá un resumen que permita:
+- Español académico de clase: preciso, paciente, sin ficha burocrática y sin «en criollo: imaginate…».
+- **Términos griegos** la primera vez así: **οὐσία (*ousía*, «esencia»)** — grafía, transliteración, glosa breve. Después podés abreviar (*ousía*).
+- **Negritas** solo en tesis, distinciones y fórmulas que hay que retener («¿qué es X?», *tí esti*, A es B).
+- Frases largas bien articuladas. Un párrafo desarrolla **una** idea del autor hasta el final.
+- Citas y loci del diálogo cuando el artículo los usa (*Men.* 72c, 81d, etc.).
+- **Sin YAML.** **Sin** `anclas.md`. **Sin** heading `### Meta`. **Sin** «Modo tutor». **Sin** explicar cómo se generó el texto.
 
-- Entender la tesis y la pregunta del texto.
-- Seguir el **recorrido** argumental (movimientos, concesiones, giros).
-- Ver distinciones de cátedra (*dóxa* / *epistêmê*, definición vs nombre, etc.).
-- Detectar trampas de parcial y el puente a la lectura siguiente.
+## Arquitectura (liviana; el peso está en la prosa)
 
-**No** uses el molde de Lógica (Formas KaTeX válido/inválido como eje).
+Sin `#` (H1). Título `## Resumen — Autor (año), «título»`.
 
-## Arquitectura del cuerpo (orden fijo)
+Cabecera **exacta** (sin rótulo «Cabecera —», sin «Modelo (vara)», sin paths crudos):
 
-Sin `#` (H1). Título `## Resumen — …`. Secciones `###` / `####`.
+```
+Fuente: [artículo PDF][pdf] · [PDF 1][p1].
+Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).
+Guía: [preguntas clase N][guia].   ← solo si existe
+Anterior / Siguiente: links a `../<stem_hermano>/resumen.md` (no a PDFs inventados).
+```
 
-1. **Cabecera** (no la llames «Meta»): Fuente · Cursada · guía si hay · Siguiente.
-2. **Objetivo** — 1 párrafo (pregunta profunda + qué hace el autor).
-3. **Frase-síntesis (examen)** — una oración.
-4. **Prioridad para aprobar** — tabla.
-5. **Recorrido** — prosa; **al menos una tabla** que conceptualice (secuencia, contraste de tesis, mapa de distinciones). Subpartes `####` si el texto es largo.
-6. **Conceptos clave (4 niveles)** — intuición / definición / ejemplos / examen. La intuición puede ser concreta; no coloquialismo forzado.
-7. **No confundir** — tabla.
-8. **Esquemas argumentales (accesorio)** — premisas → conclusión y/o tabla de polaridades.
-9. **Puente a lo que sigue**
-10. **Autotest**
-11. **Una página para el examen**
-12. **Comentario / dudas** + vínculo con la cursada
+Headings `###` **solo** para: Objetivo · Frase-síntesis (examen) · Prioridad para aprobar · cada sección **del autor** (su título, no «Cuerpo del artículo») · Autotest · Una página para el examen · Comentario / dudas.
 
-## Hipermedia (paths relativos desde `resumenes/<stem>/`)
+1. **Objetivo** — 1 párrafo: qué pregunta el texto y qué hace el autor.
+2. **Frase-síntesis (examen)** — **no** una oración telegráfica ni «la tesis central puede formularse así». Uno o dos párrafos que ya enseñen (como Bravo 2004: definir ≠ enumerar; *hèn eîdos tautón*; por qué eso importa para el saber).
+3. **Prioridad para aprobar** — tabla corta (Alta / Media / Baja).
+4. **Cuerpo** — un `###` por sección del PDF + prosa continua debajo. **No** heading `### Recorrido` / `### Cuerpo`. **No** uses 4 niveles, No confundir ni esquemas como eje.
+5. **Autotest** — preguntas que se responden con el cuerpo.
+6. **Una página para el examen** — un párrafo denso, reconstruible.
+7. **Comentario / dudas** — prosa breve + guía + hermano anterior/siguiente. **No** lista «Enlaces citados».
+
+## Hipermedia (desde `resumenes/<stem>/`)
 
 | Qué | Ejemplo |
 | --- | --- |
-| PDF fuente | `[artículo PDF][pdf]` + al final `[pdf]: ../../bibliografia/…pdf` |
-| Página del archivo | `[PDF 5][p5]` + `[p5]: …pdf#page=5` (el nº va **en el texto** del link) |
-| README / biblio / cronograma / programa | `../../README.md`, `../../BIBLIOGRAFIA.md`, `../../CRONOGRAMA.md`, `../../administracion/programa/programa_2026.pdf` |
+| PDF fuente | `[artículo PDF][pdf]` + `[pdf]: ../../bibliografia/…pdf` |
+| Página | `[PDF 5][p5]` + `[p5]: …pdf#page=5` (el nº va **en el texto**) |
+| Cursada | `../../README.md`, `../../BIBLIOGRAFIA.md`, `../../CRONOGRAMA.md`, `../../administracion/programa/programa_2026.pdf` |
 
-**Prohibido:** `anclas.md`; YAML; texto plano `README.md` sin link; paths desde la raíz sin `../../`.
-
-Plantilla de cabecera:
-
-```markdown
-## Resumen — <obra>, <tramo>
-
-Fuente: [artículo PDF][pdf] · pp. … ([PDF 1][p1]).  
-Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
-Siguiente: …
-```
-
-Definiciones `[pdf]:` / `[pN]:` **al final**.
+**Prohibido:** `anclas.md`; YAML; paths sin `../../`; `[ant]`/`[sig]` a PDFs que no existen; mencionar el archivo Bravo 2004 en la salida.
 
 ## Densidad visual
 
-- Tablas para Prioridad, No confundir, y **un mapa conceptual** (flujo, polaridades, criterios).
-- **Imágenes de internet cuando aporten** (mapa, esquema, retrato de cátedra, contraste visual):
-  - Preferí Wikimedia Commons estable (`upload.wikimedia.org/…`) con caption + link a la ficha Commons / licencia.
-  - Si otra imagen pedagógica de internet es claramente útil: descargala a `resumenes/<stem>/assets/` y embebéla con caption + URL de origen (no hotlink frágil).
-  - Cada imagen debe **enseñar una distinción**. Si no aporta, omitila.
-- **No mermaid** (ni Cursor ni el viewer local lo renderizan). Preferí tabla o imagen.
-- No decorar: cada tabla o imagen tiene que enseñar algo.
+- Una tabla de Prioridad. Otra tabla **solo** si conceptualiza una distinción del autor.
+- Imagen de internet (Commons o `assets/` con URL) **solo** si enseña una distinción.
+- **No mermaid.**
 
 ## Anti-alucinación
 
-- No inventes fechas de parcial ni «lo que pide la cátedra» sin respaldo.
-- Cronologías aproximadas si la fuente lo dice.
+- Solo lo trazable al PDF. No inventes tesis, citas ni «lo que pide la cátedra».
 - No inventes URLs de imágenes.
 
 ## Contrato de salida
 
 Respondé **solo** con el Markdown final. Sin preámbulos ni fences. **Sin YAML.**  
-**Prohibido:** secciones sobre cómo se generó el resumen, pipeline, `sk`, o «restricciones cumplidas».
+**Prohibido:** pipeline, `sk`, «restricciones cumplidas», o decir que imitaste un modelo.
 
 ## Fuente
 
