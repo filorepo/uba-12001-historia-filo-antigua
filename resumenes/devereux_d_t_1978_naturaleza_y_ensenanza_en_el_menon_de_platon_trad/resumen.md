@@ -1,28 +1,11 @@
----
-materia: "12001"
-perfil: filosofia
-fuente: bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf
-paginas: "PDF 1–8 (Phronesis 118–126)"
-unidad: 4
-tipo: resumen-bib
-titulo_fuente: "Devereux, D. T. (1978), «Naturaleza y enseñanza en el Menón de Platón» (trad. Fente y Mignelli), Phronesis 23(2), pp. 118–126."
-capitulo_o_seccion: "Phronesis 23(2), pp. 118–126"
----
-
 ## Resumen — Devereux (1978), “Naturaleza y enseñanza en el Menón de Platón”
 
-Fuente: [artículo PDF][pdf] · pp. [PDF 1][p1]–[PDF 8][p8] (Phronesis 118–126) · [mapa de anclas](anclas.md).  
+Fuente: [artículo PDF][pdf] · pp. [PDF 1][p1]–[PDF 8][p8] (Phronesis 118–126).  
 Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf). · Guía: [clase 04 — guía Devereux][guia].  
 Anterior: [Correa Rosell](../correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica/resumen.md) · Siguiente: [Bravo 2009 — dóxa/epistêmê](../bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica/resumen.md).
 
-> Modo tutor (perfil filosofía): entender · reconstruir el argumento · trampas de parcial · puente a lo que sigue.  
-> Eje: **tesis + recorrido dialéctico**. No molde de Lógica.  
-> Cursor: el visor PDF interno ignora `#page=`. Usá el nº **PDF N** del link.
-
-Explicar la interpretación de Devereux sobre la postura socrática en el Menón respecto de si la virtud puede enseñarse, mostrando que el pasaje de la reminiscencia traza un contraste deliberado entre dos concepciones de la enseñanza (la “sofística”/transmisiva y la “socrática”/elicitoria) y que, correctamente entendido, Sócrates no pretende negar la enseñabilidad de la virtud simpliciter sino sólo la posibilidad de transmitirla como los sofistas sostienen.
-
 ### Objetivo
-Releer el pasaje del interrogatorio al esclavo y la conclusión final del Menón para: 1) precisar qué tipo de enseñanza Sócrates supone incompatible con el conocimiento; 2) mostrar cómo la teoría de la reminiscencia permite conciliar que el conocimiento sea innato y, a la vez, enseñable en un sentido socrático; 3) rehabilitar el argumento socrático como serio pero ad hominem frente a Menón.
+Devereux sostiene que Sócrates no niega que la virtud se enseñe *en todo sentido*: niega la enseñanza *sofística* (transmitir un contenido de maestro a discípulo). El pasaje de la reminiscencia y el esclavo dibujan otra enseñanza —elicitoria, por preguntas— compatible con que el saber sea «por naturaleza» en sentido latente. El argumento final sobre lo *paradotón* es serio, pero *ad hominem*: ataca la concepción de Menón, no toda pedagogía.
 
 ### Frase-síntesis (examen)
 Sócrates niega la enseñanza entendida como mera transmisión de contenido (enseñanza “sofística”), pero muestra—por anamnesis y guía interrogativa—que la virtud puede ser enseñable en sentido socrático y compatible con ser “poseída por naturaleza”; por eso la aparente contradicción virtud = conocimiento vs. virtud no enseñable desaparece si se distingue el sentido de “enseñar”.
@@ -123,11 +106,7 @@ Contesta brevemente (máx. 3 líneas cada uno):
 ### Comentario / dudas + Vínculo con la cursada
 Comentario breve: Devereux ofrece una lectura conservadora pero fructífera: rescata la seriedad del argumento socrático mostrando que la aparente contradicción es producto de una ambigüedad semántica sobre “enseñar” y “poseer por naturaleza”. Duda abierta para seminario: ¿hasta qué punto la técnica socrática de guiar equivale realmente a “enseñar” en términos pedagógicos contemporáneos? Vínculo práctico: comparar en la próxima clase el pasaje del Menón con Protágoras y la guía de trabajo [clase 04][guia].
 
-Anclas (definiciones para navegación interna)
-- Este resumen forma parte de la unidad 4 de la materia y está referenciado en el índice de resúmenes del módulo.
-
 [pdf]: ../../bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf
 [p1]: ../../bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf#page=1
 [p8]: ../../bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf#page=8
 [guia]: ../../bibliografia/practica/complementario/clase_04_guia_preguntas_devereux_1978.pdf
-[mapa de anclas]: anclas.md

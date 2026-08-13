@@ -1,29 +1,12 @@
----
-materia: "12001"
-perfil: filosofia
-fuente: bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf
-paginas: "PDF 1–20 (LOGOS 97–116)"
-unidad: 4
-tipo: resumen-bib
-titulo_fuente: "Benavides, C. (2025), «La memoria como saber olvidado: notas sobre la anámnesis platónica», LOGOS 145, pp. 97–116."
-capitulo_o_seccion: "LOGOS 145, pp. 97–116"
----
-
 ## Resumen — Benavides (2025), «La memoria como saber olvidado: notas sobre la anámnesis platónica»
 
-Fuente: [artículo PDF][pdf] · pp. [PDF 1][p1]–[PDF 19][p19] · [mapa de anclas](anclas.md).  
+Fuente: [artículo PDF][pdf] · pp. [PDF 1][p1]–[PDF 19][p19].  
 Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
 Guía docente / práctica: [clase 02 — preguntas y guía][guia].  
 Anterior: [Bravo 2004](../bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md) · Siguiente: [Correa Rosell](../correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica/resumen.md).
 
-> Modo tutor (perfil filosofía): entender · reconstruir el argumento · trampas de parcial · puente a lo que sigue.  
-> Eje: **tesis + recorrido dialéctico**. No molde de Lógica.  
-> Cursor: el visor PDF interno ignora `#page=`. Usá el nº **PDF N** del link.
-
-Benavides ofrece una lectura tutorial y unificada de la ἀνάμνησις (anámnēsis; gr. ἀνάμνησις) en tres diálogos cardinales de Platón —Menón, Fedón y Fedro— para extraer su significado filosófico: la memoria como forma de saber «olvidado» y la relación íntima entre rememoración, olvido e inmortalidad del alma. El artículo combina reconstrucción textual (citando ejemplos), lectura mítica y atención a experimentos socráticos (el esclavo geométrico) para mostrar cómo la anámnēsis opera como solución a la paradoja erística y como fundamento epistemológico y antropológico en Platón. [artículo PDF][pdf] · [PDF 1][p1].
-
 ### Objetivo
-Explicar qué entiende Platón por ἀνάμνησις y cómo esa doctrina resuelve la paradoja socrática sobre la búsqueda del saber; además, clarificar la conexión entre rememoración, teorías de las Ideas, y la inmortalidad del alma, distinguiendo anámnēsis de otros fenómenos (opinión, ὑπόμνησις, aprendizaje sensible) y mostrando las implicaciones para la práctica pedagógica (método mayéutico).
+Benavides lee la anámnesis (*ἀνάμνησις*) en *Menón*, *Fedón* y *Fedro* como un mismo gesto: buscar y aprender son recordar un saber latente, no implantar datos. El artículo reconstruye la paradoja erística, el experimento del esclavo, la distinción simple/compuesto y la crítica a la escritura como *hypómnēsis*, y sostiene que el olvido (saber latente o extravío) es condición del recuerdo.
 
 ### Frase-síntesis (examen)
 La búsqueda y el aprendizaje no son sino ἀνάμνησις: recordar un saber latente en el alma (no aprendido ahora) que la indagación y la pregunta despiertan; por ello el olvido y la rememoración configuran dos momentos del mismo saber.
@@ -130,11 +113,7 @@ Comentario tutor: Benavides realiza una lectura equilibrada: no reduce la anámn
 
 Vínculo con la cursada y materiales: revisá la [guía de práctica][guia] para las preguntas de aula; compará con el debate aristotélico recomendado en la bibliografía para el próximo parcial.
 
-Anclas / notas internas:
-- Este resumen vive en carpeta: resumenes/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica/.  
-- Actualizar si se incorporan ≥3 loci de página: crear/editar anclas.md local.
-
-Bibliografía citada en el artículo (selección tomada de Benavides): Platón (Menón, Fedón, Fedro, Teeteto, República, Fedro, etc.); estudios modernos: Cambiano, Farieta, Lledó, Nikulin, Molina.
+Bibliografía citada en el artículo (selección tomada de Benavides): Platón (Menón, Fedón, Fedro, Teeteto, República); estudios modernos: Cambiano, Farieta, Lledó, Nikulin, Molina.
 
 [pdf]: ../../bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf
 [p1]: ../../bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf#page=1

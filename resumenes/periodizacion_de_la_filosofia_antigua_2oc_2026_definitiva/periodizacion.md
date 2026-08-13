@@ -1,23 +1,8 @@
----
-materia: "12001"
-perfil: filosofia
-fuente: bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf
-paginas: "1-26"
-unidad: null
-tipo: resumen-bib
-titulo_fuente: "Ficha de clase — Periodización de la filosofía antigua (Fierro & Soares, 2ºc 2026)"
-capitulo_o_seccion: "Ficha completa (criterios + panorámica de períodos)"
----
-
 ## Resumen — Periodización de la filosofía antigua
 
-Fuente: [ficha PDF][pdf] · pp. [1][p1]–[26][p26] · [mapa de anclas](anclas.md) · audio: [`periodizacion_….mp3`](periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.mp3).  
+Fuente: [ficha PDF][pdf] · pp. [1][p1]–[26][p26] · audio: [`periodizacion_….mp3`](periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.mp3).  
 Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf) · [presentación](../../administracion/ficha_presentacion_materia_2c2026.pdf).  
 Siguiente: lectura activa de fuentes (Homero/Hesíodo; selección preplatónica; prácticos Macías).
-
-> Modo tutor (perfil filosofía): entender · reconstruir el argumento · trampas de parcial · puente a lo que sigue.  
-> Eje: **tesis + recorrido dialéctico**. No molde de Lógica.  
-> **Cursor:** el visor PDF interno **ignora** `#page=`. Usá el nº **PDF N** del link.
 
 ### Objetivo
 

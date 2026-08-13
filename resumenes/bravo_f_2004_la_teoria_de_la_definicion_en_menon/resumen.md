@@ -1,34 +1,14 @@
----
-materia: "12001"
-perfil: filosofia
-fuente: bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.pdf
-paginas: "PDF 1–36 (libro 49–84)"
-unidad: 4
-tipo: resumen-bib
-titulo_fuente: "Bravo, F. (2004), «Teoría de la definición en el Menón», en Eúnoia. Estudios de filosofía antigua, Bogotá, UNAL, pp. 49–84."
-capitulo_o_seccion: "pp. 49–84 · Eúnoia"
----
+## Resumen — Bravo (2004), «Teoría de la definición en el Menón»
 
-## Resumen — Bravo (2004), "Teoría de la definición en el Menón"
-
-Fuente: [artículo PDF][pdf] · pp. libro 49–84 ([PDF 1][p1]) · [mapa de anclas](anclas.md).  
+Fuente: [artículo PDF][pdf] · pp. libro 49–84 ([PDF 1][p1]).  
 Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
-Guía de trabajo complementaria: [guía de preguntas][guia].  
-Relacionado: [Resumen Menón 70b–80a](../platon_menon_laques_losada/menon_185_210.md).  
+Guía: [preguntas clase 1][guia].  
+Relacionado: [Menón 70b–80a](../platon_menon_laques_losada/menon_185_210.md).  
 Siguiente: [Benavides (2025)](../benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica/resumen.md).
 
-> Modo tutor (perfil filosofía): entender · reconstruir el argumento · trampas de parcial · puente a lo que sigue.  
-> Eje: **tesis + recorrido dialéctico**. No molde de Lógica.  
-> **Cursor:** el visor PDF interno **ignora** `#page=`. Usá el nº **PDF N** del link.
-
-Explicar cómo Bravo lee en el Menón una "teoría de la definición": qué objeto busca definir, con qué fines cognoscitivos, qué método utiliza Sócrates allí (y en qué medida apunta ya al procedimiento platónico de género y diferencia), qué reglas formales y materiales rigen la definición y cómo se confronta todo eso con posturas nominalistas/antiplatónicas como la de Antístenes.
-
 ### Objetivo
-Ofrecer un resumen crítico y didáctico que permita:
-- identificar la doble meta de la definición en el Menón (semántica y lógico-epistemológica);
-- reconstruir el método socrático en el diálogo (catarsis + indagación) y su tensión con el método platónico (reunión + división);
-- exponer las reglas formales (claridad, evitación de términos superfluos, contexto teórico aceptado) y materiales (holon vs mórion, identidad, omni/soli definito);
-- situar la discusión frente a la crítica de Antístenes y concluir por qué "nombrar" no es aún "conocer".
+
+Bravo lee en el *Menón* una teoría de la definición: no un catálogo de virtudes, sino la búsqueda de la *ousía* / *eídos* que permite pasar de la opinión a la ciencia. El artículo pregunta qué se define, con qué fines (semántico y lógico-epistemológico), con qué método (catarsis + inducción socrática, en tensión con la reunión/división platónica) y por qué eso choca con el nominalismo de Antístenes, para quien solo cabe «A es A».
 
 ### Frase-síntesis (examen)
 En el Menón la definición no es sólo poner nombre: es descubrir la οὐσία (ousía) —el ἕν εἶδος ταὐτόν— que permite pasar de la doxa a la ἐπιστήμη; Sócrates practica una inducción dirigida a extraer esa unidad a partir de los casos, declara las reglas que hacen correcta una definición y abre la vía a la definición platónica por género y diferencia, todo ello en tensión con una radical negación de universales (Antístenes: "A es A").
@@ -45,7 +25,13 @@ En el Menón la definición no es sólo poner nombre: es descubrir la οὐσί�
 | Baja | Debate con Antístenes ("A es A") | Trasfondo histórico; menos central que el método en el *Menón*. |
 
 ### Recorrido
-En criollo: imaginate que querés saber "qué es la justicia" no para poner una etiqueta, sino para poder razonar a partir de eso —por ejemplo, si se puede enseñar—. En el Menón Sócrates insiste en que antes de poder responder "cómo" o "por qué" algo ocurre (el cómo se adquiere la virtud; si es enseñable), hay que saber "qué es" eso sobre lo que se pregunta. Ese "qué" en el diálogo no es una lista de ejemplos ni una descripción parcial: es una característica única, idéntica en todos los casos, que confiere a las cosas su ser como miembros de una misma especie. Bravo muestra que Platón llama a ese objeto οὐσία (ousía) o εἶδος (eîdos): en lenguaje corriente, la "esencia" o "lo que algo es", y pide que la definición formule esa esencia —una definición quid rei, no sólo quid nominis.
+
+La pregunta de Menón («¿se enseña la virtud?») parece práctica. Bravo muestra que Sócrates la trata como un problema de definición: sin saber *qué es* la virtud no se puede decidir *cómo* se adquiere. Ese «qué» no es una lista de ejemplos ni una descripción parcial: es una característica única, idéntica en todos los casos. Platón la llama οὐσία (*ousía*) o εἶδος (*eídos*): la esencia que una definición *quid rei* (de la cosa) debe formular, no un mero *quid nominis* (del vocablo).
+
+| Pregunta | Nivel | Qué pide Sócrates |
+| --- | --- | --- |
+| ¿Se enseña? ¿cómo se adquiere? | *poîon* (de qué calidad / cómo es) | Prematura |
+| ¿Qué es la virtud? | *tí esti* | *Ousía* / *eídos* uno e idéntico |
 
 Entrando en los fines, Bravo distingue dos metas: una semántica —determinar la extensión de un término general, es decir, a quiénes les cabe el predicado— y otra lógico-epistemológica —dar la premisa necesaria para construir conocimiento demostrativo sobre el definiendum (por ejemplo, deducir su enseñabilidad). Sócrates, y con él Platón, pretenden que la definición haga ambas cosas: aprehender la unidad (para la extensión) y dar el fundamento causal/formal (para la razón por la cual eso es lo que es).
 
@@ -103,12 +89,12 @@ Prosa explicativa (flujo principal):
 
 Tabla de polaridades (resumen visual)
 
-Polaridad | Menón / Sócrates | Antístenes / sofistas
----|---:|---
-Objeto de definición | unidad universal (εἶδος/οὐσία) | solo individuos / nombres
-Método | inducción dirigida + análisis conceptual | enumeración / tautología
-Función epistemológica | premisa para la ciencia (διδόναι λόγον) | nombre = conocimiento (según sofistas), pero para Antístenes solo A es A
-Resultado buscado | definición real-esencial | a lo sumo ὄνομα o serie de nombres
+| Polaridad | Sócrates / *Menón* | Antístenes |
+| --- | --- | --- |
+| Objeto | unidad universal (*eídos* / *ousía*) | solo individuos / nombres |
+| Método | inducción dirigida + análisis conceptual | enumeración / tautología |
+| Función | premisa para la ciencia (*didónai logon*) | «A es A»; el nombre no da la esencia |
+| Resultado | definición real-esencial | a lo sumo un *ónoma* |
 
 ### Puente a lo que sigue
 Leer cómo Platón institucionaliza la definición por género y diferencia en el Sofista y cómo la teoría de las Formas se entrelaza con la anamnesis en el Fedón y la República. En la cursada, el siguiente texto que sigue esta línea histórica/argumental es Benavides (siguiente lectura). Para ejercicios prácticos: comparar la definición de figura en Menón con las primeras divisiones del Sofista y localizar la crítica aristotélica en Metafísica Z/H sobre definición.

@@ -1,28 +1,11 @@
----
-materia: "12001"
-perfil: filosofia
-fuente: bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.pdf
-paginas: "PDF 1–26 (Interpretatio 95–120)"
-unidad: 4
-tipo: resumen-bib
-titulo_fuente: "Correa Rosell, J. P. (2025), «Recordar lo eterno: una propuesta interpretativa de la anámnesis platónica», Interpretatio 10(1), pp. 95–120."
-capitulo_o_seccion: "Interpretatio 10(1), pp. 95–120"
----
-
 ## Resumen — Correa Rosell (2025), "Recordar lo eterno: una propuesta interpretativa de la anámnesis platónica"
 
-Fuente: [artículo PDF][pdf] · pp. [1][p1]–[26][p26] · [mapa de anclas](anclas.md).  
+Fuente: [artículo PDF][pdf] · pp. [1][p1]–[26][p26].  
 Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf). · Guía: [clase 03 guía preguntas][guia].  
 Anterior: [Benavides][benavides] · Siguiente: [Devereux][devereux].
 
-> Modo tutor (perfil filosofía): entender · reconstruir el argumento · trampas de parcial · puente a lo que sigue.  
-> Eje: **tesis + recorrido dialéctico**. No molde de Lógica.  
-> **Cursor:** el visor PDF interno **ignora** `#page=`. Usá el nº **PDF N** del link.
-
-Explicar y defender una lectura hermenéutica de la anámnesis platónica que la entiende como la descripción del aprendizaje: un proceso por el cual el ser humano “recuerda lo eterno” no por un viaje prenatal literal, sino mediante una relación siempre ya establecida entre pensamiento y ser inteligible (las formas). La propuesta se sitúa dentro de interpretaciones fenomenológico-hermenéuticas (Gadamer, Perl) y busca mostrar coherencia con la obra platónica y con pasajes aristotélicos relevantes.
-
 ### Objetivo
-Desplegar las presuposiciones necesarias para leer la anámnesis (estatus de las formas; relación pensamiento‑ser; papel del lenguaje y de la Forma del Bien) y ofrecer una reconstrucción que: (a) evita la lectura cronológica/prenatal literal, (b) entiende las formas como el “ser tal” en las cosas (inmanente y trascendente), y (c) presenta la anámnesis como el medio por el que el intelecto, aquí y ahora, se orienta y se aproxima a esa inteligibilidad.
+Correa Rosell lee la anámnesis como descripción del aprendizaje, no como viaje prenatal: «recordar lo eterno» es reencontrar lo *siempre ya* inteligible en la experiencia. Con Gadamer y Perl, las formas son el «ser tal» de las cosas (inmanente y trascendente a la vez). El artículo despliega esas presuposiciones —pensamiento y ser, lenguaje, Forma del Bien— y las contrasta con la lectura cronológica literal.
 
 ### Frase-síntesis (examen)
 La anámnesis platónica es el movimiento hermenéutico por el cual el sujeto, partiendo de una intuición primaria del “ser algo”, regresa y precisa ese contenido inteligible —las formas o “ser tal”— gracias a la experiencia y al lenguaje; recordar lo eterno es recuperar lo siempre presente en nuestra experiencia, no regresar a un tiempo anterior.
@@ -135,11 +118,6 @@ La anámnesis en Platón, leída hermenéuticamente, describe cómo aprendemos: 
 
 ### Comentario / dudas
 Comentario breve: esta lectura es poderosa pedagógicamente porque mantiene la fuerza explanatoria del mito sin convertirlo en una cosmología literal; permite además dialogar con la hermenéutica contemporánea y con puntos de Aristóteles sobre lo universal en el alma. Dudas frecuentes en el aula: ¿cómo explicamos pasajes donde Platón parece hablar de un ver prenatal (Fedón/Fedro)? Respuesta del autor: esos pasajes son imágenes para expresar prioridad ontológica, no cronológica. Comparación con Benavides: Benavides enfatiza más la fuerza metafísica del mito (inmortalidad como tesis central); Correa desplaza el acento hacia la estructura cognitiva y hermenéutica del aprendizaje sin negar las implicaciones éticas y metafísicas. Vínculo práctico con la cursada: preparar extractos de Menón (interrogatorio al esclavo), Fedro (mito del auriga) y Crátilo (sección sobre el nombre) para discusión guiada; usar la [clase 03 guía preguntas][guia].
-
-Anclas (definiciones rápidas)
-- [pdf]: la fuente completa.  
-- [p1]–[p26]: acceso a páginas específicas del PDF (usar el visor institucional de la cátedra para las lecturas asignadas: Menón pp. X en el PDF etc.).  
-- [mapa de anclas]: este archivo.
 
 Referencias rápidas en la cursada: Gadamer (Verdad y método; Idea of the Good), Eric D. Perl (Thinking Being), Menón, Fedro, Fedón, Crátilo; Aristóteles, Analíticos segundos y De anima.
 

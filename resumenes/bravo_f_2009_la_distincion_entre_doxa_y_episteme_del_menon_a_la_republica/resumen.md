@@ -1,28 +1,11 @@
----
-materia: "12001"
-perfil: filosofia
-fuente: bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf
-paginas: "PDF 1–17 (Apuntes Filosóficos 27–43)"
-unidad: 4
-tipo: resumen-bib
-titulo_fuente: "Bravo, F. (2009), «La distinción entre doxa y epistêmê. Del Menón a la República», Apuntes Filosóficos 34, pp. 27–43."
-capitulo_o_seccion: "Apuntes Filosóficos 34, pp. 27–43"
----
-
 ## Resumen — Bravo (2009), “La distinción entre dóxa y epistêmê. Del Menón a la República”
 
-Fuente: [artículo PDF][pdf] · pp. [PDF 1][p1]–[PDF 17][p17] · [mapa de anclas](anclas.md).  
+Fuente: [artículo PDF][pdf] · pp. [PDF 1][p1]–[PDF 17][p17].  
 Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf). · Guía: [clase 05: preguntas sobre Bravo (2009)][guide].  
 Siguiente: Teeteto · Timeo · Filebo (página de lectura sugerida en "Puente a lo que sigue").
 
-> Modo tutor (perfil filosofía): entender · reconstruir el argumento · trampas de parcial · puente a lo que sigue.  
-> Eje: **tesis + recorrido dialéctico**. No molde de Lógica.  
-> **Cursor:** el visor PDF interno **ignora** `#page=`. Usá el nº **PDF N** del link.
-
-Resumir cómo Bravo reconstruye la distinción platónica entre dóxa y epistêmê destacando que Platón cambia de criterio entre el Menón (criterio lógico: estabilidad por concatenación) y la República V (criterio ontológico: objetos distintos). Señalar por qué esta diferencia se debe a la ausencia de la Teoría de las Formas en el Menón, exponer la analogía de las estatuas de Dédalo y explicar las tensiones internas (crítica al “argumento malo” sobre los sensibles). Conectar con lecturas inmediatas (Timeo, Teeteto, Filebo) y preparar para preguntas de parcial.
-
 ### Objetivo
-Ofrecer un recorrido tutoral que permita entender por qué Bravo sostiene que la distinción dóxa/epistêmê no es unívoca en Platón: mostrar el paso de un criterio lógico-epistemológico a un criterio ontológico, explicar los conceptos técnicos (desmós, aítias logismós, metaxú) y exponer las trampas exegéticas que hay que evitar en el parcial.
+Bravo sostiene que *dóxa* y *epistêmê* no se distinguen igual en el *Menón* y en *República* V. En el primero el criterio es lógico: la ciencia está *atada* (*desmós*, *aitías logismós*); en el segundo es ontológico: ciencia y opinión tienen *objetos* distintos. Esa diferencia, para Bravo, se debe a que en el *Menón* aún no opera la Teoría de las Formas; de ahí también su crítica al «mal argumento» sobre los sensibles.
 
 ### Frase‑síntesis (examen)
 En el Menón la diferencia entre opinión y ciencia se explica lógicamente: la ciencia es una concatenación estable (desmós) de proposiciones; en la República V la diferencia es ontológica: la ciencia aprehende Formas (ser absoluto) y la opinión aprehende particulares intermedios; la incoherencia entre ambos criterios se debe a la ausencia de la Teoría de las Formas en el Menón y a un argumento defectuoso de Platón sobre la naturaleza de lo sensible.
@@ -124,7 +107,6 @@ La distinción platónica entre dóxa y epistêmê cambia de criterio entre Men
 ### Comentario / dudas + Vínculo con la cursada
 Comentario: Bravo ofrece una lectura clara y didáctica que obliga a separar fases del pensamiento platónico: no hiperespecializar el Menón con las categorías ontológicas maduras de la República. Duda frecuente en alumnos: ¿puede una opinión organizada (por ejemplo, heurística profesional) alcanzar estatus de epistêmê sin referirse a Formas? La discusión lleva a instrumentos comparativos de la cátedra: comparar con Ryle y Russell (citados por Bravo) y con la lectura próxima del Teeteto. Material de apoyo: [clase 05: preguntas sobre Bravo (2009)][guide] · [README Historia Antigua](../../README.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).
 
-Definiciones de anclas
 [pdf]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf
 [p1]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=1
 [p2]: ../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf#page=2
