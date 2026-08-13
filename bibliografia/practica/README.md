@@ -16,17 +16,17 @@ Aristóteles (*Tópicos*, *Metafísica*): el cronograma indica ediciones de refe
 
 ## `secundario/` — artículos (bloque Platón / Aristóteles)
 
-Asignados en el cronograma como material de cada clase. Faltan en el pack (sí citados en el cronograma): Bravo (2004) “Menón: la ontología de la definición…” (clase 1); Mié (2016) “Definición por división…” (clase 9).
+Asignados en el cronograma como material de cada clase. Falta en el pack (sí citado en el cronograma): Mié (2016) “Definición por división…” (clase 9). El ítem de clase 1 es Bravo (2004) «Teoría de la definición en el *Menón*» (*Eúnoia*); el *Hypnos* 2004 «ontología de la definición» del programa es otro artículo.
 
 ### Platón (*Menón*)
 
-| Archivo | Ítem | Clase cronograma |
-| --- | --- | --- |
-| [link](secundario/bravo_f_2009_la_teoria_de_la_definicion_en_menon.pdf) | Bravo (2009), “La teoría de la definición en Menón” | guía / secundario Menón |
-| [link](secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf) | Benavides (2025), “La memoria como saber olvidado…” | 2 |
-| [link](secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.pdf) | Correa Rosell (2025), “Recordar lo eterno…” | 3 |
-| [link](secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf) | Devereux (1978), “Naturaleza y enseñanza…” (trad.) | 4 |
-| [link](secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf) | Bravo (2009), “La distinción entre doxa y epistêmê…” | 5 |
+| Archivo | Ítem | Clase | Resumen | Guía |
+| --- | --- | ---: | --- | --- |
+| [link](secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.pdf) | Bravo (2004), “Teoría de la definición en el Menón” | 1 | [resumen](../../resumenes/bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md) | [preguntas](complementario/clase_01_guia_preguntas_bravo_2004.pdf) |
+| [link](secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf) | Benavides (2025), “La memoria como saber olvidado…” | 2 | [resumen](../../resumenes/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica/resumen.md) | [preguntas](complementario/clase_02_guia_preguntas_benavides_2025.pdf) |
+| [link](secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.pdf) | Correa Rosell (2025), “Recordar lo eterno…” | 3 | [resumen](../../resumenes/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica/resumen.md) | [preguntas](complementario/clase_03_guia_preguntas_correa_rosell_2025.pdf) |
+| [link](secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf) | Devereux (1978), “Naturaleza y enseñanza…” (trad.) | 4 | [resumen](../../resumenes/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad/resumen.md) | [preguntas](complementario/clase_04_guia_preguntas_devereux_1978.pdf) |
+| [link](secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf) | Bravo (2009), “La distinción entre doxa y epistêmê…” | 5 | [resumen](../../resumenes/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica/resumen.md) | [preguntas](complementario/clase_05_guia_preguntas_bravo_2009.pdf) |
 
 ### Aristóteles (*Tópicos* / *Metafísica* IV)
 
@@ -45,3 +45,4 @@ PDFs de **guía de lectura** de la bibliografía del práctico. Abrirlos para ve
 | --- | --- |
 | [link](complementario/guia_de_lectura_bibliografia_platon.pdf) | Guía / lista de lectura — bibliografía Platón (práctico Macías) |
 | [link](complementario/guia_de_lectura_bibliografia_aristoteles.pdf) | Guía / lista de lectura — bibliografía Aristóteles (práctico Macías) |
+| [clase 1](complementario/clase_01_guia_preguntas_bravo_2004.pdf) · [2](complementario/clase_02_guia_preguntas_benavides_2025.pdf) · [3](complementario/clase_03_guia_preguntas_correa_rosell_2025.pdf) · [4](complementario/clase_04_guia_preguntas_devereux_1978.pdf) · [5](complementario/clase_05_guia_preguntas_bravo_2009.pdf) | Preguntas de estudio por clase (Bloque I · Platón) |

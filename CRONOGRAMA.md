@@ -42,11 +42,11 @@ Fuente: [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion
 
 | Clase | Fecha | Tema | Texto fuente | Material complementario |
 | --- | --- | --- | --- | --- |
-| 1 | Jue 13/08/2026 | Pregunta por la virtud; definición | *Menón* 70a–79e · [resumen](resumenes/platon_menon_laques_losada/menon_185_210.md) | Bravo (2004) ontología de la definición *(falta en pack)* |
-| 2 | Jue 20/08/2026 | Aporía / paradoja del conocimiento | *Menón* 79e–84d | Benavides (2025) |
-| 3 | Jue 27/08/2026 | Reminiscencia; esclavo | *Menón* 81a–86c | Correa Rosell (2025) |
-| 4 | Jue 03/09/2026 | Naturaleza y enseñanza | *Menón* 86c–96d | Devereux (1978) |
-| 5 | Jue 10/09/2026 | Dóxa y epistêmê | *Menón* 96d–100b | Bravo (2009) dóxa/epistêmê |
+| 1 | Jue 13/08/2026 | Pregunta por la virtud; definición | *Menón* 70a–79e · [resumen](resumenes/platon_menon_laques_losada/menon_185_210.md) | [Bravo 2004 · teoría de la definición](bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.pdf) · [resumen](resumenes/bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md) · [guía](bibliografia/practica/complementario/clase_01_guia_preguntas_bravo_2004.pdf) |
+| 2 | Jue 20/08/2026 | Aporía / paradoja del conocimiento | *Menón* 79e–84d | [Benavides 2025](bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf) · [resumen](resumenes/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica/resumen.md) · [guía](bibliografia/practica/complementario/clase_02_guia_preguntas_benavides_2025.pdf) |
+| 3 | Jue 27/08/2026 | Reminiscencia; esclavo | *Menón* 81a–86c | [Correa Rosell 2025](bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.pdf) · [resumen](resumenes/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica/resumen.md) · [guía](bibliografia/practica/complementario/clase_03_guia_preguntas_correa_rosell_2025.pdf) |
+| 4 | Jue 03/09/2026 | Naturaleza y enseñanza | *Menón* 86c–96d | [Devereux 1978](bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf) · [resumen](resumenes/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad/resumen.md) · [guía](bibliografia/practica/complementario/clase_04_guia_preguntas_devereux_1978.pdf) |
+| 5 | Jue 10/09/2026 | Dóxa y epistêmê | *Menón* 96d–100b | [Bravo 2009 · dóxa/epistêmê](bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf) · [resumen](resumenes/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica/resumen.md) · [guía](bibliografia/practica/complementario/clase_05_guia_preguntas_bravo_2009.pdf) |
 | 6 | Jue 17/09/2026 | Repaso 1º parcial | — | — |
 
 ### Bloque II — Aristóteles (*Tópicos* / *Metafísica* IV)

@@ -17,3 +17,6 @@
   - Cronograma: [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf)
   - Pack: [`bibliografia/practica/`](bibliografia/practica/) · guías: [Platón](bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.pdf) · [Aristóteles](bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.pdf)
   - Contacto: Mg. Julián Macías · jmacias@uba.ar
+- [] Práctico clase 1 (13/08): *Menón* 70a–79e + Bravo (2004) teoría de la definición
+  - Fuente: [Menón Losada](bibliografia/practica/primario/platon_menon_laques_losada.pdf) · [resumen 70b–80a](resumenes/platon_menon_laques_losada/menon_185_210.md)
+  - Secundario: [Bravo 2004 PDF](bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.pdf) · [resumen](resumenes/bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md) · [guía](bibliografia/practica/complementario/clase_01_guia_preguntas_bravo_2004.pdf)

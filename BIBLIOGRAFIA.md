@@ -313,13 +313,14 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 > Pack Macías (com. 3): artículos en [`bibliografia/practica/secundario/`](bibliografia/practica/secundario/). Guía / lista: [guia_de_lectura_bibliografia_platon.pdf](bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.pdf). Cronograma: [cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf).
 
 - Bravo, Francisco, “Prioridad de la cuestión ‘¿qué es x?’”, “Método platónico”, *Teoría platónica de la definición*, Caracas, Ucv, 1985, pp. 65-86, 157-166; “La distinción entre dóxa y epistêmê…”, *Apuntes Filosóficos* 34 (2009), pp. 27-44; “Menón: la ontología de la definición…”, *Hypnos* 13 (2004), pp. 40-5.
-  - (bibliografia) [definición en Menón (2009)](bibliografia/practica/secundario/bravo_f_2009_la_teoria_de_la_definicion_en_menon.pdf) · [dóxa / epistêmê (2009)](bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf)
+  - (bibliografia) [teoría de la definición en el *Menón* (2004, *Eúnoia*)](bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.pdf) · [resumen](resumenes/bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md) · [guía clase 1](bibliografia/practica/complementario/clase_01_guia_preguntas_bravo_2004.pdf)
+  - (bibliografia) [dóxa / epistêmê (2009)](bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf) · [resumen](resumenes/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica/resumen.md) · [guía clase 5](bibliografia/practica/complementario/clase_05_guia_preguntas_bravo_2009.pdf)
   - (externo) n/a
-  - Nota: Bravo (2004) “ontología de la definición” (clase 1 Macías) **no** vino en el pack.
+  - Nota: la clase 1 Macías trabaja Bravo (2004) «Teoría de la definición…» (*Eúnoia*). El *Hypnos* 2004 «ontología de la definición» del programa **no** vino en el pack.
 - Crombie, I. A., “Hipótesis y dialéctica”, en *Análisis de las doctrinas de Platón*, Madrid, Alianza, 1979, vol. 2, pp. 521-540.
   - (externo) n/a
 - Devereux, D. T., “Naturaleza y enseñanza en el *Menón* de Platón” (trad. cátedra), *Phronesis* 23 (1978) 2, pp. 118-126.
-  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf)
+  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf) · [resumen](resumenes/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad/resumen.md) · [guía clase 4](bibliografia/practica/complementario/clase_04_guia_preguntas_devereux_1978.pdf)
   - (externo) n/a
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1990, vol. IV, pp. 251-260 (“Conocimiento y creencia verdadera”).
   - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_iv.pdf](books/william_guthrie/historia_de_la_filosofia_griega_iv.pdf)
@@ -338,9 +339,9 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Wilkes, K. V., “Conclusiones en el *Menón*”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 77-88.
   - (externo) n/a
 - Benavides, C. (2025), “La memoria como saber olvidado…” (cronograma Macías, clase 2; no figura en el programa 2026).
-  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf)
+  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf) · [resumen](resumenes/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica/resumen.md) · [guía clase 2](bibliografia/practica/complementario/clase_02_guia_preguntas_benavides_2025.pdf)
 - Correa Rosell, J. P. (2025), “Recordar lo eterno…” (cronograma Macías, clase 3; no figura en el programa 2026).
-  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.pdf)
+  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.pdf) · [resumen](resumenes/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica/resumen.md) · [guía clase 3](bibliografia/practica/complementario/clase_03_guia_preguntas_correa_rosell_2025.pdf)
 
 </details>
 
