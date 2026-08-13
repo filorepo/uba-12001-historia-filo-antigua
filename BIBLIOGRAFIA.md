@@ -30,7 +30,7 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
   - (admin) [PDF](administracion/ficha_presentacion_materia_2c2026.pdf)
 - Ficha de clase: periodización de la filosofía antigua (3/8/2026).
   - (bibliografia) [PDF](bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf)
-  - (resumen) [2026-08-08_periodizacion.md](resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/2026-08-08_periodizacion.md)
+  - (resumen) [periodizacion.md](resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/periodizacion.md)
 - Bibliografía sobre periodización (cronologías; Brisson; Vernant) — ver ítems abajo y [`bibliografia/README.md`](bibliografia/README.md).
   - (bibliografia) [cronología](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.pdf) · [Hadot cronología](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.pdf) · [Brisson](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.pdf) · [Vernant](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.pdf) · [selección preplatónica](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf)
 
@@ -83,7 +83,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 
 - Ficha de clase: Fuentes y transmisión de los textos antiguos (6/8).
   - (bibliografia) [PDF](bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf)
-  - (apunte clase) [2026-08-06_practico_transmision…](cursada/practico/2026-08-06/2026-08-06_practico_transmision_traduccion_textos_antiguos.md)
+  - (apunte clase) [practico_transmision…](cursada/practico/2026-08-06/practico_transmision_traduccion_textos_antiguos.md)
 - Bibliografía sobre fuentes y transmisión (Canto-Sperber y Brisson).
   - (bibliografia) [PDF](bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_canto_sperber_y_brisson.pdf)
 - Bibliografía sobre fuentes y transmisión (Avena y Gardella).
@@ -249,6 +249,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
   - (externo) [platon/dialogos\_iii.epub](books/platon/dialogos_iii.epub) (*Fedón*, *Banquete*, *Fedro*)
 - Platón, *Menón* (prácticos).
   - (bibliografia) [PDF · Losada / Divenosa](bibliografia/practica/primario/platon_menon_laques_losada.pdf)
+  - (resumen) [70b–80a · menon_185_210.md](resumenes/platon_menon_laques_losada/menon_185_210.md)
   - (externo) [platon/platon\_ii\_gredos.epub](books/platon/platon_ii_gredos.epub)
   - Nota: cronograma Macías recomienda también Boeri (Losada 2009) u Olivieri (Gredos).
 

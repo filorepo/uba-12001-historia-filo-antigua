@@ -26,7 +26,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | Inscripción / trámites | `administracion/inscripcion/` |
 | Fichas organizacionales (p. ej. presentación) | `administracion/` (presentación: `ficha_presentacion_materia_2c2026.pdf`; no en `bibliografia/`) |
 | Cronograma práctico com. 3 (Macías) | `administracion/cronograma_practicos_macias_hfa_2026.pdf` |
-| Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/YYYY-MM-DD_<tipo>_<tema>.{md,txt,mp4}` + opcional `notas.md` |
+| Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/<tipo>_<tema>.{md,txt,mp4}` + opcional `notas.md` |
 | Índice de clases | [`cursada/README.md`](cursada/README.md) |
 | Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
 | Prompt de resumen (`sk summary`) | `prompts/SUMMARY_PROMPT.md` |
@@ -54,7 +54,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Estructura: `resumenes/<nombre_archivo_libro>/archivo.md`
 - Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB_FILO.md` (no el molde de Lógica).
 - Preferir PDFs de `bibliografia/`. Skill: `uba-filo-resumen-bib` (elige perfil por materia).
-- CLI preferida: `sk summary PATH` (OpenAI vía sk). Prompt: [`prompts/SUMMARY_PROMPT.md`](prompts/SUMMARY_PROMPT.md) + `--instruction`. Salida default: `resumenes/<stem>/YYYY-MM-DD_<slug>.md`. Skill: `sk-summary`.
+- CLI preferida: `sk summary PATH` (OpenAI vía sk). Prompt: [`prompts/SUMMARY_PROMPT.md`](prompts/SUMMARY_PROMPT.md) + `--instruction`. Salida default: `resumenes/<stem>/<slug>.md`. Skill: `sk-summary`.
 - Formato: Meta con links `../../…` clickeables; Prioridad/No confundir en **tablas**; `anclas.md` si hay varios loci; densificar con tablas de mapa / Commons estable cuando aporte (evitar mermaid: el preview de Cursor no lo renderiza; ver contrato `resumenes-bib.md`).
 - Artefactos generados del mismo libro (audio `sk say`, video `sk lecture`, guiones `.say.txt`, etc.) también viven bajo `resumenes/<stem>/`, no en `bibliografia/`.
 
@@ -63,7 +63,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - CLI: `sk transcribe` (repo `~/Documents/personal/sk`).
 - Prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md).
 - Estructura del apunte = la del prompt (no hay `TEMPLATE_CLASE.md`).
-- Naming: `YYYY-MM-DD_<tipo>_<tema>.{txt,md,mp4}`.
+- Naming: `<tipo>_<tema>.{txt,md,mp4}` (la fecha va en la carpeta).
 - Por clase: `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` crudo, `.md` apunte, `.mp4` lecture).
 - Skill: `sk-transcribe` / `sk-lecture`.
 

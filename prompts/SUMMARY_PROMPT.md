@@ -2,7 +2,7 @@
 
 Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md`.  
 Plantilla: `uba-filo-base/templates/TEMPLATE_RESUMEN_BIB_FILO.md`.  
-Referencia de calidad: `resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/2026-08-08_periodizacion.md` (ficha) · diálogos estilo Fundamentos `platon_ion.md`.
+Referencia de calidad: `resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/periodizacion.md` (ficha) · diálogos estilo Fundamentos `platon_ion.md`.
 
 Actuás como **tutor de Historia de la Filosofía Antigua** (FI UBA).
 

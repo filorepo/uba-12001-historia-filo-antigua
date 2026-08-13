@@ -41,7 +41,7 @@ Fuente: [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion
 
 | Clase | Fecha | Tema | Texto fuente | Material complementario |
 | --- | --- | --- | --- | --- |
-| 1 | Jue 13/08/2026 | Pregunta por la virtud; definición | *Menón* 70a–79e | Bravo (2004) ontología de la definición *(falta en pack)* |
+| 1 | Jue 13/08/2026 | Pregunta por la virtud; definición | *Menón* 70a–79e · [resumen](resumenes/platon_menon_laques_losada/menon_185_210.md) | Bravo (2004) ontología de la definición *(falta en pack)* |
 | 2 | Jue 20/08/2026 | Aporía / paradoja del conocimiento | *Menón* 79e–84d | Benavides (2025) |
 | 3 | Jue 27/08/2026 | Reminiscencia; esclavo | *Menón* 81a–86c | Correa Rosell (2025) |
 | 4 | Jue 03/09/2026 | Naturaleza y enseñanza | *Menón* 86c–96d | Devereux (1978) |

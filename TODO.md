@@ -7,12 +7,12 @@
   - Ficha: [bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf](bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf)
   - Canto-Sperber / Brisson: [bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_canto_sperber_y_brisson.pdf](bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_canto_sperber_y_brisson.pdf)
   - Avena / Gardella (PPT campus): [bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt](bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt)
-  - Apunte clase: [cursada/practico/2026-08-06/…](cursada/practico/2026-08-06/2026-08-06_practico_transmision_traduccion_textos_antiguos.md)
+  - Apunte clase: [cursada/practico/2026-08-06/…](cursada/practico/2026-08-06/practico_transmision_traduccion_textos_antiguos.md)
 - [x] Llevar textos preplatónicos · 2026-08-10
   - PDF: [bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf)
 - [x] Leer la ficha de periodización · 2026-08-10
   - PDF: [bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf](bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf)
-  - Resumen: [resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/2026-08-08_periodizacion.md](resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/2026-08-08_periodizacion.md)
+  - Resumen: [resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/periodizacion.md](resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/periodizacion.md)
 - [x] Confirmación práctico com. 3 Macías + pack cronograma/biblio · 2026-08-07
   - Cronograma: [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf)
   - Pack: [`bibliografia/practica/`](bibliografia/practica/) · guías: [Platón](bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.pdf) · [Aristóteles](bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.pdf)

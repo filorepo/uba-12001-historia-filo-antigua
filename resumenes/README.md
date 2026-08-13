@@ -15,5 +15,5 @@ Skill: `uba-filo-resumen-bib` · CLI: `sk summary` / `sk lecture` (prompt [`../p
 
 | Fuente | Artefacto |
 | --- | --- |
-| Periodización de la filosofía antigua (2ºc 2026) | [`periodizacion_…/2026-08-08_periodizacion.md`](periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/2026-08-08_periodizacion.md) · [`anclas.md`](periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/anclas.md) · audio/say en la misma carpeta |
-| Platón, *Menón* (Losada; PDF pp. 185–266) | [`platon_menon_laques_losada/`](platon_menon_laques_losada/) (`2026-08-08_menon_185_266.*`) |
+| Periodización de la filosofía antigua (2ºc 2026) | [`periodizacion_…/periodizacion.md`](periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/periodizacion.md) · [`anclas.md`](periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/anclas.md) · audio/say en la misma carpeta |
+| Platón, *Menón* (Losada) | [`menon_185_210.md`](platon_menon_laques_losada/menon_185_210.md) (70b–80a · PDF pp. 185–210) · extracto/audio [`menon_185_266.*`](platon_menon_laques_losada/) (pp. 185–266) |
