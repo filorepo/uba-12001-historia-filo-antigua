@@ -2,7 +2,7 @@
 
 Clase: teórico · fuentes + Heráclito (lógos, lo sabio, divino–humano)  
 Apunte desgrabado: TBD  
-Lecture: [`teorico_fuentes_y_heraclito.mp4`](teorico_fuentes_y_heraclito.mp4) (~41 min)  
+Lecture: [`parte 1`](teorico_fuentes_y_heraclito_parte1.mp4) (fuentes, ~21 min) · [`parte 2`](teorico_fuentes_y_heraclito_parte2.mp4) (Heráclito, ~20 min)  
 Ficha de clase: [`ficha_de_clase_fuentes_2c_2026.pdf`](../../../bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf)  
 Biblio secundaria obligatoria (Canto-Sperber / Brisson): [`pp. 787–805`](../../../bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [`pp. 819–826`](../../../bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md) · [PDF](../../../bibliografia/teorico-practico/canto_sperber_y_brisson.pdf)
 
