@@ -37,6 +37,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | Resúmenes (raíz estándar) | `resumenes/` |
 | Resúmenes por libro/ficha | `resumenes/<nombre_archivo_libro_snake>/` |
 | TPs | `trabajos-practicos/` |
+| Anotaciones del viewer (highlight / comentario) | `.meta/<ruta-del-md>.json` (espejo desde la raíz; no modifica el archivo) |
 
 ## Bibliografía en el repo
 
@@ -90,10 +91,12 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Links **(externo)**: usar `books/…` (symlink local gitignored a My Drive/books). No usar paths absolutos `/Users/…` (el preview de Cursor los resuelve mal).
 - La bibliografía del programa puede cambiar durante la cursada: no tratar el listado de `BIBLIOGRAFIA.md` como inmutable sin contrastar con cátedra/campus.
 - Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
+- **Anotaciones del viewer:** resaltado/comentario de un `.md` viven en `.meta/<ruta-relativa>.json` (p. ej. `bibliografia/practica/secundario/foo.md` → `.meta/bibliografia/practica/secundario/foo.md.json`). No marcar el Markdown fuente; no borrar `.meta/` sin pedido.
 
 ## Qué no hacer
 
 - No borrar el programa ni PDFs de `bibliografia/` sin pedido explícito.
+- No borrar `.meta/` (anotaciones del viewer) sin pedido explícito.
 - No reintroducir carpetas legacy `cursada/**/material/`.
 - No mezclar apuntes de Lógica o Fundamentos en este repo.
 - No asumir que los PDFs en `bibliografia/` agotan la bibliografía del programa.

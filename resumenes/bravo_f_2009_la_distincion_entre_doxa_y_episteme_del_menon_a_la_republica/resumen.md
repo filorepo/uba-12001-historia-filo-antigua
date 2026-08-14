@@ -1,6 +1,6 @@
 ## Resumen — Francisco Bravo (2009), «La distinción entre doxa y epistêmê. Del Menón a la República»
 
-Fuente: [artículo PDF][pdf] · [PDF 1][p1].  
+Fuente: [artículo PDF][pdf] · <a class="ocr-md" href="../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [PDF 1][p1].  
 Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
 Guía: [preguntas clase 5][guía].  
 Anterior: [Devereux 1978](../devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad/resumen.md).

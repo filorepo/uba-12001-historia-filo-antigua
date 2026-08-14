@@ -1,6 +1,6 @@
 ## Resumen — Benavides (2025), «La memoria como saber olvidado: notas sobre la anámnesis platónica»
 
-Fuente: [artículo PDF][pdf] · [PDF 1][p1].  
+Fuente: [artículo PDF][pdf] · <a class="ocr-md" href="../../bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [PDF 1][p1].  
 Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
 Guía: [preguntas clase 2][guia].  
 Anterior: [Bravo 2004](../bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md).  

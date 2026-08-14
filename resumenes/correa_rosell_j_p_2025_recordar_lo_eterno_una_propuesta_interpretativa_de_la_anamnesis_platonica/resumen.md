@@ -1,6 +1,6 @@
 ## Resumen — Correa Rosell (2025), «Recordar lo eterno: una propuesta interpretativa de la anámnesis platónica»
 
-Fuente: [artículo PDF][pdf] · [PDF 1][p1].  
+Fuente: [artículo PDF][pdf] · <a class="ocr-md" href="../../bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [PDF 1][p1].  
 Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
 Guía: [preguntas clase 3][guia].  
 Anterior: [Benavides 2025](../benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica/resumen.md).  

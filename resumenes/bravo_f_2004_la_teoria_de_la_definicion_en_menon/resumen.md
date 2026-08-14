@@ -1,6 +1,6 @@
 ## Resumen — Bravo (2004), «Teoría de la definición en el Menón»
 
-Fuente: [artículo PDF][pdf] · pp. libro 49–84 ([PDF 1][p1]).  
+Fuente: [artículo PDF][pdf] · <a class="ocr-md" href="../../bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · pp. libro 49–84 ([PDF 1][p1]).  
 Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
 Guía: [preguntas clase 1][guia].  
 Relacionado: [Menón 70b–80a](../platon_menon_laques_losada/menon_185_210.md) · fuente [PDF](../../bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class="ocr-md" href="../../bibliografia/practica/primario/platon_menon_laques_losada.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.  
