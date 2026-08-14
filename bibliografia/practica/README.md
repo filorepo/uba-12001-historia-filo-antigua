@@ -10,7 +10,7 @@ En el cronograma Macías, los artículos asignados clase a clase figuran como **
 
 | Archivo | Contenido | Notas |
 | --- | --- | --- |
-| [link](primario/platon_menon_laques_losada.pdf) | Platón, *Laques* / *Menón* (Losada; trad. M. Divenosa) | Edición local del *Menón* para prácticos. Cronograma también recomienda Boeri (Losada 2009) u Olivieri (Gredos). |
+| [PDF](primario/platon_menon_laques_losada.pdf) · <a class="ocr-md" href="primario/platon_menon_laques_losada.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> | Platón, *Laques* / *Menón* (Losada; trad. M. Divenosa) | Edición local del *Menón* para prácticos. Cronograma también recomienda Boeri (Losada 2009) u Olivieri (Gredos). |
 
 Aristóteles (*Tópicos*, *Metafísica*): el cronograma indica ediciones de referencia (Gredos / Tecnos); **no** vinieron PDFs de fuente en este pack.
 

@@ -46,7 +46,10 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Nombres: `snake_case` derivado del **nombre original del archivo** (respetar el rótulo del campus; no inventar títulos a partir del contenido). Quitar ruido de descarga tipo `(1)`.
 - No dejar PDFs de campus fuera de `bibliografia/` (no hay `cursada/.../material/`).
 - No mezclar fichas históricas de programas anteriores en `bibliografia/`.
-- **`bibliografia/` = solo fuentes originales** (PDFs/libros/fichas de cátedra; si el campus entrega PPT/EPUB, se guarda el formato original). **Nunca** guardar ahí artefactos generados (`sk say` → `.mp3`/`.say.txt`, `sk summary` → `.md`, `sk lecture` → `.mp4`, etc.): van en `resumenes/<stem_fuente>/`.
+- **`bibliografia/` = fuentes originales** (PDFs/libros/fichas de cátedra; si el campus entrega PPT/EPUB, se guarda el formato original).
+- Excepción: **`sk ocr`** deja un `.md` **al lado del PDF**, mismo stem (`libro.pdf` → `libro.md`). Es la digitalización de la fuente, no un resumen.
+- **Nunca** guardar ahí `sk say` / `sk summary` / `sk lecture` (`.mp3`, `.say.txt`, resúmenes, `.mp4`): van en `resumenes/<stem_fuente>/`.
+- Al linkear una fuente con OCR: siempre **PDF + MD**. El MD lleva a la izquierda el icono AI (`<a class="ocr-md">` + `assets/ai-sparkle.svg`).
 
 ## Resúmenes de bibliografía
 
@@ -56,7 +59,13 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Preferir PDFs de `bibliografia/`. Skill: `uba-filo-resumen-bib` (elige perfil por materia).
 - CLI preferida: `sk summary PATH` (OpenAI vía sk). Prompt: [`prompts/SUMMARY_PROMPT.md`](prompts/SUMMARY_PROMPT.md) + `--instruction`. Salida default: `resumenes/<stem>/<slug>.md`. Skill: `sk-summary`.
 - Formato: cabecera `##` + Fuente/Cursada (**sin YAML**); tesis en prosa continua **por secciones del PDF** (modelo: `resumenes/bravo_f_2004_…/resumen.md`); loci en el mismo resumen; tablas solo si conceptualizan; Commons/`assets/` si aportan (sin mermaid).
-- Artefactos generados del mismo libro (audio `sk say`, video `sk lecture`, guiones `.say.txt`, etc.) también viven bajo `resumenes/<stem>/`, no en `bibliografia/`.
+- Artefactos generados del mismo libro (audio `sk say`, video `sk lecture`, guiones `.say.txt`, etc.) también viven bajo `resumenes/<stem>/`, no en `bibliografia/` (salvo el OCR, que va al lado del PDF).
+
+## OCR de fuentes (`sk ocr`)
+
+- CLI: `sk ocr PATH --target md --force-ocr` (repo `~/Documents/personal/sk`). Skill: `sk-ocr`.
+- Salida de un PDF en `bibliografia/`: **mismo stem, mismo directorio** (`platon_menon_laques_losada.pdf` → `platon_menon_laques_losada.md`).
+- Al citar esa fuente: `[PDF](stem.pdf)` + `<a class="ocr-md" href="stem.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>`.
 
 ## Desgrabaciones (`sk transcribe`)
 

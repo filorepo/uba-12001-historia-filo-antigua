@@ -3,7 +3,7 @@
 Fuente: [artículo PDF][pdf] · pp. libro 49–84 ([PDF 1][p1]).  
 Cursada: [README Historia Antigua](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
 Guía: [preguntas clase 1][guia].  
-Relacionado: [Menón 70b–80a](../platon_menon_laques_losada/menon_185_210.md).  
+Relacionado: [Menón 70b–80a](../platon_menon_laques_losada/menon_185_210.md) · fuente [PDF](../../bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class="ocr-md" href="../../bibliografia/practica/primario/platon_menon_laques_losada.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.  
 Siguiente: [Benavides (2025)](../benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica/resumen.md).
 
 ### Objetivo
@@ -69,7 +69,7 @@ El Menón propone que la definición cumple dos fines: delimitar la extensión d
 ### Comentario / dudas
 Comentario breve: Bravo logra poner el Menón en el centro de la transición metodológica —de un socratismo inductivo hacia una dialéctica organizada— y clarifica las normas que Platón aplica de hecho al rechazar definiciones. Dudas frecuentes para discutir en tutoría: ¿la identificación de εἶδος con οὐσία en el Menón anticipa ya la ontología de las Formas o sólo una fase intermedia? ¿Es la inducción socrática suficiente para obtener quididad o siempre exige el complemento de división? Traé estas preguntas al aula.
 
-Vínculo con la cursada: trabajá este resumen junto a la [guía de preguntas][guia] y releé la sección 70b–80a en el [PDF][pdf]; contrastá con el [Resumen Menón 70b–80a](../platon_menon_laques_losada/menon_185_210.md). Para el parcial, practicá formular definiciones siguiendo las reglas enumeradas aquí y explicando por qué fallan definiciones concretas (p. ej. "virtud = mandar a los hombres", "lo piadoso = lo amado de los dioses").
+Vínculo con la cursada: trabajá este resumen junto a la [guía de preguntas][guia] y releé la sección 70b–80a en el Losada ([PDF](../../bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class="ocr-md" href="../../bibliografia/practica/primario/platon_menon_laques_losada.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>); contrastá con el [Resumen Menón 70b–80a](../platon_menon_laques_losada/menon_185_210.md). Para el parcial, practicá formular definiciones siguiendo las reglas enumeradas aquí y explicando por qué fallan definiciones concretas (p. ej. "virtud = mandar a los hombres", "lo piadoso = lo amado de los dioses").
 
 [pdf]: ../../bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.pdf
 [p1]: ../../bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.pdf#page=1

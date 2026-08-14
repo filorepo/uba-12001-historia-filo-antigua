@@ -256,7 +256,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
   - (bibliografia) n/a (pendiente de publicación en campus)
   - (externo) [platon/dialogos\_iii.epub](books/platon/dialogos_iii.epub) (*Fedón*, *Banquete*, *Fedro*)
 - Platón, *Menón* (prácticos).
-  - (bibliografia) [PDF · Losada / Divenosa](bibliografia/practica/primario/platon_menon_laques_losada.pdf)
+  - (bibliografia) [PDF · Losada / Divenosa](bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class="ocr-md" href="bibliografia/practica/primario/platon_menon_laques_losada.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (resumen) [70b–80a · menon_185_210.md](resumenes/platon_menon_laques_losada/menon_185_210.md)
   - (externo) [platon/platon\_ii\_gredos.epub](books/platon/platon_ii_gredos.epub)
   - Nota: cronograma Macías recomienda también Boeri (Losada 2009) u Olivieri (Gredos).
