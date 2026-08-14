@@ -48,7 +48,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - No dejar PDFs de campus fuera de `bibliografia/` (no hay `cursada/.../material/`).
 - No mezclar fichas históricas de programas anteriores en `bibliografia/`.
 - **`bibliografia/` = fuentes originales** (PDFs/libros/fichas de cátedra; si el campus entrega PPT/EPUB, se guarda el formato original).
-- Excepción: **`sk ocr`** deja un `.md` **al lado del PDF**, mismo stem (`libro.pdf` → `libro.md`). Es la digitalización de la fuente, no un resumen.
+- Excepción: **`sk ocr`** deja un `.md` **al lado del PDF**, mismo stem (`libro.pdf` → `libro.md`). Imágenes extraídas: `.assets/<stem>/` (el viewer no lista `.assets`). Es la digitalización de la fuente, no un resumen.
 - **Nunca** guardar ahí `sk say` / `sk summary` / `sk lecture` (`.mp3`, `.say.txt`, resúmenes, `.mp4`): van en `resumenes/<stem_fuente>/`.
 - Al linkear una fuente con OCR: siempre **PDF + MD**. El MD lleva a la izquierda el icono AI (`<a class="ocr-md">` + `assets/ai-sparkle.svg`).
 
@@ -65,7 +65,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 ## OCR de fuentes (`sk ocr`)
 
 - CLI: `sk ocr PATH --target md --force-ocr` (repo `~/Documents/personal/sk`). Skill: `sk-ocr`.
-- Salida de un PDF en `bibliografia/`: **mismo stem, mismo directorio** (`platon_menon_laques_losada.pdf` → `platon_menon_laques_losada.md`).
+- Salida de un PDF en `bibliografia/`: **mismo stem, mismo directorio** (`platon_menon_laques_losada.pdf` → `platon_menon_laques_losada.md`). Imágenes: `.assets/<stem>/` al lado (ocultas en el viewer).
 - Al citar esa fuente: `[PDF](stem.pdf)` + `<a class="ocr-md" href="stem.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>`.
 
 ## Desgrabaciones (`sk transcribe`)

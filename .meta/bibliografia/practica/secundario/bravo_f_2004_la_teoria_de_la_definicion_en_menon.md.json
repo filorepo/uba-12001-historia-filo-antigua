@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "source": "bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.md",
+  "annotations": [
+    {
+      "id": "65f8a2c9-69f4-4f14-96bb-95fbff662d15",
+      "type": "highlight",
+      "quote": "¿HAY EN EL MENÓN una teoría de la definición?",
+      "prefix": " Bravo\nUniversidad Central de Venezuela\n",
+      "suffix": " La respuesta afirmativa a esta pregunta",
+      "created": "2026-08-14T16:35:04.620Z",
+      "updated": "2026-08-14T16:35:04.620Z"
+    },
+    {
+      "id": "0df7438e-65d4-47a1-a526-f6e0fb481b6d",
+      "type": "highlight",
+      "quote": "Empezaré señalando que por «teoría» entiendo, en este caso, una construcción especulativa del espíritu que parte de ciertos principios y va en busca de las respectivas consecuencias, sirviéndose de métodos adecuados a su objeto",
+      "prefix": "to de darle mayor claridad y precisión. ",
+      "suffix": "; una construcción hipotética que, pese ",
+      "created": "2026-08-14T16:46:12.800Z",
+      "updated": "2026-08-14T16:46:12.800Z"
+    },
+    {
+      "id": "6cec2af3-f8d0-4b6d-9445-c2d500025152",
+      "type": "highlight",
+      "quote": "bjeto; una construcción hipotética que, pese a serlo, se presenta como una amplia síntesis en pos de explicar cierto número de hechos.",
+      "prefix": " sirviéndose de métodos adecuados a su o",
+      "suffix": "2 Sostengo que en el Menón no sólo hay u",
+      "created": "2026-08-14T16:46:20.986Z",
+      "updated": "2026-08-14T16:46:20.986Z"
+    }
+  ]
+}
