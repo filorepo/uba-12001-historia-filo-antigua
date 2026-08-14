@@ -26,17 +26,17 @@ La ficha de **presentación de la materia** vive solo en administración: [`../a
 
 | Contenido | Archivo |
 | --- | --- |
-| Periodización de la filosofía antigua (2ºc 2026) | [periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf](teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) |
-| Bibliografía sobre periodización (Brisson) | [bibliografia_sobre_periodizacion_brisson.pdf](teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.pdf) |
-| Bibliografía sobre periodización (Vernant) | [bibliografia_sobre_periodizacion_vernant.pdf](teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.pdf) |
-| Bibliografía sobre periodización (cronología) | [bibliografia_sobre_periodizacion_cronologia.pdf](teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.pdf) |
-| Bibliografía sobre periodización (cronología_Hadot) | [bibliografia_sobre_periodizacion_cronologia_hadot.pdf](teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.pdf) |
+| Periodización de la filosofía antigua (2ºc 2026) | [PDF](teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) · <a class="ocr-md" href="teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Bibliografía sobre periodización (Brisson) | [PDF](teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.pdf) · <a class="ocr-md" href="teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Bibliografía sobre periodización (Vernant) | [PDF](teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.pdf) · <a class="ocr-md" href="teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Bibliografía sobre periodización (cronología) | [PDF](teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.pdf) · <a class="ocr-md" href="teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Bibliografía sobre periodización (cronología_Hadot) | [PDF](teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.pdf) · <a class="ocr-md" href="teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 
 ## Teórico · Unidad 2 (`teorico/unidad_2/`)
 
 | Contenido | Archivo |
 | --- | --- |
-| Selección de textos preplatónicos (2-2026) | [seleccion_de_textos_preplatonicos_2_2026.pdf](teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · [epub](teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.epub) |
+| Selección de textos preplatónicos (2-2026) | [PDF](teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class="ocr-md" href="teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [epub](teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.epub) |
 
 ## Teórico-práctico (`teorico-practico/`)
 
@@ -44,8 +44,8 @@ Pack campus “Fuentes y transmisión” (teórico-práctico 6/8/2026).
 
 | Contenido | Archivo |
 | --- | --- |
-| Ficha de clase: Fuentes y transmisión (6/8 · 2ºc 2026) | [ficha_de_clase_fuentes_2c_2026.pdf](teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf) |
-| Canto-Sperber y Brisson (fuentes y transmisión) | [canto_sperber_y_brisson.pdf](teorico-practico/canto_sperber_y_brisson.pdf) · extractos: [787–805](teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [819–826](teorico-practico/canto_sperber_y_brisson_819_a_826.md) · resúmenes: [787–805](../resumenes/canto_sperber_y_brisson/787_a_805.md) · [819–826](../resumenes/canto_sperber_y_brisson/819_a_826.md) |
+| Ficha de clase: Fuentes y transmisión (6/8 · 2ºc 2026) | [PDF](teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf) · <a class="ocr-md" href="teorico-practico/ficha_de_clase_fuentes_2c_2026.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Canto-Sperber y Brisson (fuentes y transmisión) | [PDF](teorico-practico/canto_sperber_y_brisson.pdf) · <a class="ocr-md" href="teorico-practico/canto_sperber_y_brisson.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · extractos: [787–805](teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [819–826](teorico-practico/canto_sperber_y_brisson_819_a_826.md) · resúmenes: [787–805](../resumenes/canto_sperber_y_brisson/787_a_805.md) · [819–826](../resumenes/canto_sperber_y_brisson/819_a_826.md) |
 | Bibliografía sobre fuentes y transmisión (Avena y Gardella) | [bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt](teorico-practico/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt) *(campus: PPT)* |
 
 ## Práctico Macías

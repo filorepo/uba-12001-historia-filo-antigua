@@ -10,7 +10,7 @@ Pendientes: [`TODO.md`](TODO.md) · datos: [`README.md`](README.md) · cronogram
 · Referencia previa: [programa_2024.pdf](administracion/programa/programa_2024.pdf) (2ºc 2024).
 · Tipos: **fuentes**, **secundaria obligatoria** (puede cambiar en la cursada), **complementaria** y **general**.
 · PDFs locales: [`bibliografia/README.md`](bibliografia/README.md) — layout `practica/` · `teorico/unidad_N/` · `teorico-practico/`. Pack práctico Macías: [`bibliografia/practica/`](bibliografia/practica/) (`primario` / `secundario` / `complementario`).
-· Guías de lectura del práctico (listas + preguntas; muchas obras citadas **no** están como PDF en el repo): [Platón](bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.pdf) · [Aristóteles](bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.pdf).
+· Guías de lectura del práctico (listas + preguntas; muchas obras citadas **no** están como PDF en el repo): [Platón](bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [Aristóteles](bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
 
 Para cada lectura **obligatoria** (y, cuando hay copia local, también complementaria):
 
@@ -29,10 +29,10 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 - Ficha de clase: presentación de la materia (3/8/2026).
   - (admin) [PDF](administracion/ficha_presentacion_materia_2c2026.pdf)
 - Ficha de clase: periodización de la filosofía antigua (3/8/2026).
-  - (bibliografia) [PDF](bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf)
+  - (bibliografia) [PDF](bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (resumen) [periodizacion.md](resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/periodizacion.md)
 - Bibliografía sobre periodización (cronologías; Brisson; Vernant) — ver ítems abajo y [`bibliografia/README.md`](bibliografia/README.md).
-  - (bibliografia) [cronología](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.pdf) · [Hadot cronología](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.pdf) · [Brisson](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.pdf) · [Vernant](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.pdf) · [selección preplatónica](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf)
+  - (bibliografia) [cronología](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [Hadot cronología](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [Brisson](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [Vernant](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [selección preplatónica](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
 </details>
 
@@ -40,7 +40,7 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 <summary>U1 · Bibliografía secundaria de lectura obligatoria</summary>
 
 - Brisson, Luc, “Mito y saber”, en Brunschwig, J. - Lloyd, G. (eds.), *El saber griego*, Madrid, Akal, 2000, pp. 60-68.
-  - (bibliografia) [PDF](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.pdf)
+  - (bibliografia) [PDF](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) [jacques\_brunschwig/dicionario\_akal\_de\_el\_saber\_griego.pdf](books/jacques_brunschwig/dicionario_akal_de_el_saber_griego.pdf)
 - Detienne, Marcel, *Los maestros de la verdad en la Grecia arcaica*, Madrid, Taurus, 1988, pp. 21-38, 145-147.
   - (externo) [marcel\_detienne/los\_maestros\_de\_la\_verdad\_en\_la\_grecia\_arcaica.pdf](books/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.pdf)
@@ -63,13 +63,13 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 - Frankfort, H. y H. A., El pensamiento prefilosófico I, México, Fondo de Cultura Económica, 1954.
 - Gigon, O., Los orígenes de la filosofía griega. De Hesíodo a Parménides, Madrid, Gredos, 1980.
 - Hadot, P., ¿Qué es la filosofía antigua?, México, Fondo de Cultura Económica, 1998.
-  - (bibliografia) [cronología · PDF](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.pdf)
+  - (bibliografia) [cronología · PDF](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Jaeger, W., Paideía: los ideales de la cultura griega, México, Fondo de Cultura Económica, 1957.
 - Martínez Nieto, R., La aurora del pensamiento griego, Madrid, Trotta, 2000.
 - Prada, G. A., “Rumbo a una metafísica homérica. Algunas aproximaciones filosóficas a la lectura de la Ilíada”, Classica, 36 (2023), pp. 1-14.
 - Soares, L., “La pregunta va por delante. Resonancias de la concepción griega de la filosofía como interrogación problematizante”, Avatares Filosóficos, nº 4, 2017, pp. 3-18.
 - Vernant, J.-P., Los orígenes del pensamiento griego, Buenos Aires, Eudeba, 1991.
-  - (bibliografia) [PDF](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.pdf) — publicado por campus en el pack de periodización (lectura de inicio)
+  - (bibliografia) [PDF](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> — publicado por campus en el pack de periodización (lectura de inicio)
 - Windelband, W., Historia de la filosofía antigua, Buenos Aires, Nova, 1955.
 
 </details>
@@ -82,10 +82,10 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y Bibliografía obligatoria” — lectura obligatoria sobre temas del jue 6/08/2026.
 
 - Ficha de clase: Fuentes y transmisión de los textos antiguos (6/8).
-  - (bibliografia) [PDF](bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf)
+  - (bibliografia) [PDF](bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (apunte clase) [practico_transmision…](cursada/practico/2026-08-06/practico_transmision_traduccion_textos_antiguos.md)
 - Canto-Sperber, Monique y Brisson, Luc, “Qué es necesario saber antes de abordar el estudio del pensamiento antiguo”, en *Filosofía griega*, Buenos Aires, Docencia, 2000 (anexo; pack campus Fuentes). Segmentos de lectura **obligatoria secundaria**: pp. 787–805 y 819–826.
-  - (bibliografia) [PDF](bibliografia/teorico-practico/canto_sperber_y_brisson.pdf)
+  - (bibliografia) [PDF](bibliografia/teorico-practico/canto_sperber_y_brisson.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/canto_sperber_y_brisson.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (extracto) [pp. 787–805](bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [pp. 819–826](bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md)
   - (resumen) [787–805](resumenes/canto_sperber_y_brisson/787_a_805.md) · [819–826](resumenes/canto_sperber_y_brisson/819_a_826.md)
   - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
@@ -98,7 +98,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 <summary>U2 · Fuentes de lectura obligatoria</summary>
 
 - Selección de textos preplatónicos (campus, 2ºc 2026) — llevar al teórico-práctico del jue 6/08 (unidad “Fuentes…”).
-  - (bibliografia) [PDF](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf)
+  - (bibliografia) [PDF](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Heráclito, Parménides y Demócrito, selección de fragmentos y testimonios (teóricos y teórico-prácticos).
   - (bibliografia) n/a (pendiente de publicación en campus)
   - (externo) n/a
@@ -109,7 +109,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 <summary>U2 · Bibliografía secundaria de lectura obligatoria</summary>
 
 - Canto-Sperber, Monique y Brisson, Luc, “Qué es necesario saber antes de abordar el estudio del pensamiento antiguo”, en *Filosofía griega*, Buenos Aires, Docencia, 2000 (anexo). Segmentos obligatorios: pp. 787–805 (soportes, copias, problemas de lectura) y 819–826 (colecciones de fragmentos / doxografía).
-  - (bibliografia) [PDF](bibliografia/teorico-practico/canto_sperber_y_brisson.pdf)
+  - (bibliografia) [PDF](bibliografia/teorico-practico/canto_sperber_y_brisson.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/canto_sperber_y_brisson.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (extracto) [pp. 787–805](bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [pp. 819–826](bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md)
   - (resumen) [787–805](resumenes/canto_sperber_y_brisson/787_a_805.md) · [819–826](resumenes/canto_sperber_y_brisson/819_a_826.md)
   - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
@@ -310,17 +310,17 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 <details>
 <summary>U4 · Bibliografía secundaria de lectura obligatoria (prácticos — Menón)</summary>
 
-> Pack Macías (com. 3): artículos en [`bibliografia/practica/secundario/`](bibliografia/practica/secundario/). Guía / lista: [guia_de_lectura_bibliografia_platon.pdf](bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.pdf). Cronograma: [cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf).
+> Pack Macías (com. 3): artículos en [`bibliografia/practica/secundario/`](bibliografia/practica/secundario/). Guía / lista: [guia_de_lectura_bibliografia_platon.pdf](bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. Cronograma: [cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf).
 
 - Bravo, Francisco, “Prioridad de la cuestión ‘¿qué es x?’”, “Método platónico”, *Teoría platónica de la definición*, Caracas, Ucv, 1985, pp. 65-86, 157-166; “La distinción entre dóxa y epistêmê…”, *Apuntes Filosóficos* 34 (2009), pp. 27-44; “Menón: la ontología de la definición…”, *Hypnos* 13 (2004), pp. 40-5.
-  - (bibliografia) [teoría de la definición en el *Menón* (2004, *Eúnoia*)](bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.pdf) · <a class="ocr-md" href="bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [resumen](resumenes/bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md) · [guía clase 1](bibliografia/practica/complementario/clase_01_guia_preguntas_bravo_2004.pdf)
-  - (bibliografia) [dóxa / epistêmê (2009)](bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf) · <a class="ocr-md" href="bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [resumen](resumenes/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica/resumen.md) · [guía clase 5](bibliografia/practica/complementario/clase_05_guia_preguntas_bravo_2009.pdf)
+  - (bibliografia) [teoría de la definición en el *Menón* (2004, *Eúnoia*)](bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.pdf) · <a class="ocr-md" href="bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [resumen](resumenes/bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md) · [guía clase 1](bibliografia/practica/complementario/clase_01_guia_preguntas_bravo_2004.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/clase_01_guia_preguntas_bravo_2004.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (bibliografia) [dóxa / epistêmê (2009)](bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf) · <a class="ocr-md" href="bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [resumen](resumenes/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica/resumen.md) · [guía clase 5](bibliografia/practica/complementario/clase_05_guia_preguntas_bravo_2009.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/clase_05_guia_preguntas_bravo_2009.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) n/a
   - Nota: la clase 1 Macías trabaja Bravo (2004) «Teoría de la definición…» (*Eúnoia*). El *Hypnos* 2004 «ontología de la definición» del programa **no** vino en el pack.
 - Crombie, I. A., “Hipótesis y dialéctica”, en *Análisis de las doctrinas de Platón*, Madrid, Alianza, 1979, vol. 2, pp. 521-540.
   - (externo) n/a
 - Devereux, D. T., “Naturaleza y enseñanza en el *Menón* de Platón” (trad. cátedra), *Phronesis* 23 (1978) 2, pp. 118-126.
-  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf) · <a class="ocr-md" href="bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [resumen](resumenes/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad/resumen.md) · [guía clase 4](bibliografia/practica/complementario/clase_04_guia_preguntas_devereux_1978.pdf)
+  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf) · <a class="ocr-md" href="bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [resumen](resumenes/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad/resumen.md) · [guía clase 4](bibliografia/practica/complementario/clase_04_guia_preguntas_devereux_1978.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/clase_04_guia_preguntas_devereux_1978.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) n/a
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1990, vol. IV, pp. 251-260 (“Conocimiento y creencia verdadera”).
   - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_iv.pdf](books/william_guthrie/historia_de_la_filosofia_griega_iv.pdf)
@@ -339,9 +339,9 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Wilkes, K. V., “Conclusiones en el *Menón*”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 77-88.
   - (externo) n/a
 - Benavides, C. (2025), “La memoria como saber olvidado…” (cronograma Macías, clase 2; no figura en el programa 2026).
-  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf) · <a class="ocr-md" href="bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [resumen](resumenes/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica/resumen.md) · [guía clase 2](bibliografia/practica/complementario/clase_02_guia_preguntas_benavides_2025.pdf)
+  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf) · <a class="ocr-md" href="bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [resumen](resumenes/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica/resumen.md) · [guía clase 2](bibliografia/practica/complementario/clase_02_guia_preguntas_benavides_2025.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/clase_02_guia_preguntas_benavides_2025.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Correa Rosell, J. P. (2025), “Recordar lo eterno…” (cronograma Macías, clase 3; no figura en el programa 2026).
-  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.pdf) · <a class="ocr-md" href="bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [resumen](resumenes/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica/resumen.md) · [guía clase 3](bibliografia/practica/complementario/clase_03_guia_preguntas_correa_rosell_2025.pdf)
+  - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.pdf) · <a class="ocr-md" href="bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [resumen](resumenes/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica/resumen.md) · [guía clase 3](bibliografia/practica/complementario/clase_03_guia_preguntas_correa_rosell_2025.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/clase_03_guia_preguntas_correa_rosell_2025.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
 </details>
 
@@ -428,7 +428,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 <details>
 <summary>U5 · Bibliografía secundaria de lectura obligatoria (prácticos — dialéctica / opinión / Pnc)</summary>
 
-> Pack Macías (com. 3): artículos en [`bibliografia/practica/secundario/`](bibliografia/practica/secundario/). Guía / lista: [guia_de_lectura_bibliografia_aristoteles.pdf](bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.pdf).
+> Pack Macías (com. 3): artículos en [`bibliografia/practica/secundario/`](bibliografia/practica/secundario/). Guía / lista: [guia_de_lectura_bibliografia_aristoteles.pdf](bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
 
 - Berti, Enrico, “La dialéctica en Aristóteles”, *Lecturas sobre Platón y Aristóteles II*, OPFyL, 2001, pp. 101-113; “Apodíctica y dialéctica”, en *Las razones de Aristóteles*, Buenos Aires, Oinos, 2008, pp. 23-57.
   - (externo) n/a
