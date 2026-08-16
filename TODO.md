@@ -2,7 +2,7 @@
 
 ## Items
 
-- [] Leer contenido de preplatónicos y textos preplatónicos
+- [x] Leer contenido de preplatónicos y textos preplatónicos
 - [x] Leer ficha + biblio Fuentes y transmisión (teórico-práctico 6/8) · due pendiente
   - Ficha: [PDF](bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - Canto-Sperber / Brisson: [PDF](bibliografia/teorico-practico/canto_sperber_y_brisson.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/canto_sperber_y_brisson.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · extractos: [787–805](bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [819–826](bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md) · resúmenes: [787–805](resumenes/canto_sperber_y_brisson/787_a_805.md) · [819–826](resumenes/canto_sperber_y_brisson/819_a_826.md)
