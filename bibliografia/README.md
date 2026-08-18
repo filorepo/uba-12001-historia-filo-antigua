@@ -13,6 +13,8 @@ bibliografia/
     unidad_1/ …
     unidad_2/ …             # (unidad_N según programa)
   teorico-practico/         # fichas / packs del teórico-práctico (p.ej. Fuentes 6/8)
+    externos/              # si aplica (libros de biblioteca personal)
+  teorico/externos/         # libros de biblioteca personal (MD vía sk ocr)
   README.md
 ```
 
@@ -51,3 +53,14 @@ Pack campus “Fuentes y transmisión” (teórico-práctico 6/8/2026).
 ## Práctico Macías
 
 Ver [`practica/README.md`](practica/README.md).
+
+
+## Externos (`teorico/externos/`)
+
+Libros de biblioteca personal (MD vía `sk ocr`; imágenes en `.assets/<stem>/`). El lote OCR todavía no cubre todos.
+
+- Bernabé, *Manual de crítica textual* — <a class="ocr-md" href="teorico/externos/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Eggers Lan, *El sol, la línea y la caverna* — <a class="ocr-md" href="teorico/externos/conrado_eggers_lan/el_sol_la_linea_y_la_caverna.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Eggers Lan, “Sobre el problema del comienzo histórico…” — <a class="ocr-md" href="teorico/externos/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Grube, *El pensamiento de Platón* — <a class="ocr-md" href="teorico/externos/g_m_a_grube/el_pensamiento_de_platon.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Kirk–Raven–Schofield, *Los filósofos presocráticos* — <a class="ocr-md" href="teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>

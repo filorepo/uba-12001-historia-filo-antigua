@@ -88,7 +88,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Al agregar o renombrar PDFs en `bibliografia/`, actualizar `bibliografia/README.md` y los links de [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
 - Al cambiar cronogramas PDF: actualizar [`CRONOGRAMA.md`](CRONOGRAMA.md).
 - En bibliografía, distinguir: **fuentes de lectura obligatoria** vs **bibliografía secundaria de lectura obligatoria** (y, si aparece, complementaria/general).
-- Links **(externo)**: usar `books/…` (symlink local gitignored a My Drive/books). No usar paths absolutos `/Users/…` (el preview de Cursor los resuelve mal).
+- Links **(externo)** ya volcados: `bibliografia/{practica,teorico,teorico-practico}/externos/<autor>/` (MD + `.assets/<stem>/`). Los que faltan del lote OCR siguen en `books/…` (symlink gitignored) hasta el próximo volcado. No usar paths absolutos `/Users/…`.
 - La bibliografía del programa puede cambiar durante la cursada: no tratar el listado de `BIBLIOGRAFIA.md` como inmutable sin contrastar con cátedra/campus.
 - Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
 - **Anotaciones del viewer:** resaltado/comentario de un `.md` viven en `.meta/<ruta-relativa>.json` (p. ej. `bibliografia/practica/secundario/foo.md` → `.meta/bibliografia/practica/secundario/foo.md.json`). No marcar el Markdown fuente; no borrar `.meta/` sin pedido.

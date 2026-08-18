@@ -22,7 +22,7 @@ Numeración: **DK 22 B…**. Lectura: KRS, Kahn, Marcovich.
 | Selección de textos preplatónicos (PDF) | [`bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf`](../../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) |
 | Misma selección (EPUB) | [`…/seleccion_de_textos_preplatonicos_2_2026.epub`](../../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.epub) |
 | Presocráticos I (Gredos) | [`books/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.pdf`](../../../books/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.pdf) |
-| Kirk–Raven–Schofield | [`books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf`](../../../books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf) |
+| Kirk–Raven–Schofield | <a class="ocr-md" href="../../../bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 | Ficha Fuentes (TP 6/8) | [`bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf`](../../../bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf) |
 | Canto-Sperber / Brisson (secundaria obligatoria) | [`787–805`](../../../bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [`819–826`](../../../bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md) · [PDF](../../../bibliografia/teorico-practico/canto_sperber_y_brisson.pdf) |
 | Resúmenes Canto-Sperber / Brisson | [`787–805`](../../../resumenes/canto_sperber_y_brisson/787_a_805.md) · [`819–826`](../../../resumenes/canto_sperber_y_brisson/819_a_826.md) |

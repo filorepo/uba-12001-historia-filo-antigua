@@ -16,7 +16,7 @@ Para cada lectura **obligatoria** (y, cuando hay copia local, también complemen
 
 - **(bibliografia)** — PDF en `bibliografia/{practica,teorico,teorico-practico}/` (campus / programa / práctico)
 - **(admin)** — PDF organizacional en `administracion/`
-- **(externo)** — ruta relativa `books/…` (symlink local a `/Users/jcancela/My Drive/books`, gitignored). Abre en el preview igual que los PDFs del repo; no funciona en GitHub.
+- **(externo)** — libro de biblioteca personal en `bibliografia/{practica,teorico,teorico-practico}/externos/<autor>/` (MD vía `sk ocr`; imágenes en `.assets/<stem>/`). Los que aún no se volcaron siguen como `books/…` (symlink local gitignored) hasta el próximo lote.
 - **n/a** — no disponible en esa fuente
 
 Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
@@ -32,7 +32,12 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
   - (bibliografia) [PDF](bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (resumen) [periodizacion.md](resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/periodizacion.md)
 - Bibliografía sobre periodización (cronologías; Brisson; Vernant) — ver ítems abajo y [`bibliografia/README.md`](bibliografia/README.md).
-  - (bibliografia) [cronología](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [Hadot cronología](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [Brisson](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [Vernant](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [selección preplatónica](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (bibliografia)
+    - [cronología](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+    - [Hadot cronología](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+    - [Brisson](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+    - [Vernant](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+    - [selección preplatónica](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
 </details>
 
@@ -45,7 +50,7 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 - Detienne, Marcel, *Los maestros de la verdad en la Grecia arcaica*, Madrid, Taurus, 1988, pp. 21-38, 145-147.
   - (externo) [marcel\_detienne/los\_maestros\_de\_la\_verdad\_en\_la\_grecia\_arcaica.pdf](books/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.pdf)
 - Eggers Lan, Conrado, “Sobre el problema del comienzo histórico de la filosofía en Grecia”, *Anales de Filología Clásica* 10 (1966-1967), pp. 5-67.
-  - (externo) [conrado\_eggers\_lan/sobre\_el\_problema\_del\_comienzo\_historico\_de\_la\_filosofia\_en\_grecia.pdf](books/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 15-36.
   - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_i.pdf](books/william_guthrie/historia_de_la_filosofia_griega_i.pdf)
 
@@ -114,7 +119,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
   - (resumen) [787–805](resumenes/canto_sperber_y_brisson/787_a_805.md) · [819–826](resumenes/canto_sperber_y_brisson/819_a_826.md)
   - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
 - Bernabé, Alberto, *Manual de crítica textual*, Madrid, Ediciones Clásicas, 1992, pp. 9-23.
-  - (externo) [alberto\_bernabe/manual\_de\_critica\_textual\_y\_edicion\_de\_textos\_griegos.pdf](books/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Burnet, John, “Nota sobre las fuentes…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 5-11.
   - (externo) n/a
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 9-38.
@@ -124,7 +129,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 309-397.
   - (externo) [gredos/los\_filosofos\_presocraticos\_i\_biblioteca\_clasica\_gredos.pdf](books/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.pdf)
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 265-310.
-  - (externo) [geoffrey\_stephen\_kirk/los\_filosofos\_presocraticos.pdf](books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Kahn, Charles H., “Lo sabio en Heráclito” y “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002, pp. 21-41.
   - (externo) n/a
 - Cordero, Néstor Luis, “Acerca de la inexistencia de una tercera vía…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 13-31.
@@ -134,13 +139,13 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Gómez-Lobo, Alfonso, *Parménides*, Buenos Aires, Charcas, 1985, pp. 58-76; 116-152.
   - (externo) n/a
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 346-376.
-  - (externo) [geoffrey\_stephen\_kirk/los\_filosofos\_presocraticos.pdf](books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Livov, Gabriel y Spangenberg, Pilar, “Palabra, persuasión y poder en Parménides”, en *La palabra y la ciudad*, Buenos Aires, La Bestia Equilátera, 2012, pp. 135-156.
   - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
 - Cordero, Néstor Luis, *La invención de la filosofía*, Buenos Aires, Biblos, 2008, pp. 105-112.
   - (externo) n/a
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 560-602.
-  - (externo) [geoffrey\_stephen\_kirk/los\_filosofos\_presocraticos.pdf](books/geoffrey_stephen_kirk/los_filosofos_presocraticos.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Poratti, A. et alia, *Los filósofos presocráticos*, Madrid, Gredos, 1986, vol. III, pp. 139-422.
   - (externo) [gredos/filosofos\_presocraticos\_iii\_biblioteca\_clasica\_gredos.pdf](books/gredos/filosofos_presocraticos_iii_biblioteca_clasica_gredos.pdf)
 
@@ -271,7 +276,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Canto-Sperber, Monique, “Platón”, en *Filosofía griega*, Buenos Aires, Docencia, vol. I, pp. 201-219.
   - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
 - Eggers Lan, Conrado, *El sol, la línea y la caverna*, Buenos Aires, Eudeba, 1975.
-  - (externo) [conrado\_eggers\_lan/el\_sol\_la\_linea\_y\_la\_caverna.pdf](books/conrado_eggers_lan/el_sol_la_linea_y_la_caverna.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/conrado_eggers_lan/el_sol_la_linea_y_la_caverna.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Cordero, Néstor Luis, *Platón contra Platón*, Buenos Aires, Biblos, 2016.
   - (externo) [nestor\_luis\_cordero/platon\_contra\_platon\_la\_autocritica\_del\_parmenides\_y\_la\_ontologia\_del\_sofista.pdf](books/nestor_luis_cordero/platon_contra_platon_la_autocritica_del_parmenides_y_la_ontologia_del_sofista.pdf)
 - Fierro, María Angélica, “La philosophía según Platón”, en Nudler et al. (eds.), *La filosofía a través del espejo*, Buenos Aires, Miño & Dávila, 2012, pp. 85-114.
@@ -281,7 +286,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Fine, Gail, “Cuestiones platónicas”, *Lecturas sobre Platón y Aristóteles IV*, Buenos Aires, OPFyL, 2002, pp. 5-46.
   - (externo) n/a
 - Grube, G. M. A., *El pensamiento de Platón*, Madrid, Gredos, 1973, pp. 19-89.
-  - (externo) [g\_m\_a\_grube/el\_pensamiento\_de\_platon.pdf](books/g_m_a_grube/el_pensamiento_de_platon.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/g_m_a_grube/el_pensamiento_de_platon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1990, vol. IV, pp. 331-335 y 485-491.
   - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_iv.pdf](books/william_guthrie/historia_de_la_filosofia_griega_iv.pdf)
 - Kahn, Charles H., “La motivación para la doctrina de las formas de Platón” (trad. inédita).
