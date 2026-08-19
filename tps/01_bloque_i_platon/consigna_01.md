@@ -64,6 +64,4 @@ Extensión sugerida: pregunta 1, 300–450 palabras; pregunta 2, 100–150 palab
 
 - Platón. *Menón*. En *Diálogos*, trad. de Marta Isabel Divenosa. Buenos Aires: Losada.
 
-<div class="page-break" aria-hidden="true"></div>
-
 ## Notas
