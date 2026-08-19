@@ -26,9 +26,20 @@ Aporía y paradoja erística
 
 Textos: Platón, *Menón* 79e–84d.
 
-**Pregunta 1** *[Tipo B — reconstrucción argumentativa y vínculo conceptual]*
+>**Pregunta 1** *[Tipo B — reconstrucción argumentativa y vínculo conceptual]*
+>Explique cómo se estructura el argumento erístico de Menón (80d–80e), identificando sus dos ramas y la dicotomía que lo sostiene. Evalúe si la teoría de la reminiscencia (*anámnesis*) que ofrece Sócrates como respuesta (81a–e) constituye una solución filosófica satisfactoria a dicha paradoja, o si simplemente la desplaza a otro nivel. ¿Qué presupone sobre la naturaleza del alma?
 
-Explique cómo se estructura el argumento erístico de Menón (80d–80e), identificando sus dos ramas y la dicotomía que lo sostiene. Evalúe si la teoría de la reminiscencia (*anámnesis*) que ofrece Sócrates como respuesta (81a–e) constituye una solución filosófica satisfactoria a dicha paradoja, o si simplemente la desplaza a otro nivel. ¿Qué presupone sobre la naturaleza del alma?
+
+Al igual que en **75b**, donde Sócrates contrapone la **disputa orientada a la refutación y a poner en dificultades al interlocutor** con una **investigación dialéctica y cooperativa**, en el pasaje **80d–80e** toma forma una nueva instancia de **argumentación erística**.
+
+Menón recurre allí nuevamente a la misma estructura argumentativa, pero esta vez articulándola en **dos ramas**. Por un lado, afirma que, **si se conoce aquello que se busca, la búsqueda misma carece de sentido**, ya que no es menester investigar aquello que se conoce. Por otro lado, **si no se conoce aquello que se busca, la investigación cae en un conjunto vacío de alternativas**, pues no se sabría qué buscar ni sería posible reconocerlo incluso si aquello que investigamos se nos presentara. Así, ambas ramas concurren en la **inviabilidad de la investigación**. El argumento se sostiene, entonces, sobre una **dicotomía entre conocimiento pleno e ignorancia absoluta**: o bien se sabe completamente qué es aquello que se busca, o bien se lo desconoce por completo, sin admitir estados cognoscitivos parciales que sostengan la razonabilidad de la investigación.
+
+Frente a este argumento, la respuesta de Sócrates consiste en introducir la **teoría de la reminiscencia (*anámnesis*)**, según la cual **aprender es recuperar un saber que el alma ya poseía**. De este modo, Sócrates pone en entredicho la paradoja erística al rechazar la dicotomía entre conocimiento pleno e ignorancia absoluta. Si bien quien investiga no sabe actualmente **qué** busca, tampoco comienza desde un estado de completa ignorancia, ya que conserva ese conocimiento que puede ser recuperado mediante la investigación. En este sentido, la *anámnesis* ofrece una solución filosófica a la paradoja, porque introduce un **estado intermedio** capaz de explicar cómo es posible **pasar del no-saber al saber**.
+
+En este sentido, la *anámnesis* permite superar la dicotomía erística, pero lo hace al precio de comprometerse con una determinada **concepción metafísica del alma**. Por ello, puede argumentarse que más que ofrecer una solución plenamente satisfactoria a la paradoja, **desplaza el problema a otro nivel**, en la medida en que la resolución de la dificultad epistemológica pasa a depender de la aceptación de presupuestos metafísicos acerca de la naturaleza del alma.
+
+
+
 
 **Pregunta 2** *[Tipo D — análisis de pasaje — énfasis numerado (1) y (2)]*
 
