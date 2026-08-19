@@ -52,7 +52,7 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 - Eggers Lan, Conrado, “Sobre el problema del comienzo histórico de la filosofía en Grecia”, *Anales de Filología Clásica* 10 (1966-1967), pp. 5-67.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 15-36.
-  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_i.pdf](books/william_guthrie/historia_de_la_filosofia_griega_i.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_i.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
 </details>
 
@@ -125,7 +125,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 9-38.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 380-433 y 438-442.
-  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_i.pdf](books/william_guthrie/historia_de_la_filosofia_griega_i.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_i.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 309-397.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 265-310.
@@ -259,7 +259,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 
 - Platón, selección de textos (teóricos y teórico-prácticos).
   - (bibliografia) n/a (pendiente de publicación en campus)
-  - (externo) [platon/dialogos\_iii.epub](books/platon/dialogos_iii.epub) (*Fedón*, *Banquete*, *Fedro*)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/platon/dialogos_iii.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> (*Fedón*, *Banquete*, *Fedro*)
 - Platón, *Menón* (prácticos).
   - (bibliografia) [PDF · Losada / Divenosa](bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class="ocr-md" href="bibliografia/practica/primario/platon_menon_laques_losada.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (resumen) [70b–80a · menon_185_210.md](resumenes/platon_menon_laques_losada/menon_185_210.md)
@@ -296,7 +296,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Nehamas, Alexander (1975), “En torno a la imperfección del mundo sensible en Platón”, *Lecturas sobre Platón y Aristóteles V*, OPFyL, 2002, pp. 37-60.
   - (externo) n/a
 - Ross, William David, *Teoría de las ideas de Platón*, Madrid, Cátedra, 1986, pp. 26-38, 55-102 y 63-88.
-  - (externo) [william\_david\_ross/teoria\_de\_las\_ideas\_de\_platon.pdf](books/william_david_ross/teoria_de_las_ideas_de_platon.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/william_david_ross/teoria_de_las_ideas_de_platon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Runia, David T. (1997), “El estatus literario y filosófico del proemio del *Timeo*” (trad. inédita).
   - (externo) n/a
 - Scott, Dominic (1987), “La anámnesis platónica revisada”, *Lecturas sobre Platón y Aristóteles VII*, OPFyL, 2004, pp. 5-35.
