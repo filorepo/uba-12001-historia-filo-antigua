@@ -8,7 +8,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 
 ## Antes de editar
 
-1. Leer `README.md` (datos, comisiones). Cronograma → [`CRONOGRAMA.md`](CRONOGRAMA.md). Bibliografía → [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
+1. Leer `README.md` (datos, comisiones). Cronograma → [`CRONOGRAMA.md`](CRONOGRAMA.md). TPs → [`tps/README.md`](tps/README.md). Calificaciones → [`CALIFICACIONES.md`](CALIFICACIONES.md). Bibliografía → [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
 2. Si el usuario pregunta **qué hay que hacer**, **qué está pendiente** o el estado de tareas de la materia: leer y actualizar [`TODO.md`](TODO.md).
 3. Usar `administracion/programa/programa_2026.pdf` como fuente de verdad del programa y la bibliografía oficial (2ºc 2026). El archivo `programa_2024.pdf` es solo referencia histórica (2ºc 2024).
 4. No inventar fechas de parciales/finales, requisitos de regularidad ni comisiones: si no está documentado, marcar `TBD` en [`examenes/fechas.md`](examenes/fechas.md) (y el volcado humano en `CRONOGRAMA.md`).
@@ -36,7 +36,8 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | Fechas de evaluación (parseable) | [`examenes/fechas.md`](examenes/fechas.md) |
 | Resúmenes (raíz estándar) | `resumenes/` |
 | Resúmenes por libro/ficha | `resumenes/<nombre_archivo_libro_snake>/` |
-| TPs | `trabajos-practicos/` |
+| TPs | [`tps/`](tps/) · índice [`tps/README.md`](tps/README.md) |
+| Calificaciones | [`CALIFICACIONES.md`](CALIFICACIONES.md) |
 | Anotaciones del viewer (highlight / comentario) | `.meta/<ruta-del-md>.json` (espejo desde la raíz; no modifica el archivo) |
 
 ## Bibliografía en el repo

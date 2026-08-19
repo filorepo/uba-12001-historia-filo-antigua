@@ -4,6 +4,7 @@ Fuente de verdad **parseable** para el viewer (HOME / calendario) y para agentes
 ISO `YYYY-MM-DD`. Si no está confirmada: `TBD`.
 
 Volcado humano: [`CRONOGRAMA.md`](../CRONOGRAMA.md). Origen: ficha de presentación + cronograma Macías.
+TPs (consignas del cuadernillo): [`tps/README.md`](../tps/README.md). Notas: [`CALIFICACIONES.md`](../CALIFICACIONES.md).
 
 | Instancia | Fecha | Tipo | Estado |
 | --- | --- | --- | --- |

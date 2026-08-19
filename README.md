@@ -2,7 +2,7 @@
 
 > Repositorio personal de cursada. Actualizar con programa oficial, bibliografía definitiva, links del campus, notas de clase y evaluaciones a medida que avance el cuatrimestre.
 
-Pendientes: [`TODO.md`](TODO.md) · cronograma: [`CRONOGRAMA.md`](CRONOGRAMA.md) · bibliografía: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
+Pendientes: [`TODO.md`](TODO.md) · cronograma: [`CRONOGRAMA.md`](CRONOGRAMA.md) · TPs: [`tps/README.md`](tps/README.md) · calificaciones: [`CALIFICACIONES.md`](CALIFICACIONES.md) · bibliografía: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
 
 Tema del programa (2º cuatrimestre 2026): **conocimiento y opinión en la filosofía griega**. El curso está organizado en seis unidades y sigue ese eje desde los presocráticos hasta el helenismo (Epicuro). En teórico y teórico-práctico se trabajan Heráclito, Parménides, Demócrito, Protágoras, Gorgias, Platón, Aristóteles y Epicuro; los prácticos se concentran en textos de Platón (*Menón*) y Aristóteles (selección de *Tópicos*, *Refutaciones sofísticas*, *Ética Nicomáquea* y *Metafísica*).
 
@@ -61,6 +61,10 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 ## Calendario de la materia
 
 Horario semanal, fechas de clases/parciales y PDFs de cronograma: [`CRONOGRAMA.md`](CRONOGRAMA.md).
+
+## Trabajos prácticos
+
+Cuadernillo y consignas: [`tps/README.md`](tps/README.md). Bloque I (Platón · *Menón*): [`tps/01_bloque_i_platon/`](tps/01_bloque_i_platon/). Notas: [`CALIFICACIONES.md`](CALIFICACIONES.md).
 
 ## Bibliografía
 
