@@ -10,6 +10,597 @@ Siguiente: [Benavides (2025)](../benavides_c_2025_la_memoria_como_saber_olvidado
 
 Bravo lee en el *Menón* una teoría de la definición: no un catálogo de virtudes, sino la búsqueda de la *ousía* / *eídos* que permite pasar de la opinión a la ciencia. El artículo pregunta qué se define, con qué fines (semántico y lógico-epistemológico), con qué método (catarsis + inducción socrática, en tensión con la reunión/división platónica) y por qué eso choca con el nominalismo de Antístenes, para quien solo cabe «A es A».
 
+```bash
+TEORÍA DE LA DEFINICIÓN EN EL MENÓN
+│
+├── 1. ¿QUÉ ES UNA TEORÍA?
+│   │
+│   ├── Construcción racional / especulativa
+│   ├── Parte de principios
+│   ├── Usa métodos adecuados
+│   ├── Extrae consecuencias
+│   └── Intenta explicar un conjunto de hechos
+│
+│   → Bravo sostiene que el Menón contiene una verdadera
+│     teoría de la definición.
+│
+├── 2. EL MENÓN COMO DIÁLOGO DE TRANSICIÓN
+│   │
+│   ├── Plano ético
+│   │   └── Sigue preguntando por la virtud,
+│   │       pero ya no usa principalmente las téchnai como modelo.
+│   │
+│   ├── Plano epistemológico
+│   │   └── Se pregunta qué significa conocer,
+│   │       cómo aprendemos y qué papel cumple la definición.
+│   │
+│   ├── Plano metodológico
+│   │   └── Método socrático + primeros indicios
+│   │       del método propiamente platónico.
+│   │
+│   └── Plano ontológico
+│       └── La reflexión sobre el definiendum
+│           prepara la doctrina posterior de las Formas.
+│
+├── 3. DEFINICIÓN: SUS OBJETIVOS
+│   │
+│   ├── A. OBJETIVO SEMÁNTICO
+│   │   │
+│   │   ├── Determinar la EXTENSIÓN del término.
+│   │   ├── Saber qué cosas son X y cuáles no.
+│   │   └── Ejemplo:
+│   │       definir "virtud" permite determinar
+│   │       quién / qué es realmente virtuoso.
+│   │
+│   ├── B. OBJETIVO LÓGICO-EPISTEMOLÓGICO
+│   │   │
+│   │   ├── La definición funciona como PREMISA.
+│   │   ├── A partir de ella se deducen otras propiedades.
+│   │   └── Ejemplo:
+│   │       virtud = ciencia
+│   │       ciencia → enseñable
+│   │       ∴ virtud → enseñable
+│   │
+│   └── C. OBJETIVO ONTOLÓGICO
+│       │
+│       └── Descubrir la ESENCIA:
+│           qué es realmente la cosa.
+│
+│       → Por eso definir no es sólo usar correctamente
+│         una palabra, sino captar lo que la cosa ES.
+│
+├── 4. EL DEFINIENDUM
+│   │
+│   ├── definiendum = aquello que queremos definir
+│   └── definiens   = expresión mediante la cual lo definimos
+│
+│   Ejemplo:
+│
+│   "El triángulo es una figura plana de tres lados"
+│        ↑                     ↑
+│   definiendum             definiens
+│
+├── 5. ΟΥΣΙΑ — OUSÍA
+│   │
+│   ├── Platón usa ousía en al menos 3 sentidos:
+│   │
+│   ├── 1. EXISTENCIA / REALIDAD
+│   │   └── que algo es / tiene realidad
+│   │
+│   ├── 2. ESENCIA / NATURALEZA   ← MENÓN
+│   │   └── qué es algo
+│   │       → respuesta al τί ἐστιν
+│   │
+│   └── 3. SER / SUSTANCIA
+│       └── aquello que subsiste como ente
+│
+│   En el Menón:
+│
+│   τί ἐστιν X?
+│        ↓
+│   ¿qué es X?
+│        ↓
+│   ousía de X
+│        ↓
+│   ESENCIA / NATURALEZA
+│
+├── 6. ΤΙ ΕΣΤΙΝ — TÍ ESTIN
+│   │
+│   ├── significa: "¿qué es?"
+│   ├── pregunta por la naturaleza / esencia
+│   └── no pregunta:
+│       ├── cuáles son sus ejemplos
+│       ├── cómo se produce
+│       ├── qué propiedades tiene
+│       └── cómo se llama
+│
+├── 7. DE LA OUSÍA AL ΕἾΔΟΣ — EÎDOS
+│   │
+│   ├── Sócrates pregunta por la ousía de X.
+│   ├── Esa ousía es concebida como un eîdos.
+│   │
+│   └── En este contexto:
+│
+│       OUSÍA
+│       = qué es X
+│
+│       EÎDOS
+│       = aquello por lo cual todos los X son X
+│
+│       → apuntan a la misma realidad esencial.
+│
+├── 8. SENTIDOS DE EÎDOS / IDÉA
+│   │
+│   ├── Sentido originario:
+│   │   └── aspecto / forma visible
+│   │
+│   └── Clasificación de Ritter:
+│       │
+│       ├── 1. apariencia externa
+│       ├── 2. constitución o condición
+│       ├── 3. característica que determina un concepto
+│       ├── 4. concepto
+│       ├── 5. género o especie
+│       └── 6. realidad objetiva que subyace al concepto
+│
+│   Pero en el Menón el sentido principal es:
+│
+│   EÎDOS =
+│   característica objetiva común
+│   presente en todos los miembros de una clase.
+│
+├── 9. EL EÎDOS DEL MENÓN
+│   │
+│   ├── ἓν εἶδος ταὐτόν
+│   │   "un carácter / forma uno e idéntico"
+│   │
+│   ├── Características:
+│   │
+│   ├── A. UNO
+│   │   └── no muchas esencias diferentes,
+│   │       sino un único carácter común
+│   │
+│   ├── B. UNIVERSAL
+│   │   └── presente en todos los miembros de la clase
+│   │
+│   ├── C. IDÉNTICO
+│   │   └── permanece siendo el mismo
+│   │       en todas sus ejemplificaciones
+│   │
+│   └── D. OBJETIVO
+│       └── no depende simplemente de que nosotros lo pensemos
+│
+│   Ejemplo:
+│
+│   valentía  ──┐
+│   justicia  ──┼──→ un eîdos común → virtud
+│   templanza ──┤
+│   sabiduría ──┘
+│
+├── 10. RELACIÓN EÎDOS — OUSÍA
+│
+│   eîdos
+│     ↓
+│   "aquello por lo cual las virtudes son virtudes"
+│     ↓
+│   confiere / constituye la ousía
+│     ↓
+│   dice qué es esencialmente la virtud
+│
+│   Por eso:
+│
+│   OUSÍA = esencia
+│   EÎDOS = carácter esencial común
+│
+│   → En Menón 72b-c funcionan prácticamente como equivalentes.
+│
+├── 11. ὍΛΟΝ Y ΜΌΡΙΟΝ
+│   │
+│   ├── ὅλον (hólon) = todo
+│   └── μόριον (mórion) = parte
+│
+│   La definición debe captar:
+│
+│   EL TODO → género / esencia común
+│
+│   NO:
+│
+│   UNA PARTE → una especie particular
+│
+│   Ejemplo:
+│
+│   virtud
+│   ├── justicia
+│   ├── valentía
+│   ├── sabiduría
+│   └── etc.
+│
+│   "virtud = justicia" ✗
+│
+│   porque justicia es una parte de la virtud,
+│   no la virtud como totalidad.
+│
+├── 12. TIPOS DE DEFINICIÓN
+│   │
+│   ├── A. OSTENSIVA ✗
+│   │   └── mostrar ejemplos
+│   │       "virtud es esto, esto y esto"
+│   │
+│   ├── B. DESCRIPTIVA ✗
+│   │   └── describir casos particulares
+│   │
+│   ├── C. CONTEXTUAL
+│   │   └── definición dentro de una teoría previamente aceptada
+│   │
+│   ├── D. NOMINAL
+│   │   └── aclarar el significado de los términos
+│   │       que van a entrar en el definiens
+│   │
+│   │       → necesaria
+│   │       → pero sólo preparatoria
+│   │
+│   └── E. REAL-ESENCIAL ✓
+│       │
+│       ├── definición en sentido estricto
+│       ├── expresa la ousía
+│       ├── formula el ἓν εἶδος ταὐτόν
+│       └── dice no sólo qué es la cosa,
+│           sino qué no puede dejar de ser
+│           sin dejar de ser lo que es
+│
+│       quid nominis → significado del nombre
+│       quid rei     → qué es realmente la cosa
+│
+├── 13. MÉTODO SOFÍSTICO / MENÓN
+│   │
+│   ├── 1. Enumera casos
+│   ├── 2. Describe algunos
+│   └── 3. Se detiene allí
+│
+│   Resultado:
+│
+│   multiplicidad
+│       ↓
+│   "enjambre de virtudes"
+│       ↓
+│   no llega al eîdos común
+│
+├── 14. MÉTODO SOCRÁTICO
+│   │
+│   ├── A. ETAPA CATÁRTICA
+│   │   │
+│   │   ├── Sócrates pide una definición
+│   │   ├── la examina
+│   │   ├── deduce consecuencias
+│   │   ├── presenta contraejemplos
+│   │   └── interlocutor reconoce ignorancia / aporía
+│   │
+│   └── B. ETAPA INDAGATORIA
+│       │
+│       ├── 1. Reunir casos del definiendum
+│       ├── 2. Descubrir el ἓν εἶδος ταὐτόν
+│       └── 3. Formular ese eîdos en un λόγος
+│
+│       particulares
+│            ↓
+│       abstracción
+│            ↓
+│       generalización
+│            ↓
+│       universal / eîdos
+│
+├── 15. INDUCCIÓN SOCRÁTICA
+│   │
+│   ├── Es inducción porque:
+│   │   ├── usa ejemplos y contraejemplos
+│   │   └── pasa de particulares → universal
+│   │
+│   └── sentido aristotélico:
+│       ἐπαγωγή = tránsito de lo particular a lo universal
+│
+├── 16. PROBLEMA CIRCULAR DE LA INDUCCIÓN
+│
+│   Para definir X:
+│       ↓
+│   necesito casos de X
+│
+│   Pero...
+│
+│   para saber qué casos son realmente X:
+│       ↓
+│   parecería necesitar ya la definición de X
+│
+│   Entonces:
+│
+│   casos → definición
+│      ↑        ↓
+│      └────────┘
+│
+│   Bravo:
+│   el Menón todavía no tiene un procedimiento plenamente
+│   desarrollado para seleccionar correctamente los casos.
+│
+├── 17. DEL MÉTODO SOCRÁTICO AL PLATÓNICO
+│   │
+│   ├── Método socrático:
+│   │
+│   │   particulares
+│   │       ↓
+│   │   ascenso
+│   │       ↓
+│   │   universal
+│   │
+│   └── Método platónico posterior:
+│
+│       REUNIÓN
+│          ↓
+│       género
+│          ↓
+│       DIVISIÓN
+│          ↓
+│       especie
+│
+│       → definición por género + diferencia específica
+│
+│   Menón:
+│   └── contiene el embrión de este método.
+│
+├── 18. ANÁLISIS NO-DEDUCTIVO
+│
+│   Deducción:
+│
+│   premisa
+│     ↓
+│   ¿qué consecuencias se siguen?
+│
+│   Análisis no-deductivo:
+│
+│   hipótesis / resultado
+│          ↑
+│   ¿de qué premisas se sigue?
+│
+│   → movimiento ascendente
+│   → desarrollado posteriormente:
+│       Menón → Fedón → República
+│
+├── 19. REGLAS FORMALES DE LA DEFINICIÓN
+│   │
+│   └── Principio general:
+│       el definiens debe ser más claro que el definiendum.
+│
+│       1. No contener términos sin dilucidar.
+│          → no explicar lo oscuro mediante algo más oscuro.
+│
+│       2. No contener términos superfluos.
+│          → evitar grandilocuencia, redundancia y oscuridad.
+│
+│       3. No depender de elementos teóricos no aceptados.
+│          → debe existir acuerdo sobre el contexto teórico.
+│
+├── 20. REGLAS MATERIALES
+│   │
+│   ├── 2.1 TODO, NO PARTES
+│   │   │
+│   │   └── definiens → hólon
+│   │       no → mórion
+│   │
+│   ├── 2.2 NO CIRCULARIDAD
+│   │   │
+│   │   └── el definiendum no puede entrar
+│   │       en el definiens
+│   │
+│   │       virtud =
+│   │       "procurarse el bien con justicia"
+│   │
+│   │       pero justicia = virtud
+│   │               ↓
+│   │
+│   │       virtud =
+│   │       "procurarse el bien con virtud" ✗
+│   │
+│   ├── 2.3 IDENTIDAD DEL CORRELATO
+│   │   │
+│   │   ├── definiens y definiendum deben
+│   │   │   referirse realmente a lo mismo
+│   │   │
+│   │   ├── requiere:
+│   │   │   ├── coextensividad
+│   │   │   └── intercambiabilidad
+│   │   │
+│   │   └── no basta que tengan los mismos casos;
+│   │       deben expresar la misma realidad esencial.
+│   │
+│   ├── 2.4 OMNI DEFINITO
+│   │   │
+│   │   └── debe aplicarse a TODOS los casos
+│   │
+│   │       "virtud = capacidad de mandar"
+│   │
+│   │       ✗ niño virtuoso
+│   │       ✗ esclavo virtuoso
+│   │
+│   └── 2.5 SOLI DEFINITO
+│       │
+│       └── debe aplicarse SÓLO a los casos
+│           del definiendum
+│
+│           "virtud = capacidad de mandar"
+│
+│           ✗ alguien puede mandar injustamente
+│             y no ser virtuoso
+│
+│   RESUMEN:
+│
+│   definición correcta =
+│
+│   todo
+│   + no circularidad
+│   + identidad
+│   + todos los casos
+│   + sólo esos casos
+│
+├── 21. DOS CÍRCULOS DISTINTOS
+│   │
+│   ├── A. CÍRCULO EN LA DEFINICIÓN
+│   │   │
+│   │   └── definiendum dentro del definiens
+│   │
+│   │       virtud → justicia → virtud
+│   │
+│   └── B. CÍRCULO EN EL MÉTODO INDUCTIVO
+│       │
+│       └── necesito casos para definir
+│           ↕
+│           necesito definición para saber
+│           cuáles casos son correctos
+│
+│   → NO CONFUNDIRLOS.
+│
+├── 22. STATUS EPISTEMOLÓGICO DE LA DEFINICIÓN
+│   │
+│   ├── La definición es conocimiento propiamente dicho.
+│   ├── Es el PRIMER conocimiento.
+│   └── Es necesario para conocer propiedades posteriores.
+│
+│   Orden:
+│
+│   τί ἐστιν
+│   "¿qué es?"
+│       ↓
+│   esencia
+│       ↓
+│   definición
+│       ↓
+│   ποῖον
+│   "¿cómo es?"
+│       ↓
+│   propiedades
+│
+├── 23. PRIORIDAD DEL QUÉ SOBRE EL CÓMO
+│
+│   No puedo saber:
+│
+│   ├── si la virtud es enseñable
+│   ├── si se adquiere por ejercicio
+│   └── si viene por naturaleza
+│
+│   sin saber primero:
+│
+│   ¿QUÉ ES LA VIRTUD?
+│
+│   Por eso:
+│
+│   tí esti → anterior → poîon
+│
+│   esencia → anterior → propiedades
+│
+├── 24. DEFINICIÓN Y EPISTḖMĒ
+│   │
+│   ├── dóxa verdadera
+│   │   └── acierta en el qué
+│   │
+│   └── epistḗmē
+│       └── además puede DAR RAZÓN
+│           → αἰτίας λογισμός
+│           → explicación causal
+│           → λόγος
+│
+│   Definición:
+│
+│   revela el eîdos
+│       ↓
+│   explica "por qué X es X"
+│       ↓
+│   contiene ya un elemento causal / formal
+│
+├── 25. NOMBRE ≠ DEFINICIÓN ≠ COSA
+│
+│   Platón distingue:
+│
+│   ├── ὄνομα → nombre
+│   ├── λόγος → definición
+│   └── οὐσία → esencia
+│
+│   En otros textos también:
+│   ├── imagen
+│   └── ciencia
+│
+│   Importante:
+│
+│   SABER EL NOMBRE
+│   ≠
+│   CONOCER LA COSA
+│
+│   conocer exige:
+│   → poder dar un λόγος
+│   → explicar qué es.
+│
+├── 26. DEFINICIÓN NOMINAL
+│   │
+│   ├── sirve para aclarar palabras
+│   ├── es necesaria
+│   └── pero es PROPEDÉUTICA:
+│       prepara el conocimiento,
+│       no constituye todavía el conocimiento de la esencia.
+│
+├── 27. PRESUPUESTOS DE TODA LA TEORÍA
+│
+│   La definición platónica presupone:
+│
+│   1. Existe una característica común
+│      → ἓν εἶδος
+│
+│   2. Esa característica permanece idéntica
+│      → εἶδος ταὐτόν
+│
+│   3. Esa característica es cognoscible
+│
+│   Por tanto:
+│
+│   presupuestos ontológicos
+│   → existe algo universal y común
+│
+│   presupuestos gnoseológicos
+│   → podemos conocerlo
+│
+│   presupuestos lógico-lingüísticos
+│   → podemos expresarlo mediante un λόγος
+│
+└── 28. ANTÍSTENES: NEGACIÓN DEL PROYECTO
+    │
+    ├── ONTOLOGÍA
+    │   │
+    │   ├── sólo existen individuos concretos
+    │   ├── géneros y especies no tienen fundamento real
+    │   └── "veo el caballo, no la caballidad"
+    │
+    ├── CONSECUENCIA LÓGICA
+    │   │
+    │   ├── no hay predicación universal fuerte
+    │   └── no:
+    │       "el hombre es bueno" → A es B
+    │
+    │       sólo:
+    │       "el hombre es hombre" → A es A
+    │
+    ├── CONSECUENCIA SEMÁNTICA
+    │   │
+    │   └── quedan básicamente nombres de individuos
+    │
+    ├── CONSECUENCIA EPISTEMOLÓGICA
+    │   │
+    │   └── si no hay universal común,
+    │       no hay esencia universal cognoscible
+    │
+    └── CONSECUENCIA PARA LA DEFINICIÓN
+        │
+        ├── definición platónico-aristotélica imposible
+        ├── una enumeración no es definición
+        ├── una paráfrasis no es definición real
+        └── nombrar ≠ conocer
+```
+
+
 ### Frase-síntesis (examen)
 En el *Menón*, **definir no consiste en enumerar ejemplos ni simplemente en poner un nombre**, sino en responder correctamente a la pregunta «¿qué es X?». Cuando Menón enumera distintas virtudes —la del hombre, la mujer, el niño, etc.—, Sócrates busca aquello **uno y común** que hace que todas sean virtudes: el **ἕν εἶδος ταὐτόν** (*hèn eîdos tautón*, «una misma forma»). Se parte así de una multiplicidad de casos para buscar su unidad, una especie de **inducción filosófica** orientada a descubrir la **οὐσία (*ousía*)**, es decir, qué es la cosa misma. Por eso la definición está vinculada con el conocimiento: no basta reconocer casos particulares o tener opiniones (*dóxa*) acerca de ellos; conocer propiamente exige comprender **qué hace que todos esos casos sean casos de lo mismo**.
 

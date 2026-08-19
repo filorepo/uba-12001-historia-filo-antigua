@@ -46,9 +46,9 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 
 - Brisson, Luc, “Mito y saber”, en Brunschwig, J. - Lloyd, G. (eds.), *El saber griego*, Madrid, Akal, 2000, pp. 60-68.
   - (bibliografia) [PDF](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [jacques\_brunschwig/dicionario\_akal\_de\_el\_saber\_griego.pdf](books/jacques_brunschwig/dicionario_akal_de_el_saber_griego.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/jacques_brunschwig/dicionario_akal_de_el_saber_griego.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Detienne, Marcel, *Los maestros de la verdad en la Grecia arcaica*, Madrid, Taurus, 1988, pp. 21-38, 145-147.
-  - (externo) [marcel\_detienne/los\_maestros\_de\_la\_verdad\_en\_la\_grecia\_arcaica.pdf](books/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Eggers Lan, Conrado, “Sobre el problema del comienzo histórico de la filosofía en Grecia”, *Anales de Filología Clásica* 10 (1966-1967), pp. 5-67.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 15-36.
@@ -93,7 +93,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
   - (bibliografia) [PDF](bibliografia/teorico-practico/canto_sperber_y_brisson.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/canto_sperber_y_brisson.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (extracto) [pp. 787–805](bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [pp. 819–826](bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md)
   - (resumen) [787–805](resumenes/canto_sperber_y_brisson/787_a_805.md) · [819–826](resumenes/canto_sperber_y_brisson/819_a_826.md)
-  - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/monique_canto_sperber/piquilini.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Bibliografía sobre fuentes y transmisión (Avena y Gardella).
   - (bibliografia) [PPT](bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt) — el campus lo publicó como PowerPoint (no hay PDF en el repo)
 
@@ -117,17 +117,17 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
   - (bibliografia) [PDF](bibliografia/teorico-practico/canto_sperber_y_brisson.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/canto_sperber_y_brisson.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (extracto) [pp. 787–805](bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [pp. 819–826](bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md)
   - (resumen) [787–805](resumenes/canto_sperber_y_brisson/787_a_805.md) · [819–826](resumenes/canto_sperber_y_brisson/819_a_826.md)
-  - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/monique_canto_sperber/piquilini.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Bernabé, Alberto, *Manual de crítica textual*, Madrid, Ediciones Clásicas, 1992, pp. 9-23.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Burnet, John, “Nota sobre las fuentes…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 5-11.
   - (externo) n/a
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 9-38.
-  - (externo) [gredos/los\_filosofos\_presocraticos\_i\_biblioteca\_clasica\_gredos.pdf](books/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 380-433 y 438-442.
   - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_i.pdf](books/william_guthrie/historia_de_la_filosofia_griega_i.pdf)
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 309-397.
-  - (externo) [gredos/los\_filosofos\_presocraticos\_i\_biblioteca\_clasica\_gredos.pdf](books/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 265-310.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Kahn, Charles H., “Lo sabio en Heráclito” y “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002, pp. 21-41.
@@ -135,19 +135,19 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Cordero, Néstor Luis, “Acerca de la inexistencia de una tercera vía…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 13-31.
   - (externo) n/a
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 399-484.
-  - (externo) [gredos/los\_filosofos\_presocraticos\_i\_biblioteca\_clasica\_gredos.pdf](books/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Gómez-Lobo, Alfonso, *Parménides*, Buenos Aires, Charcas, 1985, pp. 58-76; 116-152.
   - (externo) n/a
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 346-376.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Livov, Gabriel y Spangenberg, Pilar, “Palabra, persuasión y poder en Parménides”, en *La palabra y la ciudad*, Buenos Aires, La Bestia Equilátera, 2012, pp. 135-156.
-  - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Cordero, Néstor Luis, *La invención de la filosofía*, Buenos Aires, Biblos, 2008, pp. 105-112.
   - (externo) n/a
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 560-602.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Poratti, A. et alia, *Los filósofos presocráticos*, Madrid, Gredos, 1986, vol. III, pp. 139-422.
-  - (externo) [gredos/filosofos\_presocraticos\_iii\_biblioteca\_clasica\_gredos.pdf](books/gredos/filosofos_presocraticos_iii_biblioteca_clasica_gredos.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/gredos/filosofos_presocraticos_iii_biblioteca_clasica_gredos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
 </details>
 
@@ -201,9 +201,9 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 <summary>U3 · Bibliografía secundaria de lectura obligatoria</summary>
 
 - Álvarez, Luis, “Una visión sofística del pacto social…”, en Livov, G. y Spangenberg, P. (eds.), *La palabra y la ciudad*, 2012, pp. 261-284.
-  - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Brisson, Luc, “Los sofistas”, en *Filosofía griega*, Buenos Aires, Docencia, 2000, vol. I, pp. 107-137.
-  - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/monique_canto_sperber/piquilini.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Casertano, G., “Sociedad democrática y cultura sofística”, en Cordero, N. L. (ed.), *El filósofo griego frente a la sociedad de su tiempo*, Buenos Aires, Rhesis, 2013, pp. 37-58.
   - (externo) n/a
 - Bostock, David, “La discusión con Protágoras en el *Teeteto*…”, *Lecturas sobre sofística I*, Buenos Aires, OPFyL, 2002, pp. 31-56.
@@ -217,7 +217,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Spangenberg, Pilar, “Estudio introductorio” y “Notas”, en Gorgias, *Sobre el no ser*, Buenos Aires, Winograd, 2011, pp. 58-89, 99-106, 128-141.
   - (externo) n/a
 - Spangenberg, Pilar, “Entre la poesía y la política…” (cap. VII), en *La palabra y la ciudad*, 2012, pp. 157-178.
-  - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
 </details>
 
@@ -274,11 +274,11 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Bravo, Francisco, *Teoría platónica de la definición*, Caracas, Ucv, 1985, pp. 65-86.
   - (externo) n/a
 - Canto-Sperber, Monique, “Platón”, en *Filosofía griega*, Buenos Aires, Docencia, vol. I, pp. 201-219.
-  - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/monique_canto_sperber/piquilini.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Eggers Lan, Conrado, *El sol, la línea y la caverna*, Buenos Aires, Eudeba, 1975.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/conrado_eggers_lan/el_sol_la_linea_y_la_caverna.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Cordero, Néstor Luis, *Platón contra Platón*, Buenos Aires, Biblos, 2016.
-  - (externo) [nestor\_luis\_cordero/platon\_contra\_platon\_la\_autocritica\_del\_parmenides\_y\_la\_ontologia\_del\_sofista.pdf](books/nestor_luis_cordero/platon_contra_platon_la_autocritica_del_parmenides_y_la_ontologia_del_sofista.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/nestor_luis_cordero/platon_contra_platon_la_autocritica_del_parmenides_y_la_ontologia_del_sofista.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Fierro, María Angélica, “La philosophía según Platón”, en Nudler et al. (eds.), *La filosofía a través del espejo*, Buenos Aires, Miño & Dávila, 2012, pp. 85-114.
   - (externo) n/a
 - Fierro, María Angélica, “Sobre la concepción de philosophía en el *Fedro*”, en Suñol, V. y Miranda, R. (eds.), 2020, pp. 45-64.
@@ -306,7 +306,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Soares, Lucas, “La utilidad religiosa y ético-política de la mentira…”, *Signos filosóficos* 22 (2009), pp. 101-121.
   - (externo) n/a
 - Soares, Lucas, “Potencia emotiva, perversión psicológica y distancia epistémica…”, *RLF* 36 (2010), pp. 87-109.
-  - (externo) [lucas\_soares/potencia\_emotiva\_perversion\_psicologica\_y\_distancia\_epistemica.pdf](books/lucas_soares/potencia_emotiva_perversion_psicologica_y_distancia_epistemica.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/lucas_soares/potencia_emotiva_perversion_psicologica_y_distancia_epistemica.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Vlastos, Gregory, “¿Qué podía entender Sócrates por la pregunta ‘¿Qué es F?’”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 7-17.
   - (externo) n/a
 
@@ -402,11 +402,11 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 <summary>U5 · Bibliografía secundaria de lectura obligatoria (teóricos / teórico-prácticos)</summary>
 
 - Aubenque, Pierre, *El problema del ser en Aristóteles*, Madrid, Escolar y Mayo, 2008, pp. 141-147.
-  - (externo) [pierre\_aubenque/el\_problema\_del\_ser\_en\_aristoteles.pdf](books/pierre_aubenque/el_problema_del_ser_en_aristoteles.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/pierre_aubenque/el_problema_del_ser_en_aristoteles.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Calvo, Tomás, “Releyendo a Aristóteles…”, *Revista de Filosofía* VIII (1995) 13, pp. 75-84.
   - (externo) n/a
 - Canto-Sperber, Monique, *Filosofía griega*, Buenos Aires, Docencia, 2000, vol. I, pp. 359-363; 385-389.
-  - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/monique_canto_sperber/piquilini.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Frede, Michael, “Sustancia en la *Metafísica* de Aristóteles” (trad. inédita).
   - (externo) n/a
 - Gómez-Lobo, Alfonso, “Exposición breve de la metafísica aristotélica”, *Estudios Públicos* 62 (1996), pp. 309-327.
@@ -414,7 +414,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Guthrie, W. K. C., *Historia de la Filosofía Griega*, Madrid, Gredos, 1993, vol. VI, pp. 152-159; 216-234.
   - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_vi.pdf](books/william_guthrie/historia_de_la_filosofia_griega_vi.pdf)
 - Livov, Gabriel, textos sobre retórica aristotélica en *La palabra y la ciudad*, 2012, pp. 228-258; 310-333.
-  - (externo) [la\_bestia\_equilatera\_editorial/la\_palabra\_y\_la\_ciudad\_retorica\_y\_politica\_en\_la\_grecia\_antigua.pdf](books/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Moreau, Joseph, “Aristóteles: su vida y sus escritos”, en *Aristóteles y su escuela*, Buenos Aires, Eudeba, 1993, pp. 1-13.
   - (externo) n/a
 - Pearson, Giles (2009), “Aristóteles sobre el ser como verdad”, *Lecturas sobre Platón y Aristóteles IX*, OPFyL, pp. 71-101.
@@ -422,7 +422,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Racionero, Quintín, “Retórica y filosofía práctica. Conclusión”, en Aristóteles, *Retórica*, Madrid, Gredos, 1990, pp. 126-133.
   - (externo) n/a
 - Reale, Giovanni, *Guía de lectura de la “Metafísica” de Aristóteles*, Barcelona, Herder, 1999, pp. 146-155 (“Categorías”) y 155-170 (“Metafísica”).
-  - (externo) [giovanni\_reale/guia\_de\_lectura\_de\_la\_metafisica\_de\_aristoteles.pdf](books/giovanni_reale/guia_de_lectura_de_la_metafisica_de_aristoteles.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/giovanni_reale/guia_de_lectura_de_la_metafisica_de_aristoteles.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Rossitto, Cristina, “Metafísica”, *Lecturas sobre Platón y Aristóteles I*, OPFyL, 2000, pp. 71-88.
   - (externo) n/a
 - Vigo, Alejandro G., *Estudios Aristotélicos*, Pamplona, EUNSA, 2006, pp. 107-154.
@@ -512,7 +512,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Bieda, Esteban, *Epicuro* (estudio preliminar, selección y traducción), Buenos Aires, Galerna, 2015, pp. 36-45, 99-123.
   - (externo) n/a
 - Brunschwig, Jacques, “Epicuro”, en *Filosofía griega*, Buenos Aires, Docencia, 2000, pp. 483-564.
-  - (externo) [monique\_canto\_sperber/piquilini.pdf](books/monique_canto_sperber/piquilini.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/monique_canto_sperber/piquilini.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Long, A. A., *La filosofía helenística. Estoicos, epicúreos, escépticos*, Madrid, Alianza, 1975, pp. 25-80.
   - (externo) n/a
 - Hossenfelder, Malte, “Epicuro – hedonista malgré lui”, en Schofield, M. y Striker, G. (eds.), *Las normas de la naturaleza*, Buenos Aires, Manantial, 1993, pp. 251-268.

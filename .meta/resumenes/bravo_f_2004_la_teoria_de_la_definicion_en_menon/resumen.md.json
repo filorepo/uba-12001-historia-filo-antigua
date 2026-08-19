@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "source": "resumenes/bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md",
+  "annotations": [
+    {
+      "id": "d1ae9adc-a632-4d23-ae8e-5f4963469ea3",
+      "type": "highlight",
+      "quote": "Bravo lee en el Menón una teoría de la definición: no un catálogo de virtudes, sino la búsqueda de la ousía / eídos que permite pasar de la opinión a la ciencia.",
+      "prefix": "D.Siguiente: Benavides (2025).\nObjetivo\n",
+      "suffix": " El artículo pregunta qué se define, con",
+      "created": "2026-08-16T17:07:51.369Z",
+      "updated": "2026-08-16T17:07:51.369Z"
+    },
+    {
+      "id": "3054d26c-634c-40c6-83ee-6ab99026c5d0",
+      "type": "highlight",
+      "quote": "Cuando Bravo habla de una «teoría de la definición» en Platón, se refiere a que el Menón va estableciendo las condiciones que debe satisfacer una buena definición: debe ser una, universal, aplicable a todos los casos y expresar lo común, en lugar de limitarse a enumerar ejemplos o clases. ",
+      "prefix": "odos esos casos sean casos de lo mismo.\n",
+      "suffix": "Los ejercicios sobre la figura y el colo",
+      "created": "2026-08-16T17:09:26.104Z",
+      "updated": "2026-08-16T17:09:26.106Z"
+    },
+    {
+      "id": "dc7103fb-155a-4ef4-a801-7887e42aff7a",
+      "type": "highlight",
+      "quote": "e ser una, un",
+      "prefix": "ebe satisfacer una buena definición: deb",
+      "suffix": "iversal, aplicable a todos los casos y e",
+      "created": "2026-08-16T17:10:08.662Z",
+      "updated": "2026-08-16T17:10:08.662Z"
+    },
+    {
+      "id": "232c3a18-0ad2-4e3e-be5c-580b32f2b5bb",
+      "type": "highlight",
+      "quote": "Bravo sostiene que en el Menón existe una auténtica teoría de la definición, entendida como una construcción sistemática que parte de ciertos principios, emplea un método y extrae consecuencias.",
+      "prefix": "os central que el método en el Menón.\n\n\n",
+      "suffix": " El diálogo representa un momento de tra",
+      "created": "2026-08-16T17:11:46.323Z",
+      "updated": "2026-08-16T17:11:46.323Z"
+    },
+    {
+      "id": "4ab4cc9f-e3db-451e-a879-510b137a3a82",
+      "type": "highlight",
+      "quote": "Sócrates ya no examina la ἀρετή (aretḗ) principalmente mediante la comparación con las téchnai, sino mediante una reflexión lógica y metodológica sobre qué es un concepto y cómo debe definirse correctamente.",
+      "prefix": "nta un momento de transición en Platón: ",
+      "suffix": " Así, el Menón recoge el método socrátic",
+      "created": "2026-08-16T17:12:26.881Z",
+      "updated": "2026-08-16T17:12:26.881Z"
+    },
+    {
+      "id": "015cc508-9046-4618-8d59-39fb98737917",
+      "type": "highlight",
+      "quote": "La definición tiene en el Menón un doble objetivo. Primero, uno semántico: determinar correctamente la extensión de un término general, es decir, establecer qué cosas pueden ser llamadas verdaderamente «virtuosas», «piadosas», «justas», etc., captando aquello común que permite reconocerlas como tales. Segundo, uno lógico-epistemológico: la definición debe proporcionar el punto de partida para construir conocimiento sobre aquello definido.",
+      "prefix": " o Formas como realidades inteligibles.\n",
+      "suffix": " Saber qué es X permite deducir otras pr",
+      "created": "2026-08-16T17:13:37.513Z",
+      "updated": "2026-08-16T17:13:37.513Z"
+    },
+    {
+      "id": "36f0b576-ae34-471e-bb9f-37a763ef5259",
+      "type": "highlight",
+      "quote": "do. Saber qué es X permite deducir otras propiedades de X; por ejemplo, si hipotéticamente se establece que la virtud es conocimiento, puede deducirse que la virtud es enseñable, porque el conocimiento puede enseñarse. ",
+      "prefix": "struir conocimiento sobre aquello defini",
+      "suffix": "La definición, por tanto, no sirve sólo ",
+      "created": "2026-08-16T17:13:50.063Z",
+      "updated": "2026-08-16T17:13:50.063Z"
+    },
+    {
+      "id": "47ffd46c-37fa-4066-8289-79c7e2a4a0fb",
+      "type": "highlight",
+      "quote": "En el Menón, el objeto de la definición —el definiendum— es llamado οὐσία (ousía), entendida aquí como esencia o naturaleza: aquello que una cosa es. ",
+      "prefix": "llarse una ciencia del objeto definido.\n",
+      "suffix": "Por eso preguntar τί ἐστι (tí esti, «¿qu",
+      "created": "2026-08-16T17:14:11.491Z",
+      "updated": "2026-08-16T17:14:11.491Z"
+    },
+    {
+      "id": "fb2d7622-c865-457b-8fd2-bd8ef6154d49",
+      "type": "highlight",
+      "quote": "Sócrates insiste en que las muchas abejas, virtudes o figuras poseen algo común que las hace ser lo que son. Ese elemento común es denominado εἶδος (eîdos): una característica objetiva, una e idéntica, presente en todos los miembros de una clase. En el Menón, por tanto, ousía y eîdos prácticamente coinciden: el eîdos es aquello por lo cual todos los casos particulares son casos de la misma cosa. Sin embargo, Bravo advierte que este eîdos todavía no debe identificarse plenamente con la Idea platónica trascendente de diálogos posteriores como el Fedón o la República: aquí funciona fundamentalmente como el universal esencial común a los particulares.",
+      "prefix": "ente enumerar los casos en que aparece. ",
+      "suffix": "\nPara que algo pueda ser definido, ese e",
+      "created": "2026-08-16T17:14:58.554Z",
+      "updated": "2026-08-16T17:14:58.554Z"
+    },
+    {
+      "id": "5dcf47bb-e924-49b4-ac4f-1888cb3e1a57",
+      "type": "highlight",
+      "quote": "Para que algo pueda ser definido, ese eîdos debe poseer tres características estrechamente relacionadas: unidad, universalidad e identidad.",
+      "prefix": "rsal esencial común a los particulares.\n",
+      "suffix": " Debe ser uno, porque Sócrates busca una",
+      "created": "2026-08-16T17:15:40.146Z",
+      "updated": "2026-08-16T17:15:40.146Z"
+    },
+    {
+      "id": "f4ca3873-c45e-476e-aa4c-988de76f5468",
+      "type": "highlight",
+      "quote": "Por eso una definición tampoco puede tomar una parte (mórion) de la virtud por la virtud entera: debe expresar la virtud como un todo (hólon).",
+      "prefix": " través de todas sus ejemplificaciones. ",
+      "suffix": " La definición correcta formula, entonce",
+      "created": "2026-08-16T17:16:18.821Z",
+      "updated": "2026-08-16T17:16:18.822Z"
+    },
+    {
+      "id": "605dfa8d-0673-47f9-af93-4da01f503a62",
+      "type": "highlight",
+      "quote": "En el Menón, la definición propiamente dicha no puede ser ostensiva —mostrar ejemplos— ni simplemente descriptiva —enumerar rasgos o tipos particulares—, porque Sócrates busca aquello uno, universal e idéntico que constituye la esencia (ousía) del definiendum. ",
+      "prefix": " estar presente en muchos particulares.\n",
+      "suffix": "También aparecen definiciones contextual",
+      "created": "2026-08-16T17:19:25.746Z",
+      "updated": "2026-08-16T17:19:25.746Z"
+    },
+    {
+      "id": "b9a11efc-6947-410a-bbdc-ea84f0da7d7f",
+      "type": "highlight",
+      "quote": "La definición en sentido estricto es, entonces, una definición real y esencial: aquella que formula la ousía o el ἕν εἶδος ταὐτόν, es decir, aquello que la cosa es necesariamente y que explica por qué todos sus casos particulares pertenecen a la misma clase.",
+      "prefix": "aber qué es realmente la cosa definida.\n",
+      "suffix": " Bravo relaciona esto con la distinción ",
+      "created": "2026-08-16T17:21:24.478Z",
+      "updated": "2026-08-16T17:21:24.478Z"
+    },
+    {
+      "id": "888545cd-992b-44ad-9687-7d21c68ae3e6",
+      "type": "highlight",
+      "quote": "la respuesta completa acerca de qué es esencialmente una cosa y qué no puede dejar de ser sin dejar de ser lo que es.",
+      "prefix": "la quididad (tò tí ên eînai), es decir, ",
+      "suffix": "\nEn el Menón, Platón utiliza principalme",
+      "created": "2026-08-16T17:22:01.143Z",
+      "updated": "2026-08-16T17:22:01.143Z"
+    },
+    {
+      "id": "66b18675-6729-47cd-80c9-59d59fc3adf7",
+      "type": "highlight",
+      "quote": "En el Menón, Platón utiliza principalmente el método socrático de definición, que tiene dos grandes etapas. La primera es catártica: Sócrates pide una definición, la examina mediante consecuencias y contraejemplos y conduce al interlocutor a reconocer que su supuesto saber era insuficiente. La segunda es indagatoria y consta de tres movimientos: reunir diversos casos del definiendum, buscar en ellos el ἓν εἶδος ταὐτόν —el carácter uno e idéntico común a todos— y finalmente formularlo en una definición. A diferencia de Menón, que se queda en la enumeración y descripción de casos particulares, Sócrates intenta pasar de lo múltiple sensible a lo universal. En este sentido, su método puede considerarse una forma de inducción: parte de particulares, utiliza también contraejemplos para descartar definiciones insuficientes y asciende hacia el eîdos común mediante abstracción y generalización.",
+      "prefix": "ejar de ser sin dejar de ser lo que es.\n",
+      "suffix": "\nEste método todavía difiere de la dialé",
+      "created": "2026-08-16T17:23:03.451Z",
+      "updated": "2026-08-16T17:23:03.451Z"
+    },
+    {
+      "id": "8dbeb046-ea5b-49ae-93a8-c007f30826e3",
+      "type": "highlight",
+      "quote": "Este método todavía difiere de la dialéctica platónica madura de reunión y división, desarrollada especialmente en el Sofista: allí se parte de géneros y se desciende hasta la especie mediante diferencias específicas, mientras que en el Menón el movimiento es principalmente ascendente, desde los casos particulares hacia el universal.",
+      "prefix": " mediante abstracción y generalización.\n",
+      "suffix": " Sin embargo, ya aparecen anticipaciones",
+      "created": "2026-08-16T17:24:37.991Z",
+      "updated": "2026-08-16T17:24:37.991Z"
+    },
+    {
+      "id": "6b039bc1-eb2f-4f88-8152-099f68f6f9ce",
+      "type": "highlight",
+      "quote": "En el Menón, una definición correcta exige primero una dilucidación nominal: los términos que aparecen en el definiens deben ser claros, conocidos y aceptados por los interlocutores.",
+      "prefix": "los que debe comenzar la investigación.\n",
+      "suffix": " Por eso Sócrates rechaza definiciones q",
+      "created": "2026-08-16T17:25:27.761Z",
+      "updated": "2026-08-16T17:25:27.762Z"
+    },
+    {
+      "id": "7b626e9a-58bb-4469-903f-8b9cfb817708",
+      "type": "comment",
+      "quote": "definiens",
+      "prefix": "ominal: los términos que aparecen en el ",
+      "suffix": " deben ser claros, conocidos y aceptados",
+      "created": "2026-08-16T17:26:34.740Z",
+      "updated": "2026-08-16T17:26:34.740Z",
+      "comment": "**Definiens** es la **expresión que usamos para definir algo**.\n\nLa distinción clásica es:\n\n* **definiendum** = aquello que queremos definir.\n* **definiens** = la formulación mediante la cual lo definimos.\n\nEjemplo:\n\n> “El triángulo es una figura plana de tres lados.”\n\n* *definiendum*: **triángulo**\n* *definiens*: **figura plana de tres lados**\n\nEntonces, quiere decir que **las palabras usadas dentro de la definición tienen que ser claras para ambos interlocutores**. No sirve definir algo oscuro usando términos todavía más oscuros."
+    },
+    {
+      "id": "2dd61028-17a5-4a2b-b869-8540404a128a",
+      "type": "highlight",
+      "quote": "Estas reglas se explican por el status epistemológico privilegiado de la definición. Para el Menón, conocer qué es una cosa (tí esti) es anterior a conocer cómo es, qué propiedades tiene o cómo se origina: antes de averiguar si la virtud es enseñable, natural o adquirida mediante ejercicio, es necesario saber qué es la virtud. La definición es así el primer conocimiento propiamente dicho, porque expresa la ousía y da razón del eîdos por el cual una cosa es lo que es.",
+      "prefix": "ar y coextensiva la esencia del objeto.\n",
+      "suffix": " Esto la diferencia tanto del simple con",
+      "created": "2026-08-16T17:28:18.008Z",
+      "updated": "2026-08-16T17:28:18.009Z"
+    },
+    {
+      "id": "def539b3-b374-48fc-b009-b1caa9525386",
+      "type": "comment",
+      "quote": "Esto la diferencia tanto del simple conocimiento del nombre como de la dóxa verdadera: la epistḗmē exige un λόγος, una explicación del porqué.",
+      "prefix": "îdos por el cual una cosa es lo que es. ",
+      "suffix": " Por eso, cuando Sócrates y Menón no con",
+      "created": "2026-08-16T17:28:52.775Z",
+      "updated": "2026-08-16T17:28:52.775Z",
+      "comment": "Quiere decir que **saber algo de verdad no es solamente acertar**, sino también **poder explicar por qué es así**.\n\nEn Platón conviene distinguir tres niveles:\n\n* **Conocer el nombre:** saber cómo se llama algo. Por ejemplo, saber que “virtud” se dice *areté*.\n* **Dóxa verdadera:** tener una creencia correcta. Por ejemplo, creer correctamente que cierto camino lleva a Larisa, aunque no puedas justificarlo bien.\n* **Epistḗmē:** conocimiento propiamente dicho. No sólo acertás, sino que **podés dar un *lógos***: una razón, explicación o justificación de por qué eso es verdadero.\n\nEn fórmula:\n\n**dóxa verdadera = “sé que es así”**\n**epistḗmē = “sé que es así y puedo explicar por qué”**\n\nPor eso el *lógos* es clave: transforma una opinión verdadera en un saber más estable y fundamentado."
+    },
+    {
+      "id": "f661fe49-a74f-42fb-bf3a-a93b749690aa",
+      "type": "highlight",
+      "quote": "al final reconocen que el procedimiento correcto debería comenzar nuevamente por la pregunta fundamental: τί ποτ’ἐστιν ἀρετή, “¿qué es la virtud?”.",
+      "prefix": "ar provisionalmente mediante hipótesis; ",
+      "suffix": "\nLa teoría platónica de la definición pr",
+      "created": "2026-08-16T17:29:55.582Z",
+      "updated": "2026-08-16T17:29:55.583Z"
+    },
+    {
+      "id": "27b800a9-2a03-4eea-8add-8e2c337723d2",
+      "type": "highlight",
+      "quote": "La teoría platónica de la definición presupone tres cosas: que existe un εἶδος común a todos los miembros de una clase, que ese eîdos permanece uno e idéntico en todos ellos y que además puede ser conocido y expresado mediante un λόγος.",
+      "prefix": " ποτ’ἐστιν ἀρετή, “¿qué es la virtud?”.\n",
+      "suffix": " Antístenes habría rechazado precisament",
+      "created": "2026-08-16T17:30:12.569Z",
+      "updated": "2026-08-16T17:30:12.569Z"
+    },
+    {
+      "id": "f02a4a12-d0e5-4557-b49a-5c4f24316114",
+      "type": "comment",
+      "quote": "λόγος",
+      "prefix": "de ser conocido y expresado mediante un ",
+      "suffix": ". Antístenes habría rechazado precisamen",
+      "created": "2026-08-16T17:30:38.391Z",
+      "updated": "2026-08-16T17:30:38.391Z",
+      "comment": "La frase dice que, para Platón, **una definición verdadera sólo es posible si hay algo común y estable en todos los casos particulares**.\n\nPor ejemplo, si queremos definir la **virtud**, Platón supone que no basta con enumerar virtudes distintas —justicia, valentía, moderación, etc.—. Tiene que haber un **eîdos (εἶδος)** común que haga que todas sean virtudes.\n\nEse *eîdos* cumple tres condiciones:\n\n1. **Es común** a todos los casos. Cada virtud particular participa de aquello que hace que sea “virtud”.\n2. **Es uno e idéntico**: aunque aparezca en muchos casos distintos, aquello que define la virtud no cambia de un caso a otro.\n3. **Puede conocerse y expresarse mediante un *lógos***: podemos llegar a comprender qué es eso común y formularlo en una definición racional.\n\nEntonces, el esquema sería:\n\n**muchos casos particulares → un eîdos común → conocimiento de ese eîdos → definición mediante lógos**\n\nLa idea clave es que **definir no es simplemente poner una etiqueta ni describir ejemplos; es descubrir qué tienen esencialmente en común todos los casos de una misma clase y expresarlo racionalmente**."
+    },
+    {
+      "id": "0e731010-c620-4ac2-bd69-fd4b919359c2",
+      "type": "comment",
+      "quote": "Antístenes",
+      "prefix": "conocido y expresado mediante un λόγος. ",
+      "suffix": " habría rechazado precisamente estos sup",
+      "created": "2026-08-16T17:31:57.850Z",
+      "updated": "2026-08-16T17:31:57.850Z",
+      "comment": "**Antístenes (Ἀντισθένης)** fue un filósofo ateniense, discípulo de **Sócrates**, que vivió aproximadamente entre **445 y 365 a. C.** Se lo considera tradicionalmente un precursor importante del **cinismo**, especialmente por su influencia sobre Diógenes.\n\nEn el contexto de la **teoría de la definición**, es importante porque sostuvo una posición muy crítica respecto de la posibilidad de definir qué es una cosa.\n\nLa idea que se le atribuye puede simplificarse así:\n\n> **“A es A”.**\n\n¿Por qué? Porque si intentamos definir **A mediante B**, tenemos un problema:\n\n* si **B significa lo mismo que A**, la definición no agrega conocimiento;\n* si **B es diferente de A**, entonces estaríamos diciendo que **A es algo distinto de A**.\n\nPor ejemplo, si preguntamos:\n\n> **¿Qué es el hombre?**\n\ny respondemos:\n\n> “El hombre es un animal racional”,\n\nAntístenes objetaría que estamos intentando explicar una cosa mediante **otras cosas diferentes de ella**. Para él, podemos indicar **cómo es** algo, describir sus propiedades o nombrarlo, pero sería problemático pretender expresar mediante una definición su esencia.\n\nEsto choca directamente con el proyecto platónico que venías leyendo:\n\n**Platón:** muchos casos → **un *eîdos* común** → podemos conocerlo → podemos expresarlo mediante un *lógos*.\n\n**Antístenes:** cada cosa es **ella misma** → no podemos expresar adecuadamente qué es mediante algo diferente → la definición esencial resulta problemática.\n\nPor eso Antístenes constituye una objeción fuerte a la idea platónica de que podemos alcanzar mediante el *lógos* una **definición de la esencia (*ousía*)**.\n"
+    },
+    {
+      "id": "61c31f96-f298-4e9e-b340-493da4db37f6",
+      "type": "highlight",
+      "quote": "Para Platón, definir consiste en formular la esencia común —el ἓν εἶδος ταὐτόν—",
+      "prefix": "atónico-aristotélica resulta imposible. ",
+      "suffix": ", y para Aristóteles en expresar la esen",
+      "created": "2026-08-16T17:33:59.612Z",
+      "updated": "2026-08-16T17:33:59.612Z"
+    },
+    {
+      "id": "1d38f3eb-4c7e-461a-b436-4f4254d59472",
+      "type": "highlight",
+      "quote": "requieren relacionar una cosa con algo universal mediante enunciados del tipo A es B.",
+      "prefix": "cia mediante género y diferencia; ambos ",
+      "suffix": " Antístenes, en cambio, sólo admitiría p",
+      "created": "2026-08-16T17:34:19.237Z",
+      "updated": "2026-08-16T17:34:19.237Z"
+    },
+    {
+      "id": "039187d5-8afc-4cc3-96de-cdfe15baef42",
+      "type": "highlight",
+      "quote": "Platón sostiene que detrás de la multiplicidad hay una unidad inteligible cognoscible; Antístenes niega que esa unidad tenga realidad independiente de los individuos y, con ello, niega la posibilidad misma de la definición en sentido platónico.",
+      "prefix": "n entre Platón y Antístenes es radical: ",
+      "suffix": "\nAutotest\n\n¿Qué tres sentidos de οὐσία m",
+      "created": "2026-08-16T17:35:22.736Z",
+      "updated": "2026-08-16T17:35:22.736Z"
+    },
+    {
+      "id": "fa602723-01e6-4d87-9679-7136b12f9b21",
+      "type": "comment",
+      "quote": "¿Qué tres sentidos de οὐσία menciona Bravo y cuál es el que busca el τί ἐστιν en el Menón?",
+      "prefix": "inición en sentido platónico.\nAutotest\n\n",
+      "suffix": "  \n¿En qué consiste la doble finalidad d",
+      "created": "2026-08-17T01:46:51.680Z",
+      "updated": "2026-08-17T01:46:51.680Z",
+      "comment": "En el Menón, el tí esti busca la ousía entendida como esencia o naturaleza, es decir, aquello que una cosa es. Esa esencia se expresa mediante un eîdos que debe ser uno, universal e idéntico: uno porque unifica la multiplicidad de casos, universal porque está presente en todos ellos e idéntico porque permanece siendo el mismo en cada ejemplificación."
+    },
+    {
+      "id": "c043516b-6d7b-41ad-a41c-78739035e2d7",
+      "type": "comment",
+      "quote": "¿En qué consiste la doble finalidad de la definición (semántica vs lógico-epist.) en el diálogo?",
+      "prefix": "el que busca el τί ἐστιν en el Menón?  \n",
+      "suffix": "  \nExplica con tus palabras la distinció",
+      "created": "2026-08-17T01:47:20.708Z",
+      "updated": "2026-08-17T01:47:20.708Z",
+      "comment": "La definición tiene una doble finalidad. Desde el punto de vista semántico, permite determinar la extensión de un término general, es decir, establecer qué casos pueden ser correctamente llamados, por ejemplo, “virtuosos”. Desde el punto de vista lógico-epistemológico, conocer qué es una cosa proporciona una premisa a partir de la cual podemos deducir otras propiedades de ella; por ejemplo, si la virtud es conocimiento y el conocimiento es enseñable, entonces la virtud es enseñable."
+    },
+    {
+      "id": "389714c5-cd5d-4cd2-bff2-4fbae50c4b4d",
+      "type": "comment",
+      "quote": "Explica con tus palabras la distinción entre εἶδος como \"aspecto visible\" y εἶδος como \"característica esencial\" en el Menón.",
+      "prefix": "tica vs lógico-epist.) en el diálogo?  \n",
+      "suffix": "  \nResume las tres reglas formales básic",
+      "created": "2026-08-17T01:47:34.774Z",
+      "updated": "2026-08-17T01:47:34.774Z",
+      "comment": "El eîdos como aspecto visible designa la forma o apariencia exterior de una cosa, aquello que puede percibirse. En cambio, el eîdos como característica esencial designa el rasgo uno, común e idéntico que permite que múltiples casos pertenezcan a una misma clase. En el Menón, Sócrates busca principalmente este segundo sentido."
+    },
+    {
+      "id": "4ec4fd96-4eb4-44a2-bae3-d80e56745c99",
+      "type": "comment",
+      "quote": "Resume las tres reglas formales básicas que Bravo extrae del Menón.",
+      "prefix": "característica esencial\" en el Menón.  \n",
+      "suffix": "  \nEnumera las cinco reglas materiales y",
+      "created": "2026-08-17T01:48:23.447Z",
+      "updated": "2026-08-17T01:48:23.447Z",
+      "comment": "Las **tres reglas formales básicas** que Bravo extrae del *Menón* son:\n\n1. **Claridad:** los términos usados en el *definiens* deben ser conocidos, claros y aceptados; no se puede definir algo oscuro mediante términos todavía más oscuros. \n\n2. **No circularidad:** la definición no puede incluir el mismo término que intenta definir; de lo contrario, no explica nada. \n\n3. **Correspondencia exacta entre *definiens* y *definiendum*:** la definición debe aplicarse **a todos y sólo** los casos de aquello definido, sin dejar casos afuera ni incluir cosas que no pertenecen a la clase. \n\nEn fórmula corta:\n\n**claridad + no circularidad + coextensividad (“todos y sólo”)**.\n"
+    },
+    {
+      "id": "74a535d0-2c33-4545-bc8d-128e720f4665",
+      "type": "comment",
+      "quote": "Enumera las cinco reglas materiales y explica por qué \"mandar a los hombres\" no sirve como definición de virtud.",
+      "prefix": "s básicas que Bravo extrae del Menón.  \n",
+      "suffix": "  \n¿Cuál es el problema circular en la i",
+      "created": "2026-08-17T01:49:34.387Z",
+      "updated": "2026-08-17T01:49:34.387Z",
+      "comment": "### Las reglas materiales que sí podemos recuperar\n\nDel resumen podemos afirmar con seguridad:\n\n1. **Debe definir el todo (*hólon*), no una parte (*mórion*).** No podés tomar una virtud particular —por ejemplo, justicia— y presentarla como definición de toda la virtud.\n\n2. **Omni definito:** debe aplicarse a **todos** los casos del *definiendum*.\n\n3. **Soli definito:** debe aplicarse **sólo** a los casos del *definiendum*, sin incluir cosas que no sean realmente casos.\n\n4. **Intercambiabilidad/coextensividad:** *definiens* y *definiendum* deben poder sustituirse manteniendo la misma extensión; deben abarcar exactamente los mismos casos. \n\nEl resumen que me pasaste **no conserva cuál es exactamente la quinta regla**, así que no te la inventaría. De hecho, la pregunta del autotest dice explícitamente “cinco reglas”, mientras que el cuerpo del resumen las condensó y perdió esa enumeración. \n\n### Tu respuesta ideal, por ahora\n\n> “Mandar a los hombres” no sirve como definición de virtud porque no cumple la exigencia de aplicarse **a todos y sólo los casos** de virtud: existen personas virtuosas, como niños o esclavos, que no mandan, y también es posible mandar injustamente, por lo que mandar no garantiza ser virtuoso. Además, una definición debe expresar el *hólon*, la virtud entera, y no simplemente un *mórion* o caso particular. "
+    },
+    {
+      "id": "ffbd60e0-46c4-401a-8b93-6c9818e03b82",
+      "type": "comment",
+      "quote": "¿Cuál es el problema circular en la inducción socrática? ¿Cómo lo intenta resolver Platón más tarde?  \n",
+      "prefix": "\" no sirve como definición de virtud.  \n",
+      "suffix": "¿Qué afirma Antístenes sobre las definic",
+      "created": "2026-08-17T01:50:02.540Z",
+      "updated": "2026-08-17T01:50:02.540Z",
+      "comment": "El problema circular de la inducción socrática consiste en que, para descubrir el eîdos de una clase, hay que partir de casos particulares, pero para saber cuáles son verdaderos casos de esa clase parecería necesario conocer ya su eîdos. Platón intenta superar más tarde esta dificultad mediante la dialéctica de reunión y división, trabajando con géneros, especies y diferencias para determinar de manera más sistemática la definición."
+    },
+    {
+      "id": "8c6a7cc3-cd43-4f4e-aea2-6ed8407030dc",
+      "type": "comment",
+      "quote": "¿Qué afirma Antístenes sobre las definiciones y por qué eso complica la noción de definición real?",
+      "prefix": "lo intenta resolver Platón más tarde?  \n",
+      "suffix": "\n\n(Contesta en 1–2 frases por pregunta p",
+      "created": "2026-08-17T01:50:33.289Z",
+      "updated": "2026-08-17T01:50:33.289Z",
+      "comment": "Antístenes sostiene que no hay universales reales comunes a varios individuos y, por eso, rechaza la predicación fuerte del tipo A es B: en sentido estricto sólo serían seguras identidades como A es A. Esto vuelve problemática la definición real platónica, porque definir exige expresar mediante un lógos una esencia universal común —el eîdos— que estaría presente en múltiples individuos; si tal universal no existe, no hay una esencia común que pueda definirse."
+    },
+    {
+      "id": "108b1b22-7578-4287-890f-fa232f9bc7d1",
+      "type": "highlight",
+      "quote": "El Menón propone que la definición cumple dos fines: delimitar la extensión del término (semántico) y ofrecer la premisa para construir conocimiento científico sobre lo definido (lógico-epistemológico). El definiendum es una οὐσία/εἶδος: una característica una, universal e idéntica en todos los miembros de su clase (ἕν εἶδος ταὐτόν). Sócrates practica un método socrático en dos fases: catártica (mostrar la ignorancia) y una indagatoria que reúne casos, abstrae la unidad y formula la definición; pero la inducción socrática topa con la selección de casos (posible círculo). Bravo destaca además la necesidad previa de dilucidar términos (definición nominal) y expone reglas formales (definiens más claro; evitar términos superfluos; apoyarse en teorías aceptadas) y materiales (definir el todo, no las partes; no usar el definiendum en el definiens; identidad e intercambiabilidad; omni/soli definito). El Menón exhibe los primeros indicios del método platónico de reunión/división y ofrece un contraste crítico con la postura antisteniana, según la cual sólo caben enunciados tautológicos (\"A es A\"), y por ende la definición real sería imposible. Conclusión práctica: en el examen, distingue siempre entre nombrar y definir; pregunta por el εἶδος y por las reglas que cancelan definiciones defectuosas.",
+      "prefix": "toevaluarte.)\nUna página para el examen\n",
+      "suffix": "\nComentario / dudas\nComentario breve: Br",
+      "created": "2026-08-17T01:50:49.922Z",
+      "updated": "2026-08-17T01:50:49.922Z"
+    },
+    {
+      "id": "1d2b5d32-133e-4881-b25a-d3590aa932a2",
+      "type": "comment",
+      "quote": "Una página para el examen\n",
+      "prefix": "rases por pregunta para autoevaluarte.)\n",
+      "suffix": "El Menón propone que la definición cumpl",
+      "created": "2026-08-17T01:52:43.081Z",
+      "updated": "2026-08-17T01:52:43.081Z",
+      "comment": "### 1. ¿Para qué sirve una definición?\n\nTiene **dos funciones**.\n\n**Función semántica:** permite determinar **qué cosas entran bajo un término**.\n\nPor ejemplo, si definimos correctamente “virtud”, podremos determinar:\n\n> esto es virtud / esto no es virtud.\n\nEso es **delimitar la extensión** del término: determinar el conjunto de cosas a las que se aplica.\n\n**Función lógico-epistemológica:** una vez que sabemos **qué es X**, podemos investigar y demostrar otras cosas acerca de X.\n\nPor ejemplo:\n\n> Virtud = conocimiento.\n> El conocimiento es enseñable.\n> → La virtud es enseñable.\n\nLa definición se convierte así en **punto de partida para producir conocimiento**.\n\n---\n\n### 2. ¿Qué estamos intentando definir?\n\nEl *definiendum* es **aquello que queremos definir**.\n\nSócrates no quiere simplemente una lista:\n\n> virtud del hombre, virtud de la mujer, virtud del niño...\n\nQuiere encontrar **qué tienen todas ellas en común**.\n\nEso es lo que el texto llama:\n\n**ἕν εἶδος ταὐτόν (*hèn eîdos tautón*) = “una misma forma/característica”**\n\nEse *eîdos* debe ser:\n\n**uno** → hay algo común que unifica los casos;\n**universal** → está en todos los casos;\n**idéntico** → sigue siendo lo mismo en todos ellos.\n\nPor eso:\n\n> muchas virtudes particulares → **un mismo *eîdos*** → definición de virtud.\n\n---\n\n### 3. ¿Cómo busca Sócrates esa definición?\n\nBravo distingue **dos fases**.\n\n**Catártica:** Sócrates primero destruye la falsa seguridad del interlocutor. Menón cree saber qué es la virtud; Sócrates examina sus respuestas hasta mostrar que **en realidad no sabe definirla**.\n\n**Indagatoria:** una vez reconocida la ignorancia, empieza la investigación:\n\n**reunir casos → buscar qué tienen en común → abstraer el *eîdos* → formular la definición.**\n\nEsto es lo que se llama aquí **inducción socrática**: ir desde múltiples casos particulares hacia algo universal.\n\n---\n\n### 4. ¿Cuál es el problema circular?\n\nEs justamente lo que vimos antes.\n\nPara descubrir qué es la virtud:\n\n> necesito reunir casos de virtud.\n\nPero para saber cuáles son realmente casos de virtud:\n\n> parecería que **ya necesito saber qué es la virtud**.\n\nEntonces:\n\n**necesito casos para descubrir la definición ↔ necesito la definición para seleccionar correctamente los casos.**\n\nEse es el posible círculo de la inducción socrática.\n\n---\n\n### 5. Antes de definir realmente, hay que aclarar las palabras\n\nBravo distingue acá la **dilucidación nominal**.\n\nAntes de discutir qué **es realmente** una cosa, los interlocutores tienen que entender los términos que están utilizando.\n\nPor ejemplo, no tendría sentido decir:\n\n> “La virtud es X”\n\nsi Menón ni siquiera entiende qué significa **X**.\n\nPor eso los términos del *definiens* —la expresión mediante la cual definimos— deben ser suficientemente claros.\n\n---\n\n### 6. Reglas para una buena definición\n\nEl párrafo separa **reglas formales** y **materiales**.\n\nLas formales se preocupan por **cómo está construida la definición**: que el *definiens* sea claro, que no haya términos innecesarios y que no dependa de teorías que el interlocutor no acepta.\n\nLas materiales se preocupan por **si realmente hemos captado aquello que queríamos definir**.\n\nPor ejemplo:\n\n> **definir el todo, no una parte.**\n\nSi pregunto “¿qué es la virtud?” y respondo “la justicia”, no sirve: la justicia podría ser **una virtud**, pero no necesariamente **la esencia de toda virtud**.\n\nTambién aparece:\n\n> **omni/soli definito** = debe aplicarse **a todos y sólo** los casos.\n\nPor eso “virtud = mandar a los hombres” falla:\n\n* hay personas virtuosas que no mandan → no abarca **todos**;\n* alguien puede mandar injustamente → no abarca **sólo** casos de virtud.\n\n---\n\n### 7. ¿Qué es reunión y división?\n\nEsto apunta hacia el **Platón posterior**.\n\nEl procedimiento del *Menón* todavía es principalmente:\n\n**particulares → buscar lo común → universal.**\n\nMás adelante Platón desarrolla un método más sistemático de **reunión y división**, trabajando con **géneros, especies y diferencias** para llegar a definiciones.\n\nPor eso Bravo ve en el *Menón* **un antecedente**, no todavía el método completamente desarrollado.\n\n---\n\n### 8. ¿Y qué tiene que ver Antístenes?\n\nAntístenes representa una dificultad radical para todo este proyecto.\n\nPlatón necesita poder afirmar:\n\n> **A es B**\n\nPor ejemplo:\n\n> “el hombre es animal racional”.\n\nAhí estamos definiendo A mediante características universales B.\n\nPero la posición atribuida a Antístenes lleva hacia:\n\n> **A es A**\n\n> “el hombre es hombre”.\n\nSi sólo podemos afirmar identidades de ese tipo, entonces **no podemos explicar la esencia de una cosa mediante una definición real**.\n\nPor eso Antístenes amenaza todo el proyecto platónico: si no hay algo universal y común que pueda predicarse de múltiples individuos, **no hay *eîdos* universal que descubrir y expresar mediante una definición**.\n\n---\n\n### La estructura completa\n\nLo más útil para retener todo el párrafo es:\n\n**Sócrates pregunta “¿qué es X?”**\n→ no quiere ejemplos ni nombres\n→ busca el **eîdos común**\n→ reúne casos particulares\n→ busca lo **uno, universal e idéntico**\n→ formula una **definición**\n→ esa definición debe cumplir determinadas **reglas**\n→ una vez que sé **qué es X**, puedo conocer **otras propiedades de X**.\n\nY el problema filosófico de fondo es todavía más importante:\n\n> **Platón presupone que detrás de muchas cosas particulares existe algo común e inteligible que podemos conocer y expresar mediante un *lógos*.**\n\nEso es lo que hace posible, en última instancia, **definir realmente una cosa y no simplemente ponerle un nombre**.\n"
+    }
+  ]
+}

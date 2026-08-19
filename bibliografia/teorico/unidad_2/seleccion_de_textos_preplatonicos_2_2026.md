@@ -477,15 +477,35 @@ Pitágoras, hijo de Mnesarco, cultivó la ciencia más que todos los otros hombr
 
 ## **DK 28B1**
 
-- 1. Las yeguas que me conducen hasta donde llega mi ánimo, 2 me impulsaron, pues, guiándome, me llevaron hacia el camino 3 de la diosa, lleno de signos, la cual, respecto de todo, conduce aquí al hombre que sabe.
+- 1. Las yeguas que me conducen hasta donde llega mi ánimo,
+- 2 me impulsaron, pues, guiándome, me llevaron hacia el camino
+- 3 de la diosa, lleno de signos, la cual, respecto de todo, conduce aquí al hombre que sabe.
 - 4. Ahí fui llevado, pues ahí me condujeron las muy conocedoras yeguas, tirando del carro, mientras las doncellas mostraban el camino.
 - 6. El eje, que echaba chispas en los cubos, producía un silbido (pues estaba presionado a ambos lados por ruedas circulares) cuando las Hijas del Sol, que abandonaban la morada de la noche, se apresuraban a impulsarme hacia la luz, quitándose con las manos los velos de sus cabezas.
 - 11. Ahí se encuentran las puertas de los caminos de la noche y el día, enmarcadas por un dintel y un umbral de piedra. Etéreas, ambas están enmarcadas por grandes hojas, cuyas llaves, que se alternan, pertenecen a Dike, la pródiga en castigos.
-- 15. Las doncellas, calmándola, la persuadieron sagazmente con palabras acariciantes para que de inmediato quitara de las puertas las trabas que la clausuraban. Las hojas, al abrirse, produjeron un gran abismo, haciendo girar unos después de otros los bronceados ejes en los cubos, fijados con clavijas y bulones. Ahí, en medio de ellas, las doncellas dirigieron al carro y a las yeguas directamente por el gran camino. 22 La diosa me recibió amablemente, tomó con su mano 23 mi mano derecha y, dirigiéndose a mí, pronunció estas palabras: 24 ¡Oh, joven, acompañado por guías inmortales y por las yeguas 25 que te conducen llegando hasta mi morada, 26 salud! No es un destino funesto el que te ha empujado a tomar 27 este camino (que, en efecto, se encuentra fuera y separado del sendero de los hombres), 28 sino Themis y Dike. Es necesario, entonces, que te informes de todo: 29 tanto del corazón imperturbable de la bien redondeada verdad, 30 como de las opiniones de los mortales, en las que no hay verdadera convicción. 31 No obstante, también aprenderás esto: cómo hubiera sido necesario 32 que lo que parece existiese realmente, abarcando todo incesantemente.
+- 15. Las doncellas, calmándola, la persuadieron sagazmente con palabras acariciantes para que de inmediato quitara de las puertas las trabas que la clausuraban. Las hojas, al abrirse, produjeron un gran abismo, haciendo girar unos después de otros los bronceados ejes en los cubos, fijados con clavijas y bulones. Ahí, en medio de ellas, las doncellas dirigieron al carro y a las yeguas directamente por el gran camino.
+- 22 La diosa me recibió amablemente, tomó con su mano
+- 23 mi mano derecha y, dirigiéndose a mí, pronunció estas palabras:
+- 24 ¡Oh, joven, acompañado por guías inmortales y por las yeguas
+- 25 que te conducen llegando hasta mi morada,
+- 26 salud! No es un destino funesto el que te ha empujado a tomar
+- 27 este camino (que, en efecto, se encuentra fuera y separado del sendero de los hombres),
+- 28 sino Themis y Dike. Es necesario, entonces, que te informes de todo:
+- 29 tanto del corazón imperturbable de la bien redondeada verdad,
+- 30 como de las opiniones de los mortales, en las que no hay verdadera convicción.
+- 31 No obstante, también aprenderás esto: cómo hubiera sido necesario
+- 32 que lo que parece existiese realmente, abarcando todo incesantemente.
 
 ## **DK 28B2**
 
-1 Y bien, yo diré –y tú, que escuchas mi propuesta, acógela-2 cuáles únicos caminos de investigación hay para pensar: 3 uno, que es y que no es posible no ser, es el camino de 4 Persuasión, pues acompaña la verdad; 5 el otro, que no es y que es necesario no ser. Te enuncio 6 que este sendero es completamente incognoscible, pues 7 no conocerás lo que no es (pues es imposible) ni lo 8 mencionarás.
+- 1 Y bien, yo diré –y tú, que escuchas mi propuesta, acógela-
+- 2 cuáles únicos caminos de investigación hay para pensar:
+- 3 uno, que es y que no es posible no ser, es el camino de
+- 4 Persuasión, pues acompaña la verdad;
+- 5 el otro, que no es y que es necesario no ser. Te enuncio
+- 6 que este sendero es completamente incognoscible, pues
+- 7 no conocerás lo que no es (pues es imposible) ni lo
+- 8 mencionarás.
 
 ## **DK 28B3**
 
@@ -493,7 +513,11 @@ Pitágoras, hijo de Mnesarco, cultivó la ciencia más que todos los otros hombr
 
 ## **DK 28B6**
 
-1 Es necesario decir y pensar que hay ser, pues es posible 2 ser, y la nada no es. Esto te ordeno que proclames; 3 pues <comenzarás> por este primer camino de investigación 4 y luego por aquel por el que deambulan los mortales que nada saben, 5 bicéfalos, pues la carencia de recursos 6 conduce en sus pechos al intelecto errante. Son llevados
+- 1 Es necesario decir y pensar que hay ser, pues es posible
+- 2 ser, y la nada no es. Esto te ordeno que proclames;
+- 3 pues <comenzarás> por este primer camino de investigación
+- 4 y luego por aquel por el que deambulan los mortales que nada saben,
+- 5 bicéfalos, pues la carencia de recursos 6 conduce en sus pechos al intelecto errante. Son llevados
 
 
 
@@ -501,7 +525,9 @@ Pitágoras, hijo de Mnesarco, cultivó la ciencia más que todos los otros hombr
 
 
 
-7 como ciegos y sordos, estupefactos, gente sin capacidad de juzgar, 8 que considera que ser y no ser son lo mismo y no lo mismo. 9 El camino de todos ellos vuelve al punto de partida.
+- 7 como ciegos y sordos, estupefactos, gente sin capacidad de juzgar,
+- 8 que considera que ser y no ser son lo mismo y no lo mismo.
+- 9 El camino de todos ellos vuelve al punto de partida.
 
 ## **DK 28B6 (Traducción de A. Gómez-Lobo)**
 
@@ -509,7 +535,12 @@ Pitágoras, hijo de Mnesarco, cultivó la ciencia más que todos los otros hombr
 
 ## **DK 28B7**
 
-1 Pues nunca dominará esto: que haya no ser. Aleja tú 2 el pensamiento de este camino de investigación, 3 y que la inveterada costumbre no te obligue, a lo largo 4 de este camino, a utilizar el ojo que no ve, el oído que 5 resuena, y la lengua; juzga con la razón la combativa 6 refutación que te he enunciado.
+- 1 Pues nunca dominará esto: que haya no ser. Aleja tú
+- 2 el pensamiento de este camino de investigación,
+- 3 y que la inveterada costumbre no te obligue, a lo largo
+- 4 de este camino, a utilizar el ojo que no ve, el oído que
+- 5 resuena, y la lengua; juzga con la razón la combativa
+- 6 refutación que te he enunciado.
 
 ## **DK 28B8**
 
