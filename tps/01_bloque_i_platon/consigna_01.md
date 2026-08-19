@@ -11,22 +11,20 @@ Aporía y paradoja erística
 | | |
 | --- | --- |
 | Estudiante | Cancela, Juan |
-| LU / DNI | TBD |
+| DNI | 30926897 |
 | Materia | Historia de la Filosofía Antigua |
 | Código | 12001 |
 | Cátedra / docente | Fierro / Soares · práctico: Mg. Julián Macías |
 | Comisión | 3 (jueves 10-12, B-402) |
 | Período | 2º cuatrimestre 2026 |
 | Instancia | TP 01 · consigna 1 |
-| Fecha de entrega | 2026-08-26 (martes, 23:59 · formulario Campus) |
+| Fecha de entrega | 26 de agosto de 2026 |
 
-Enunciado: [PDF](cuadernillo_ejercitacion_menon_hfa2026.pdf) · <a class="ocr-md" href="cuadernillo_ejercitacion_menon_hfa2026.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. Ficha: [`README.md`](README.md). Índice: [`../README.md`](../README.md).
-
-Textos: Platón, *Menón* 79e–84d.
-
----
+<div class="page-break" aria-hidden="true"></div>
 
 ## Consigna
+
+Textos: Platón, *Menón* 79e–84d.
 
 **Pregunta 1** *[Tipo B — reconstrucción argumentativa y vínculo conceptual]*
 
@@ -40,11 +38,11 @@ Analice el siguiente pasaje prestando especial atención a: (1) la estructura l�
 >
 > Platón, *Menón* 80d
 
-Extensión sugerida (cuadernillo): pregunta 1, 300–450 palabras; pregunta 2, 100–150 palabras por punto. Citas con notación de Stephanus.
+Extensión sugerida: pregunta 1, 300–450 palabras; pregunta 2, 100–150 palabras por punto. Citas con notación de Stephanus.
 
----
+<div class="page-break" aria-hidden="true"></div>
 
-## Desarrollo
+## Respuestas
 
 ### Pregunta 1
 
@@ -60,12 +58,12 @@ Extensión sugerida (cuadernillo): pregunta 1, 300–450 palabras; pregunta 2, 1
 
 
 
----
+<div class="page-break" aria-hidden="true"></div>
 
 ## Referencias
 
 - Platón. *Menón*. En *Diálogos*, trad. de Marta Isabel Divenosa. Buenos Aires: Losada.
 
----
+<div class="page-break" aria-hidden="true"></div>
 
 ## Notas
