@@ -12,6 +12,7 @@ Cuadernillo de ejercitación, comisión 3 (Macías), 2ºc 2026. Índice: [`../RE
 | Citas | Notación de Stephanus. Griego: transliteración *cursiva* + traducción en la primera mención |
 | Devolución | Grupal al inicio de la clase siguiente; individual por mail ([jmacias@uba.ar](mailto:jmacias@uba.ar)) antes de la clase |
 | Textos | *Menón* · [PDF](../../bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class="ocr-md" href="../../bibliografia/practica/primario/platon_menon_laques_losada.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Entrega | [`consigna_01.md`](consigna_01.md) (C1) · C2–C4: copiar plantilla al abrir cada consigna |
 
 ## Cronograma de consignas
 
@@ -24,7 +25,7 @@ Cuadernillo de ejercitación, comisión 3 (Macías), 2ºc 2026. Índice: [`../RE
 
 ## Consigna 1 — 79e–84d
 
-**Entrega:** 2026-08-26.
+**Entrega:** 2026-08-26. Borrador: [`consigna_01.md`](consigna_01.md).
 
 **Pregunta 1** *[Tipo B — reconstrucción argumentativa y vínculo conceptual]*
 

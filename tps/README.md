@@ -3,6 +3,7 @@
 Índice de TPs de Historia de la Filosofía Antigua (com. 3, Macías). Parseable para el viewer (HOME / calendario).
 
 - Carpeta por TP: `tps/<nn>_<slug>/`.
+- Al crear un TP: copiar la plantilla de entrega (canónica `uba-filo-base/templates/TEMPLATE_TP.md`; override local `templates/TEMPLATE_TP.md` si existe) a `tps/<nn>_<slug>/entrega.md` o `consigna_NN.md`. Linkear esa copia **aquí** y en el README de la carpeta.
 - Fechas ISO `YYYY-MM-DD`. Si no está confirmada: `TBD`.
 - `estado`: `pendiente` · `entregado` · `devuelto` · `cerrado`
 - Notas: [`CALIFICACIONES.md`](../CALIFICACIONES.md). Parciales: [`examenes/fechas.md`](../examenes/fechas.md). Cronograma: [`CRONOGRAMA.md`](../CRONOGRAMA.md).
@@ -29,3 +30,4 @@ Cuadernillo de ejercitación de la comisión 3. Las cuatro consignas son **optat
 | Entrega | martes 23:59 de la semana siguiente a cada distribución (ver tabla) |
 | Docente | Mg. Julián Macías · [jmacias@uba.ar](mailto:jmacias@uba.ar) |
 | Ficha y preguntas | [`01_bloque_i_platon/README.md`](01_bloque_i_platon/README.md) |
+| Entrega (consigna 1) | [`01_bloque_i_platon/consigna_01.md`](01_bloque_i_platon/consigna_01.md) |

@@ -37,6 +37,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | Resúmenes (raíz estándar) | `resumenes/` |
 | Resúmenes por libro/ficha | `resumenes/<nombre_archivo_libro_snake>/` |
 | TPs | [`tps/`](tps/) · índice [`tps/README.md`](tps/README.md) |
+| Entrega de TP | `tps/<nn>_<slug>/entrega.md` o `consigna_NN.md` (copia de la plantilla) |
 | Calificaciones | [`CALIFICACIONES.md`](CALIFICACIONES.md) |
 | Anotaciones del viewer (highlight / comentario) | `.meta/<ruta-del-md>.json` (espejo desde la raíz; no modifica el archivo) |
 
@@ -92,6 +93,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Links **(externo)** ya volcados: `bibliografia/{practica,teorico,teorico-practico}/externos/<autor>/` (MD + `.assets/<stem>/`). Los que faltan del lote OCR siguen en `books/…` (symlink gitignored) hasta el próximo volcado. No usar paths absolutos `/Users/…`.
 - La bibliografía del programa puede cambiar durante la cursada: no tratar el listado de `BIBLIOGRAFIA.md` como inmutable sin contrastar con cátedra/campus.
 - Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
+- **Trabajos prácticos (entrega).** Plantilla canónica: `uba-filo-base/templates/TEMPLATE_TP.md`. Override local, si hace falta: `templates/TEMPLATE_TP.md` (este repo). Al **agregar un TP**: copiar la plantilla vigente a `tps/<nn>_<slug>/entrega.md` (o `consigna_NN.md` si hay varias entregas); completar carátula; no redactar el desarrollo salvo pedido; linkear esa copia en [`tps/README.md`](tps/README.md) **y** en `tps/<nn>_<slug>/README.md`.
 - **Anotaciones del viewer:** resaltado/comentario de un `.md` viven en `.meta/<ruta-relativa>.json` (p. ej. `bibliografia/practica/secundario/foo.md` → `.meta/bibliografia/practica/secundario/foo.md.json`). No marcar el Markdown fuente; no borrar `.meta/` sin pedido.
 
 ## Qué no hacer
