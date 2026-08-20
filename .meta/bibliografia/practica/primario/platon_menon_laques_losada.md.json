@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "source": "bibliografia/practica/primario/platon_menon_laques_losada.md",
+  "annotations": [
+    {
+      "id": "7abbc324-3cf4-40ba-982d-4c1d178f3ee8",
+      "type": "comment",
+      "quote": "Pues, al menos yo, la verdad. Y si el que pregunta fuera alguno de los sabios, ya sea de los erísticos como de los aficionados a la lucha verbal,28 le diría que “para mí, está respondido, pero si no hablo correctamente, tu función es tomar la palabra y refutarme”.29 Pero si quisieran dialogar entre ellos como amigos, como lo somos tú y yo, es necesario que contesten más pacífica y dialécticamente. Tal vez “lo más dialécticamente posible” no sólo sea contestar la verdad, sino también con aquello que reconozca saber quien es interrogado.",
+      "prefix": "s que le hubieras respondido?\nSÓCRATES: ",
+      "suffix": "30 Yo también intentaré hablarte de\n75d\n",
+      "created": "2026-08-20T02:40:26.454Z",
+      "updated": "2026-08-20T02:40:26.454Z",
+      "comment": "El pasaje establece la regla metodológica del diálogo: contrasta la disputa erística con la conversación amistosa y pide responder \"lo más dialécticamente posible\", es decir, con sinceridad y dentro de lo que uno reconoce saber. Funciona como marco hermenéutico que limita las pretensiones del interlocutor y orienta la búsqueda colectiva de la verdad."
+    }
+  ]
+}

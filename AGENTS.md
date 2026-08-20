@@ -30,6 +30,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | Índice de clases | [`cursada/README.md`](cursada/README.md) |
 | Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
 | Prompt de resumen (`sk summary`) | `prompts/SUMMARY_PROMPT.md` |
+| Prompts de generación del viewer (5 ítems) | [`prompts/viewer_generate.json`](prompts/viewer_generate.json) |
 | PDFs de campus / bibliografía del programa | `bibliografia/` |
 | Pack práctico Macías (fuente / secundaria / guías) | `bibliografia/practica/{primario,secundario,complementario}/` |
 | Parciales / finales | `examenes/parciales/`, `examenes/finales/` |
@@ -95,6 +96,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
 - **Trabajos prácticos (entrega).** Plantilla canónica: `uba-filo-base/templates/TEMPLATE_TP.md`. Override local, si hace falta: `templates/TEMPLATE_TP.md` (este repo). Al **agregar un TP**: copiar la plantilla vigente a `tps/<nn>_<slug>/entrega.md` (o `consigna_NN.md` si hay varias entregas); completar carátula (DNI 30926897); **sin links a archivos del repo** (el MD se exporta a PDF); no redactar «Respuestas» salvo pedido; linkear esa copia en [`tps/README.md`](tps/README.md) **y** en `tps/<nn>_<slug>/README.md`.
 - **Anotaciones del viewer:** resaltado/comentario de un `.md` viven en `.meta/<ruta-relativa>.json` (p. ej. `bibliografia/practica/secundario/foo.md` → `.meta/bibliografia/practica/secundario/foo.md.json`). No marcar el Markdown fuente; no borrar `.meta/` sin pedido.
+- **Generar (viewer):** al seleccionar texto, el spark abre **5** prompts de [`prompts/viewer_generate.json`](prompts/viewer_generate.json) (título + prompt + selección → OpenAI → Markdown en modal; no se guarda en el repo). Contrato: `uba-filo-base/docs/agent-contratos/viewer-generate.md`. Atajo **RESÚMENES** del menú → [`resumenes/README.md`](resumenes/README.md).
 
 ## Qué no hacer
 

@@ -3,10 +3,8 @@
 Facultad de Filosofía y Letras · Departamento de Filosofía  
 Licenciatura en Filosofía
 
-# Trabajo práctico
-
-**Bloque I (Platón · *Menón*) — Consigna 1**  
-Aporía y paradoja erística
+# **TP Bloque I (Platón · *Menón*)**  
+## Aporía y paradoja erística
 
 | | |
 | --- | --- |
@@ -22,29 +20,10 @@ Aporía y paradoja erística
 
 <div class="page-break" aria-hidden="true"></div>
 
-## Consigna
-
 Textos: Platón, *Menón* 79e–84d.
 
 >**Pregunta 1** *[Tipo B — reconstrucción argumentativa y vínculo conceptual]*
 >Explique cómo se estructura el argumento erístico de Menón (80d–80e), identificando sus dos ramas y la dicotomía que lo sostiene. Evalúe si la teoría de la reminiscencia (*anámnesis*) que ofrece Sócrates como respuesta (81a–e) constituye una solución filosófica satisfactoria a dicha paradoja, o si simplemente la desplaza a otro nivel. ¿Qué presupone sobre la naturaleza del alma?
-
-
-**Pregunta 2** *[Tipo D — análisis de pasaje — énfasis numerado (1) y (2)]*
-
-Analice el siguiente pasaje prestando especial atención a: (1) la estructura lógica del argumento (las dos ramas de la paradoja) y la dicotomía que lo fundamenta; (2) el desafío que plantea para la noción socrática de investigación (*zḗtēsis*), tal como aparece en los diálogos de juventud.
-
-> «¿Y de qué manera buscarás, Sócrates, aquello que ignoras totalmente qué es? ¿Cuál de las cosas que ignoras vas a proponerte como objeto de tu búsqueda? Porque si dieras efectiva y ciertamente con ella, ¿cómo advertirás, en efecto, que es ésa que buscas, desde el momento que no la conocías?»
->
-> Platón, *Menón* 80d
-
-Extensión sugerida: pregunta 1, 300–450 palabras; pregunta 2, 100–150 palabras por punto. Citas con notación de Stephanus.
-
-<div class="page-break" aria-hidden="true"></div>
-
-## Respuestas
-
-### Pregunta 1
 
 Al igual que en **75b**, donde Sócrates contrapone la **disputa orientada a la refutación y a poner en dificultades al interlocutor** con una **investigación dialéctica y cooperativa**, en el pasaje **80d–80e** toma forma una nueva instancia de **argumentación erística**.
 
@@ -58,13 +37,11 @@ Por ello, puede argumentarse que, si bien la reminiscencia **resuelve la dificul
 
 
 
-### Pregunta 2
-
-**(1)**
-
-
-
-**(2)**
+>**Pregunta 2** *[Tipo D — análisis de pasaje — énfasis numerado (1) y (2)]*
+>Analice el siguiente pasaje prestando especial atención a: (1) la estructura lógica del argumento (las dos ramas de la paradoja) y la dicotomía que lo fundamenta; (2) el desafío que plantea para la noción socrática de investigación (*zḗtēsis*), tal como aparece en los diálogos de juventud.
+>> «¿Y de qué manera buscarás, Sócrates, aquello que ignoras totalmente qué es? ¿Cuál de las cosas que ignoras vas a proponerte como objeto de tu búsqueda? Porque si dieras efectiva y ciertamente con ella, ¿cómo advertirás, en efecto, que es ésa que buscas, desde el momento que no la conocías?»
+>> Platón, *Menón* 80d
+>
 
 **1) Estructura lógica del argumento y dicotomía**
 
@@ -73,9 +50,6 @@ En *Menón* **80d–e**, Menón formula un argumento erístico contra la posibil
 **2) El desafío para la investigación socrática (*****zḗtēsis*****)**
 
 La paradoja desafía directamente la práctica socrática de la ***zḗtēsis***, que presupone que es posible **investigar aquello que se desconoce**. En el propio *Menón*, Sócrates no sabe qué es la virtud y, sin embargo, emprende la búsqueda de aquello común de lo cual todas las virtudes son virtudes (**71b–72c**). Menón convierte ese **no-saber**, que para Sócrates constituye el punto de partida de la investigación, en aquello que aparentemente la vuelve imposible: si Sócrates ignora qué es la virtud, ¿cómo puede orientar su búsqueda y cómo podría reconocer una definición correcta al encontrarla (**80d–e**)? La paradoja amenaza así con **paralizar la investigación filosófica**, pues elimina la posibilidad de transitar racionalmente del no-saber al saber. Su desafío consiste, entonces, en explicar cómo puede existir una búsqueda situada entre el **conocimiento pleno y la ignorancia absoluta**.
-
-
-
 
 <div class="page-break" aria-hidden="true"></div>
 
