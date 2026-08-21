@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "source": "bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_i.md",
+  "annotations": [
+    {
+      "id": "f04a136a-4524-45d6-b347-6c823a70fabb",
+      "type": "highlight",
+      "quote": "INTRODUCCIÓN Y SUMARIO",
+      "prefix": "Griechen, ed. W. Nestle.\n\n\n13\n\n\n\n\n14\n\n\n\n",
+      "suffix": "Escribir una historia de la filosofía gr",
+      "created": "2026-08-21T03:06:11.399Z",
+      "updated": "2026-08-21T03:06:11.399Z"
+    },
+    {
+      "id": "62250b94-e517-42e6-b89d-1a5d7a09bd5d",
+      "type": "highlight",
+      "quote": "nte, a cada momento.",
+      "prefix": "stras fuentes sale al paso, inevitableme",
+      "suffix": "\n36\n\n\n\nII\nLOS COMIENZOS DE LA FILOSOFÍA ",
+      "created": "2026-08-21T03:06:24.994Z",
+      "updated": "2026-08-21T03:06:24.994Z"
+    }
+  ]
+}

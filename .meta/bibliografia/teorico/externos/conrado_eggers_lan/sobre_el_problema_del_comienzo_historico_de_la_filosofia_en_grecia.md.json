@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "source": "bibliografia/teorico/externos/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.md",
+  "annotations": [
+    {
+      "id": "7b779789-37b9-44c1-b95d-8415ab7519ab",
+      "type": "highlight",
+      "quote": "Dice Jean-Pierre Vernant, al comienzo de su ensayo “Du Mythe a la Raison”1:",
+      "prefix": "ECIA\nI — “Los primeros que filosofaron”\n",
+      "suffix": "\n“El pensamiento racional tiene un estad",
+      "created": "2026-08-21T03:04:41.729Z",
+      "updated": "2026-08-21T03:04:41.729Z"
+    },
+    {
+      "id": "34fa4461-64ad-436c-9724-338e2455a01d",
+      "type": "highlight",
+      "quote": "“El pensamiento racional tiene un estado civil. Se conoce su fecha y su lugar de nacimiento. Fue en el siglo VI antes de nuestra era, en las ciudades griegas del Asia Menor”.",
+      "prefix": "o de su ensayo “Du Mythe a la Raison”1:\n",
+      "suffix": "\nFrase que repite casi textualmente en o",
+      "created": "2026-08-21T03:04:59.764Z",
+      "updated": "2026-08-21T03:04:59.764Z"
+    }
+  ]
+}

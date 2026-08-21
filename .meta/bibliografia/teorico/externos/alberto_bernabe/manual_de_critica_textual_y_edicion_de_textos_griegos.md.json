@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "source": "bibliografia/teorico/externos/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.md",
+  "annotations": [
+    {
+      "id": "1f42b73e-12c8-401d-949b-84a296054bda",
+      "type": "highlight",
+      "quote": "La crítica textual ",
+      "prefix": "ón y contenidos\nI.I. LA CRÍTICA TEXTUAL\n",
+      "suffix": "se elabora naturalmente sobre bases cien",
+      "created": "2026-08-21T03:10:05.058Z",
+      "updated": "2026-08-21T03:10:05.058Z"
+    },
+    {
+      "id": "7f17c3b6-472c-4bbb-a915-f0cc5d97037f",
+      "type": "highlight",
+      "quote": "Los textos griegos han sufrido un",
+      "prefix": "isión\n2.1. BREVE APROXIMACIÓN HISTÓRICA\n",
+      "suffix": " largo proceso, en el que hay que tomar ",
+      "created": "2026-08-21T03:10:25.306Z",
+      "updated": "2026-08-21T03:10:25.306Z"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "tags": [
+    {
+      "id": "parcial_1_antigua",
+      "name": "parcial_1_antigua",
+      "label": "parcial_1_antigua",
+      "examen": null
+    }
+  ],
+  "assignments": [
+    {
+      "id": "aec42885-184b-4d51-8ad5-0e387a3224ef",
+      "tag_id": "parcial_1_antigua",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "84dd2026-307d-4278-8138-8ed2af6bbde4",
+      "tag_id": "parcial_1_antigua",
+      "path": "bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md",
+      "full": false,
+      "ranges": [
+        [
+          18,
+          38
+        ],
+        [
+          142,
+          146
+        ]
+      ]
+    },
+    {
+      "id": "b8a48637-91c9-476d-91df-3720e41f5fc8",
+      "tag_id": "parcial_1_antigua",
+      "path": "bibliografia/teorico/externos/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.md",
+      "full": false,
+      "ranges": [
+        [
+          5,
+          67
+        ]
+      ]
+    },
+    {
+      "id": "c31cf327-4ac1-485b-bb26-4682b556bab3",
+      "tag_id": "parcial_1_antigua",
+      "path": "bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_i.md",
+      "full": false,
+      "ranges": [
+        [
+          14,
+          35
+        ]
+      ]
+    }
+  ]
+}

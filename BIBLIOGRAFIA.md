@@ -48,7 +48,7 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
   - (bibliografia) [PDF](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/jacques_brunschwig/dicionario_akal_de_el_saber_griego.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Detienne, Marcel, *Los maestros de la verdad en la Grecia arcaica*, Madrid, Taurus, 1988, pp. 21-38, 145-147.
-  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a><b>   </b>(p.18-35, p.142-146)
 - Eggers Lan, Conrado, “Sobre el problema del comienzo histórico de la filosofía en Grecia”, *Anales de Filología Clásica* 10 (1966-1967), pp. 5-67.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1984, vol. I, pp. 15-36.
