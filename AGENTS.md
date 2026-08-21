@@ -18,7 +18,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 
 | Tipo de archivo | Carpeta |
 | --- | --- |
-| Pendientes / TODO de la materia | [`TODO.md`](TODO.md) |
+| Pendientes / TODO de la materia | [`TODO.md`](TODO.md) — `[ ]` por hacer · `[/]` en progreso · `[x]` completo (badge viewer = en progreso) |
 | Datos / evaluación / comisiones | [`README.md`](README.md) |
 | Horario, fechas, clases (teórico / TP / práctico) | [`CRONOGRAMA.md`](CRONOGRAMA.md) |
 | Listado bibliográfico del programa | [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md) |
@@ -91,12 +91,12 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Al agregar o renombrar PDFs en `bibliografia/`, actualizar `bibliografia/README.md` y los links de [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
 - Al cambiar cronogramas PDF: actualizar [`CRONOGRAMA.md`](CRONOGRAMA.md).
 - En bibliografía, distinguir: **fuentes de lectura obligatoria** vs **bibliografía secundaria de lectura obligatoria** (y, si aparece, complementaria/general).
-- Links **(externo)** ya volcados: `bibliografia/{practica,teorico,teorico-practico}/externos/<autor>/` (MD + `.assets/<stem>/`). Los que faltan del lote OCR siguen en `books/…` (symlink gitignored) hasta el próximo volcado. No usar paths absolutos `/Users/…`.
+- Links **(externo)**: `bibliografia/{practica,teorico,teorico-practico}/externos/<autor>/` (MD + `.assets/<stem>/`). No usar paths absolutos `/Users/…`.
 - La bibliografía del programa puede cambiar durante la cursada: no tratar el listado de `BIBLIOGRAFIA.md` como inmutable sin contrastar con cátedra/campus.
 - Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
 - **Trabajos prácticos (entrega).** Plantilla canónica: `uba-filo-base/templates/TEMPLATE_TP.md`. Override local, si hace falta: `templates/TEMPLATE_TP.md` (este repo). Al **agregar un TP**: copiar la plantilla vigente a `tps/<nn>_<slug>/entrega.md` (o `consigna_NN.md` si hay varias entregas); completar carátula (DNI 30926897); **sin links a archivos del repo** (el MD se exporta a PDF); no redactar «Respuestas» salvo pedido; linkear esa copia en [`tps/README.md`](tps/README.md) **y** en `tps/<nn>_<slug>/README.md`.
 - **Anotaciones del viewer:** resaltado/comentario de un `.md` viven en `.meta/<ruta-relativa>.json` (p. ej. `bibliografia/practica/secundario/foo.md` → `.meta/bibliografia/practica/secundario/foo.md.json`). No marcar el Markdown fuente; no borrar `.meta/` sin pedido.
-- **Generar (viewer):** al seleccionar texto, el spark abre **5** prompts de [`prompts/viewer_generate.json`](prompts/viewer_generate.json) (título + prompt + selección → OpenAI → Markdown en modal; no se guarda en el repo). Contrato: `uba-filo-base/docs/agent-contratos/viewer-generate.md`. Atajo **RESÚMENES** del menú → [`resumenes/README.md`](resumenes/README.md).
+- **Generar (viewer):** al seleccionar texto, el spark abre **5** prompts de [`prompts/viewer_generate.json`](prompts/viewer_generate.json) (título + prompt + selección + documento abierto → OpenAI → nota sin encabezados; no se guarda en el repo salvo «Agregar como comentario»). Contrato: `uba-filo-base/docs/agent-contratos/viewer-generate.md`. Atajo **RESÚMENES** del menú → [`resumenes/README.md`](resumenes/README.md).
 
 ## Qué no hacer
 

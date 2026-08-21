@@ -57,7 +57,7 @@ Ver [`practica/README.md`](practica/README.md).
 
 ## Externos (`teorico/externos/`)
 
-Libros de biblioteca personal (MD vía `sk ocr`; imágenes en `.assets/<stem>/`). El lote OCR todavía no cubre todos.
+Libros de biblioteca personal (MD vía `sk ocr`; imágenes en `.assets/<stem>/`).
 
 - Bernabé, *Manual de crítica textual* — <a class="ocr-md" href="teorico/externos/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Eggers Lan, *El sol, la línea y la caverna* — <a class="ocr-md" href="teorico/externos/conrado_eggers_lan/el_sol_la_linea_y_la_caverna.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
@@ -74,6 +74,9 @@ Libros de biblioteca personal (MD vía `sk ocr`; imágenes en `.assets/<stem>/`)
 - Cordero, *Platón contra Platón* — <a class="ocr-md" href="teorico/externos/nestor_luis_cordero/platon_contra_platon_la_autocritica_del_parmenides_y_la_ontologia_del_sofista.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Soares, “Potencia emotiva…” — <a class="ocr-md" href="teorico/externos/lucas_soares/potencia_emotiva_perversion_psicologica_y_distancia_epistemica.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Aubenque, *El problema del ser en Aristóteles* — <a class="ocr-md" href="teorico/externos/pierre_aubenque/el_problema_del_ser_en_aristoteles.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Platón, *Diálogos* II (Gredos) — <a class="ocr-md" href="teorico/externos/platon/platon_ii_gredos.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Platón, *Diálogos* III (Gredos) — <a class="ocr-md" href="teorico/externos/platon/dialogos_iii.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Guthrie, *Historia de la filosofía griega* I — <a class="ocr-md" href="teorico/externos/william_guthrie/historia_de_la_filosofia_griega_i.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Guthrie, *Historia de la filosofía griega* IV — <a class="ocr-md" href="teorico/externos/william_guthrie/historia_de_la_filosofia_griega_iv.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Guthrie, *Historia de la filosofía griega* VI — <a class="ocr-md" href="teorico/externos/william_guthrie/historia_de_la_filosofia_griega_vi.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Ross, *Teoría de las ideas de Platón* — <a class="ocr-md" href="teorico/externos/william_david_ross/teoria_de_las_ideas_de_platon.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>

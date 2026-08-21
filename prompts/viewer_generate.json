@@ -4,27 +4,27 @@
     {
       "id": "two_liner",
       "title": "Explicar el pasaje",
-      "prompt": "Sos tutor de Historia de la Filosofía Antigua (FI UBA). En dos o tres líneas: qué hace este pasaje en el texto o diálogo (no un abstract genérico de Platón).\n\nPasaje:\n{{selection}}. Crear la respuesta en formato markdown."
+      "prompt": "Sos tutor de Historia de la Filosofía Antigua (FI UBA). En dos o tres líneas: qué hace este pasaje en el texto o diálogo (no un abstract genérico de Platón).\n\nPasaje:\n{{selection}}"
     },
     {
       "id": "ubicar",
       "title": "Ubicar en el diálogo",
-      "prompt": "Ubicá el pasaje: personajes, movimiento argumental, y Stephanus u otra referencia interna si el texto la trae. Si no se puede ubicar con lo dado, decilo. No inventes números de página.\n\nPasaje:\n{{selection}}. Crear la respuesta en formato markdown."
+      "prompt": "Ubicá el pasaje: personajes, movimiento argumental, y Stephanus u otra referencia interna si el texto la trae. Si no se puede ubicar con lo dado, decilo. No inventes números de página.\n\nPasaje:\n{{selection}}"
     },
     {
       "id": "tesis",
       "title": "Tesis vs. objeción",
-      "prompt": "Separá qué se sostiene y qué se objeta o queda en aporía. Tabla corta o prosa breve. Fiel al fragmento; no completes el diálogo de memoria si el pasaje no llega ahí.\n\nPasaje:\n{{selection}}. Crear la respuesta en formato markdown."
+      "prompt": "Separá qué se sostiene y qué se objeta o queda en aporía. Tabla corta o prosa breve. Fiel al fragmento; no completes el diálogo de memoria si el pasaje no llega ahí.\n\nPasaje:\n{{selection}}"
     },
     {
       "id": "practico",
       "title": "Para el práctico",
-      "prompt": "Cómo usaría este pasaje en el práctico o el TP (definición, anámnesis, dóxa/epistémē, etc. — solo si aplica). Pistas de trabajo, no redactes la entrega ni copies consignas.\n\nPasaje:\n{{selection}}. Crear la respuesta en formato markdown."
+      "prompt": "Cómo usaría este pasaje en el práctico o el TP (definición, anámnesis, dóxa/epistémē, etc. — solo si aplica). Pistas de trabajo, no redactes la entrega ni copies consignas.\n\nPasaje:\n{{selection}}"
     },
     {
       "id": "distinguir",
       "title": "No confundir",
-      "prompt": "Tabla «No confundir» anclada al pasaje. Pares típicos si el texto los toca: definición vs. ejemplos, dóxa vs. epistémē, reminiscencia vs. enseñanza, virtud vs. saber. Una frase por par.\n\nPasaje:\n{{selection}}. Crear la respuesta en formato markdown."
+      "prompt": "Tabla «No confundir» anclada al pasaje. Pares típicos si el texto los toca: definición vs. ejemplos, dóxa vs. epistémē, reminiscencia vs. enseñanza, virtud vs. saber. Una frase por par.\n\nPasaje:\n{{selection}}"
     }
   ]
 }

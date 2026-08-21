@@ -16,7 +16,7 @@ Para cada lectura **obligatoria** (y, cuando hay copia local, también complemen
 
 - **(bibliografia)** — PDF en `bibliografia/{practica,teorico,teorico-practico}/` (campus / programa / práctico)
 - **(admin)** — PDF organizacional en `administracion/`
-- **(externo)** — libro de biblioteca personal en `bibliografia/{practica,teorico,teorico-practico}/externos/<autor>/` (MD vía `sk ocr`; imágenes en `.assets/<stem>/`). Los que aún no se volcaron siguen como `books/…` (symlink local gitignored) hasta el próximo lote.
+- **(externo)** — libro de biblioteca personal en `bibliografia/{practica,teorico,teorico-practico}/externos/<autor>/` (MD vía `sk ocr`; imágenes en `.assets/<stem>/`).
 - **n/a** — no disponible en esa fuente
 
 Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
@@ -263,7 +263,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Platón, *Menón* (prácticos).
   - (bibliografia) [PDF · Losada / Divenosa](bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class="ocr-md" href="bibliografia/practica/primario/platon_menon_laques_losada.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (resumen) [70b–80a · menon_185_210.md](resumenes/platon_menon_laques_losada/menon_185_210.md)
-  - (externo) [platon/platon\_ii\_gredos.epub](books/platon/platon_ii_gredos.epub)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/platon/platon_ii_gredos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - Nota: cronograma Macías recomienda también Boeri (Losada 2009) u Olivieri (Gredos).
 
 </details>
@@ -288,7 +288,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Grube, G. M. A., *El pensamiento de Platón*, Madrid, Gredos, 1973, pp. 19-89.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/g_m_a_grube/el_pensamiento_de_platon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1990, vol. IV, pp. 331-335 y 485-491.
-  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_iv.pdf](books/william_guthrie/historia_de_la_filosofia_griega_iv.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_iv.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Kahn, Charles H., “La motivación para la doctrina de las formas de Platón” (trad. inédita).
   - (externo) n/a
 - Mondolfo, Rodolfo, “Platón: reminiscencia y eros”, en *La comprensión del sujeto humano en la cultura antigua*, Buenos Aires, Imán, 1955, pp. 157-169.
@@ -328,7 +328,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf) · <a class="ocr-md" href="bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [resumen](resumenes/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad/resumen.md) · [guía clase 4](bibliografia/practica/complementario/clase_04_guia_preguntas_devereux_1978.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/clase_04_guia_preguntas_devereux_1978.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) n/a
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1990, vol. IV, pp. 251-260 (“Conocimiento y creencia verdadera”).
-  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_iv.pdf](books/william_guthrie/historia_de_la_filosofia_griega_iv.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_iv.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Mondolfo, Rodolfo, “Platón: reminiscencia y eros”, en *La comprensión del sujeto humano…*, Buenos Aires, Eudeba, 1979, pp. 110-119.
   - (externo) n/a
 - Nehamas, Alexander, “La paradoja del *Menón* y Sócrates como maestro”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 49-75.
@@ -412,7 +412,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Gómez-Lobo, Alfonso, “Exposición breve de la metafísica aristotélica”, *Estudios Públicos* 62 (1996), pp. 309-327.
   - (externo) n/a
 - Guthrie, W. K. C., *Historia de la Filosofía Griega*, Madrid, Gredos, 1993, vol. VI, pp. 152-159; 216-234.
-  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_vi.pdf](books/william_guthrie/historia_de_la_filosofia_griega_vi.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_vi.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Livov, Gabriel, textos sobre retórica aristotélica en *La palabra y la ciudad*, 2012, pp. 228-258; 310-333.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Moreau, Joseph, “Aristóteles: su vida y sus escritos”, en *Aristóteles y su escuela*, Buenos Aires, Eudeba, 1993, pp. 1-13.
@@ -446,7 +446,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Costa, Ivana, “Formas de la racionalidad en Aristóteles”, *Synthesis* 17 (2010), pp. 141-149.
   - (externo) n/a
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1993, vol. VI, pp. 163-169 (“La dialéctica”).
-  - (externo) [william\_guthrie/historia\_de\_la\_filosofia\_griega\_vi.pdf](books/william_guthrie/historia_de_la_filosofia_griega_vi.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_vi.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Ross, W. D., *Aristóteles*, Buenos Aires, Charcas, 1981, pp. 229-235 (“Los primeros principios de la demostración”).
   - (externo) n/a
 - Mie, Fabián, “Definición por división y principios…”, en Lozano-Vásquez, A. (ed.), 2016, pp. 19-42.
