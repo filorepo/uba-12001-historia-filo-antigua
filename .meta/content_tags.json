@@ -2,23 +2,59 @@
   "version": 1,
   "tags": [
     {
-      "id": "parcial_1_antigua",
-      "name": "parcial_1_antigua",
-      "label": "parcial_1_antigua",
+      "id": "primer_parcial",
+      "name": "primer_parcial",
+      "label": "1º parcial",
+      "examen": "1º parcial",
+      "role": "exam"
+    },
+    {
+      "id": "segundo_parcial",
+      "name": "segundo_parcial",
+      "label": "2º parcial",
+      "examen": "2º parcial",
+      "role": "exam"
+    },
+    {
+      "id": "primaria",
+      "name": "primaria",
+      "label": "Primaria",
+      "role": "kind",
+      "examen": null
+    },
+    {
+      "id": "secundaria",
+      "name": "secundaria",
+      "label": "Secundaria",
+      "role": "kind",
+      "examen": null
+    },
+    {
+      "id": "optativa",
+      "name": "optativa",
+      "label": "Optativa",
+      "role": "kind",
       "examen": null
     }
   ],
   "assignments": [
     {
-      "id": "aec42885-184b-4d51-8ad5-0e387a3224ef",
-      "tag_id": "parcial_1_antigua",
+      "id": "94aabc84-0dd0-4546-a073-96d63d63b082",
+      "tag_id": "secundaria",
       "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md",
       "full": true,
       "ranges": []
     },
     {
-      "id": "84dd2026-307d-4278-8138-8ed2af6bbde4",
-      "tag_id": "parcial_1_antigua",
+      "id": "a79eabea-038b-4148-802a-59a7d194708f",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "6f4b336f-d547-442b-a5c0-9a3a8df2fd6c",
+      "tag_id": "secundaria",
       "path": "bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md",
       "full": false,
       "ranges": [
@@ -33,8 +69,24 @@
       ]
     },
     {
-      "id": "b8a48637-91c9-476d-91df-3720e41f5fc8",
-      "tag_id": "parcial_1_antigua",
+      "id": "14bdfff0-42d9-4164-84ca-4e2f06b2c531",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md",
+      "full": false,
+      "ranges": [
+        [
+          18,
+          38
+        ],
+        [
+          142,
+          146
+        ]
+      ]
+    },
+    {
+      "id": "e9232351-0527-425d-bdbf-f27260af33c7",
+      "tag_id": "secundaria",
       "path": "bibliografia/teorico/externos/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.md",
       "full": false,
       "ranges": [
@@ -45,16 +97,564 @@
       ]
     },
     {
-      "id": "c31cf327-4ac1-485b-bb26-4682b556bab3",
-      "tag_id": "parcial_1_antigua",
+      "id": "4d2a81e9-9e32-4a04-a7bf-cfb4ecbdcf56",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/externos/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.md",
+      "full": false,
+      "ranges": [
+        [
+          5,
+          67
+        ]
+      ]
+    },
+    {
+      "id": "21e7b69e-b1f3-42af-9f8b-497d023ebca2",
+      "tag_id": "secundaria",
       "path": "bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_i.md",
       "full": false,
       "ranges": [
         [
           14,
           35
+        ],
+        [
+          379,
+          432
+        ],
+        [
+          437,
+          441
         ]
       ]
+    },
+    {
+      "id": "f28ba37f-fe2c-499d-8538-5c672871f5d3",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_i.md",
+      "full": false,
+      "ranges": [
+        [
+          14,
+          35
+        ],
+        [
+          379,
+          432
+        ],
+        [
+          437,
+          441
+        ]
+      ]
+    },
+    {
+      "id": "e4d4418a-4320-4809-adac-01775c4ed926",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "ab417841-5b17-47cb-8ede-52e5e995681e",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "12b7c7c0-9799-4de0-9baf-6d8c7bf8db6d",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "f1cdb74f-cf32-4d78-8e42-14e0eb160c34",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "356d2e87-d6f2-42bf-9c14-5fae51d3fd9b",
+      "tag_id": "optativa",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.md",
+      "full": false,
+      "ranges": [
+        [
+          1,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "e771a272-097f-4b7d-9ae7-a6bba3210276",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.md",
+      "full": false,
+      "ranges": [
+        [
+          1,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "40441039-eebe-48f7-b689-59ef4f527555",
+      "tag_id": "optativa",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md",
+      "full": false,
+      "ranges": [
+        [
+          1,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "6e1528de-c285-4ec0-86f2-0d36e15372e4",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md",
+      "full": false,
+      "ranges": [
+        [
+          1,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "8fb013c1-9437-4b66-aefa-cadc0983315f",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "e07d089a-99ab-4d91-bc2f-b3621aeda79a",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "70a7caad-671e-46ed-831d-1d4e0fe8c23c",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/externos/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.md",
+      "full": false,
+      "ranges": [
+        [
+          8,
+          24
+        ],
+        [
+          208,
+          246
+        ],
+        [
+          264,
+          329
+        ]
+      ]
+    },
+    {
+      "id": "0cb0eabd-f203-4927-9c26-355336883fa9",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/externos/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.md",
+      "full": false,
+      "ranges": [
+        [
+          8,
+          24
+        ],
+        [
+          208,
+          246
+        ],
+        [
+          264,
+          329
+        ]
+      ]
+    },
+    {
+      "id": "c0c8a507-8f06-4abf-b07e-0ecce3a32d3c",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "467cb2b7-6edc-4d47-a800-562b28d8626c",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "80273153-8fe2-49f4-b6c4-26d75b929af6",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "50a47e2b-41e5-4129-8cb2-aa7f464c5f92",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "7a7e4b59-5de6-45db-8fb6-fc0cb2372fb7",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/externos/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.md",
+      "full": false,
+      "ranges": [
+        [
+          5,
+          19
+        ]
+      ]
+    },
+    {
+      "id": "9e1bdae4-4130-4b11-a2bc-37d5542889f8",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/externos/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.md",
+      "full": false,
+      "ranges": [
+        [
+          5,
+          19
+        ]
+      ]
+    },
+    {
+      "id": "5edb5276-66a9-46f7-9c3a-01b405330691",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md",
+      "full": false,
+      "ranges": [
+        [
+          236,
+          284
+        ],
+        [
+          373,
+          431
+        ],
+        [
+          537,
+          579
+        ]
+      ]
+    },
+    {
+      "id": "5ca03c28-803e-4b0d-b83b-fee85b02c51d",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md",
+      "full": false,
+      "ranges": [
+        [
+          236,
+          284
+        ],
+        [
+          373,
+          431
+        ],
+        [
+          537,
+          579
+        ]
+      ]
+    },
+    {
+      "id": "34723cc6-c5b9-42fb-b4c6-44b5d9168299",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/externos/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.md",
+      "full": false,
+      "ranges": [
+        [
+          129,
+          150
+        ]
+      ]
+    },
+    {
+      "id": "418fc065-b4be-4d4b-a314-87522cec0fa0",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/externos/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.md",
+      "full": false,
+      "ranges": [
+        [
+          129,
+          150
+        ]
+      ]
+    },
+    {
+      "id": "daacd6ba-ef24-4d9c-875b-7137f5dce976",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md",
+      "full": false,
+      "ranges": [
+        [
+          1,
+          16
+        ]
+      ]
+    },
+    {
+      "id": "33d1db66-82d8-4a4d-9d82-f035c4701b53",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md",
+      "full": false,
+      "ranges": [
+        [
+          1,
+          16
+        ]
+      ]
+    },
+    {
+      "id": "4681c288-6736-4f67-a7a6-f305c5cc3fe0",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico-practico/la_armonia_heraclitea.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "34f061dd-e949-41e1-8cb9-fdf2537dae7d",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico-practico/la_armonia_heraclitea.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "1c67a1df-99b2-467f-a191-827a3c949391",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/primario/platon_menon_laques_losada.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "58f98270-3325-4faf-ae5d-d195642f831a",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/practica/primario/platon_menon_laques_losada.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "00e1f827-5ef0-4b5e-9ca8-156dc44d15b3",
+      "tag_id": "secundaria",
+      "path": "bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "3290d6d6-3c48-4305-b970-8f3fc5ff70bd",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "bfd5e8f7-1997-424d-ae3c-7a89742d8040",
+      "tag_id": "secundaria",
+      "path": "bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "ad250bc3-66d4-4c20-9c82-e68501b324c1",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "df198754-898e-4ac1-ad50-d998eeb35b5d",
+      "tag_id": "secundaria",
+      "path": "bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "e006c89d-a7d3-4832-90a2-6bbb2343dbca",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "36e2e8c5-5844-444f-974d-75bd50b1d945",
+      "tag_id": "secundaria",
+      "path": "bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "021ebcc3-b220-49c2-bd7d-2e215d462b7d",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "deb0d80b-35f7-47b8-a80f-25186251a2e7",
+      "tag_id": "secundaria",
+      "path": "bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "f7afa42b-03d8-4ea9-aa82-bddbbc45142e",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "085d5dd8-a69d-473a-a6f4-c04890ea2ada",
+      "tag_id": "secundaria",
+      "path": "bibliografia/practica/secundario/zanatta_m_2002_dialectica_y_ciencia_en_aristoteles.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "a7b559de-a213-45da-b253-9f74e6e81a7d",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/practica/secundario/zanatta_m_2002_dialectica_y_ciencia_en_aristoteles.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "6a47db90-17b9-46cc-9c55-7dce143fee41",
+      "tag_id": "secundaria",
+      "path": "bibliografia/practica/secundario/mie_f_2009_dialectica_y_ciencia_en_aristoteles.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "114d18ae-5532-4520-89aa-3a75935925a3",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/practica/secundario/mie_f_2009_dialectica_y_ciencia_en_aristoteles.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "c0507397-2371-4bcd-b84a-b6a6b245f262",
+      "tag_id": "secundaria",
+      "path": "bibliografia/practica/secundario/zagal_arreguin_h_1992_la_defensa_pragmatica_del_principio_de_no_contradiccion_comentarios_a_metafisica_iv.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "b1fd2905-3322-4cd0-abc4-ddd346f5b812",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/practica/secundario/zagal_arreguin_h_1992_la_defensa_pragmatica_del_principio_de_no_contradiccion_comentarios_a_metafisica_iv.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "838cee41-8f11-44fc-9bf5-0fa04b78e694",
+      "tag_id": "secundaria",
+      "path": "bibliografia/practica/secundario/marcos_de_pinotti_g_e_2013_persuasion_y_coercion_a_proposito_de_la_estrategia_aristotelica_en_defensa_del_principio_de_no_contradiccion_en_metafisica_iv.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "ac8e35d6-c65a-4baf-9df4-7caa80705d0e",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/practica/secundario/marcos_de_pinotti_g_e_2013_persuasion_y_coercion_a_proposito_de_la_estrategia_aristotelica_en_defensa_del_principio_de_no_contradiccion_en_metafisica_iv.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "166d11b1-aa82-4cd3-9ddf-eaf9fcb6d907",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "540f10cc-ff4a-48c4-b3ad-8d4231896dc5",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "da383f55-a94a-4b99-8920-ab6dac48c56d",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "2486d8eb-77bb-46e4-8290-aef39bb82935",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "620d53cd-a15f-4956-8f21-e098278f3909",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "de2d4cc3-f1ec-4630-b35a-c1948c988c4a",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "fbd12ae7-ca19-4f0e-8652-4957bd4531fc",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico-practico/kahn_lo_sabio_en_heraclito.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "755098da-79d2-4e67-897c-373be8e465d6",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico-practico/kahn_lo_sabio_en_heraclito.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "e154e70a-dcee-46a1-8210-26fa1d7f1989",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "4f5ca883-3f26-4883-9c8e-5c1f4bf4624e",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "688f1ded-90a6-45d7-80ef-f84cb1cd05a9",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "2fa2f72e-3954-4622-b23a-a876310634e4",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.md",
+      "full": true,
+      "ranges": []
     }
   ]
 }

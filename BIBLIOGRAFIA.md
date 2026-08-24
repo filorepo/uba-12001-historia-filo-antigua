@@ -100,13 +100,42 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 </details>
 
 <details>
+<summary>U2 · Fichas / material campus (Heráclito I–II · teórico 10/8 · teórico-práctico 13/8)</summary>
+
+Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y Bibliografía obligatoria” — lectura **obligatoria** sobre temas del lun 10/08 y del jue 13/08/2026. Pack de examen: 1º parcial (`secundaria`).
+
+- Ficha de clase: Heráclito I (lun 10/8, 14-18).
+  - (bibliografia) [PDF](bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (notas clase) [teórico 10/08](cursada/teorico/2026-08-10/notas.md)
+- Kahn, Charles H., “Acerca de la lectura de Heráclito”, *Lecturas sobre presocráticos I*, Buenos Aires, OPFyL, 2001. En el programa figura como complementaria U2(b); el Campus la dio como **obligatoria** de Heráclito I.
+  - (bibliografia) [PDF](bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Kahn, Charles H., “Lo sabio en Heráclito”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002.
+  - (bibliografia) [PDF](bibliografia/teorico-practico/kahn_lo_sabio_en_heraclito.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kahn_lo_sabio_en_heraclito.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Ficha de clase: Heráclito II (jue 13/8, 14-16).
+  - (bibliografia) [PDF](bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (notas clase) [teórico-práctico 13/08](cursada/teorico-practico/2026-08-13/notas.md)
+- Kahn, Charles H., “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002 (trad. Jazmín Ferreiro). Comentario de DK 22 B51 y B54.
+  - (bibliografia) [PDF](bibliografia/teorico-practico/kahn_la_armonia_heraclitea.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (transcripción previa) [MD](bibliografia/teorico-practico/la_armonia_heraclitea.md)
+- Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, cap. IV (Heráclito). Extracto de Campus (Heráclito II; en la ed. Gredos el capítulo impreso es el VI).
+  - (bibliografia) [PDF](bibliografia/teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (externo, libro completo) <a class="ocr-md" href="bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+
+</details>
+
+<details>
 <summary>U2 · Fuentes de lectura obligatoria</summary>
 
 - Selección de textos preplatónicos (campus, 2ºc 2026) — llevar al teórico-práctico del jue 6/08 (unidad “Fuentes…”).
   - (bibliografia) [PDF](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Heráclito, Parménides y Demócrito, selección de fragmentos y testimonios (teóricos y teórico-prácticos).
-  - (bibliografia) n/a (pendiente de publicación en campus)
-  - (externo) n/a
+  - (bibliografia) [selección preplatónicos](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> (Heráclito: DK 22 B1, B2, B8, B51, B54, etc.)
+- Kahn, Charles H., “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002 (trad. Jazmín Ferreiro). Comentario de DK 22 B51 y B54 (arco/lira; armonía oculta). Lectura de teórico-práctico (13/08).
+  - (bibliografia) [PDF](bibliografia/teorico-practico/kahn_la_armonia_heraclitea.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (transcripción previa) [MD](bibliografia/teorico-practico/la_armonia_heraclitea.md)
+- Cordero, N. L., *Siendo, se es. La tesis de Parménides*, Buenos Aires, Biblos, 2005. Lectura de apoyo del teórico-práctico (20/08: verdad / opinión).
+  - (bibliografia) [PDF](bibliografia/teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf)
+  - (resumen) [resumen.md](resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md)
 
 </details>
 
@@ -129,9 +158,12 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 309-397.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 265-310.
+  - (bibliografia) extracto Campus cap. IV [PDF](bibliografia/teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Kahn, Charles H., “Lo sabio en Heráclito” y “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002, pp. 21-41.
-  - (externo) n/a
+  - (bibliografia) [“Lo sabio en Heráclito”](bibliografia/teorico-practico/kahn_lo_sabio_en_heraclito.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kahn_lo_sabio_en_heraclito.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (bibliografia) [“La armonía heraclítea”](bibliografia/teorico-practico/kahn_la_armonia_heraclitea.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> (B51 / B54)
+  - (transcripción previa) [MD](bibliografia/teorico-practico/la_armonia_heraclitea.md)
 - Cordero, Néstor Luis, “Acerca de la inexistencia de una tercera vía…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 13-31.
   - (externo) n/a
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 399-484.
@@ -165,7 +197,8 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
   - García Quintela, M., El rey melancólico. Antropología de los fragmentos de Heráclito, Madrid, Taurus, 1992.
   - Heidegger, M., Heráclito, Buenos Aires, El Hilo de Ariadna, 2014.
   - Hussey, E., “Epistemología y significado en Heráclito”, en Lecturas sobre presocráticos II, Buenos Aires, OPFyL, 2002, pp. 43-68.
-  - Kahn, Ch., “Acerca de la lectura de Heráclito”, en Lecturas sobre presocráticos I, Buenos Aires, OPFyL, 2001, pp. 5-20.
+  - Kahn, Ch., “Acerca de la lectura de Heráclito”, en Lecturas sobre presocráticos I, Buenos Aires, OPFyL, 2001, pp. 5-20. *(programa: complementaria; Campus 10/8: obligatoria — ver pack Heráclito I)*
+    - (bibliografia) [PDF](bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - Kohan, W., “Heráclito y un río que no cesa de moverse”, Cuadernos de Filosofía XXIV (1993) 39, pp. 81-92.
   - Mondolfo, R., Heráclito. Textos y problemas de su interpretación, Buenos Aires, Siglo Xxi, 1966.
   - Spengler, O., Heráclito, Sevilla, Ediciones Espuela de Plata, 2013.
@@ -173,6 +206,8 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
   - Cassin, B., “El número de las vías”, en Lecturas sobre presocráticos I, Buenos Aires, OPFYL, 2001, pp. 21-29.
   - Coloubaritsis, L., “El surgimiento de la ontología”, en Lecturas sobre presocráticos I, Buenos Aires, OPFyL, 2002, pp. 59-78.
   - Cordero, N. L., Siendo, se es. La tesis de Parménides, Buenos Aires, Biblos, 2005.
+    - (bibliografia) [PDF](bibliografia/teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf)
+    - (resumen) [resumen.md](resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md)
   - Cuando la realidad palpitaba. La concepción dinámica del ser en la filosofía griega, Buenos Aires, Biblos, 2014.
   - Cornavaca, R., Presocráticos, Fragmentos II, Buenos Aires, Losada, 2011 (cap. “Parménides”).
   - Gadamer, H.-G., “Parménides y las opiniones de los mortales (dóxai brotòn), en El inicio de la filosofía occidental, Barcelona, Paidós, 1995, pp. 103-115.

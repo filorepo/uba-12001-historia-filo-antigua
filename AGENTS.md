@@ -46,7 +46,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 
 - Layout **target**: `bibliografia/{practica,teorico,teorico-practico}/` (teórico por `unidad_N/` según programa). Índice: `bibliografia/README.md`.
 - Pack del práctico Macías: `bibliografia/practica/primario|secundario|complementario/` (índice: `bibliografia/practica/README.md`).
-- Teórico: `bibliografia/teorico/unidad_N/`. Teórico-práctico (p.ej. Fuentes): `bibliografia/teorico-practico/`.
+- Teórico: `bibliografia/teorico/unidad_N/`. Teórico-práctico (p.ej. Fuentes 6/8, Heráclito I 10/8, Heráclito II 13/8): `bibliografia/teorico-practico/`. Packs de Campus (“Selecciones de textos, Fichas de clase y Bibliografía obligatoria”) van ahí, no en `cursada/`.
 - Nombres: `snake_case` derivado del **nombre original del archivo** (respetar el rótulo del campus; no inventar títulos a partir del contenido). Quitar ruido de descarga tipo `(1)`.
 - No dejar PDFs de campus fuera de `bibliografia/` (no hay `cursada/.../material/`).
 - No mezclar fichas históricas de programas anteriores en `bibliografia/`.
@@ -97,6 +97,8 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - **Trabajos prácticos (entrega).** Plantilla canónica: `uba-filo-base/templates/TEMPLATE_TP.md`. Override local, si hace falta: `templates/TEMPLATE_TP.md` (este repo). Al **agregar un TP**: copiar la plantilla vigente a `tps/<nn>_<slug>/entrega.md` (o `consigna_NN.md` si hay varias entregas); completar carátula (DNI 30926897); **sin links a archivos del repo** (el MD se exporta a PDF); no redactar «Respuestas» salvo pedido; linkear esa copia en [`tps/README.md`](tps/README.md) **y** en `tps/<nn>_<slug>/README.md`.
 - **Anotaciones del viewer:** resaltado/comentario de un `.md` viven en `.meta/<ruta-relativa>.json` (p. ej. `bibliografia/practica/secundario/foo.md` → `.meta/bibliografia/practica/secundario/foo.md.json`). No marcar el Markdown fuente; no borrar `.meta/` sin pedido.
 - **Generar (viewer):** al seleccionar texto, el spark abre **5** prompts de [`prompts/viewer_generate.json`](prompts/viewer_generate.json) (título + prompt + selección + documento abierto → OpenAI → nota sin encabezados; no se guarda en el repo salvo «Agregar como comentario»). Contrato: `uba-filo-base/docs/agent-contratos/viewer-generate.md`. Atajo **RESÚMENES** del menú → [`resumenes/README.md`](resumenes/README.md).
+- **Packs de examen (viewer):** etiquetas en [`.meta/content_tags.json`](.meta/content_tags.json). Kind: `primaria` / `secundaria` / `optativa`. Examen: `primer_parcial` / `segundo_parcial` (`examen` = prefijo de `CALIFICACIONES.md`). Multi-tag = varios assignments al mismo path. No marcar el `.md` fuente. Contrato: `uba-filo-base/docs/agent-contratos/content-tags.md`. Si falta la copia → `TODO.md`.
+- **Fichas de clase (viewer HOME):** `bibliografia/` con stem `ficha_de_clase_*` (PDF + OCR MD). Listar en [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md) como `- Ficha de clase: …`. El HOME (después de Exámenes) las arma solo. Presentación de la materia: `administracion/` (no en `bibliografia/`). Al agregar una ficha: copiar, OCR, refs en `BIBLIOGRAFIA.md` + `bibliografia/README.md` + `notas.md` / cronograma.
 
 ## Qué no hacer
 

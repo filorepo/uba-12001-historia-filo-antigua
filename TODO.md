@@ -2,6 +2,11 @@
 
 ## Items
 
+- [x] Pack Campus Heráclito I–II (teórico 10/8 · teórico-práctico 13/8)
+  - Fichas: [Heráclito I](bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [Heráclito II](bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - Kahn: [lectura](bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.pdf) · [lo sabio](bibliografia/teorico-practico/kahn_lo_sabio_en_heraclito.pdf) · [armonía](bibliografia/teorico-practico/kahn_la_armonia_heraclitea.pdf)
+  - KRS cap. IV: [PDF](bibliografia/teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.pdf)
+  - Notas: [10/08](cursada/teorico/2026-08-10/notas.md) · [13/08](cursada/teorico-practico/2026-08-13/notas.md)
 - [x] Leer contenido de preplatónicos y textos preplatónicos
 - [x] Leer ficha + biblio Fuentes y transmisión (teórico-práctico 6/8) · due pendiente
   - Ficha: [PDF](bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
@@ -27,3 +32,12 @@
 - [ ] TP Bloque I · consigna 2 (anámnesis y esclavo) · 2026-09-02
 - [ ] TP Bloque I · consigna 3 (método hipotético) · 2026-09-09
 - [ ] TP Bloque I · consigna 4 (dóxa / epistḗmē) · 2026-09-16
+- [ ] Pack examen vs programa 2026 — copias / OCR / rangos faltantes
+  - Burnet, “Nota sobre las fuentes…” (*Lecturas sobre presocráticos III*, OPFyL) — sin copia
+  - Cordero, “Acerca de la inexistencia de una tercera vía…” (OPFyL) — sin copia
+  - Gómez-Lobo, *Parménides*, pp. 58–76 y 116–152 — sin copia
+  - Cordero, *La invención de la filosofía*, pp. 105–112 — sin copia
+  - Cordero, *Siendo, se es* — hay [PDF](bibliografia/teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf) + [resumen](resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md); falta OCR `.md` para rangos
+  - Poratti, *Los filósofos presocráticos* III pp. 139–422 — hay MD; falta mapear páginas OCR
+  - U3–U6 (sofística / Platón teórico / Aristóteles teórico): pack `segundo_parcial` todavía no armado
+  - Práctico Bloque II: faltan fuentes primarias (*Tópicos* I, *Met.* IV) en `bibliografia/practica/primario/`

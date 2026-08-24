@@ -318,6 +318,8 @@ Sostiene la aletheia y excluye ciertos tipos de discurso (por ejemplo, los que p
 | Texto / Fuente | Función dentro de la clase |
 |----------------|----------------------------|
 | Traducciones del poema de Parménides (dossier) | Texto base para el análisis de fragmentos (proemio, camino de la verdad, doxa). |
+| Selección de textos preplatónicos (campus) | Fragmentos de Parménides para el teórico-práctico ([PDF](../../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · [MD](../../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md)). |
+| Cordero, *Siendo, se es* (Biblos, 2005) | Comentario de la tesis (*éinai* verbal; no hay tercera vía). [PDF](../../../bibliografia/teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf) · [resumen](../../../resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md). |
 | Artículo referido en clase (Colomariz / material de cátedra) | Comentario especializado que ofrece una lectura interpretativa sobre la estructura y problemas del poema; material de apoyo para discusión hermenéutica. |
 | Materiales y traducciones de cátedra (publicación interna) | Recursos prácticos para el seguimiento: traducciones, notas y ejercicios. |
 

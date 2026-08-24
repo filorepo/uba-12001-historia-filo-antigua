@@ -42,13 +42,20 @@ La ficha de **presentación de la materia** vive solo en administración: [`../a
 
 ## Teórico-práctico (`teorico-practico/`)
 
-Pack campus “Fuentes y transmisión” (teórico-práctico 6/8/2026).
+Packs Campus “Selecciones de textos, Fichas de clase y Bibliografía obligatoria”: Fuentes (6/8) y Heráclito I–II (10/8 y 13/8).
 
 | Contenido | Archivo |
 | --- | --- |
 | Ficha de clase: Fuentes y transmisión (6/8 · 2ºc 2026) | [PDF](teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf) · <a class="ocr-md" href="teorico-practico/ficha_de_clase_fuentes_2c_2026.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 | Canto-Sperber y Brisson (fuentes y transmisión) | [PDF](teorico-practico/canto_sperber_y_brisson.pdf) · <a class="ocr-md" href="teorico-practico/canto_sperber_y_brisson.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · extractos: [787–805](teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [819–826](teorico-practico/canto_sperber_y_brisson_819_a_826.md) · resúmenes: [787–805](../resumenes/canto_sperber_y_brisson/787_a_805.md) · [819–826](../resumenes/canto_sperber_y_brisson/819_a_826.md) |
 | Bibliografía sobre fuentes y transmisión (Avena y Gardella) | [bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt](teorico-practico/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt) *(campus: PPT)* |
+| Ficha de clase: Heráclito I (10/8 · 2ºc 2026) | [PDF](teorico-practico/ficha_de_clase_heraclito_i_2c_2026.pdf) · <a class="ocr-md" href="teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Kahn, “Acerca de la lectura de Heráclito” | [PDF](teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.pdf) · <a class="ocr-md" href="teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Kahn, “Lo sabio en Heráclito” | [PDF](teorico-practico/kahn_lo_sabio_en_heraclito.pdf) · <a class="ocr-md" href="teorico-practico/kahn_lo_sabio_en_heraclito.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Ficha de clase: Heráclito II (13/8) | [PDF](teorico-practico/ficha_de_clase_heraclito_ii.pdf) · <a class="ocr-md" href="teorico-practico/ficha_de_clase_heraclito_ii.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Kahn, “La armonía heraclítea” (OPFyL; B51 / B54) | [PDF](teorico-practico/kahn_la_armonia_heraclitea.pdf) · <a class="ocr-md" href="teorico-practico/kahn_la_armonia_heraclitea.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · transcripción previa: [MD](teorico-practico/la_armonia_heraclitea.md) |
+| Kirk–Raven–Schofield, cap. IV Heráclito (extracto Campus) | [PDF](teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.pdf) · <a class="ocr-md" href="teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Cordero, *Siendo, se es. La tesis de Parménides* (Biblos, 2005) | [PDF](teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf) · resumen: [resumen.md](../resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md) |
 
 ## Práctico Macías
 
