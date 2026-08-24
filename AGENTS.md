@@ -99,6 +99,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - **Generar (viewer):** al seleccionar texto, el spark abre **5** prompts de [`prompts/viewer_generate.json`](prompts/viewer_generate.json) (título + prompt + selección + documento abierto → OpenAI → nota sin encabezados; no se guarda en el repo salvo «Agregar como comentario»). Contrato: `uba-filo-base/docs/agent-contratos/viewer-generate.md`. Atajo **RESÚMENES** del menú → [`resumenes/README.md`](resumenes/README.md).
 - **Packs de examen (viewer):** etiquetas en [`.meta/content_tags.json`](.meta/content_tags.json). Kind: `primaria` / `secundaria` / `optativa`. Examen: `primer_parcial` / `segundo_parcial` (`examen` = prefijo de `CALIFICACIONES.md`). Multi-tag = varios assignments al mismo path. No marcar el `.md` fuente. Contrato: `uba-filo-base/docs/agent-contratos/content-tags.md`. Si falta la copia → `TODO.md`.
 - **Fichas de clase (viewer HOME):** `bibliografia/` con stem `ficha_de_clase_*` (PDF + OCR MD). Listar en [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md) como `- Ficha de clase: …`. El HOME (después de Exámenes) las arma solo. Presentación de la materia: `administracion/` (no en `bibliografia/`). Al agregar una ficha: copiar, OCR, refs en `BIBLIOGRAFIA.md` + `bibliografia/README.md` + `notas.md` / cronograma.
+- **Ejercicios (viewer):** sección opt-in. Allowlist: `EJERCICIOS_REPOS` en `uba-filo-base/viewer/static/app.js` (hoy: Lógica 12005). Esta materia **no** está en la lista: no crear `ejercicios/` ni agregar el atajo salvo pedido.
 
 ## Qué no hacer
 
