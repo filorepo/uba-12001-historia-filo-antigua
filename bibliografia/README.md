@@ -55,7 +55,7 @@ Packs Campus “Selecciones de textos, Fichas de clase y Bibliografía obligator
 | Ficha de clase: Heráclito II (13/8) | [PDF](teorico-practico/ficha_de_clase_heraclito_ii.pdf) · <a class="ocr-md" href="teorico-practico/ficha_de_clase_heraclito_ii.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 | Kahn, “La armonía heraclítea” (OPFyL; B51 / B54) | [PDF](teorico-practico/kahn_la_armonia_heraclitea.pdf) · <a class="ocr-md" href="teorico-practico/kahn_la_armonia_heraclitea.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · transcripción previa: [MD](teorico-practico/la_armonia_heraclitea.md) |
 | Kirk–Raven–Schofield, cap. IV Heráclito (extracto Campus) | [PDF](teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.pdf) · <a class="ocr-md" href="teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
-| Cordero, *Siendo, se es. La tesis de Parménides* (Biblos, 2005) | [PDF](teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf) · resumen: [resumen.md](../resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md) |
+| Cordero, *Siendo, se es. La tesis de Parménides* (Biblos, 2005) | [PDF](teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf) · resumen: [resumen.md](../resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md) · teórico 24/08: [apunte](../cursada/teorico/2026-08-24/teorico_parmenides.md) |
 
 ## Práctico Macías
 

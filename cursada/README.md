@@ -11,6 +11,7 @@ Hay carpetas de fecha para todo el cuatrimestre; **este índice y el viewer solo
 | 2026-08-13 | teorico-practico | [teorico-practico_heraclito_logos_y_lo_comun.m4a](teorico-practico/2026-08-13/teorico-practico_heraclito_logos_y_lo_comun.m4a) · [teorico-practico_heraclito_logos_y_lo_comun.mp4](teorico-practico/2026-08-13/teorico-practico_heraclito_logos_y_lo_comun.mp4) · [teorico-practico_heraclito_logos_y_lo_comun.txt](teorico-practico/2026-08-13/teorico-practico_heraclito_logos_y_lo_comun.txt) | [notas.md](teorico-practico/2026-08-13/notas.md) |
 | 2026-08-20 | practico | [practico_menon_virtud_justicia.md](practico/2026-08-20/practico_menon_virtud_justicia.md) · [practico_menon_virtud_justicia.txt](practico/2026-08-20/practico_menon_virtud_justicia.txt) | [notas.md](practico/2026-08-20/notas.md) |
 | 2026-08-20 | teorico-practico | [teorico-practico_razon_y_mito_presocraticos.md](teorico-practico/2026-08-20/teorico-practico_razon_y_mito_presocraticos.md) · [teorico-practico_razon_y_mito_presocraticos.txt](teorico-practico/2026-08-20/teorico-practico_razon_y_mito_presocraticos.txt) | [notas.md](teorico-practico/2026-08-20/notas.md) |
+| 2026-08-24 | teorico | [teorico_parmenides.md](teorico/2026-08-24/teorico_parmenides.md) · [teorico_parmenides.txt](teorico/2026-08-24/teorico_parmenides.txt) · [teorico_parmenides.m4a](teorico/2026-08-24/teorico_parmenides.m4a) | [notas.md](teorico/2026-08-24/notas.md) |
 
 ## Convención
 

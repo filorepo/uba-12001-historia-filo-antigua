@@ -25,6 +25,9 @@
 - [x] Práctico clase 1 (13/08): *Menón* 70a–79e + Bravo (2004) teoría de la definición
   - Fuente: [PDF](bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class="ocr-md" href="bibliografia/practica/primario/platon_menon_laques_losada.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [resumen 70b–80a](resumenes/platon_menon_laques_losada/menon_185_210.md)
   - Secundario: [Bravo 2004 PDF](bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.pdf) · <a class="ocr-md" href="bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [resumen](resumenes/bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md) · [guía](bibliografia/practica/complementario/clase_01_guia_preguntas_bravo_2004.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/clase_01_guia_preguntas_bravo_2004.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- [x] Teórico 24/08: Parménides (vías, ser / doxa)
+  - [apunte](cursada/teorico/2026-08-24/teorico_parmenides.md) · [notas](cursada/teorico/2026-08-24/notas.md)
+  - Cordero: [PDF](bibliografia/teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf) · [resumen](resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md)
 - [ ] Práctico clase 2 (20/08): dinámica del cuadernillo Bloque I · 2026-08-20
   - Cuadernillo: [PDF](tps/01_bloque_i_platon/cuadernillo_ejercitacion_menon_hfa2026.pdf) · <a class="ocr-md" href="tps/01_bloque_i_platon/cuadernillo_ejercitacion_menon_hfa2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [ficha](tps/01_bloque_i_platon/README.md)
 - [x] TP Bloque I · consigna 1 (aporía / paradoja erística) · 2026-08-26
