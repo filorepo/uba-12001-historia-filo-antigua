@@ -27,7 +27,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | Fichas organizacionales (p. ej. presentación) | `administracion/` (presentación: `ficha_presentacion_materia_2c2026.pdf`; no en `bibliografia/`) |
 | Cronograma práctico com. 3 (Macías) | `administracion/cronograma_practicos_macias_hfa_2026.pdf` |
 | Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/<tipo>_<tema>.{md,txt,mp4}` + `notas.md` corto |
-| Índice de clases | [`cursada/README.md`](cursada/README.md) |
+| Índice de clases | [`cursada/README.md`](cursada/README.md) · atajo **CURSADA** |
 | Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
 | Prompt de resumen (`sk summary`) | `prompts/SUMMARY_PROMPT.md` |
 | Prompts de generación del viewer (5 ítems) | [`prompts/viewer_generate.json`](prompts/viewer_generate.json) |
@@ -83,7 +83,17 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 ## Convenciones
 
 - Artefactos de clase **solo** en `cursada/<teorico|practico|teorico-practico>/<YYYY-MM-DD>/…`. Preferir `sk transcribe` / `sk lecture`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
-- Al crear un apunte de clase: **siempre** `notas.md` corto (de qué se trató + two-liners + links + espacio libre; cabecera con **ficha** o `TBD`; plantilla `uba-filo-base/templates/TEMPLATE_NOTAS_CLASE.md`) **y** fila en [`cursada/README.md`](cursada/README.md). Si [`CRONOGRAMA.md`](CRONOGRAMA.md) tiene fila de esa fecha, linkear el apunte. No esperar “actualizá refs / README”.
+- [`cursada/README.md`](cursada/README.md) es **solo el índice** (tablas Por fecha / Por tipo). No explicar el scaffold ahí. Convención:
+
+```text
+cursada/<tipo>/<YYYY-MM-DD>/
+  <tipo>_<tema>.{txt,md,mp4}
+  notas.md          # suplemento corto: se crea junto con el apunte
+  .gitkeep          # si la fecha todavía no tiene material
+```
+
+`notas.md` no se crea vacío. Plantilla: `uba-filo-base/templates/TEMPLATE_NOTAS_CLASE.md`. Al agregar una clase: fila en Por fecha y en la tabla del tipo. Carpetas de fecha para todo el cuatrimestre; índice y viewer solo listan las que tienen contenido.
+- Al crear un apunte de clase: **siempre** `notas.md` corto (de qué se trató + two-liners + links + espacio libre; cabecera con **ficha** o `TBD`) **y** fila en [`cursada/README.md`](cursada/README.md) (**Por fecha** y **Por tipo**). Si [`CRONOGRAMA.md`](CRONOGRAMA.md) tiene fila de esa fecha, linkear el apunte. No esperar “actualizá refs / README”.
 - **No** crear `notas.md` vacío. Si la fecha no tiene contenido, dejar la carpeta (`.gitkeep` si hace falta); el viewer no muestra carpetas vacías.
 - **No** usar `notas.md` como segundo apunte ni como resumen-bib; no reescribir notas legacy largas salvo pedido.
 - En apuntes: **tablas** para mapas/relaciones; **no Mermaid** (Cursor preview no lo renderiza). Ver `prompts/TRANSCRIPT_PROMPT.md`.
@@ -96,10 +106,11 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
 - **Trabajos prácticos (entrega).** Plantilla canónica: `uba-filo-base/templates/TEMPLATE_TP.md`. Override local, si hace falta: `templates/TEMPLATE_TP.md` (este repo). Al **agregar un TP**: copiar la plantilla vigente a `tps/<nn>_<slug>/entrega.md` (o `consigna_NN.md` si hay varias entregas); completar carátula (DNI 30926897); **sin links a archivos del repo** (el MD se exporta a PDF); no redactar «Respuestas» salvo pedido; linkear esa copia en [`tps/README.md`](tps/README.md) **y** en `tps/<nn>_<slug>/README.md`.
 - **Anotaciones del viewer:** resaltado/comentario de un `.md` viven en `.meta/<ruta-relativa>.json` (p. ej. `bibliografia/practica/secundario/foo.md` → `.meta/bibliografia/practica/secundario/foo.md.json`). No marcar el Markdown fuente; no borrar `.meta/` sin pedido.
-- **Generar (viewer):** al seleccionar texto, el spark abre **5** prompts de [`prompts/viewer_generate.json`](prompts/viewer_generate.json) (título + prompt + selección + documento abierto → OpenAI → nota sin encabezados; no se guarda en el repo salvo «Agregar como comentario»). Contrato: `uba-filo-base/docs/agent-contratos/viewer-generate.md`. Atajo **RESÚMENES** del menú → [`resumenes/README.md`](resumenes/README.md).
+- **Generar (viewer):** al seleccionar texto, el spark abre **5** prompts de [`prompts/viewer_generate.json`](prompts/viewer_generate.json) (título + prompt + selección + documento abierto → OpenAI → nota sin encabezados; no se guarda en el repo salvo «Agregar como comentario»). Contrato: `uba-filo-base/docs/agent-contratos/viewer-generate.md`. Atajo **RESÚMENES** del menú → [`resumenes/README.md`](resumenes/README.md). Atajo **CURSADA** → [`cursada/README.md`](cursada/README.md) + calendario HOME (`#/12001/__cursada__`).
+- **Menú del viewer:** una sola lista de atajos (sin bloque de carpetas): HOME, TODO, README, CRONOGRAMA, CURSADA, TPs, RESÚMENES, EXAMENES, BIBLIOGRAFIA, ADMINISTRACION, PROMPTS, ARCHIVOS (árbol; colapsado por default). Esta materia no tiene **EJERCICIOS**.
 - **Packs de examen (viewer):** etiquetas en [`.meta/content_tags.json`](.meta/content_tags.json). Kind: `primaria` / `secundaria` / `optativa`. Examen: `primer_parcial` / `segundo_parcial` (`examen` = prefijo de `CALIFICACIONES.md`). Multi-tag = varios assignments al mismo path. No marcar el `.md` fuente. Contrato: `uba-filo-base/docs/agent-contratos/content-tags.md`. Si falta la copia → `TODO.md`.
 - **Fichas de clase (viewer HOME):** `bibliografia/` con stem `ficha_de_clase_*` (PDF + OCR MD). Listar en [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md) como `- Ficha de clase: …`. El HOME (después de Exámenes) las arma solo. Presentación de la materia: `administracion/` (no en `bibliografia/`). Al agregar una ficha: copiar, OCR, refs en `BIBLIOGRAFIA.md` + `bibliografia/README.md` + `notas.md` / cronograma.
-- **Ejercicios (viewer):** sección opt-in. Allowlist: `EJERCICIOS_REPOS` en `uba-filo-base/viewer/static/app.js` (hoy: Lógica 12005). Esta materia **no** está en la lista: no crear `ejercicios/` ni agregar el atajo salvo pedido.
+- **EJERCICIOS (viewer):** sección opt-in. Allowlist: `EJERCICIOS_REPOS` en `uba-filo-base/viewer/static/app.js` (hoy: Lógica 12005). Esta materia **no** está en la lista: no crear `ejercicios/` ni agregar el atajo salvo pedido.
 
 ## Qué no hacer
 
