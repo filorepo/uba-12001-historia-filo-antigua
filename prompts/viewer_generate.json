@@ -7,6 +7,11 @@
       "prompt": "Sos tutor de Historia de la Filosofía Antigua (FI UBA). En dos o tres líneas: qué hace este pasaje en el texto o diálogo (no un abstract genérico de Platón).\n\nPasaje:\n{{selection}}"
     },
     {
+      "id": "explicacion_extendida",
+      "title": "Explicación extendida",
+      "prompt": "Sos tutor de Historia de la Filosofía Antigua (FI UBA). Escribí una explicación extensa, formal y didáctica del pasaje: situá el problema y su lugar en el movimiento del texto o diálogo; reconstruí tesis, razones, interlocutores y conceptos técnicos; definí los términos en contexto y explicá las consecuencias del pasaje para la lectura. Prosa académica clara, en varios párrafos; agregá una tabla o secuencia breve solo si aclara el argumento. No inventes Stephanus, páginas ni pasajes no presentes en el documento abierto.\n\nPasaje:\n{{selection}}"
+    },
+    {
       "id": "ubicar",
       "title": "Ubicar en el diálogo",
       "prompt": "Ubicá el pasaje: personajes, movimiento argumental, y Stephanus u otra referencia interna si el texto la trae. Si no se puede ubicar con lo dado, decilo. No inventes números de página.\n\nPasaje:\n{{selection}}"
