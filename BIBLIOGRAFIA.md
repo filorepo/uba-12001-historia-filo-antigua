@@ -131,7 +131,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Heráclito, Parménides y Demócrito, selección de fragmentos y testimonios (teóricos y teórico-prácticos).
   - (bibliografia) [selección preplatónicos](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> (Heráclito: DK 22 B1, B2, B8, B51, B54, etc.)
 - Spangenberg, Pilar, “Selección de textos de atomismo”, cátedra Soares-Fierro, 2º cuatrimestre 2026. Fuentes primarias y testimonios sobre Leucipo y Demócrito (DK).
-  - (bibliografia) [PDF](bibliografia/teorico-practico/ficha_de_clase_atomistas_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_atomistas_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (bibliografia) [PDF](bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Kahn, Charles H., “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002 (trad. Jazmín Ferreiro). Comentario de DK 22 B51 y B54 (arco/lira; armonía oculta). Lectura de teórico-práctico (13/08).
   - (bibliografia) [PDF](bibliografia/teorico-practico/kahn_la_armonia_heraclitea.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (transcripción previa) [MD](bibliografia/teorico-practico/la_armonia_heraclitea.md)
