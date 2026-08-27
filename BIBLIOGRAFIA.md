@@ -130,12 +130,20 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
   - (bibliografia) [PDF](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Heráclito, Parménides y Demócrito, selección de fragmentos y testimonios (teóricos y teórico-prácticos).
   - (bibliografia) [selección preplatónicos](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> (Heráclito: DK 22 B1, B2, B8, B51, B54, etc.)
+- Spangenberg, Pilar, “Selección de textos de atomismo”, cátedra Soares-Fierro, 2º cuatrimestre 2026. Fuentes primarias y testimonios sobre Leucipo y Demócrito (DK).
+  - (bibliografia) [PDF](bibliografia/teorico-practico/ficha_de_clase_atomistas_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_atomistas_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Kahn, Charles H., “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002 (trad. Jazmín Ferreiro). Comentario de DK 22 B51 y B54 (arco/lira; armonía oculta). Lectura de teórico-práctico (13/08).
   - (bibliografia) [PDF](bibliografia/teorico-practico/kahn_la_armonia_heraclitea.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (transcripción previa) [MD](bibliografia/teorico-practico/la_armonia_heraclitea.md)
 - Cordero, N. L., *Siendo, se es. La tesis de Parménides*, Buenos Aires, Biblos, 2005. Lectura de apoyo del teórico-práctico (20/08: verdad / opinión).
   - (bibliografia) [PDF](bibliografia/teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf)
   - (resumen) [resumen.md](resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md)
+- Ficha de clase: “Los filósofos preplatónicos. Parménides” (María Elena Díaz, jue 20/08/2026).
+  - (bibliografia) [PDF](bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (notas clase) [teórico-práctico 20/08](cursada/teorico-practico/2026-08-20/notas.md)
+- Ficha de clase: “Parménides. Segunda parte: despliegue de la vía de la verdad y la/s vía/s de la opinión” (Elena Díaz, lun 24/08/2026).
+  - (bibliografia) [PDF](bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (notas clase) [teórico 24/08](cursada/teorico/2026-08-24/notas.md)
 
 </details>
 
@@ -165,7 +173,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
   - (bibliografia) [“La armonía heraclítea”](bibliografia/teorico-practico/kahn_la_armonia_heraclitea.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> (B51 / B54)
   - (transcripción previa) [MD](bibliografia/teorico-practico/la_armonia_heraclitea.md)
 - Cordero, Néstor Luis, “Acerca de la inexistencia de una tercera vía…”, *Lecturas sobre presocráticos III*, Buenos Aires, OPFyL, 2002, pp. 13-31.
-  - (externo) n/a
+  - (bibliografia) [PDF](bibliografia/teorico-practico/cordero_acerca_de_la_inexistencia_de_una_tercera_via.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/cordero_acerca_de_la_inexistencia_de_una_tercera_via.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 399-484.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Gómez-Lobo, Alfonso, *Parménides*, Buenos Aires, Charcas, 1985, pp. 58-76; 116-152.
@@ -204,6 +212,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
   - Spengler, O., Heráclito, Sevilla, Ediciones Espuela de Plata, 2013.
 - **(c)**
   - Cassin, B., “El número de las vías”, en Lecturas sobre presocráticos I, Buenos Aires, OPFYL, 2001, pp. 21-29.
+    - (bibliografia) [PDF](bibliografia/teorico-practico/cassin_el_numero_de_las_vias.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/cassin_el_numero_de_las_vias.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - Coloubaritsis, L., “El surgimiento de la ontología”, en Lecturas sobre presocráticos I, Buenos Aires, OPFyL, 2002, pp. 59-78.
   - Cordero, N. L., Siendo, se es. La tesis de Parménides, Buenos Aires, Biblos, 2005.
     - (bibliografia) [PDF](bibliografia/teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf)
