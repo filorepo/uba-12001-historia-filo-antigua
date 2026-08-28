@@ -11,6 +11,7 @@
 | 2026-08-20 | practico | [practico_menon_virtud_justicia.md](practico/2026-08-20/practico_menon_virtud_justicia.md) · [practico_menon_virtud_justicia.txt](practico/2026-08-20/practico_menon_virtud_justicia.txt) | [notas.md](practico/2026-08-20/notas.md) |
 | 2026-08-20 | teorico-practico | [teorico-practico_razon_y_mito_presocraticos.md](teorico-practico/2026-08-20/teorico-practico_razon_y_mito_presocraticos.md) · [teorico-practico_razon_y_mito_presocraticos.txt](teorico-practico/2026-08-20/teorico-practico_razon_y_mito_presocraticos.txt) | [notas.md](teorico-practico/2026-08-20/notas.md) |
 | 2026-08-24 | teorico | [teorico_parmenides.md](teorico/2026-08-24/teorico_parmenides.md) · [teorico_parmenides.txt](teorico/2026-08-24/teorico_parmenides.txt) · [teorico_parmenides.m4a](teorico/2026-08-24/teorico_parmenides.m4a) | [notas.md](teorico/2026-08-24/notas.md) |
+| 2026-08-27 | teorico-practico | [apunte](teorico-practico/2026-08-27/teorico-practico_democrito_aristoteles_lectura_presocraticos.md) · [lecture](teorico-practico/2026-08-27/teorico-practico_democrito_aristoteles_lectura_presocraticos.mp4) · [desgrabado](teorico-practico/2026-08-27/teorico-practico_democrito_aristoteles_lectura_presocraticos.txt) · [audio](teorico-practico/2026-08-27/teorico-practico_27_08_2026.m4a) | [notas.md](teorico-practico/2026-08-27/notas.md) |
 
 ## Por tipo
 
@@ -28,6 +29,7 @@
 | 2026-08-06 | ver [práctico 06/08](practico/2026-08-06/practico_transmision_traduccion_textos_antiguos.md) | [notas.md](teorico-practico/2026-08-06/notas.md) |
 | 2026-08-13 | [teorico-practico_heraclito_logos_y_lo_comun.m4a](teorico-practico/2026-08-13/teorico-practico_heraclito_logos_y_lo_comun.m4a) · [teorico-practico_heraclito_logos_y_lo_comun.mp4](teorico-practico/2026-08-13/teorico-practico_heraclito_logos_y_lo_comun.mp4) · [teorico-practico_heraclito_logos_y_lo_comun.txt](teorico-practico/2026-08-13/teorico-practico_heraclito_logos_y_lo_comun.txt) | [notas.md](teorico-practico/2026-08-13/notas.md) |
 | 2026-08-20 | [teorico-practico_razon_y_mito_presocraticos.md](teorico-practico/2026-08-20/teorico-practico_razon_y_mito_presocraticos.md) · [teorico-practico_razon_y_mito_presocraticos.txt](teorico-practico/2026-08-20/teorico-practico_razon_y_mito_presocraticos.txt) | [notas.md](teorico-practico/2026-08-20/notas.md) |
+| 2026-08-27 | [apunte](teorico-practico/2026-08-27/teorico-practico_democrito_aristoteles_lectura_presocraticos.md) · [lecture](teorico-practico/2026-08-27/teorico-practico_democrito_aristoteles_lectura_presocraticos.mp4) · [desgrabado](teorico-practico/2026-08-27/teorico-practico_democrito_aristoteles_lectura_presocraticos.txt) · [audio](teorico-practico/2026-08-27/teorico-practico_27_08_2026.m4a) | [notas.md](teorico-practico/2026-08-27/notas.md) |
 
 ### Práctico
 
