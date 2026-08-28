@@ -28,13 +28,13 @@
 - [x] Teórico 24/08: Parménides (vías, ser / doxa)
   - [apunte](cursada/teorico/2026-08-24/teorico_parmenides.md) · [notas](cursada/teorico/2026-08-24/notas.md)
   - Cordero: [PDF](bibliografia/teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf) · [resumen](resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md)
-- [ ] Práctico clase 2 (20/08): dinámica del cuadernillo Bloque I · 2026-08-20
+- [x] Práctico clase 2 (20/08): dinámica del cuadernillo Bloque I · 2026-08-20
   - Cuadernillo: [PDF](tps/01_bloque_i_platon/cuadernillo_ejercitacion_menon_hfa2026.pdf) · <a class="ocr-md" href="tps/01_bloque_i_platon/cuadernillo_ejercitacion_menon_hfa2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [ficha](tps/01_bloque_i_platon/README.md)
 - [x] TP Bloque I · consigna 1 (aporía / paradoja erística) · 2026-08-26
   - Entrega: formulario Campus, mar 23:59. Optativa. Borrador: [`tps/01_bloque_i_platon/consigna_01.md`](tps/01_bloque_i_platon/consigna_01.md) · [`tps/README.md`](tps/README.md)
-- [ ] TP Bloque I · consigna 2 (anámnesis y esclavo) · 2026-09-02
-- [ ] TP Bloque I · consigna 3 (método hipotético) · 2026-09-09
-- [ ] TP Bloque I · consigna 4 (dóxa / epistḗmē) · 2026-09-16
+- [x] TP Bloque I · consigna 2 (anámnesis y esclavo) · 2026-09-02
+- [x] TP Bloque I · consigna 3 (método hipotético) · 2026-09-09
+- [x] TP Bloque I · consigna 4 (dóxa / epistḗmē) · 2026-09-16
 - [ ] Pack examen vs programa 2026 — copias / OCR / rangos faltantes
   - Burnet, “Nota sobre las fuentes…” (*Lecturas sobre presocráticos III*, OPFyL) — sin copia
   - Cordero, “Acerca de la inexistencia de una tercera vía…” (OPFyL) — sin copia
