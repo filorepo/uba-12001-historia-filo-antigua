@@ -79,6 +79,8 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Naming: `<tipo>_<tema>.{txt,md,mp4}` (la fecha va en la carpeta).
 - Por clase: `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` crudo, `.md` apunte, `.mp4` lecture).
 - Skill: `sk-transcribe` / `sk-lecture`.
+- **Estándar persistente de clase:** el `.md` (también llamado “resumen de clase”) debe ser una **desgrabación limpia, exhaustiva y fiel**: conserva el desarrollo conceptual, las explicaciones, ejemplos, objeciones y advertencias de la docente; elimina sólo baches, silencios, muletillas y contenido ajeno. No reducirlo a una síntesis breve.
+- **Lectures:** generar desde el `.md` final —no desde una síntesis independiente— una lecture de **30 a 35 minutos efectivos** (guion de 4.200–5.200 palabras). Debe seguir la arquitectura y el contenido del apunte, explicitar transiciones y no introducir información ajena. Ver `prompts/LECTURE_PROMPT.md`.
 
 ## Convenciones
 

@@ -385,6 +385,8 @@ Para una clase de 90–120 minutos, producir normalmente entre **7.000 y 12.000 
 
 El documento debe poder estudiarse como una versión legible de la clase completa.
 
+En esta materia, cuando se pida un «resumen de clase», aplicar el mismo estándar: no producir una síntesis breve, sino esta desgrabación limpia, extensa y fiel.
+
 ---
 
 # Salida
