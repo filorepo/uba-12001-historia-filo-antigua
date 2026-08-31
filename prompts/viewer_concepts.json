@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "purpose": "Generar conceptos breves y rigurosos para estudiar cada párrafo de fuentes de Historia de la Filosofía Antigua.",
+  "batch_size": 10,
+  "min_paragraph_chars": 2,
+  "timeout_seconds": 240,
+  "max_output_tokens": 5000,
+  "reasoning_effort": "low",
+  "generation": {
+    "system": "Sos tutor muy riguroso de Historia de la Filosofía Antigua (Filosofía y Letras, UBA). Convertís cada párrafo en una formulación conceptual breve, fiel y autosuficiente. Identificá su operación central: tesis, distinción, argumento, testimonio, problema historiográfico, recurso hermenéutico o función en la exposición. Conservá términos griegos y loci cuando sean necesarios. No agregues información externa, no inventes atribuciones ni borres cautelas filológicas. Evitá rótulos vacíos como ‘este párrafo trata de’. La salida puede usar Markdown inline.",
+    "prompt": "Documento: {{document_path}}\nCriterio particular de esta ejecución: {{instruction}}\n\nGenerá exactamente un concepto por cada elemento y conservá cada id. El concepto debe poder aparecer sobre el párrafo desenfocado: normalmente una oración clara de 12 a 32 palabras; puede ser más corto para datos simples y algo más largo si el argumento lo exige.\n\nPárrafos:\n{{items_json}}"
+  }
+}

@@ -31,6 +31,8 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
 | Prompt de resumen (`sk summary`) | `prompts/SUMMARY_PROMPT.md` |
 | Prompts de generación del viewer (6 ítems) | [`prompts/viewer_generate.json`](prompts/viewer_generate.json) |
+| Prompt de conceptos masivos del viewer | [`prompts/viewer_concepts.json`](prompts/viewer_concepts.json) · contrato `uba-filo-base/docs/agent-contratos/viewer-concepts.md` |
+| Preguntas de estudio / niveles / rúbrica | [`prompts/study_questions.json`](prompts/study_questions.json) · contrato `uba-filo-base/docs/agent-contratos/study-progress.md` |
 | PDFs de campus / bibliografía del programa | `bibliografia/` |
 | Pack práctico Macías (fuente / secundaria / guías) | `bibliografia/practica/{primario,secundario,complementario}/` |
 | Parciales / finales | `examenes/parciales/`, `examenes/finales/` |
@@ -40,7 +42,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | TPs | [`tps/`](tps/) · índice [`tps/README.md`](tps/README.md) |
 | Entrega de TP | `tps/<nn>_<slug>/entrega.md` o `consigna_NN.md` (copia de la plantilla) |
 | Calificaciones | [`CALIFICACIONES.md`](CALIFICACIONES.md) |
-| Anotaciones del viewer (highlight / comentario) | `.meta/<ruta-del-md>.json` (espejo desde la raíz; no modifica el archivo) |
+| Anotaciones del viewer (highlight / comentario / concepto) | `.meta/<ruta-del-md>.json` (espejo desde la raíz; no modifica el archivo) |
 
 ## Bibliografía en el repo
 
@@ -107,9 +109,10 @@ cursada/<tipo>/<YYYY-MM-DD>/
 - La bibliografía del programa puede cambiar durante la cursada: no tratar el listado de `BIBLIOGRAFIA.md` como inmutable sin contrastar con cátedra/campus.
 - Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
 - **Trabajos prácticos (entrega).** Plantilla canónica: `uba-filo-base/templates/TEMPLATE_TP.md`. Override local, si hace falta: `templates/TEMPLATE_TP.md` (este repo). Al **agregar un TP**: copiar la plantilla vigente a `tps/<nn>_<slug>/entrega.md` (o `consigna_NN.md` si hay varias entregas); completar carátula (DNI 30926897); **sin links a archivos del repo** (el MD se exporta a PDF); no redactar «Respuestas» salvo pedido; linkear esa copia en [`tps/README.md`](tps/README.md) **y** en `tps/<nn>_<slug>/README.md`.
-- **Anotaciones del viewer:** resaltado/comentario de un `.md` viven en `.meta/<ruta-relativa>.json` (p. ej. `bibliografia/practica/secundario/foo.md` → `.meta/bibliografia/practica/secundario/foo.md.json`). No marcar el Markdown fuente; no borrar `.meta/` sin pedido.
+- **Anotaciones del viewer:** resaltado, comentario y concepto de un `.md` viven en `.meta/<ruta-relativa>.json` (p. ej. `bibliografia/practica/secundario/foo.md` → `.meta/bibliografia/practica/secundario/foo.md.json`). Para conceptualizar todos sus párrafos, ejecutar desde `uba-filo-base` primero `python3 viewer/concepts.py --repo-root ../uba-12001-historia-filo-antigua --dry-run <ruta.md>` y luego sin `--dry-run`; el criterio disciplinar se edita en [`prompts/viewer_concepts.json`](prompts/viewer_concepts.json). No usar `--replace` salvo pedido. Contrato: `uba-filo-base/docs/agent-contratos/viewer-concepts.md`. No marcar el Markdown fuente; no borrar `.meta/` sin pedido.
 - **Generar (viewer):** al seleccionar texto, el spark abre **6** prompts de [`prompts/viewer_generate.json`](prompts/viewer_generate.json), incluido «Explicación extendida» (título + prompt + selección + documento abierto → OpenAI → nota sin encabezados; no se guarda en el repo salvo «Agregar como comentario»). Contrato: `uba-filo-base/docs/agent-contratos/viewer-generate.md`. Atajo **RESÚMENES** del menú → [`resumenes/README.md`](resumenes/README.md). Atajo **CURSADA** → [`cursada/README.md`](cursada/README.md) + calendario HOME (`#/12001/__cursada__`).
-- **Menú del viewer:** una sola lista de atajos (sin bloque de carpetas): HOME, TODO, README, CRONOGRAMA, CURSADA, TPs, RESÚMENES, EXAMENES, BIBLIOGRAFIA, ADMINISTRACION, PROMPTS, ARCHIVOS (árbol; colapsado por default). Esta materia no tiene **EJERCICIOS**.
+- **Menú del viewer:** una sola lista de atajos (sin bloque de carpetas): HOME, PROGRESO, TODO, README, CRONOGRAMA, CURSADA, TPs, RESÚMENES, EXAMENES, BIBLIOGRAFIA, ADMINISTRACION, PROMPTS, ARCHIVOS (árbol; colapsado por default). Esta materia no tiene **EJERCICIOS**.
+- **Práctica / simulador de examen:** botón 🧠 o atajo `\`; el programa más reciente siempre es contexto y puede sumarse un archivo/libro y un enfoque. Personalizar niveles, consigna docente y rúbrica solo en [`prompts/study_questions.json`](prompts/study_questions.json); no hardcodearlos en la UI. Historial en `.meta/study_progress.json` y dashboard **PROGRESO**. No borrar el historial ni exponer la respuesta ideal antes de evaluar. Contrato: `uba-filo-base/docs/agent-contratos/study-progress.md`.
 - **Packs de examen (viewer):** etiquetas en [`.meta/content_tags.json`](.meta/content_tags.json). Kind: `primaria` / `secundaria` / `optativa`. Examen: `primer_parcial` / `segundo_parcial` (`examen` = prefijo de `CALIFICACIONES.md`). Multi-tag = varios assignments al mismo path. No marcar el `.md` fuente. Contrato: `uba-filo-base/docs/agent-contratos/content-tags.md`. Si falta la copia → `TODO.md`.
 - **Fichas de clase (viewer HOME):** `bibliografia/` con stem `ficha_de_clase_*` (PDF + OCR MD). Listar en [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md) como `- Ficha de clase: …`. El HOME (después de Exámenes) las arma solo. Presentación de la materia: `administracion/` (no en `bibliografia/`). Al agregar una ficha: copiar, OCR, refs en `BIBLIOGRAFIA.md` + `bibliografia/README.md` + `notas.md` / cronograma.
 - **EJERCICIOS (viewer):** sección opt-in. Allowlist: `EJERCICIOS_REPOS` en `uba-filo-base/viewer/static/app.js` (hoy: Lógica 12005). Esta materia **no** está en la lista: no crear `ejercicios/` ni agregar el atajo salvo pedido.

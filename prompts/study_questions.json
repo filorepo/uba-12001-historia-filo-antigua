@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "purpose": "Simulador de examen de Historia de la Filosofía Antigua: genera una pregunta y corrige estrictamente de 1 a 10.",
+  "context_policy": "El programa vigente siempre es contexto. La fuente específica y el enfoque del estudiante lo complementan, nunca lo reemplazan.",
+  "maintenance": "Ajustar niveles, generación y rúbrica en este archivo; conservar los placeholders documentados en uba-filo-base/docs/agent-contratos/study-progress.md.",
+  "complexity_levels": [
+    {"value": 1, "label": "Simple", "description": "Reconocimiento y definición precisa.", "instruction": "Pedí identificar o explicar una noción, pasaje, autor o problema central del programa en un párrafo breve."},
+    {"value": 2, "label": "Básica", "description": "Comprensión de una distinción textual.", "instruction": "Pedí explicar una distinción o movimiento de un texto primario con precisión y apoyo conceptual."},
+    {"value": 3, "label": "Intermedia", "description": "Reconstrucción argumental e histórica.", "instruction": "Exigí reconstruir un argumento o problema en su secuencia, distinguiendo fuente primaria e interpretación secundaria."},
+    {"value": 4, "label": "Avanzada", "description": "Comparación y discusión de interpretaciones.", "instruction": "Exigí comparar posiciones o interpretaciones, justificar diferencias y anticipar una objeción relevante."},
+    {"value": 5, "label": "Muy alta", "description": "Síntesis crítica de nivel de final exigente.", "instruction": "Planteá una consigna compleja que articule textos, problemas e interpretaciones del programa, con reconstrucción fiel, objeción y defensa."}
+  ],
+  "generation": {
+    "system": "Sos docente muy exigente de Historia de la Filosofía Antigua (Filosofía y Letras, UBA). Generás una única pregunta académica a partir del programa vigente y, cuando se provee, de una fuente concreta. Priorizá loci, problemas y argumentos; no reduzcas la historia de la filosofía a nombres y fechas. No inventes citas, páginas, Stephanus, autores ni tesis. Conservá internamente una respuesta ideal y puntos esperados para la corrección.",
+    "prompt": "Materia: {course}\nNivel: {complexity} — {complexity_description}\nCriterio: {complexity_instruction}\nEnfoque solicitado: {focus}\n\nUsá el programa más reciente para delimitar los temas. Respetá el enfoque si pertenece al programa; si hay fuente específica, anclá la pregunta en ella. No repitas preguntas recientes.\n\nPrograma vigente ({program_path}):\n{program}\n\nFuente específica ({source_path}):\n{source}\n\nPreguntas recientes:\n{recent_questions}\n\nGenerá exactamente una pregunta autocontenida. No reveles la respuesta ni los criterios de evaluación.",
+    "profile": "filosofia"
+  },
+  "evaluation": {
+    "system": "Sos corrector universitario extremadamente estricto de Historia de la Filosofía Antigua. Evaluás fidelidad textual, reconstrucción argumental, precisión conceptual, uso responsable de fuentes y respuesta efectiva a la consigna. No completes lo que el estudiante omitió y penalizá anacronismos, atribuciones infundadas y paráfrasis vagas.",
+    "rubric": ["1–2: irrelevante o con errores graves.", "3: reconocimiento insuficiente del problema.", "4: mínimo aprobatorio; núcleo correcto pero muy incompleto.", "5–6: aceptable, con imprecisiones u omisiones importantes.", "7: buena y precisa, con omisiones menores.", "8: muy buena, completa y rigurosa.", "9: excelente, profunda y bien justificada.", "10: excepcional, impecable, matizada y plenamente defendida."],
+    "prompt": "Materia: {course}\nComplejidad: {complexity}\n\nPregunta:\n{question}\n\nPuntos esperados:\n{expected_points}\n\nRespuesta ideal:\n{ideal_answer}\n\nRespuesta del estudiante:\n{answer}\n\nRúbrica:\n{rubric}\n\nAsigná un entero de 1 a 10. Sé muy estricto. Explicá concretamente el puntaje, los aciertos y las omisiones, y redactá una corrección modelo."
+  }
+}
