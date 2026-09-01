@@ -1,0 +1,738 @@
+{
+  "version": 1,
+  "source": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+  "annotations": [
+    {
+      "id": "a4b65783-793d-43bc-a6ea-fb107b3294d7",
+      "type": "concept",
+      "quote": "[Ubicación cronológica y doctrinal de Parménides en el conjunto de los físicos. Características y estructura del Poema. Integración de mito y lógos en el Proemio y en B8. Díke y la diosa innominada La presentación de las dos alternativas en B1, 28-32: verdad u opinión. Las dos lecturas del estatus de la opinión. La presentación de las vías en B2.]",
+      "prefix": "os Parménides\nÍNDICE ANALÍTICO DE TEMAS\n",
+      "suffix": "\nCon esta ficha de clase continuamos con",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Mapa temático del Poema de Parménides: cronología, estructura, integración mito-lógos, díke, la diosa, verdad vs. opinión y las dos vías (índice analítico). (función en la exposición)"
+    },
+    {
+      "id": "7d1170e1-3db5-4d80-a929-72666c811106",
+      "type": "concept",
+      "quote": "Con esta ficha de clase continuamos con la Unidad 2 del programa, abordando la sección b), dedicada al filósofo eleata Parménides, una figura fundamental del grupo de los filósofos preplatónicos. Su Poema, conservado de manera fragmentaria, combina elementos mitológicos y lógicos de un modo que desafía las divisiones tajantes entre estos y nos muestra cómo uno puede compatibilizarse con el otro, que no hace falta postular una razón que niegue todo lo que no se le asimila. Además, la noción de opinión, central en nuestro curso, ocupa un lugar destacado en la obra parmenídea, rica en distinciones epistemológicas. Deberemos prestar atención a cómo concibe la verdad y también a por qué lo que se opone a ella no es la falsedad, sino la opinión. Entender esto supone, también, dar cuenta de cómo concibe la opinión. La originalidad de la obra parmenídea respecto de la verdad no se limita a esto, sino que además introduce la noción de verosimilitud para los discursos acerca de los fenómenos físicos.",
+      "prefix": "ón. La presentación de las vías en B2.]\n",
+      "suffix": "\nDétienne, en su obra Los maestros de la",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Presentación de Parménides como eleata cuyo Poema fusiona mito y lógos y distingue verdad, opinión y verosimilitud en discursos físicos. (tesis)"
+    },
+    {
+      "id": "a3c0cae0-7f14-4d30-ad9d-9b833191fd9f",
+      "type": "concept",
+      "quote": "Détienne, en su obra Los maestros de la verdad en la Grecia arcaica, afirma:",
+      "prefix": "cursos acerca de los fenómenos físicos.\n",
+      "suffix": "\nEn la Alétheia de Parménides es en dond",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Citación introductoria: Détienne, Los maestros de la verdad en la Grecia arcaica, anunciando una lectura relevante. (testimonio)"
+    },
+    {
+      "id": "bbbad6bc-e454-4079-a60f-ebbf6791b8e3",
+      "type": "concept",
+      "quote": "En la Alétheia de Parménides es en donde mejor se expresa la ambigüedad de la primera filosofía que confía al público un saber que al mismo tiempo proclama inaccesible a la mayoría. “Verdad” pronunciada por un tipo de hombre que, por varias características, se vincula al linaje de los maestros de verdad, la Alétheia de Parménides es también la primera verdad griega que se abre a una confrontación de carácter racional. Es el primer bosquejo de una verdad objetiva, que se instituye en y por el diálogo.",
+      "prefix": "la verdad en la Grecia arcaica, afirma:\n",
+      "suffix": "\nCuando se encuentran afirmaciones semej",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Lectura que destaca la Alétheia parmenídea como ambigua: saber revelado pero fundado para confrontación racional y diálogo. (argumento)"
+    },
+    {
+      "id": "f176c734-c881-499d-8430-d841711b8325",
+      "type": "concept",
+      "quote": "Cuando se encuentran afirmaciones semejantes, que apelan a conceptos clave como “racional”, “verdad objetiva”, hay que entender que estamos frente a una determinada lectura de Parménides, que va a priorizar determinadas características de su filosofía. Su libro, dedicado a la cuestión de la verdad y sus maestros, encuentra un quiebre en la posición parmenídea respecto de lo que se había planteado anteriormente, y eso lo lleva a extremar su interpretación y hablar de “verdad objetiva”, incluso si en el Poema forma parte de una revelación ofrecida por una diosa.",
+      "prefix": ", que se instituye en y por el diálogo.\n",
+      "suffix": "\nCuando hablamos de los filósofos presoc",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Advertencia historiográfica: términos como “racional” o “verdad objetiva” señalan una lectura que prioriza ciertos rasgos de Parménides. (problema historiográfico)"
+    },
+    {
+      "id": "303076c7-bc25-4b67-9f81-7401f438f6d6",
+      "type": "concept",
+      "quote": "Cuando hablamos de los filósofos presocráticos, no estamos simplemente describiendo un conjunto de autores que se presentan ante nosotros de manera transparente, sino que estamos utilizando una categoría historiográfica que lleva consigo determinadas interpretaciones acerca de qué es la filosofía y de cómo habría comenzado. Un ejemplo particularmente claro de esto puede encontrarse en Jonathan Barnes, quien abre su libro Los presocráticos afirmando que estos filósofos tenían en común una característica de",
+      "prefix": " una revelación ofrecida por una diosa.\n",
+      "suffix": "\n2\ngran importancia: “eran racionales”, ",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Recordatorio metodológico: la categoría ‘presocráticos’ es historiográfica y conlleva interpretaciones sobre el origen de la filosofía. (recurso hermenéutico)"
+    },
+    {
+      "id": "5a574fb0-64b6-4ef0-a172-871efa071388",
+      "type": "concept",
+      "quote": "gran importancia: “eran racionales”, y añade que precisamente “su racionalidad” es aquello que su libro aspira a “presentar y a celebrar” (Barnes, p. 10). La afirmación es interesante porque parece a primera vista completamente inocente: es difícil negar que Tales, Anaximandro, Heráclito o Parménides desarrollan argumentos y buscan ofrecer explicaciones que no dependen exclusivamente de la tradición. Sin embargo, Barnes no se limita a señalar este hecho, sino que construye a partir de él una determinada imagen de los presocráticos y, con ella, una determinada interpretación del nacimiento de la filosofía.",
+      "prefix": "tenían en común una característica de\n2\n",
+      "suffix": "\nEsto se vuelve todavía más evidente cua",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Ejemplo de Barnes: atribuir a los presocráticos una racionalidad compartida que modela su interpretación del nacimiento de la filosofía. (testimonio / argumento historiográfico)"
+    },
+    {
+      "id": "975bd111-db5c-44e4-86a4-614fa7f31f66",
+      "type": "concept",
+      "quote": "Esto se vuelve todavía más evidente cuando Barnes aclara qué entiende por esta racionalidad. No sostiene que los griegos fueran, como pueblo, especialmente racionales, ni niega la presencia de supersticiones, prácticas religiosas o explicaciones que desde su perspectiva considera irracionales. Por el contrario, insiste en que “el griego normal era sin duda tan necio como el inglés normal” y que incluso los hombres cultos de los siglos VI y V a. C. podían ser “tan bárbaros y tan fanáticos como los hombres cultos de hoy”. La distinción que le interesa introducir se encuentra entonces entre esos hombres y los filósofos, porque, según afirma inmediatamente después, “los filósofos presocráticos no eran iguales a los demás: se elevaban por encima del vulgo” (Barnes, p. 10). La frase es particularmente significativa desde el punto de vista historiográfico, porque transforma una diferencia en los modos de argumentar y explicar en una diferencia entre tipos de hombres. No se trata ya solamente de decir que los presocráticos produjeron discursos argumentativos, sino de atribuirles una condición especial respecto del resto de los hombres. Esta manera de presentar el surgimiento de la filosofía merece ser examinada con cierto cuidado, porque puede llevarnos a reconstruir retrospectivamente la historia griega a partir de una oposición demasiado sencilla entre quienes poseen razón y quienes permanecen sometidos a la superstición.",
+      "prefix": "etación del nacimiento de la filosofía.\n",
+      "suffix": "\nLa posición de Barnes es, sin embargo, ",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Crítica a Barnes: convertir diferencia argumentativa en distinción antropológica entre filósofos y vulgo puede simplificar la historia. (argumento)"
+    },
+    {
+      "id": "d2f09f46-b600-4a8f-b769-fdac3bb0dc4d",
+      "type": "concept",
+      "quote": "La posición de Barnes es, sin embargo, más compleja de lo que podría parecer a primera vista. Él mismo advierte que ser racional no significa necesariamente rechazar lo sobrenatural. En un pasaje particularmente importante sostiene que “la teología y lo sobrenatural pueden tratarse dogmática y racionalmente” y que el rechazo de determinadas afirmaciones de la piedad y de la poesía no implica que los presocráticos hayan descartado “todo lo divino y todo lo sobrehumano” (Barnes, p. 10). Esto resulta especialmente interesante para nuestra lectura de Parménides, porque precisamente en este filósofo encontramos un discurso cuya estructura hace imposible mantener una oposición tajante entre mito y razón: el poema comienza con un viaje iniciático, aparecen las hijas del Sol (Helíades), Díke y una diosa innominada que recibe al joven viajero, y, sin embargo, el contenido de la revelación consiste en buena medida en argumentos acerca de lo que es y lo que no es. Parménides constituye, por tanto, un caso privilegiado para preguntarnos qué significa realmente afirmar que la filosofía griega nace cuando el lógos sustituye al mito. Quizás sea más adecuado pensar que determinadas formas tradicionales de discurso son progresivamente transformadas, reorganizadas y sometidas a nuevas exigencias argumentativas, antes que imaginar una sustitución brusca de una forma de pensamiento por otra.",
+      "prefix": "permanecen sometidos a la superstición.\n",
+      "suffix": "\nEl propio tratamiento que Barnes hace d",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Barnes relativiza la oposición mito/razón; Parménides muestra mezcla de viaje iniciático y argumentos lógicos, transformando tradiciones discursivas. (tesis / recurso hermenéutico)"
+    },
+    {
+      "id": "b9386703-68fd-47a8-aacd-56fea213b0ec",
+      "type": "concept",
+      "quote": "El propio tratamiento que Barnes hace del Proemio de Parménides proporciona un ejemplo de esta dificultad. Al introducir el poema afirma que este “comenzaba con un largo prólogo alegórico cuya interpretación es, en su mayor parte, de escasa importancia filosófica” (Barnes, p. 190). Esta afirmación merece que nos detengamos en ella porque implica ya una determinada decisión acerca de qué cuenta como filosóficamente",
+      "prefix": "a de una forma de pensamiento por otra.\n",
+      "suffix": "\n3\nrelevante. Si consideramos que el con",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Observación crítica sobre Barnes: calificar el próemio como filosóficamente irrelevante implica una decisión interpretativa que debemos cuestionar. (problema historiográfico)"
+    },
+    {
+      "id": "c4031b6f-d73d-4cbf-ae48-31d06e2606f1",
+      "type": "concept",
+      "quote": "relevante. Si consideramos que el contenido propiamente filosófico comienza cuando la diosa formula las vías de investigación, entonces el viaje, las Helíades, las puertas, Díke y la persuasión aparecen como una suerte de envoltorio literario del argumento. Pero podemos preguntarnos si esta separación entre una forma poética prescindible y un contenido filosófico propiamente dicho no reproduce precisamente la oposición que acabamos de poner en cuestión. No se trata de afirmar que cada detalle del Proemio deba recibir necesariamente una interpretación filosófica profunda, ni de sustituir una alegoría excesiva por otra, sino de reconocer que la forma en que Parménides presenta su discurso también forma parte de la pregunta histórica que estamos tratando de responder.",
+      "prefix": "ca de qué cuenta como filosóficamente\n3\n",
+      "suffix": "\nIntroducción a la figura de Parménides\n",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "La forma poética del Proemio (viaje, Helíades, puertas, Díke) no es mero envoltorio; constituye parte de la pregunta histórica. (problema historiográfico)"
+    },
+    {
+      "id": "dd29b915-a255-40df-97b6-221665f640d0",
+      "type": "concept",
+      "quote": "Cuando Barnes, en el libro que mencionamos antes, aborda el tratamiento de Parménides de Elea compara su posición entre los físicos con la serpiente en el jardín del Edén, marcando, igual que Detienne, una ruptura con el resto de los físicos. Nietzsche da cuenta también de esto cuando afirma:",
+      "prefix": "\nIntroducción a la figura de Parménides\n",
+      "suffix": "\nHubo un día en que Parménides tuvo una ",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Barnes compara a Parménides con la serpiente bíblica para subrayar su ruptura con los físicos; cita también a Detienne y Nietzsche. (testimonio)"
+    },
+    {
+      "id": "c7effca4-cf54-4f04-b13c-f58544050983",
+      "type": "concept",
+      "quote": "Hubo un día en que Parménides tuvo una idea singular que parece haber dejado sin valor a todas sus anteriores combinaciones. (La filosofía trágica de los griegos)",
+      "prefix": "a cuenta también de esto cuando afirma:\n",
+      "suffix": "\nVamos a retomar algunas cuestiones que ",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Nietzsche observa que Parménides tuvo una idea singular que hizo obsoletas sus combinaciones previas. (testimonio)"
+    },
+    {
+      "id": "34bff5a8-3da6-441f-8daa-be13ff534244",
+      "type": "concept",
+      "quote": "Vamos a retomar algunas cuestiones que vieron en la Clase de periodización y ampliar algunos puntos que nos interesan para la comprensión de la figura de Parménides.",
+      "prefix": ". (La filosofía trágica de los griegos)\n",
+      "suffix": "\nParménides formó parte de lo que hoy en",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Se retomarán cuestiones de periodización y se ampliarán puntos relevantes para comprender la figura de Parménides. (función en la exposición)"
+    },
+    {
+      "id": "4e0f3cab-43f9-420e-908f-b85f4d6cb322",
+      "type": "concept",
+      "quote": "Parménides formó parte de lo que hoy en día se conoce como grupo de los itálicos, y que en su momento estaba formado por una serie de filósofos que se sitúan geográficamente en la Magna Grecia, colonias griegas ubicadas en el actual territorio italiano. El otro grupo, el de los milesios, estaba ubicado en Jonia, en Asia Menor. Más allá de esta diferencia geográfica, milesios e itálicos se diferenciaron por tener intereses distintos. Tenían, por cierto, un suelo común: todos ellos pertenecen a una etapa que podríamos denominar de transición entre el mito y el lógos, es decir entre las estructuras explicativas narrativas y aquellas que ofrecen argumentos, es decir un encadenamiento entre premisas y conclusión, que sigue un cierto orden que podríamos denominar “lógico”, si tomamos el término en sentido amplio y no técnico, porque ni la lógica se había inventado todavía ni los argumentos que ofrecen son, en general, deductivos.",
+      "prefix": "comprensión de la figura de Parménides.\n",
+      "suffix": "\nEl interés de los milesios parece haber",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Parménides pertenece al grupo itálico; milesios e itálicos comparten una etapa de transición entre mito y lógos. (distinción)"
+    },
+    {
+      "id": "fc443084-a0db-4bb0-89d7-e004d034142f",
+      "type": "concept",
+      "quote": "El interés de los milesios parece haber estado centrado en la búsqueda de un principio (arché) de la naturaleza (phýsis) que funcione como un fundamento último de todo el cosmos, y que permita, precisamente, que el todo conforme un cosmos, es decir, un universo ordenado. La elección que Tales realiza por el agua, Anaxímenes por el aire y Anaximandro por una suerte de principio indeterminado, el ápeiron, que no es ninguno de los cuatro elementos de la física antigua (aire, agua, fuego y tierra), fue interpretado, en Metafísica I, por Aristóteles, en términos de una causalidad material. La noción de materia es aristotélica y tiene una historia fascinante que llega hasta nuestros días. Sin embargo, esa terminología aristotélica no parece cuadrar bien del todo con lo que encontramos en los textos, ya que el fundamento de la elección de los milesios parece haber estado en el carácter dinámico de los principios elegidos. Les interesaba la explicación del movimiento, de la transformación y el cambio. De ahí que sea común referirse a ellos como “hylozoístas”, un término que une “materia” (hýle) con “vida”",
+      "prefix": "ue ofrecen son, en general, deductivos.\n",
+      "suffix": "\n4\n(zoé), destacando precisamente el car",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Los milesios buscan un arché dinámico de la phýsis para explicar movimiento y cambio; se les llama hylozoístas. (tesis)"
+    },
+    {
+      "id": "27240df3-279c-4062-b948-4b3a79365a4c",
+      "type": "concept",
+      "quote": "(zoé), destacando precisamente el carácter dinámico y transformador del primer principio. El término “hylozoism” fue introducido al inglés por Ralph Cudworth, una figura central del grupo de los Platónicos de Cambrigde, in 1678, para referir a esta doctrina que tuvo a lo largo de la historia de la filosofía varios representantes, no sólo los jonios. Su interés estaba centrado en la phýsis, la naturaleza, y por ella entendían, precisamente, este fundamento último de todas las cosas. Por ello, los doxógrafos posteriores suelen atribuirles el título de “Peri phýseon”, Acerca de la naturaleza, a sus tratados, que posiblemente no llevaran siquiera un título.",
+      "prefix": "o que une “materia” (hýle) con “vida”\n4\n",
+      "suffix": "\nParménides representa, respecto de este",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "El término “hylozoism” aparece en ingles en 1678; los doxógrafos atribuyen a estos pensadores tratados ‘Peri phýseon’. (testimonio)"
+    },
+    {
+      "id": "2e9608b2-604f-4448-a2c0-06adcd3cfaa7",
+      "type": "concept",
+      "quote": "Parménides representa, respecto de este modo de pensar, tanto una continuación como una innovación. La línea de continuidad está dada porque la última parte de su poema estaba dedicada a realizar un discurso acerca de los principios de la naturaleza, y a explicar una serie de fenómenos naturales tales como la carencia de luz propia de la luna. Sin embargo, como veremos, este discurso acerca de la naturaleza recibe en el poema sólo la calificación de “verosímil” o “probable”, y existe otro discurso, el más importante, calificado tanto de “verdadero” como “persuasivo”. Este es un lógos acerca del ser, y aquí es donde radica la poderosa originalidad del pensamiento parmenídeo: en su conceptualización de la noción de ser, la primera que se ha conservado por escrito en la historia de la filosofía nacida en Europa.",
+      "prefix": "lemente no llevaran siquiera un título.\n",
+      "suffix": "\nParménides fue una de las figuras más d",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Parménides articula dos lógoi: el verosímil sobre la naturaleza y el verdadero/persuasivo sobre el ser, innovando la noción de ser escrita. (tesis)"
+    },
+    {
+      "id": "1172e1c1-b619-448d-ac23-60b35ccb0d54",
+      "type": "concept",
+      "quote": "Parménides fue una de las figuras más destacadas del pensamiento presocrático. Es un pensador crucial para entender gran parte de los lineamientos básicos de la metafísica antigua. Platón, quien sentía profunda admiración por este filósofo, lo calificó en uno de sus diálogos de “venerable y temible” (DK28 A5, Platón, Teeteto 183e),1 del mismo modo que en Ilíada 3. 172 se denomina a Príamo, el rey de Troya. Como veremos, Aristóteles lo reconoció también dentro del grupo de los filósofos pioneros, si bien lo criticó duramente.",
+      "prefix": "toria de la filosofía nacida en Europa.\n",
+      "suffix": "\nComo ocurre con casi todo el resto de e",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Parménides es figura central del presocratismo, admirado por Platón y reconocido pero criticado por Aristóteles. (testimonio)"
+    },
+    {
+      "id": "618457d7-4df8-4211-b49b-5aea391ee648",
+      "type": "concept",
+      "quote": "Como ocurre con casi todo el resto de estos primeros pensadores, se han conservado unos pocos fragmentos, y numerosos testimonios. Escribió en verso, posiblemente una única obra (DK28 A13) eligiendo el hexámetro, el mismo de los poetas tradicionales Homero y Hesíodo. Una de las hipótesis plausibles para esta elección es la pretensión de la difusión oral de su poema, que al adoptar esta forma permitiría más fácilmente su memorización. En todo caso, se trata de un metro familiar al público griego. Además de la forma en verso, el poema parmenídeo se relaciona con la poesía tradicional por su apelación al mito, ya que, en efecto, el poema narra un viaje iniciático en el cual el joven poeta recibe una revelación por parte de una diosa innominada. No es sólo un mito, sin embargo, en tanto el contenido de la revelación de la diosa es argumentativo, y mezcla elementos míticos con contenido conceptual. Así, permite mostrar que la separación entre el mito y el lógos no se dio de manera brusca, sino que hubo un momento en que ambas formas se complementaban, tal como se puede ver también en la obra de Platón. Como veremos, la apelación a elementos míticos puede obedecer a diferentes razones. Cordero (2005) entiende que se trata de un propósito didáctico, en tanto se ancla en mitos conocidos para los lectores u oyentes, si bien Parménides les agrega cuestiones novedosas y hace que personajes míticos desempeñen funciones que, como decíamos, no son narrativas sino argumentativas. Puede tratarse también, como tendremos ocasión de ver",
+      "prefix": "pioneros, si bien lo criticó duramente.\n",
+      "suffix": "\n\n1 Ya han visto qué significan estas ab",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Su poema en hexámetros mezcla mito y argumento: el viaje iniciático aporta revelación argumentativa, facilitando memoria y difusión. (recurso hermenéutico)"
+    },
+    {
+      "id": "0db3282b-eb48-454c-bb72-a51bba7f73f2",
+      "type": "concept",
+      "quote": "1 Ya han visto qué significan estas abreviaturas: DK, así como el significado de las letras A, B y C. Es una convención importante que tienen que conocer y usar.",
+      "prefix": "también, como tendremos ocasión de ver\n\n",
+      "suffix": "\n5\nun poco más adelante, de una estrateg",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Operación: convención editorial — explica la abreviatura DK y las letras A, B, C y ordena su uso obligatorio."
+    },
+    {
+      "id": "63e3b141-6531-4ac3-b3a9-bc3705f85ec8",
+      "type": "concept",
+      "quote": "un poco más adelante, de una estrategia de legitimación de su discurso, o incluso de un recurso metatéórico para emitir juicio sobre el conocimiento humano. Necesitamos adentrarnos un poco en la lectura del Poema antes de poder decir algo más sobre estas cuestiones.",
+      "prefix": "rtante que tienen que conocer y usar.\n5\n",
+      "suffix": "\n\natendemos a la unanimidad de los testi",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Operación: hipótesis interpretativa — sugiere que la presentación podría ser una estrategia de legitimación o un recurso metatéorico del Poema."
+    },
+    {
+      "id": "2dff518a-3870-4fe9-9528-4a3fbafa894c",
+      "type": "concept",
+      "quote": "atendemos a la unanimidad de los testimonios que ubican a esa ciudad como su lugar de nacimiento.",
+      "prefix": "decir algo más sobre estas cuestiones.\n\n",
+      "suffix": "\nExiste una cuestión que complica la dat",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Operación: testimonio unánime — señala la unanimidad de las fuentes que localizan la ciudad natal de Parménides en Elea."
+    },
+    {
+      "id": "209e485a-c5e4-4ab3-a667-b4d98410ce26",
+      "type": "concept",
+      "quote": "Existe una cuestión que complica la datación de nuestro filósofo eleata. Parménides es el protagonista de un diálogo platónico que lleva su nombre, en el cual discute con un joven Sócrates sobre algunas dificultades de la teoría de las ideas. De acuerdo con algunos cálculos estimados, esa cronología ubicaría el nacimiento de Parménides unos treinta años después que la que acabamos de mencionar. Sin embargo, en tanto Parménides en ese diálogo sostiene la teoría de las ideas de Platón con rasgos propios de la versión tardía de esta teoría, no se suele tomar como histórica esta cronología y la mayoría de los intérpretes se inclina por la de Diógenes Laercio. Aceptada la cronología de Diógenes Laercio, sería contemporáneo de Heráclito.",
+      "prefix": "esa ciudad como su lugar de nacimiento.\n",
+      "suffix": "\nComo dijimos, era oriundo de la ciudad ",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Operación: problema historiográfico — expone la dificultad cronológica por el diálogo platónico y justifica preferir la cronología de Diógenes Laercio."
+    },
+    {
+      "id": "f6d11aaa-794f-435f-b719-6431958fa3d3",
+      "type": "concept",
+      "quote": "Como dijimos, era oriundo de la ciudad de Elea, una colonia focense (es decir, de origen jónico) establecida en la costa occidental de la Magna Grecia, en el actual territorio de Italia. Según Heródoto, los focenses se apoderaron de una ciudad llamada Hyele, sobre la cual fundaron Elea. Los latinos la conocieron como Velia, y actualmente, Ascea, donde se puede visitar un sitio arqueológico con ruinas antiguas y medievales.",
+      "prefix": "rcio, sería contemporáneo de Heráclito.\n",
+      "suffix": "\nEstructura del poema\nNo está de más rec",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Operación: testimonio geográfico e histórico — describe Elea como colonia focense (jónica), su identificación latina como Velia y el sitio arqueológico actual."
+    },
+    {
+      "id": "f4750599-1b5f-4bf8-a463-7476dea9c1cf",
+      "type": "concept",
+      "quote": "No está de más recordar que el orden que tenemos de los fragmentos de los presocráticos obedece a las decisiones de Diels y Kranz en base a estudios anteriores y a conclusiones propias. Por lo tanto, cuando hablamos, por ejemplo, de B2, nos referimos a un fragmento (B) que fue considerado como posterior a la presentación del viaje realizado por el joven discípulo de la diosa (B1) e inaugural de la exposición de las vías que constituirán el resto",
+      "prefix": "guas y medievales.\nEstructura del poema\n",
+      "suffix": "\n6\ndel contenido del Poema (B3-19). En o",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Operación: aclaración metodológica — recuerda que el orden de los fragmentos sigue la decisión editorial de Diels-Kranz y no es neutral."
+    },
+    {
+      "id": "9b493746-1a9c-40e2-9ae1-f8560c180056",
+      "type": "concept",
+      "quote": "del contenido del Poema (B3-19). En otras palabras, el orden que la tradición impuso a los 19 fragmentos que se conservan del poema parménideo intenta dar cuenta de un cierto programa que aparece al final del Proemio. Sin embargo, este orden puede ser cuestionado, aunque no es una tarea que vayamos a hacer aquí, solo lo mencionamos para que tengan en cuenta que se trata de un orden repuesto. El profesor Nestor Cordero, por ejemplo, que en su libro Siendo se es, de 2005 sigue el ordenamiento tradicional de DK, se inclina, en un artículo posterior de 2011, por el reordenamiento de algunos de los fragmentos de la vía física. Pero también es importante tener en cuenta que estos fragmentos conservados forman parte de otras obras. B2, por ejemplo, se debe a dos citas de Proclo y Simplicio, ambos autores del siglo VI de nuestra era, más de un milenio posterior a la escritura del Poema. Simplicio afirma que cita ampliamente el Poema porque sabe que en ese momento era difícil de conseguir. Un estudio profundo del pensamiento parménideo debería tener en cuenta el contexto de las citas, no necesariamente para adherir a la interpretación del transmisor, pero sí para otorgarle importancia, en tanto muchos de ellos contaron con el poema completo.",
+      "prefix": "de las vías que constituirán el resto\n6\n",
+      "suffix": "\nEn función de este orden posible, se pu",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Operación: argumento crítico y cautela filológica — advierte que el orden tradicional de los 19 fragmentos es reconstruido, debatible y dependiente de fuentes tardías."
+    },
+    {
+      "id": "b030ffdf-12eb-4e7a-b1e0-9fea30be3db4",
+      "type": "concept",
+      "quote": "En función de este orden posible, se puede estructurar el poema del siguiente modo:",
+      "prefix": "e ellos contaron con el poema completo.\n",
+      "suffix": "\n1) Proemio (B1)\nEn esta sección se narr",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Operación: transición expositiva — anuncia que, según ese orden posible, se propone una estructura del Poema para su estudio."
+    },
+    {
+      "id": "d25f0708-7253-4937-91f8-44a7aaa45d2c",
+      "type": "concept",
+      "quote": "En esta sección se narra el viaje iniciático, en primer lugar, en la primera persona del poeta, para luego darle la palabra a la primera persona de la diosa, en la cual se narra el resto del poema. Hay diferentes interpretaciones de los elementos simbólicos que aparecen en esta parte, la más poética de los fragmentos conservados. Como dijimos antes, algunos autores les dedican especial atención a todos los detalles del viaje, mientras que otros piensan que se trata de sólo de un discurso adornado que busca introducir al lector, por medio de elementos conocidos, a un contenido nuevo. En nuestra lectura, vamos a tomar una vía intermedia, dándole relevancia a algunos detalles de este viaje. La ubicación de este fragmento no es objeto de disputa gracias a que Sexto Empírico, luego de citarlo, afirma que el Poema comenzaba con estas palabras.",
+      "prefix": "ema del siguiente modo:\n1) Proemio (B1)\n",
+      "suffix": "\n2) Distinción de las vías de investigac",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Operación: descripción interpretativa — caracteriza el Proemio (B1) como viaje iniciático narrado en primera persona, con valor simbólico discutido por intérpretes."
+    },
+    {
+      "id": "ad9048bb-1253-42db-b350-e5e4d33c14a4",
+      "type": "concept",
+      "quote": "En estos fragmentos aparecen presentadas las vías de investigación (B2), que serán objeto, como se verá más adelante, de variadas interpretaciones, y se critica al común de los mortales por sostener inconsistencias. La correlación entre ser y pensar presente en B3 junto con la crítica de los mortales deja despejado el camino para la sección siguiente.",
+      "prefix": "ión de las vías de investigación (B2-7)\n",
+      "suffix": "\n3) Discurso acerca de la verdad (B8, 1-",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Operación: síntesis analítica — presenta las vías de investigación (B2-7), la crítica a los mortales y la correlación ser‑pensar que prepara la sección siguiente."
+    },
+    {
+      "id": "4f44eec1-b5c0-4a5f-b4c5-b0b8890275a1",
+      "type": "concept",
+      "quote": "Aquí se presentan una serie de rasgos de lo que es, sustentados por argumentos que los avalan. Es una sección fundamental para entender a qué denomina “verdad”.",
+      "prefix": "Discurso acerca de la verdad (B8, 1-49)\n",
+      "suffix": "\n4) Discurso físico (B8, 50-B19)\nLa dios",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Presenta rasgos y argumentos que definen qué Parménides entiende por «verdad», núcleo expositivo del poema (tesis)."
+    },
+    {
+      "id": "e52c09bc-2db0-4ab6-9915-546469c8de08",
+      "type": "concept",
+      "quote": "La diosa revela una cosmología de la que sólo conocemos algunos detalles, con el propósito explícito de que Parménides no sea aventajado por el resto de los mortales. El estatus de este segundo discurso revelado por la diosa es calificado por ella misma como “verosímil”, “probable”.",
+      "prefix": "erdad”.\n4) Discurso físico (B8, 50-B19)\n",
+      "suffix": "\n7\nAntes de avanzar con la lectura de es",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "La diosa expone una cosmología calificada como «verosímil» o «probable», delimitando el estatus epistemológico de ese discurso (distinción)."
+    },
+    {
+      "id": "b83ee7ee-6e84-4075-802e-fb71f9d9afa2",
+      "type": "concept",
+      "quote": "Antes de avanzar con la lectura de esta ficha de clase, si todavía no leyeron los fragmentos de Parménides de la Selección de textos es el momento de hacerlo. Léanlos, resalten ideas, reflexionen sobre la lectura, planteen interrogantes y después sigan con la lectura de la ficha de clase. Es crucial que se acostumbren a jerarquizar las lecturas, dándole a las fuentes la importancia debida, que no se puede comparar con la bibliografía secundaria ni con esta clase, que sería material de segundo orden. Esta jerarquización atañe principalmente a la importancia de la comprensión de las fuentes. En el caso de la bibliografía secundaria, se mencionan muchas cuestiones que a veces no se corresponden con los nudos centrales de discusión que abordamos en las clases o, en algunos casos, se mencionan textos que no leímos. Las fichas de clase, por su parte, sirven de guía para la comprensión de las fuentes y para la selección de lo más relevante de la bibliografía secundaria.",
+      "prefix": "a misma como “verosímil”, “probable”.\n7\n",
+      "suffix": "\nEl Proemio\nEn esta sección aparece narr",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Instrulle a priorizar la lectura directa de los fragmentos como fuente primaria y las fichas como guía secundaria, jerarquizando fuentes y métodos (recurso hermenéutico)."
+    },
+    {
+      "id": "8bc6fd87-0051-4366-add6-3fa81a11500f",
+      "type": "concept",
+      "quote": "En esta sección aparece narrado, en primer lugar, y en la primera persona del joven filósofo un viaje iniciático, hacia la morada de una diosa de la cual, al menos en los fragmentos conservados, no se ha transmitido el nombre. La situación del joven viajero no es completamente precaria a nivel gnoseológico, sino que, por el contrario, es calificado de “hombre que sabe” (al comienzo se había dicho que era conducido hasta donde llegaba su ánimo), por lo cual es invitado a recibir una revelación excepcional, que no se le ofrece al común de los hombres. Quizás haya más de un propósito en este recurso a la revelación por parte de un personaje divino: estrategia de legitimación, finalidad didáctica o incluso estética. Para Lambros Couloubaritsis, en su artículo “El surgimiento de la ontología” (Lecturas sobre presocráticos I, OPFyL, 2002, pp. 59-78), se trata de un recurso que permite sostener un discurso metatéorico, en tanto la diosa en un momento señala que el no ser no se puede decir, pero para poder decir esto tiene que nombrarlo. Entonces, no habría dificultad en esto, porque es una diosa que está revelando que los mortales no pueden decir el no ser. Desde luego, el recurso a la diosa también puede tratarse de una estrategia de legitimación, en tanto va a sostener un discurso que es crítico para todo el resto de los hombres. Pero si bien el contenido va a estar en boca de la diosa, el joven viajero es alguien que sabe, al menos, dónde buscar o por quiénes dejarse guiar.",
+      "prefix": " la bibliografía secundaria.\nEl Proemio\n",
+      "suffix": "\nSegún Cordero (2005:29-30):\nParménides ",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Relata el viaje iniciático guiado por una diosa innominada, recurso que legitima y posibilita un discurso metatéorico sobre el no-ser (recurso hermenéutico)."
+    },
+    {
+      "id": "195b7d11-5c94-4723-b838-10ce40d2c729",
+      "type": "concept",
+      "quote": "Según Cordero (2005:29-30):",
+      "prefix": "nde buscar o por quiénes dejarse guiar.\n",
+      "suffix": "\nParménides echa mano de todos los recur",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Introduce una cita o interpretación de Cordero (2005:29-30), función de referencia bibliográfica en la exposición (función en la exposición)."
+    },
+    {
+      "id": "90b42f64-a046-439c-9346-7a706c274351",
+      "type": "concept",
+      "quote": "Parménides echa mano de todos los recursos didácticos que tiene a su alcance: imágenes alegóricas, persuasión, demostración por el absurdo. Es sumamente sugestivo el hecho de que, a pesar de la superioridad intelectual del maestro (es decir, la diosa), el criterio de autoridad, así como toda pretendida “revelación”, estén ausentes del Poema.",
+      "prefix": "arse guiar.\nSegún Cordero (2005:29-30):\n",
+      "suffix": "\nEn el relato el carro es conducido por ",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Subraya los recursos didácticos de Parménides y señala la ausencia de apelación autoritaria pese a la figura superior de la diosa (argumento)."
+    },
+    {
+      "id": "4e94cdec-b110-480c-a016-8f47825d721c",
+      "type": "concept",
+      "quote": "En el relato el carro es conducido por las doncellas Helíades, es decir, hijas del Sol, lo cual ha dado lugar, como todos los elementos de este relato mítico, a diferentes interpretaciones. Está bastante extendida la lectura según la cual el viaje se realiza desde",
+      "prefix": "“revelación”, estén ausentes del Poema.\n",
+      "suffix": "\n8\nla oscuridad hacia la luz (una metáfo",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Describe el carro conducido por las Helíades y anuncia múltiples interpretaciones del viaje mítico, planteando apertura interpretativa (problema historiográfico)."
+    },
+    {
+      "id": "f91a8aa0-957d-47f7-bab7-66d0dbc5775f",
+      "type": "concept",
+      "quote": "la oscuridad hacia la luz (una metáfora acerca del conocimiento que será muy famosa en la historia del pensamiento), aunque Alfonso Gómez Lobo, en su Parménides, interpreta que se trata precisamente de lo contrario, e incluso llega a sostener que hay signos suficientes para asumir que la diosa innominada es Nýx, la diosa de la noche y Kingsley (In the Dark Places of Wisdom, 1999) la identificó con Perséfone. Otras dos diosas, Thémis y Díke, aparecen mencionadas en este Proemio como aquellas que impulsaron la llegada a ese lugar especial. Son dos divinidades asociadas a la justicia, en un sentido tribal y ancestral la primera y relacionado la que se ejerce en el contexto de la pólis la segunda. Díke, según la Teogonía de Hesíodo, era hija de Thémis y Zeus. En el Proemio se la califica de “abundante en castigos” y susceptible de ser persuadida por el discurso. Esto último es sumamente revelador de lugar político que el lógos había adquirido muchas ciudades griegas como herramienta de persuasión judicial.",
+      "prefix": "gún la cual el viaje se realiza desde\n8\n",
+      "suffix": "\nEl joven fue conducido por un camino qu",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Discute lecturas contrapuestas sobre la dirección simbólica del viaje y posibles identificaciones divinas, vinculando Thémis y Díke al lógos político (argumento)."
+    },
+    {
+      "id": "18fb06fc-6643-49ff-9af2-b557c14122ac",
+      "type": "concept",
+      "quote": "El joven fue conducido por un camino que es calificado de “apartado de la senda de los mortales” que conduce “al hombre que sabe”. Ya en Heráclito estaba presente esta posición privilegiada del pensador, más cercano a la divinidad que a la mayoría de los hombres, aunque la elección de las divinidades es diferente en cada pensador. Todas las divinidades que aparecen en los fragmentos conservados del Poema parmenídeo son femeninas. En su discurso físico, le otorgó una importancia fundamental a Afrodita, y algunos testimonios le adjudican, como veremos, el haber sido quien le dio su nombre a lo que nosotros conocemos como el planeta Venus, a partir de la variante romana del nombre de Afrodita. No solo se le atribuye la elección del nombre, sino también el descubrimiento de que el lucero matutino y el vespertino, que son, en efecto, este planeta, son el mismo cuerpo celeste.",
+      "prefix": "omo herramienta de persuasión judicial.\n",
+      "suffix": "\nPara Cordero (2005), la imagen del carr",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Señala la tradición del pensador privilegiado cercano a la divinidad y la presencia destacada de deidades femeninas como Afrodita en su discurso físico (tesis)."
+    },
+    {
+      "id": "93cb6112-a1b6-44ee-b681-d7d21165b34f",
+      "type": "concept",
+      "quote": "Para Cordero (2005), la imagen del carro en el que viaja Parménides guiado por las hijas del Sol remite al mito de Faetón, el hijo del Sol que robó el carro de su padre (el que usaba para recorrer su camino diurno), pero como no sabía guiarlo, comenzó a quemar parte de la Tierra por acercarse demasiado, y finalmente su padre lo fulminó con un rayo. A diferencia de este, el viaje que describe Parménides cuenta con las guías correctas y el auspicio divino.",
+      "prefix": "e planeta, son el mismo cuerpo celeste.\n",
+      "suffix": "\nNo todo depende de las conductoras, sin",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Compara el carro de Parménides con el mito de Faetón para resaltar la guía correcta y auspicio divino en el viaje filosófico (distinción)."
+    },
+    {
+      "id": "b5526d30-ab4f-4412-b3c6-ab6371cf6dad",
+      "type": "concept",
+      "quote": "No todo depende de las conductoras, sino que, como afirma en el primer verso, el alcance de su viaje depende de su ánimo (thymós) y además, en el verso 3, como vimos, el viajero se califica como un “hombre que sabe”.",
+      "prefix": "s guías correctas y el auspicio divino.\n",
+      "suffix": "\nAdemás del recurso al mito, hay element",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "El alcance del viaje no depende sólo de las conductoras sino del ánimo (thymós) del viajero, quien se presenta como «hombre que sabe». - tesis"
+    },
+    {
+      "id": "4bf9c8a9-802d-4978-bdf8-a053eff81132",
+      "type": "concept",
+      "quote": "Además del recurso al mito, hay elementos políticos interesantes en el Proemio, como podemos ver en estos versos:",
+      "prefix": " se califica como un “hombre que sabe”.\n",
+      "suffix": "\n\n\nAhí se encuentran las puertas de los ",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "El Proemio combina recurso mítico y elementos de naturaleza política que requieren interpretación contextual. - observación / función en la exposición"
+    },
+    {
+      "id": "60abd32e-3a1c-4261-a5e8-cea0e09c6aef",
+      "type": "concept",
+      "quote": "Ahí se encuentran las puertas de los caminos de la noche y el día, enmarcadas por un dintel y un umbral de piedra. Etéreas, ambas están enmarcadas por grandes hojas, cuyas llaves, que se alternan, pertenecen a Díke, la pródiga en castigos.",
+      "prefix": "io, como podemos ver en estos versos:\n\n\n",
+      "suffix": "\n\n\nLas doncellas, calmándola, la persuad",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Las puertas del día y la noche aparecen con dintel, umbral y hojas cuyas llaves alternas pertenecen a Díke, la pródiga en castigos. - testimonio descriptivo"
+    },
+    {
+      "id": "659bb683-160e-4a2b-9f34-c8d20c9cf7c6",
+      "type": "concept",
+      "quote": "Las doncellas, calmándola, la persuadieron sagazmente con palabras acariciantes para que de inmediato quitara de las puertas las trabas que la clausuraban.",
+      "prefix": "necen a Díke, la pródiga en castigos.\n\n\n",
+      "suffix": "\n\n\nDíke, la Justicia, es una diosa que c",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Las doncellas persuaden suavemente a Díke para que quite las trabas de las puertas, mostrando persuasión verbal efectiva. - testimonio / observación"
+    },
+    {
+      "id": "ea3727e3-ab20-4cdb-b9f7-c5df9221cb2c",
+      "type": "concept",
+      "quote": "Díke, la Justicia, es una diosa que cumple diferentes funciones en el Poema. En este caso es la responsable del orden cósmico que mantiene la noche separada del día, e impide que el Sol rebase su medida, como en el mito que contamos recién respecto de Faetón.",
+      "prefix": "uertas las trabas que la clausuraban.\n\n\n",
+      "suffix": "\n9\nPara poder conseguir que abra sus pue",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Díke cumple aquí la función cosmológica de asegurar la separación noche-día y limitar al Sol, vinculándola al orden cósmico. - tesis analítica"
+    },
+    {
+      "id": "6f6caf1d-1c05-424b-96ab-7da7f7bf357f",
+      "type": "concept",
+      "quote": "Para poder conseguir que abra sus puertas y deje pasar al viajero, es decir una situación privilegiada y poco común, las Helíades la persuaden con palabras suaves. La imagen de la persuasión capaz de conseguir una concesión de la justicia remite a un nuevo modo de administrar la justicia en la pólis, en la cual la palabra comienza a tener un rol político fundamental, como dijimos antes.",
+      "prefix": "e contamos recién respecto de Faetón.\n9\n",
+      "suffix": "\nHay diferentes interpretaciones de los ",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "La persuasión de las Helíades sugiere un nuevo modo de administrar la justicia en la pólis, donde la palabra adquiere rol político. - argumento"
+    },
+    {
+      "id": "47bbeb57-ee30-4ae0-9545-c040defe9921",
+      "type": "concept",
+      "quote": "Hay diferentes interpretaciones de los elementos simbólicos que aparecen en esta parte, la más poética de los fragmentos conservados. Algunas de ellas conceden una importancia considerable a los detalles del viaje y buscan atribuir un significado filosófico específico a cada uno de sus elementos; otras consideran que se trata fundamentalmente de una estructura poética destinada a introducir al lector o al oyente en el contenido de la enseñanza. En nuestra lectura vamos a tomar una vía intermedia, dándole relevancia a algunos detalles del viaje, pero evitando suponer que cada elemento del relato constituye necesariamente una alegoría cuyo significado filosófico pueda ser traducido de manera unívoca.",
+      "prefix": "lítico fundamental, como dijimos antes.\n",
+      "suffix": "\nEsta precaución es importante porque la",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Frente a interpretaciones que alegorizan cada detalle, proponemos una vía intermedia: atender algunos elementos sin pretender traducción unívoca. - distinción metodológica"
+    },
+    {
+      "id": "0cf5b68f-ca9d-4a0d-a520-29a6d777ec05",
+      "type": "concept",
+      "quote": "Esta precaución es importante porque la historia de la interpretación del Proemio muestra que, desde la Antigüedad, los lectores de Parménides han tendido a leer sus imágenes a partir de categorías filosóficas que no necesariamente pertenecen al propio poema. Un ejemplo particularmente interesante es el de Sexto Empírico, quien en Contra los profesores VII.111 ofrece una interpretación alegórica del Proemio: los caballos representarían los impulsos y apetitos irracionales, las Helíades corresponderían a las percepciones visuales, las ruedas del carro a los oídos y Díke a la razón. Sexto no está simplemente explicando qué quiso decir Parménides con cada una de estas imágenes; está incorporando el Proemio a un determinado problema filosófico acerca de las facultades y operaciones del conocimiento. Por ello, su interpretación puede decirnos tanto acerca de la lectura escéptica de Parménides en el siglo II de nuestra era como acerca de Parménides mismo.",
+      "prefix": " pueda ser traducido de manera unívoca.\n",
+      "suffix": "\nEsto no significa, sin embargo, que deb",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Los lectores antiguos, como Sexto Empírico, reinsertan el Proemio en problemas sobre facultades del conocimiento, mostrando lectura anacrónica pero esclarecedora. - testimonio / problema historiográfico"
+    },
+    {
+      "id": "60cadee9-d102-4690-b13f-750dbb110087",
+      "type": "concept",
+      "quote": "Esto no significa, sin embargo, que debamos descartar sin más las interpretaciones antiguas por considerarlas anacrónicas. Sexto Empírico está separado de Parménides por varios siglos, pero pertenece a una tradición de lectura que tuvo acceso a un texto del poema mucho más completo que el que nosotros poseemos. Un intérprete antiguo podía, por tanto, introducir en el texto categorías filosóficas posteriores y, al mismo tiempo, conservar elementos de una tradición exegética que hoy hemos perdido. El problema consiste precisamente en determinar, en cada caso, qué parte de su testimonio puede utilizarse como evidencia acerca de Parménides y qué parte corresponde a la filosofía del propio intérprete.",
+      "prefix": "ra era como acerca de Parménides mismo.\n",
+      "suffix": "\nLa cuestión tiene consecuencias metodol",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "No deben descartarse automáticamente las interpretaciones antiguas: pueden contener tradiciones exegéticas y accesos a versiones más completas del poema. - problema historiográfico"
+    },
+    {
+      "id": "14dcfb3d-9aba-47d7-ad49-d84de65713f2",
+      "type": "concept",
+      "quote": "La cuestión tiene consecuencias metodológicas más generales. Cuando estudiamos autores de los que conservamos obras completas, podemos distinguir con relativa facilidad entre el texto y las interpretaciones posteriores. En el caso de los presocráticos, en cambio, los testimonios posteriores constituyen muchas veces uno de los principales medios por los cuales conocemos el pensamiento del autor. Por eso no podemos adoptar una actitud puramente negativa frente a los doxógrafos y comentaristas antiguos: necesitamos leerlos simultáneamente como transmisores de información sobre Parménides y como intérpretes que reconstruyen a Parménides desde sus propias categorías.",
+      "prefix": "e a la filosofía del propio intérprete.\n",
+      "suffix": "\nEsta dificultad se hace particularmente",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Con presocráticos, los testimonios posteriores son fuente imprescindible y simultáneamente interpretante; requieren lectura crítica dual. - recurso hermenéutico"
+    },
+    {
+      "id": "6ebe57c8-461f-4ede-9451-ff76d1049d08",
+      "type": "concept",
+      "quote": "Esta dificultad se hace particularmente visible en el Proemio porque sus imágenes se prestan con facilidad a la alegorización. El peligro consiste en atribuir a cada detalle un significado conceptual preciso simplemente porque nosotros podemos encontrar una",
+      "prefix": "arménides desde sus propias categorías.\n",
+      "suffix": "\n10\ncorrespondencia posible. Que las Hel",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "(problema historiográfico) El Proemio facilita la alegorización y exige cautela para no otorgar significado conceptual preciso a cada detalle solo por una correspondencia plausible."
+    },
+    {
+      "id": "266ca941-5e6e-45be-8bef-134c45992b95",
+      "type": "concept",
+      "quote": "correspondencia posible. Que las Helíades puedan representar las percepciones visuales, como sostiene Sexto, no demuestra que Parménides haya querido decir eso; del mismo modo, que Díke pueda representar la razón no demuestra que esa haya sido su función en el poema. Una interpretación alegórica debe demostrar no sólo que una correspondencia es posible, sino que existen razones textuales, históricas o doctrinales para atribuírsela a Parménides.",
+      "prefix": "orque nosotros podemos encontrar una\n10\n",
+      "suffix": "\nAl mismo tiempo, tampoco deberíamos con",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "(recurso hermenéutico) Una alegorización exige demostrar razones textuales, históricas o doctrinales, no solo la posibilidad de correspondencia entre figura (Helíades, Díke) y concepto."
+    },
+    {
+      "id": "10dcd37f-bfe8-4f51-b115-1ac36460c0b5",
+      "type": "concept",
+      "quote": "Al mismo tiempo, tampoco deberíamos concluir que el Proemio carece de contenido filosófico porque no podamos traducir cada una de sus imágenes a conceptos. El hecho de que el viaje, las puertas, Díke, las Helíades y la diosa pertenezcan al lenguaje poético y religioso no los convierte automáticamente en elementos filosóficamente irrelevantes. Precisamente uno de los problemas que queremos investigar es cómo funciona esta forma de discurso dentro de un poema cuyo contenido será, en buena medida, una argumentación acerca de la verdad, el ser, el pensamiento y las opiniones de los mortales. La interpretación de Sexto constituye, por ello, un buen ejemplo de una regla que tendremos que mantener durante toda nuestra lectura de Parménides: no debemos confundir el significado que un intérprete posterior puede construir a partir de un texto con aquello que podemos atribuir históricamente a su autor. Pero tampoco debemos olvidar que esos intérpretes posteriores forman parte de la historia de la transmisión del texto y, en algunos casos, pueden conservar información que de otro modo se habría perdido. La historia de la filosofía antigua exige mantener simultáneamente estas dos perspectivas.",
+      "prefix": "rinales para atribuírsela a Parménides.\n",
+      "suffix": "\nAl final del Proemio, en los versos que",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "(tesis y distinción) No convertir la indiscernibilidad literal de imágenes poético‑religiosas en irrelevancia filosófica; hay que distinguir significado histórico‑autoral y valor en la tradición interpretativa."
+    },
+    {
+      "id": "7d94048d-ec7e-41a7-8d92-e07c183cd533",
+      "type": "concept",
+      "quote": "Al final del Proemio, en los versos que van del 28 al 32 la diosa afirma:",
+      "prefix": "simultáneamente estas dos perspectivas.\n",
+      "suffix": "\n28 Es necesario, entonces, que te infor",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "(función en la exposición) Señalamiento introductorio: en los versos 28‑32 la diosa enuncia la amplitud del saber que el poema promete transmitir."
+    },
+    {
+      "id": "0922b6eb-3720-486d-9316-c3b5951f54cd",
+      "type": "concept",
+      "quote": "28 Es necesario, entonces, que te informes de todo:",
+      "prefix": "s que van del 28 al 32 la diosa afirma:\n",
+      "suffix": "\n29 tanto del corazón imperturbable de l",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "(testimonio) Verso 28: la diosa ordena informarse de ‘todo’, planteando la amplitud del conocimiento requerido por el poema."
+    },
+    {
+      "id": "647d4220-55cf-4b8b-a9d1-5be625fbec50",
+      "type": "concept",
+      "quote": "29 tanto del corazón imperturbable de la bien redondeada verdad,",
+      "prefix": "rio, entonces, que te informes de todo:\n",
+      "suffix": "\n30 como de las opiniones de los mortale",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "(testimonio) Verso 29: se alude al ‘corazón imperturbable de la bien redondeada verdad’, indicando una verdad estable y completa."
+    },
+    {
+      "id": "3075e709-5921-4060-bfcf-d846851ded07",
+      "type": "concept",
+      "quote": "30 como de las opiniones de los mortales, en las que no hay verdadera convicción.",
+      "prefix": "rturbable de la bien redondeada verdad,\n",
+      "suffix": "\nVemos aquí que la diosa despliega esa t",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "(testimonio) Verso 30: la diosa contrapone a la verdad las ‘opiniones de los mortales’, carentes de convicción verdadera."
+    },
+    {
+      "id": "5824480e-5631-434b-a55e-568e4dcadade",
+      "type": "concept",
+      "quote": "Vemos aquí que la diosa despliega esa totalidad que debe ser conocida en dos modalidades diferentes. En primer término, “el corazón imperturbable de la bien redondeada verdad”, es decir va a ser receptor del contenido de una verdad que no cambia ni deja espacio para la duda. La imagen de redondez apunta a una tesis que la mayoría de los filósofos y científicos griegos comparte: la perfección de la forma esférica, aquí empleada, por cierto, de modo metafórico. Va a volver a aparecer en B8, y no sabemos si se trata de una invención parmenídea a la que adhirieron filósofos posteriores o si Parménides mismo lo toma de concepciones anteriores.",
+      "prefix": "en las que no hay verdadera convicción.\n",
+      "suffix": "\nAdemás de la necesidad del conocimiento",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "(argumento y problema historiográfico) La ‘bien redondeada verdad’ sugiere perfección esférica compartida por filósofos griegos; no sabemos si es invención parmenídea o tradición previa."
+    },
+    {
+      "id": "17b81e5a-7318-4997-9faf-7e22f2deebd4",
+      "type": "concept",
+      "quote": "Además de la necesidad del conocimiento de la verdad inconmovible, se suma la necesidad de conocer las opiniones de los mortales “en las que no hay verdadera convicción”. Hay que esperar a los fragmentos siguientes para tratar de entender por qué las opiniones de los mortales no convencen, o incluso no los convencen a ellos mismos, porque son incoherentes.",
+      "prefix": "smo lo toma de concepciones anteriores.\n",
+      "suffix": "\nLos últimos versos del Proemio, 31-32, ",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "(función en la exposición) El texto promete abordar por qué las opiniones mortales son inconvincentes o incoherentes, dejando su explicación para los fragmentos siguientes."
+    },
+    {
+      "id": "3368952a-c523-4b90-a3db-2184d5cd27f7",
+      "type": "concept",
+      "quote": "Los últimos versos del Proemio, 31-32, dicen así:",
+      "prefix": " ellos mismos, porque son incoherentes.\n",
+      "suffix": "\n31 No obstante, también aprenderás esto",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "(función en la exposición) Anuncio formal: los versos finales del Proemio, 31‑32, se citan a continuación para completar la enunciación inicial de la diosa."
+    },
+    {
+      "id": "9923a3bb-bf69-419c-9fca-2bf513c8ed11",
+      "type": "concept",
+      "quote": "31 No obstante, también aprenderás esto: cómo hubiera sido necesario",
+      "prefix": "s versos del Proemio, 31-32, dicen así:\n",
+      "suffix": "\n11\nEstos versos presentan especiales di",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Función en la exposición: anuncia que se aprenderá cómo habrían debido ser ciertas cosas, introduciendo una hipótesis contrafáctica."
+    },
+    {
+      "id": "753f18ad-601f-4913-b0e9-062f123d1240",
+      "type": "concept",
+      "quote": "Estos versos presentan especiales dificultades de traducción e interpretación. Constituyen un buen ejemplo del funcionamiento del círculo hermenéutico, ya que traducción e interpretación se influyen mutuamente. Es necesario tener en cuenta, sin embargo, que existen herramientas filológicas e históricas que limitan la plausibilidad de las interpretaciones, como veremos al comentar estos versos. Veamos primero una traducción alternativa. La traducción de Gómez Lobo de estos mismos versos es:",
+      "prefix": "ás esto: cómo hubiera sido necesario\n11\n",
+      "suffix": "\n\n\nNo obstante aprenderás también esto: ",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Problema historiográfico y recurso hermenéutico: los versos plantean dificultades traductoras que ilustran el círculo hermenéutico, limitado por herramientas filológicas e históricas."
+    },
+    {
+      "id": "d017a9d9-4d41-4fd0-aa69-ebb96b057d18",
+      "type": "concept",
+      "quote": "No obstante aprenderás también esto: cómo las apariencias (tà dokoûnta)",
+      "prefix": "Gómez Lobo de estos mismos versos es:\n\n\n",
+      "suffix": "\n\n\nhabrían tenido que existir genuinamen",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Testimonio textual/verso alternativo: reproducción de una traducción que presenta tà dokoûnta como ‘las apariencias’."
+    },
+    {
+      "id": "d2ff88a5-14c0-4f2c-8c57-4fbb8fafb88d",
+      "type": "concept",
+      "quote": "habrían tenido que existir genuinamente, siendo en todo (momento) la totalidad de las cosas.",
+      "prefix": "o: cómo las apariencias (tà dokoûnta)\n\n\n",
+      "suffix": "\n\n\nLa interpretación de Cordero, a quien",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Testimonio textual: complemento de la traducción que afirma que tales apariencias habrían existido genuinamente como la totalidad de las cosas."
+    },
+    {
+      "id": "f98eaecf-55f6-4eab-a86f-1f27504ff71d",
+      "type": "concept",
+      "quote": "La interpretación de Cordero, a quien pertenece la traducción que está en la selección de textos preplatónicos que estamos usando, asume que el “esto” de la línea 31 remite a las opiniones de los mortales que se habían mencionado antes, y que serían las mismas mentadas en el verso 32. Es decir que se trata siempre, según este especialista, de dos alternativas, solo que, respecto de la segunda, la diosa se vería en la necesidad de aclarar por qué hay que tenerla en cuenta a pesar de que no es verdadera. Cordero opta por darle un matiz irreal al texto para dar cuenta del sentido que, según su lectura, tiene el pasaje: Parménides debería informase también de cómo hubieran sido las cosas si la verdad no existiera.",
+      "prefix": " (momento) la totalidad de las cosas.\n\n\n",
+      "suffix": "\nEl problema más grave radica más bien e",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Argumento sobre interpretación: Cordero lee el “esto” del v.31 como referencia a opiniones mortales, proponiendo un sentido irreal que contrasta con la verdad."
+    },
+    {
+      "id": "dbd5fd07-4178-444e-9e7a-a6a158a103c5",
+      "type": "concept",
+      "quote": "El problema más grave radica más bien en decidir si el “esto” del verso 31 introduce o no una tercera alternativa. Ya se vio que Cordero lo niega, pero para destacados intérpretes como Mourelatos o Solana Dueso se estaría aludiendo al discurso físico de la diosa. No se puede, sin embargo, dirimir la cuestión sin antes asumir una interpretación de los versos siguientes, que son los que proporcionan la base del pensamiento parménideo. Es decir que respecto del problema que acabamos de tratar, lo que está en juego es si la diosa le indica al joven aprendiz que tiene que aprender dos cuestiones (la verdad inconmovible y las opiniones de los mortales) o tres (las dos anteriores más tà dokoûnta, las cosas que se opinan o las apariencias, dependiendo de la traducción). Para poder decidir cuál de las dos interpretaciones es más plausible, es necesario avanzar, como dijimos, con la lectura de Poema.",
+      "prefix": "do las cosas si la verdad no existiera.\n",
+      "suffix": "\nLa expresión “tà dokoûnta” es traducida",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Problema hermenéutico central: decidir si el “esto” introduce una tercera alternativa (tà dokoûnta) exige interpretar los versos siguientes del Poema."
+    },
+    {
+      "id": "8ab68bf6-fc2b-4a46-be1d-62a9c3b70dc2",
+      "type": "concept",
+      "quote": "La expresión “tà dokoûnta” es traducida por Cordero por “lo que parece” y por Gómez Lobo por “las apariencias”. Es una palabra que tiene la misma raíz que “dóxa”, opinión, por lo cual la traducción de Cordero por “parecer” quizás es más fiel, en este caso. Además, este intérprete niega que en Parménides esté presente la distinción ontológica entre apariencia y realidad, típica del pensamiento platónico (Cordero 2015:175), en tanto las tres veces que el término aparece en la parte conservada del Poema agrega “de los mortales”, con lo cual está hablando de lo que a los mortales les parece y no de lo que se les aparece.",
+      "prefix": " como dijimos, con la lectura de Poema.\n",
+      "suffix": "\nAntes de pasar a de B2, que invito a le",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Distinción filológica y tesis interpretativa: tà dokoûnta conecta con dóxa; Cordero traduce como ‘parecer’ y niega una distinción ontológica apariencia/realidad."
+    },
+    {
+      "id": "2c5adbba-1131-4259-b4f8-700289af95c1",
+      "type": "concept",
+      "quote": "Antes de pasar a de B2, que invito a leer antes de la clase próxima, resalto dos cuestiones que me parece importante tener en cuenta:",
+      "prefix": "s parece y no de lo que se les aparece.\n",
+      "suffix": "\n12\n1) la necesidad de tener presente qu",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Función en la exposición: transición y tarea para el alumno, invitando a leer B2 antes de la próxima clase y preparando puntos clave."
+    },
+    {
+      "id": "30a784dc-47ff-4f2d-b02a-a0759ea408d7",
+      "type": "concept",
+      "quote": "la necesidad de tener presente que estamos trabajando con fragmentos que fueron, además, escritos en una lengua antigua, y que, por lo tanto, existe una cadena de mediaciones que hay que tener en cuenta para fundar una interpretación (el que transmitió el fragmento, el que lo copió en sucesivos manuscritos, Diels y Kranz, el editor del texto griego, el traductor al español y todos los que influyeron en ellos, por poner algunos ejemplos). Las notas al pie, las aclaraciones a la traducción no son preciosismos filológicos sino elementos fundamentales para la hermenéutica textual.",
+      "prefix": "rece importante tener en cuenta:\n12\n\n\n\n\n",
+      "suffix": "\n\nla importancia de recurrir a la biblio",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Problema historiográfico y recurso hermenéutico: insistencia en la cadena de mediaciones textuales y la necesidad de notas y aclaraciones filológicas para interpretar fragmentos.",
+      "source_quote": "1) la necesidad de tener presente que estamos trabajando con fragmentos que fueron, además, escritos en una lengua antigua, y que, por lo tanto, existe una cadena de mediaciones que hay que tener en cuenta para fundar una interpretación (el que transmitió el fragmento, el que lo copió en sucesivos manuscritos, Diels y Kranz, el editor del texto griego, el traductor al español y todos los que influyeron en ellos, por poner algunos ejemplos). Las notas al pie, las aclaraciones a la traducción no son preciosismos filológicos sino elementos fundamentales para la hermenéutica textual."
+    },
+    {
+      "id": "97e0a9a8-7d2d-46ba-a06a-31b1cc8f8bb0",
+      "type": "concept",
+      "quote": "la importancia de recurrir a la bibliografía de apoyo para fundar una interpretación. Ofrecimos antes uno de los argumentos desarrollados por Cordero a favor de su interpretación, pero no es el único que aduce. Las lecturas de las clases no pueden reemplazar la de los textos y sus comentadores. La ventaja de leer, además, más de un comentarista, sobre todo si no están de acuerdo, es que esto reconduce al texto original, ya que se disipa la posibilidad de confundir el texto con la interpretación.",
+      "prefix": "mentales para la hermenéutica textual.\n\n",
+      "suffix": "\n\n\nBibliografía primaria (fuentes) de le",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Recurso hermenéutico y consejo metodológico: recomendar bibliografía de apoyo y múltiples comentadores para evitar confundir interpretación con el texto original.",
+      "source_quote": "2) la importancia de recurrir a la bibliografía de apoyo para fundar una interpretación. Ofrecimos antes uno de los argumentos desarrollados por Cordero a favor de su interpretación, pero no es el único que aduce. Las lecturas de las clases no pueden reemplazar la de los textos y sus comentadores. La ventaja de leer, además, más de un comentarista, sobre todo si no están de acuerdo, es que esto reconduce al texto original, ya que se disipa la posibilidad de confundir el texto con la interpretación."
+    },
+    {
+      "id": "3c007d8d-7752-4c39-89f5-d28f4c0c8473",
+      "type": "concept",
+      "quote": "Selección de textos de preplatónicos: fragmentos B1-B2, correspondientes al Poema parménideo",
+      "prefix": "imaria (fuentes) de lectura obligatoria\n",
+      "suffix": "\nBibliografía secundaria de lectura obli",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Selección de fragmentos preplatónicos B1–B2, correspondientes al Poema parménideo, designados como fuentes primarias obligatorias. (función en la exposición)"
+    },
+    {
+      "id": "157e45e7-d3d0-4467-9146-5e68bd19bad3",
+      "type": "concept",
+      "quote": "CORDERO, N., “Acerca de la inexistencia de una tercera vía de investigación en Parménides”, Lecturas sobre presocráticos III, OPFyL, 2002, 13-31",
+      "prefix": "afía secundaria de lectura obligatoria:\n",
+      "suffix": "\nMaterial didáctico de circulación inter",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Citación de CORDERO, ‘Acerca de la inexistencia de una tercera vía en Parménides’, señalada como recurso hermenéutico crítico para el análisis. (recurso hermenéutico)"
+    },
+    {
+      "id": "87baf8c2-971b-4e38-a3d5-609b5fdcbfcf",
+      "type": "concept",
+      "quote": "Material didáctico de circulación interna de Historia de la filosofía antigua, Facultad de Filosofía y Letras, Universidad de Buenos Aires. Prohibida su reproducción total o parcial.",
+      "prefix": "e presocráticos III, OPFyL, 2002, 13-31\n",
+      "suffix": "",
+      "created": "2026-09-01T02:29:22.321Z",
+      "updated": "2026-09-01T02:29:22.321Z",
+      "concept": "Material didáctico interno de la cátedra de Historia de la filosofía antigua (FFyL, UBA), cuya reproducción total o parcial está prohibida. (función en la exposición)"
+    }
+  ]
+}

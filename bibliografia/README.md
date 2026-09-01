@@ -66,6 +66,8 @@ Packs Campus “Selecciones de textos, Fichas de clase y Bibliografía obligator
 
 Ver [`practica/README.md`](practica/README.md).
 
+Clase 3 (27/08; presencial no dictada por paro): [apunte PDF](practica/complementario/clase_03_apunte_de_clase.pdf) · <a class="ocr-md" href="practica/complementario/clase_03_apunte_de_clase.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [PPTX](practica/complementario/clase_03_ppt_menon_81a_86c.pptx) · <a class="ocr-md" href="practica/complementario/clase_03_ppt_menon_81a_86c.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+
 
 ## Externos (`teorico/externos/`)
 
