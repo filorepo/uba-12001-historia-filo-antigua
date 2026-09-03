@@ -40,6 +40,8 @@ La ficha de **presentación de la materia** vive solo en administración: [`../a
 | --- | --- |
 | Selección de textos preplatónicos (2-2026) | [PDF](teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class="ocr-md" href="teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [epub](teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.epub) |
 | Selección de textos de atomismo (Spangenberg, 2ºc 2026) | [PDF](teorico/unidad_2/seleccion_de_textos_atomismo_2026.pdf) · <a class="ocr-md" href="teorico/unidad_2/seleccion_de_textos_atomismo_2026.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Ficha de clase: Atomismo antiguo (27/8 · obligatoria · 1º parcial) | [PDF](teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.pdf) · <a class="ocr-md" href="teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Kirk–Raven–Schofield, cap. XV “Los atomistas” (obligatorio · 1º parcial) | [PDF](teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.pdf) · <a class="ocr-md" href="teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 
 ## Teórico-práctico (`teorico-practico/`)
 

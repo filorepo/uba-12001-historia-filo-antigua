@@ -66,6 +66,17 @@ Horario semanal, fechas de clases/parciales y PDFs de cronograma: [`CRONOGRAMA.m
 
 Cuadernillo y consignas: [`tps/README.md`](tps/README.md). Bloque I (Platón · *Menón*): [`tps/01_bloque_i_platon/`](tps/01_bloque_i_platon/). Notas: [`CALIFICACIONES.md`](CALIFICACIONES.md).
 
+## Exámenes de ejemplo
+
+La vista **EXÁMENES** del viewer reúne originales PDF y transcripciones Markdown anotables guardados bajo `examenes/<instancia>/`. Esas transcripciones también calibran el nivel predeterminado del generador de preguntas, sin reemplazar al programa vigente ni copiar consignas.
+
+## Super Guía
+
+[`super_guia/README.md`](super_guia/README.md) organiza los 14 núcleos del programa oficial como banco exhaustivo de preguntas de examen y respuestas trazables a bibliografía, fichas, resúmenes y clases. La forma de las consignas se calibra con los exámenes de ejemplo; su contenido se fundamenta solo en fuentes locales. Cada consigna admite respuesta oral: se transcribe, se evalúa con la rúbrica estricta de [`prompts/study_questions.json`](prompts/study_questions.json) y se registra en PROGRESO como Nivel parcial. Los prompts independientes y versionados están en [`prompts/super_guia.json`](prompts/super_guia.json).
+
+- Primer parcial: [Tema 2, comisión 2 (MD)](examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md) · [PDF](examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.pdf).
+- Segundo parcial: [Tema 1, comisión 2 (MD)](examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md) · [PDF](examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.pdf).
+
 ## Bibliografía
 
 Listado del programa (fuentes / obligatoria / complementaria) y links a PDFs: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).

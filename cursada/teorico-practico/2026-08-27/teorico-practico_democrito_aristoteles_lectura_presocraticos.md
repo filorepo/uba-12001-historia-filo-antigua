@@ -7,9 +7,9 @@
 | Fecha | 2026-08-27 |
 | Docente | [inaudible] |
 | Tipo de clase | teórico-práctico |
-| Unidad | TBD |
-| Bibliografía | Selección de textos de atomismo; Aristóteles, Metafísica I; Platón, Menón |
-| Link a la ficha | TBD |
+| Unidad | 2 |
+| Bibliografía | Selección de textos de atomismo; ficha “Atomismo antiguo”; Kirk–Raven–Schofield, cap. XV; Aristóteles, *Metafísica* I; Platón, *Menón* |
+| Link a la ficha | [PDF](../../../bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.pdf) · [MD](../../../bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md) |
 
 ---
 

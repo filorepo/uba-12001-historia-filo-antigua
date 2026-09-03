@@ -124,6 +124,19 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 </details>
 
 <details>
+<summary>U2 · Ficha y bibliografía obligatoria de Atomismo (27/8)</summary>
+
+Publicado en Campus bajo “Selecciones de textos, Fichas de clase y Bibliografía obligatoria” para la clase del jue 27/08/2026. Ambos textos integran el 1º parcial (`secundaria`); en KRS es obligatoria **únicamente la totalidad del capítulo XV**.
+
+- Ficha de clase: “Atomismo antiguo” (Pilar Spangenberg, 27/08/2026).
+  - (bibliografía) [PDF](bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, cap. XV, “Los atomistas: Leucipo de Mileto y Demócrito de Abdera”. Extracto de 43 páginas preparado desde la Parte III suministrada por el Campus (páginas 68–110 del PDF fuente).
+  - (bibliografía) [PDF](bibliografia/teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (notas de clase) [teórico-práctico 27/08](cursada/teorico-practico/2026-08-27/notas.md)
+
+</details>
+
+<details>
 <summary>U2 · Fuentes de lectura obligatoria</summary>
 
 - Selección de textos preplatónicos (campus, 2ºc 2026) — llevar al teórico-práctico del jue 6/08 (unidad “Fuentes…”).
@@ -132,6 +145,8 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
   - (bibliografia) [selección preplatónicos](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> (Heráclito: DK 22 B1, B2, B8, B51, B54, etc.)
 - Spangenberg, Pilar, “Selección de textos de atomismo”, cátedra Soares-Fierro, 2º cuatrimestre 2026. Fuentes primarias y testimonios sobre Leucipo y Demócrito (DK).
   - (bibliografia) [PDF](bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Ficha de clase: “Atomismo antiguo” (Pilar Spangenberg, 27/08/2026; obligatoria).
+  - (bibliografia) [PDF](bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Kahn, Charles H., “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002 (trad. Jazmín Ferreiro). Comentario de DK 22 B51 y B54 (arco/lira; armonía oculta). Lectura de teórico-práctico (13/08).
   - (bibliografia) [PDF](bibliografia/teorico-practico/kahn_la_armonia_heraclitea.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (transcripción previa) [MD](bibliografia/teorico-practico/la_armonia_heraclitea.md)
@@ -185,6 +200,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 - Cordero, Néstor Luis, *La invención de la filosofía*, Buenos Aires, Biblos, 2008, pp. 105-112.
   - (externo) n/a
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 560-602.
+  - (bibliografia obligatoria de Atomismo, cap. XV completo) [PDF](bibliografia/teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Poratti, A. et alia, *Los filósofos presocráticos*, Madrid, Gredos, 1986, vol. III, pp. 139-422.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/gredos/filosofos_presocraticos_iii_biblioteca_clasica_gredos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>

@@ -655,6 +655,34 @@
       "path": "bibliografia/teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.md",
       "full": true,
       "ranges": []
+    },
+    {
+      "id": "f551d1a0-058d-4567-a98a-b3e3244dad67",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "76ea64e8-c03e-4ada-a81a-42dbc379e636",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "c8975708-1143-4009-b4ea-3b251b6d9d2f",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "b143b9af-b42a-43bd-a0ea-e9579604300c",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.md",
+      "full": true,
+      "ranges": []
     }
   ]
 }

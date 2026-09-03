@@ -3,7 +3,11 @@
 Clase: teórico-práctico · Demócrito, Aristóteles y la lectura de los presocráticos  
 Apunte: [`teorico-practico_democrito_aristoteles_lectura_presocraticos.md`](teorico-practico_democrito_aristoteles_lectura_presocraticos.md)  
 Lecture: [MP4](teorico-practico_democrito_aristoteles_lectura_presocraticos.mp4)  
-Ficha: [selección de atomismo](../../../bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+Ficha de clase: [Atomismo antiguo](../../../bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+
+Bibliografía obligatoria: [Kirk–Raven–Schofield, cap. XV completo](../../../bibliografia/teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+
+Fuentes primarias: [selección de atomismo](../../../bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
 Suplemento corto: **no** reemplaza el apunte.
 
@@ -35,6 +39,8 @@ La clase reconstruyó el atomismo como respuesta al problema parmenídeo del ser
 | Desgrabado | [txt](teorico-practico_democrito_aristoteles_lectura_presocraticos.txt) |
 | Apunte | [MD](teorico-practico_democrito_aristoteles_lectura_presocraticos.md) |
 | Lecture | [MP4](teorico-practico_democrito_aristoteles_lectura_presocraticos.mp4) |
+| Ficha: Atomismo antiguo | [PDF](../../../bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| KRS, cap. XV completo (obligatorio) | [PDF](../../../bibliografia/teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 | Fuentes de atomismo | [PDF](../../../bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 | Selección preplatónicos | [PDF](../../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 
