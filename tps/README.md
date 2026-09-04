@@ -12,9 +12,9 @@
 
 | Id | Enunciado | Entrega | Tema | Estado | Path |
 | --- | --- | --- | --- | --- | --- |
-| 01.1 | 2026-08-20 | 2026-08-26 | Bloque I · C1 Aporía y paradoja erística (*Menón* 79e–84d) | pendiente | tps/01_bloque_i_platon/README.md |
-| 01.2 | 2026-08-27 | 2026-09-02 | Bloque I · C2 Anámnesis y esclavo (*Menón* 81a–86c) | pendiente | tps/01_bloque_i_platon/README.md |
-| 01.3 | 2026-09-03 | 2026-09-09 | Bloque I · C3 Método hipotético (*Menón* 86c–96d) | pendiente | tps/01_bloque_i_platon/README.md |
+| 01.1 | 2026-08-20 | 2026-08-26 | Bloque I · C1 Aporía y paradoja erística (*Menón* 79e–84d) | pendiente | tps/01_bloque_i_platon/consigna_01.md |
+| 01.2 | 2026-08-27 | 2026-09-02 | Bloque I · C2 Anámnesis y esclavo (*Menón* 81a–86c) | pendiente | tps/01_bloque_i_platon/consigna_02.md |
+| 01.3 | 2026-09-03 | 2026-09-09 | Bloque I · C3 Método hipotético (*Menón* 86c–96d) | pendiente | tps/01_bloque_i_platon/consigna_03.md |
 | 01.4 | 2026-09-10 | 2026-09-16 | Bloque I · C4 Dóxa, epistḗmē, virtud (*Menón* 96d–100b) | pendiente | tps/01_bloque_i_platon/README.md |
 
 ## 01 — Bloque I (Platón · *Menón*)
@@ -30,4 +30,4 @@ Cuadernillo de ejercitación de la comisión 3. Las cuatro consignas son **optat
 | Entrega | martes 23:59 de la semana siguiente a cada distribución (ver tabla) |
 | Docente | Mg. Julián Macías · [jmacias@uba.ar](mailto:jmacias@uba.ar) |
 | Ficha y preguntas | [`01_bloque_i_platon/README.md`](01_bloque_i_platon/README.md) |
-| Entrega (consigna 1) | [`01_bloque_i_platon/consigna_01.md`](01_bloque_i_platon/consigna_01.md) |
+| Entregas redactadas | [Consigna 1](01_bloque_i_platon/consigna_01.md) · [Consigna 2](01_bloque_i_platon/consigna_02.md) · [Consigna 3](01_bloque_i_platon/consigna_03.md) |

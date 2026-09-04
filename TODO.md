@@ -36,7 +36,9 @@
 - [x] TP Bloque I · consigna 1 (aporía / paradoja erística) · 2026-08-26
   - Entrega: formulario Campus, mar 23:59. Optativa. Borrador: [`tps/01_bloque_i_platon/consigna_01.md`](tps/01_bloque_i_platon/consigna_01.md) · [`tps/README.md`](tps/README.md)
 - [x] TP Bloque I · consigna 2 (anámnesis y esclavo) · 2026-09-02
+  - Respuestas: [`tps/01_bloque_i_platon/consigna_02.md`](tps/01_bloque_i_platon/consigna_02.md)
 - [x] TP Bloque I · consigna 3 (método hipotético) · 2026-09-09
+  - Respuestas: [`tps/01_bloque_i_platon/consigna_03.md`](tps/01_bloque_i_platon/consigna_03.md)
 - [x] TP Bloque I · consigna 4 (dóxa / epistḗmē) · 2026-09-16
 - [ ] Pack examen vs programa 2026 — copias / OCR / rangos faltantes
   - Burnet, “Nota sobre las fuentes…” (*Lecturas sobre presocráticos III*, OPFyL) — sin copia

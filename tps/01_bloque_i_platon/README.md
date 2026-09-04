@@ -12,7 +12,7 @@ Cuadernillo de ejercitación, comisión 3 (Macías), 2ºc 2026. Índice: [`../RE
 | Citas | Notación de Stephanus. Griego: transliteración *cursiva* + traducción en la primera mención |
 | Devolución | Grupal al inicio de la clase siguiente; individual por mail ([jmacias@uba.ar](mailto:jmacias@uba.ar)) antes de la clase |
 | Textos | *Menón* · [PDF](../../bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class="ocr-md" href="../../bibliografia/practica/primario/platon_menon_laques_losada.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
-| Entrega | [`consigna_01.md`](consigna_01.md) (C1) · C2–C4: copiar plantilla al abrir cada consigna |
+| Entregas redactadas | [`consigna_01.md`](consigna_01.md) (C1) · [`consigna_02.md`](consigna_02.md) (C2) · [`consigna_03.md`](consigna_03.md) (C3) · C4: copiar plantilla al abrir la consigna |
 
 ## Cronograma de consignas
 
@@ -37,7 +37,7 @@ Analice el pasaje de *Menón* 80d prestando especial atención a: (1) la estruct
 
 ## Consigna 2 — 81a–86c
 
-**Entrega:** 2026-09-02.
+**Entrega:** 2026-09-02. Borrador: [`consigna_02.md`](consigna_02.md).
 
 **Pregunta 1** *[Tipo A — explicación y evaluación]*
 
@@ -49,7 +49,7 @@ Comente el pasaje sobre el parentesco de la naturaleza y la valoración del argu
 
 ## Consigna 3 — 86c–96d
 
-**Entrega:** 2026-09-09.
+**Entrega:** 2026-09-09. Borrador: [`consigna_03.md`](consigna_03.md).
 
 **Pregunta 1** *[Tipo F — contextualización y análisis de argumentos]*
 
