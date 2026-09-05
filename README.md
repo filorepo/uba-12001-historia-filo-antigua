@@ -93,6 +93,6 @@ Listado del programa (fuentes / obligatoria / complementaria) y links a PDFs: [`
 ## Criterio de organización de apuntes
 
 Índice: [`cursada/README.md`](cursada/README.md).  
-Los artefactos de una clase van en `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` desgrabado, `.md` apunte, `.mp4` lecture, opcional `notas.md` + `assets/`; p. ej. `cursada/practico/2026-08-06/…`). No hay carpeta `apuntes/` en la raíz.
+Los artefactos de una clase van en `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` desgrabado, `.md` apunte, `.mp4` lecture, `.vtt` homónimo obligatorio para sus subtítulos, y opcional `notas.md` + `assets/`; p. ej. `cursada/practico/2026-08-06/…`). El viewer detecta el `.vtt` automáticamente. No hay carpeta `apuntes/` en la raíz.
 
 Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md). Cada apunte: objetivo de la clase, conceptos centrales, autores/textos, dudas, citas relevantes, tareas para la próxima clase y vínculo con parciales/final.

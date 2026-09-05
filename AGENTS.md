@@ -26,10 +26,11 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 | Inscripción / trámites | `administracion/inscripcion/` |
 | Fichas organizacionales (p. ej. presentación) | `administracion/` (presentación: `ficha_presentacion_materia_2c2026.pdf`; no en `bibliografia/`) |
 | Cronograma práctico com. 3 (Macías) | `administracion/cronograma_practicos_macias_hfa_2026.pdf` |
-| Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/<tipo>_<tema>.{md,txt,mp4}` + `notas.md` corto |
+| Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/<tipo>_<tema>.{md,txt,mp4,vtt}` + `notas.md` corto |
 | Índice de clases | [`cursada/README.md`](cursada/README.md) · atajo **CURSADA** |
 | Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
 | Prompt de resumen (`sk summary`) | `prompts/SUMMARY_PROMPT.md` |
+| Prompt de QA de subtítulos | `uba-filo-base/prompts/LECTURE_SUBTITLES_QA_PROMPT.md` (compartido por todas las materias) |
 | Prompts de generación del viewer (6 ítems) | [`prompts/viewer_generate.json`](prompts/viewer_generate.json) |
 | Prompt de conceptos masivos del viewer | [`prompts/viewer_concepts.json`](prompts/viewer_concepts.json) · contrato `uba-filo-base/docs/agent-contratos/viewer-concepts.md` |
 | Preguntas de estudio / niveles / rúbrica | [`prompts/study_questions.json`](prompts/study_questions.json) · contrato `uba-filo-base/docs/agent-contratos/study-progress.md` |
@@ -79,11 +80,11 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - CLI: `sk transcribe` (repo `~/Documents/personal/sk`).
 - Prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md).
 - Estructura del apunte = la del prompt (no hay `TEMPLATE_CLASE.md`).
-- Naming: `<tipo>_<tema>.{txt,md,mp4}` (la fecha va en la carpeta).
-- Por clase: `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` crudo, `.md` apunte, `.mp4` lecture).
+- Naming: `<tipo>_<tema>.{txt,md,mp4,vtt}` (la fecha va en la carpeta).
+- Por clase: `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` crudo, `.md` apunte, `.mp4` lecture y `.vtt` homónimo de subtítulos).
 - Skill: `sk-transcribe` / `sk-lecture`.
 - **Estándar persistente de clase:** el `.md` (también llamado “resumen de clase”) debe ser una **desgrabación limpia, exhaustiva y fiel**: conserva el desarrollo conceptual, las explicaciones, ejemplos, objeciones y advertencias de la docente; elimina sólo baches, silencios, muletillas y contenido ajeno. No reducirlo a una síntesis breve.
-- **Lectures:** generar desde el `.md` final —no desde una síntesis independiente— una lecture de **30 a 35 minutos efectivos** (guion de 4.200–5.200 palabras). Debe seguir la arquitectura y el contenido del apunte, explicitar transiciones y no introducir información ajena. Ver `prompts/LECTURE_PROMPT.md`.
+- **Lectures:** generar desde el `.md` final —no desde una síntesis independiente— una lecture de **30 a 35 minutos efectivos** (guion de 4.200–5.200 palabras). Debe seguir la arquitectura y el contenido del apunte, explicitar transiciones y no introducir información ajena. Cada `.mp4` debe quedar acompañado por su `.vtt` homónimo; `sk lecture` lo genera por defecto y el viewer lo carga automáticamente. La tarea no se considera completa hasta superar el gate técnico y el QA lingüístico de `uba-filo-base/docs/agent-contratos/apuntes-clase.md`, usando `uba-filo-base/prompts/LECTURE_SUBTITLES_QA_PROMPT.md`; revisar especialmente nombres, obras, loci y términos griegos sin tocar timestamps. Ver `prompts/LECTURE_PROMPT.md`.
 
 ## Convenciones
 
@@ -92,7 +93,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 
 ```text
 cursada/<tipo>/<YYYY-MM-DD>/
-  <tipo>_<tema>.{txt,md,mp4}
+  <tipo>_<tema>.{txt,md,mp4,vtt}
   notas.md          # suplemento corto: se crea junto con el apunte
   .gitkeep          # si la fecha todavía no tiene material
 ```
