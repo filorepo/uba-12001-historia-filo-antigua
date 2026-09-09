@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "title": "FICHA: Periodización de la filosofía antigua",
+      "path": "bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "FICHA: El problema de las fuentes y la transmisión de los textos antiguos",
+      "path": "bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "FICHA: Heráclito(I)",
+      "path": "bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "FICHA: Heráclito(II)",
+      "path": "bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "FICHA: Parménides(I)",
+      "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "FICHA: Parménides (II)",
+      "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "FICHA: Atomismo",
+      "path": "bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "FICHA: Introducción a la sofistica",
+      "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "FICHA: Protágoras(I)",
+      "path": "bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_i_2026.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "FICHA: Protágoras(II)",
+      "path": "bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "FICHA: Gorgias",
+      "path": "bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "FUENTE: Seleccion de textos preplatonicos",
+      "path": "bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "FUENTE: Seleccion de textos de atomismo",
+      "path": "bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "FUENTE: Breve esquema argumentativo del tratado sobre el no ser de Gorgias (Sexto Empirico)",
+      "path": "bibliografia/teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: Argumentar por caminos extremos (Marsico)",
+      "path": "bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: Mito y Saber (Brisson)",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: Los maestros de la verdad en la Grecia arcaica (Detienne, pp. 18–38 y 142–146.)",
+      "path": "bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: Sobre el problema del comienzo histórico de la filosofía en Grecia (Eggers Lan, pp. 5–67)",
+      "path": "bibliografia/teorico/externos/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: Historia de la filosofía Griega (W.K.C. Guthrie, pp. 14–35, 379–432 y 437–441)",
+      "path": "bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_i.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: Introducción a la filosofía antigua (FILO)",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: Qué es necesario saber antes de abordar el estudio del pensamiento antiguo (Canto Sperber, Brisson)",
+      "path": "bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: Colección de fragmentos filosóficos (Canto Sperber, Brisson)",
+      "path": "bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: La crítica textual (Bernabé)",
+      "path": "bibliografia/teorico/externos/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: Los filósofos presocráticos (Kirk, Raven, Schofield, pp. 236–284, 373–431 y 537–579)",
+      "path": "bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: La Palabra y la Ciudad (Livov, Spangenberg, pp. 129–150)",
+      "path": "bibliografia/teorico/externos/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: Acerca de la lectura de Heráclito (Kahn)",
+      "path": "bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: La armonía heraclítea (Kahn)",
+      "path": "bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: Teoria de la definición de Menon (Bravo)",
+      "path": "bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: La memoria como saber olvidado (Benavides)",
+      "path": "bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: Recordar lo eterno: una propuesta interpretativa de la anámnesis platónica (Correa Rosell)",
+      "path": "bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: Naturaleza y enseñanza en el Menón de Platón (Deveraux)",
+      "path": "bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: La distinción entre doxa y epistêmê. Del Menón a la República (Bravo)",
+      "path": "bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.md",
+      "group": "Lista de Historia Antigua"
+    }
+  ],
+  "note": "Lista personal de lecturas. Respetar los recortes indicados; las páginas de edición no siempre coinciden con páginas OCR."
+}
+

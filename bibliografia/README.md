@@ -2,6 +2,8 @@
 
 PDFs del campus / programa / práctico Macías. Nombres en `snake_case` derivados del nombre original del archivo (sin inventar títulos).
 
+[Cotejo de la sección obligatoria del Campus — 08/09/2026](../administracion/auditorias/2026-09-08-campus-bibliografia.md): inventario de 32 recursos, etiquetas y límites de las copias. Incorporaciones: ficha de Gorgias I, Mársico y esquema de Gorgias; Vernant y Hadot (extractos de periodización) son secundaria obligatoria.
+
 Fuente de verdad del listado del **programa**: [programa 2026](../administracion/programa/programa_2026.pdf) · listado: [`../BIBLIOGRAFIA.md`](../BIBLIOGRAFIA.md) · cronograma: [`../CRONOGRAMA.md`](../CRONOGRAMA.md).
 
 ## Layout target
@@ -20,7 +22,7 @@ bibliografia/
 
 Una sola copia por archivo. Si un texto sirve a teórico y práctico, priorizar la carpeta del **pack de comisión** (`practica/`) o la del tipo de clase donde se entregó, y linkear desde `BIBLIOGRAFIA.md`.
 
-La ficha de **presentación de la materia** vive solo en administración: [`../administracion/ficha_presentacion_materia_2c2026.pdf`](../administracion/ficha_presentacion_materia_2c2026.pdf).
+La ficha de **presentación de la materia** vive solo en administración: [PDF](../administracion/ficha_presentacion_materia_2c2026.pdf) · [MD](../administracion/ficha_presentacion_materia_2c2026.md).
 
 **Práctico com. 3 (Macías):** cronograma PDF en [`../administracion/cronograma_practicos_macias_hfa_2026.pdf`](../administracion/cronograma_practicos_macias_hfa_2026.pdf) · índice: [`practica/README.md`](practica/README.md).
 
@@ -43,7 +45,32 @@ La ficha de **presentación de la materia** vive solo en administración: [`../a
 | Ficha de clase: Atomismo antiguo (27/8 · obligatoria · 1º parcial) | [PDF](teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.pdf) · <a class="ocr-md" href="teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 | Kirk–Raven–Schofield, cap. XV “Los atomistas” (obligatorio · 1º parcial) | [PDF](teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.pdf) · <a class="ocr-md" href="teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 
+## Teórico / teórico-práctico · Unidad 3 (`teorico/unidad_3/`)
+
+Pack de Campus del 31/08/2026: [procedencia y alcance](teorico/unidad_3/README.md). Una única copia compartida por ambos tipos de clase.
+
+| Contenido | Archivo |
+| --- | --- |
+| Ficha de clase: Introducción a la sofística (31/8) | [PDF](teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.pdf) · [MD](teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md) |
+| Ficha de clase: Protágoras I (31/8) | [PDF](teorico/unidad_3/ficha_de_clase_protagoras_i_2026.pdf) · [MD](teorico/unidad_3/ficha_de_clase_protagoras_i_2026.md) |
+| Ficha de clase: Protágoras II (31/8) | [PDF](teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.pdf) · [MD](teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.md) |
+| Kerferd, El relativismo sofístico | [PDF](teorico/unidad_3/kerferd_el_relativismo_sofistico.pdf) · [MD](teorico/unidad_3/kerferd_el_relativismo_sofistico.md) |
+| Bostock, La discusión con Protágoras en el Teeteto de Platón | [PDF](teorico/unidad_3/bostock_protagoras.pdf) · [MD](teorico/unidad_3/bostock_protagoras.md) |
+| Brisson, Los sofistas | [PDF](teorico/unidad_3/brisson_sofistica.pdf) · [MD](teorico/unidad_3/brisson_sofistica.md) |
+
+## Unidad 4 · Platón (`teorico/unidad_4/`)
+
+Fuente obligatoria del segundo parcial, prioridad ★★★, incorporada desde el PDF entregado por el estudiante el 08/09/2026:
+
+- Selección de textos de Platón (2c. 2026), completa, 24 páginas: [PDF](teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.pdf) · [MD](teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md). [Procedencia y control](teorico/unidad_4/README.md).
+
 ## Teórico-práctico (`teorico-practico/`)
+
+Gorgias (03/09 y continuación del 07/09): las copias compartidas se guardan en `teorico/unidad_3/`:
+
+- Ficha de clase: Gorgias I (03/09/2026): [PDF](teorico/unidad_3/ficha_de_clase_gorgias_1_2026.pdf) · [MD](teorico/unidad_3/ficha_de_clase_gorgias_1_2026.md).
+- Mársico, Argumentar por caminos extremos: [PDF](teorico/unidad_3/marsico_argumentar_por_caminos_extremos.pdf) · [MD](teorico/unidad_3/marsico_argumentar_por_caminos_extremos.md).
+- Breve esquema argumentativo del tratado Sobre el no ser de Gorgias: [PDF](teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.pdf) · [MD](teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.md).
 
 Packs Campus “Selecciones de textos, Fichas de clase y Bibliografía obligatoria”: Fuentes (6/8) y Heráclito I–II (10/8 y 13/8).
 

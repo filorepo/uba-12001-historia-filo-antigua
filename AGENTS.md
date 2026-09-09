@@ -2,6 +2,8 @@
 
 Instrucciones mínimas para agentes que operan en este repositorio.
 
+**Listas de lectura por parcial:** seguir [contrato de lecturas](../uba-filo-base/docs/agent-contratos/lecturas-parcial.md) y el prompt compartido `uba-filo-base/prompts/READING_LIST_PROMPT.md`. Catálogo en `examenes/<instancia>/lecturas.json`; estados/criticidad personales en `.meta/reading_progress.json`. Preservar rangos, grupos, faltantes y progreso; no inferir aprendizaje ni alcance. Bookmarks: tecla `'`, quitar en HOME/popup sin borrar documentos.
+
 ## Qué es este repo
 
 Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA, código 12001). Espacio de trabajo del estudiante; no reemplaza el campus ni el programa oficial.
@@ -48,6 +50,8 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 
 ## Bibliografía en el repo
 
+- **Cotejo del Campus:** seguir [`prompts/CAMPUS_BIBLIOGRAFIA_PROMPT.md`](prompts/CAMPUS_BIBLIOGRAFIA_PROMPT.md). Inventariar cada recurso de la sección solicitada con URL, copia original, MD y alcance. La ubicación en «bibliografía secundaria obligatoria» y las indicaciones de cátedra pueden actualizar la clasificación complementaria del programa: registrar la evidencia, sin extender un extracto al libro entero. Cada PDF incorporado o encontrado sin digitalización debe tener MD homónimo; verificar páginas, cabeceras, notas y fin del documento. Conservar originales y anotaciones. Completar kind + parcial para los materiales del alcance confirmado por el usuario, sin modificar fechas ni planes confirmados. Actualizar índices, README, notas/ficha de la clase e informe de cotejo, y entregar links directos. No afirmar que todo el programa está cubierto por haber cotejado una pestaña; distinguir cobertura del Campus de faltantes de páginas en sus propias copias.
+
 - Layout **target**: `bibliografia/{practica,teorico,teorico-practico}/` (teórico por `unidad_N/` según programa). Índice: `bibliografia/README.md`.
 - Pack del práctico Macías: `bibliografia/practica/primario|secundario|complementario/` (índice: `bibliografia/practica/README.md`).
 - Teórico: `bibliografia/teorico/unidad_N/`. Teórico-práctico (p.ej. Fuentes 6/8, Heráclito I 10/8, Heráclito II 13/8): `bibliografia/teorico-practico/`. Packs de Campus (“Selecciones de textos, Fichas de clase y Bibliografía obligatoria”) van ahí, no en `cursada/`.
@@ -71,6 +75,8 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 
 ## OCR de fuentes (`sk ocr`)
 
+- Ejecutar los trabajos `--force-ocr` **en serie**: el backend local Surya/llama puede compartirse entre procesos y cerrarse al terminar uno, interrumpiendo otro. No aceptar salidas con errores de conexión; repetir el documento afectado de forma aislada. Verificar cantidad de marcadores de página, orden en escaneos dobles y comienzo/centro/final contra el PDF; corregir sólo errores comprobables. Escapar signos `<…>` literales para que no desaparezcan como HTML en el viewer.
+
 - CLI: `sk ocr PATH --target md --force-ocr` (repo `~/Documents/personal/sk`). Skill: `sk-ocr`.
 - Salida de un PDF en `bibliografia/`: **mismo stem, mismo directorio** (`platon_menon_laques_losada.pdf` → `platon_menon_laques_losada.md`). Imágenes: `.assets/<stem>/` al lado (ocultas en el viewer).
 - Al citar esa fuente: `[PDF](stem.pdf)` + `<a class="ocr-md" href="stem.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>`.
@@ -83,6 +89,7 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 - Naming: `<tipo>_<tema>.{txt,md,mp4,vtt}` (la fecha va en la carpeta).
 - Por clase: `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` crudo, `.md` apunte, `.mp4` lecture y `.vtt` homónimo de subtítulos).
 - Skill: `sk-transcribe` / `sk-lecture`.
+- **Grabaciones en partes:** si pertenecen a la misma fecha/tipo, son una única clase. Unir en orden antes de transcribir, conservar originales y verificar duración; generar un audio canónico y un único conjunto de artefactos. Registrar partes/duraciones en `notas.md` e indexar sólo el audio unido. Seguir el contrato compartido de apuntes, sección «Grabaciones cortadas».
 - **Estándar persistente de clase:** el `.md` (también llamado “resumen de clase”) debe ser una **desgrabación limpia, exhaustiva y fiel**: conserva el desarrollo conceptual, las explicaciones, ejemplos, objeciones y advertencias de la docente; elimina sólo baches, silencios, muletillas y contenido ajeno. No reducirlo a una síntesis breve.
 - **Lectures:** generar desde el `.md` final —no desde una síntesis independiente— una lecture de **30 a 35 minutos efectivos** (guion de 4.200–5.200 palabras). Debe seguir la arquitectura y el contenido del apunte, explicitar transiciones y no introducir información ajena. Cada `.mp4` debe quedar acompañado por su `.vtt` homónimo; `sk lecture` lo genera por defecto y el viewer lo carga automáticamente. La tarea no se considera completa hasta superar el gate técnico y el QA lingüístico de `uba-filo-base/docs/agent-contratos/apuntes-clase.md`, usando `uba-filo-base/prompts/LECTURE_SUBTITLES_QA_PROMPT.md`; revisar especialmente nombres, obras, loci y términos griegos sin tocar timestamps. Ver `prompts/LECTURE_PROMPT.md`.
 
@@ -99,7 +106,7 @@ cursada/<tipo>/<YYYY-MM-DD>/
 ```
 
 `notas.md` no se crea vacío. Plantilla: `uba-filo-base/templates/TEMPLATE_NOTAS_CLASE.md`. Al agregar una clase: fila en Por fecha y en la tabla del tipo. Carpetas de fecha para todo el cuatrimestre; índice y viewer solo listan las que tienen contenido.
-- Al crear un apunte de clase: **siempre** `notas.md` corto (de qué se trató + two-liners + links + espacio libre; cabecera con **ficha** o `TBD`) **y** fila en [`cursada/README.md`](cursada/README.md) (**Por fecha** y **Por tipo**). La columna se llama **Contenido**; las fechas fuente siguen en `YYYY-MM-DD`; los recursos se separan con ` · ` y los audios multipartes se escriben `audio [p1](...parte1.m4a) · [p2](...parte2.m4a)`. Toda clase teórica o teórico-práctica debe incluir allí su `[ficha Tema](...md)` cuando exista, sin anteponer “obligatoria” (es implícito para las fichas). No agregar iconos manuales: el viewer los deriva del tipo/extensión y muestra fecha `DD/MM/AA`, lista por recurso y subítems de audio. Si [`CRONOGRAMA.md`](CRONOGRAMA.md) tiene fila de esa fecha, linkear el apunte. No esperar “actualizá refs / README”.
+- Al crear un apunte de clase: **siempre** `notas.md` corto (de qué se trató + two-liners + links + espacio libre; cabecera con **ficha** o `TBD`) **y** fila en [`cursada/README.md`](cursada/README.md) (**Por fecha** y **Por tipo**). La columna se llama **Contenido**; las fechas fuente siguen en `YYYY-MM-DD`; los recursos se separan con ` · `. Para clases nuevas, indexar un único `[audio](...)` ya unido. La sintaxis `audio [p1](...parte1.m4a) · [p2](...parte2.m4a)` se conserva únicamente para registros legacy. Toda clase teórica o teórico-práctica debe incluir allí su `[ficha Tema](...md)` cuando exista, sin anteponer “obligatoria” (es implícito para las fichas). No agregar iconos manuales: el viewer los deriva del tipo/extensión y muestra fecha `DD/MM/AA`, lista por recurso y subítems de audio legacy. Si [`CRONOGRAMA.md`](CRONOGRAMA.md) tiene fila de esa fecha, linkear el apunte. No esperar “actualizá refs / README”.
 - **No** crear `notas.md` vacío. Si la fecha no tiene contenido, dejar la carpeta (`.gitkeep` si hace falta); el viewer no muestra carpetas vacías.
 - **No** usar `notas.md` como segundo apunte ni como resumen-bib; no reescribir notas legacy largas salvo pedido.
 - En apuntes: **tablas** para mapas/relaciones; **no Mermaid** (Cursor preview no lo renderiza). Ver `prompts/TRANSCRIPT_PROMPT.md`.

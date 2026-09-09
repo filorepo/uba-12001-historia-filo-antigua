@@ -21,13 +21,15 @@ Para cada lectura **obligatoria** (y, cuando hay copia local, también complemen
 
 Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 
+**Actualización de cátedra, 08/09/2026:** [cotejo de los 32 recursos de la sección obligatoria](administracion/auditorias/2026-09-08-campus-bibliografia.md). La clasificación del programa se conserva como referencia, pero los extractos de Vernant y Hadot sobre periodización y el artículo de Mársico publicado para Gorgias se consideran **secundaria obligatoria del primer parcial** por la indicación actual del Campus. Esto no vuelve obligatorias las obras completas ni elimina los recortes explícitos de otras lecturas.
+
 ### Unidad 1 — Introducción
 
 <details>
 <summary>U1 · Fichas / material de inicio (campus)</summary>
 
 - Ficha de clase: presentación de la materia (3/8/2026).
-  - (admin) [PDF](administracion/ficha_presentacion_materia_2c2026.pdf)
+  - (admin) [PDF](administracion/ficha_presentacion_materia_2c2026.pdf) · [MD](administracion/ficha_presentacion_materia_2c2026.md)
 - Ficha de clase: periodización de la filosofía antigua (3/8/2026).
   - (bibliografia) [PDF](bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (resumen) [periodizacion.md](resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/periodizacion.md)
@@ -43,6 +45,8 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 
 <details>
 <summary>U1 · Bibliografía secundaria de lectura obligatoria</summary>
+
+- Incorporados por el Campus al pack obligatorio de periodización: Vernant, *Los orígenes del pensamiento griego* (extracto completo del archivo: [PDF](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.pdf) · [MD](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.md)); Hadot, cronología (extracto completo: [PDF](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.pdf) · [MD](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md)). Las obras completas siguen listadas abajo como complementarias del programa.
 
 - Brisson, Luc, “Mito y saber”, en Brunschwig, J. - Lloyd, G. (eds.), *El saber griego*, Madrid, Akal, 2000, pp. 60-68.
   - (bibliografia) [PDF](bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
@@ -249,6 +253,20 @@ Publicado en Campus bajo “Selecciones de textos, Fichas de clase y Bibliograf�
 
 ### Unidad 3 — Conocimiento y opinión en la sofística
 
+**Gorgias, incorporado el 08/09 desde Campus — primer parcial:**
+
+- Ficha de clase: Gorgias I (03/09/2026) — [PDF](bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.pdf) · [MD](bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.md).
+- Mársico, Argumentar por caminos extremos — [PDF](bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.pdf) · [MD](bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.md).
+- Breve esquema argumentativo del tratado Sobre el no ser de Gorgias — [PDF](bibliografia/teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.pdf) · [MD](bibliografia/teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.md).
+
+La ficha fecha la clase el 03/09/2026 (el rótulo web dice 3/8) y declara a Mársico bibliografía secundaria obligatoria. El esquema es material didáctico de la cátedra, no una fuente antigua. [Procedencia y paginación](administracion/auditorias/2026-09-08-campus-bibliografia.md).
+
+Material de teórico y teórico-práctico comunicado por Pilar Spangenberg para el **31/08/2026**: las tres fichas siguientes y Kerferd/Bostock son lectura obligatoria según el aviso del Campus. Brisson también es obligatorio según el programa 2026 (U3a). Originales PDF y digitalizaciones: [`bibliografia/teorico/unidad_3/README.md`](bibliografia/teorico/unidad_3/README.md).
+
+- Ficha de clase: Introducción a la sofística (31/8) — [PDF](bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.pdf) · [MD](bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md).
+- Ficha de clase: Protágoras I (31/8) — [PDF](bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_i_2026.pdf) · [MD](bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_i_2026.md).
+- Ficha de clase: Protágoras II (31/8) — [PDF](bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.pdf) · [MD](bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.md).
+
 <details>
 <summary>U3 · Fuentes de lectura obligatoria</summary>
 
@@ -263,13 +281,14 @@ Publicado en Campus bajo “Selecciones de textos, Fichas de clase y Bibliograf�
 - Álvarez, Luis, “Una visión sofística del pacto social…”, en Livov, G. y Spangenberg, P. (eds.), *La palabra y la ciudad*, 2012, pp. 261-284.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Brisson, Luc, “Los sofistas”, en *Filosofía griega*, Buenos Aires, Docencia, 2000, vol. I, pp. 107-137.
+  - (bibliografia, copia Campus) [PDF](bibliografia/teorico/unidad_3/brisson_sofistica.pdf) · [MD](bibliografia/teorico/unidad_3/brisson_sofistica.md).
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/monique_canto_sperber/piquilini.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Casertano, G., “Sociedad democrática y cultura sofística”, en Cordero, N. L. (ed.), *El filósofo griego frente a la sociedad de su tiempo*, Buenos Aires, Rhesis, 2013, pp. 37-58.
   - (externo) n/a
 - Bostock, David, “La discusión con Protágoras en el *Teeteto*…”, *Lecturas sobre sofística I*, Buenos Aires, OPFyL, 2002, pp. 31-56.
-  - (externo) n/a
+  - (bibliografia, copia Campus) [PDF](bibliografia/teorico/unidad_3/bostock_protagoras.pdf) · [MD](bibliografia/teorico/unidad_3/bostock_protagoras.md).
 - Kerferd, George Bruce, “El relativismo sofístico”, *Lecturas sobre Sofística*, Buenos Aires, OPFyL, 2001, pp. 5-30.
-  - (externo) n/a
+  - (bibliografia, copia Campus) [PDF](bibliografia/teorico/unidad_3/kerferd_el_relativismo_sofistico.pdf) · [MD](bibliografia/teorico/unidad_3/kerferd_el_relativismo_sofistico.md).
 - Marcos, Graciela E., “¿Se auto-refuta el relativista Protágoras?…”, *RLF* XXV (1999) 2, pp. 295-315.
   - (externo) n/a
 - Marcos, Graciela E., “Gorgias y Platón sobre lógos, persuasión y engaño”, *Hypnos* 20 (2008), 43-60.
@@ -318,7 +337,7 @@ Publicado en Campus bajo “Selecciones de textos, Fichas de clase y Bibliograf�
 <summary>U4 · Fuentes de lectura obligatoria</summary>
 
 - Platón, selección de textos (teóricos y teórico-prácticos).
-  - (bibliografia) n/a (pendiente de publicación en campus)
+  - (bibliografia) Selección de textos de Platón (2c. 2026), 24 páginas, fuente obligatoria completa para el **segundo parcial**, prioridad ★★★: [PDF](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.pdf) · [MD](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md).
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/platon/dialogos_iii.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> (*Fedón*, *Banquete*, *Fedro*)
 - Platón, *Menón* (prácticos).
   - (bibliografia) [PDF · Losada / Divenosa](bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class="ocr-md" href="bibliografia/practica/primario/platon_menon_laques_losada.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>

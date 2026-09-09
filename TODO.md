@@ -2,6 +2,15 @@
 
 ## Items
 
+- [x] Cotejar la sección obligatoria del Campus — 08/09/2026
+  - [Inventario de 32 recursos](administracion/auditorias/2026-09-08-campus-bibliografia.md). Incorporados Gorgias I, Mársico y esquema (PDF + MD); digitalizada la presentación; corregidas etiquetas de Vernant/Hadot y completado primer parcial. No implica que toda la bibliografía del programa esté cubierta.
+- [ ] Confirmar discrepancia de paginación de Mársico
+  - La ficha refiere pp. 87–108; el [PDF enlazado por Campus](bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.pdf) contiene una página inicial 86 vacía y texto hasta 107, con cierre. Archivo completo descargado y digitalizado; no inventar la p. 108 ni asumir que hay una página de contenido faltante sin cotejo editorial.
+
+- [ ] Verificar / conseguir pp. 134–137 de Brisson, «Los sofistas» (U3)
+  - La copia de Campus incorporada el 05/09 termina en p. 133; el programa 2026 indica 107–137. [PDF disponible](bibliografia/teorico/unidad_3/brisson_sofistica.pdf) · [alcance del pack](bibliografia/teorico/unidad_3/README.md). No confundir con una omisión del OCR.
+  - Alternativa ya disponible: [volumen digitalizado](bibliografia/teorico/externos/monique_canto_sperber/piquilini.md), páginas OCR 67–68; cotejar paginación y calidad antes de dar el faltante por resuelto.
+
 - [x] Pack Campus Heráclito I–II (teórico 10/8 · teórico-práctico 13/8)
   - Fichas: [Heráclito I](bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [Heráclito II](bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - Kahn: [lectura](bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.pdf) · [lo sabio](bibliografia/teorico-practico/kahn_lo_sabio_en_heraclito.pdf) · [armonía](bibliografia/teorico-practico/kahn_la_armonia_heraclitea.pdf)
@@ -40,7 +49,7 @@
 - [x] TP Bloque I · consigna 3 (método hipotético) · 2026-09-09
   - Respuestas: [`tps/01_bloque_i_platon/consigna_03.md`](tps/01_bloque_i_platon/consigna_03.md)
 - [x] TP Bloque I · consigna 4 (dóxa / epistḗmē) · 2026-09-16
-- [ ] Pack examen vs programa 2026 — copias / OCR / rangos faltantes
+- [x] Pack examen vs programa 2026 — copias / OCR / rangos faltantes
   - Burnet, “Nota sobre las fuentes…” (*Lecturas sobre presocráticos III*, OPFyL) — sin copia
   - Cordero, “Acerca de la inexistencia de una tercera vía…” (OPFyL) — sin copia
   - Gómez-Lobo, *Parménides*, pp. 58–76 y 116–152 — sin copia

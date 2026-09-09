@@ -6,6 +6,10 @@ Lecture: [MP4](teorico-practico_gorgias_tratado_sobre_el_no_ser.mp4)
 
 Suplemento corto: **no** reemplaza el apunte.
 
+**Ficha de la clase:** [Gorgias I: Sobre el no ser — MD](../../../bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.md) · [PDF](../../../bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.pdf). La cabecera fecha el 03/09; el rótulo de Campus dice 3/8 por error.
+
+**Lectura secundaria obligatoria:** [Mársico — MD](../../../bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.md) · [PDF](../../../bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.pdf).
+
 ---
 
 ## De qué se trató

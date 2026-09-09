@@ -77,10 +77,18 @@ La vista **EXÁMENES** del viewer reúne originales PDF y transcripciones Markdo
 - Primer parcial: [Tema 2, comisión 2 (MD)](examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md) · [PDF](examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.pdf).
 - Segundo parcial: [Tema 1, comisión 2 (MD)](examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md) · [PDF](examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.pdf).
 
+## Lecturas por parcial
+
+Cada página de parcial permite abrir los materiales y elegir **Por leer → Iniciado → Leído → Aprendido → Incorporado**, además de criticidad **★★★ / ★★ / ★** (inicialmente sin marcar). Son estados personales, no evaluaciones automáticas. La tecla `'` abre los bookmarks de la materia; HOME y popup permiten quitarlos sin borrar el documento. [Persistencia y mantenimiento](../uba-filo-base/docs/agent-contratos/lecturas-parcial.md).
+
 ## Bibliografía
+
+Nueva fuente obligatoria para el **segundo parcial**, prioridad ★★★: Selección de textos de Platón (2c. 2026), 24 páginas — [Markdown](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md) · [PDF](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.pdf).
 
 Listado del programa (fuentes / obligatoria / complementaria) y links a PDFs: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
 Índice de archivos en [`bibliografia/README.md`](bibliografia/README.md).
+
+Cotejo del Campus (08/09/2026): [32 recursos de lectura para el primer parcial](administracion/auditorias/2026-09-08-campus-bibliografia.md), con originales, Markdown y advertencias de alcance. Procedimiento reutilizable: [incorporación y QA de bibliografía](prompts/CAMPUS_BIBLIOGRAFIA_PROMPT.md).
 
 ## Links útiles
 
@@ -93,6 +101,6 @@ Listado del programa (fuentes / obligatoria / complementaria) y links a PDFs: [`
 ## Criterio de organización de apuntes
 
 Índice: [`cursada/README.md`](cursada/README.md).  
-Los artefactos de una clase van en `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` desgrabado, `.md` apunte, `.mp4` lecture, `.vtt` homónimo obligatorio para sus subtítulos, y opcional `notas.md` + `assets/`; p. ej. `cursada/practico/2026-08-06/…`). El viewer detecta el `.vtt` automáticamente. No hay carpeta `apuntes/` en la raíz.
+Los artefactos de una clase van en `cursada/<tipo>/<YYYY-MM-DD>/`: audio, `.txt` desgrabado, `.md` apunte, `notas.md` corto y, cuando corresponda, `.mp4` lecture con `.vtt` homónimo obligatorio y verificado. `assets/` es opcional. Las grabaciones cortadas de la misma clase se unen antes de transcribir: un audio y un apunte, no una clase por parte. Se conservan originales y procedencia. El viewer detecta el `.vtt` automáticamente. No hay carpeta `apuntes/` en la raíz.
 
 Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md). Cada apunte: objetivo de la clase, conceptos centrales, autores/textos, dudas, citas relevantes, tareas para la próxima clase y vínculo con parciales/final.

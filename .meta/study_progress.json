@@ -715,6 +715,411 @@
         "Ausencia de referencias a la sofística concreta o a ejemplos que ilustraran mejor la presión política sobre los métodos en Atenas (p. ej. juicio de Sócrates como caso testigo)."
       ],
       "correction": "Corrección modelo (realizable en un parcial):\n\nTesis breve: Mileto (Jonia) y Elea/Atenas clásica muestran preocupaciones epistemológicas distintas por su distinto contexto: Jonia busca explicaciones naturales, un principio (archê) y regularidad mediante observación y reducción; Elea y la Atenas clásica privilegian la coherencia lógica, la demostración y, en Atenas, la epistemología del bien público y la persuasión en la polis.\n\nPuntos ordenados: 1) Mileto: explicar phýsis y archê; citar Tales (agua), Anaximandro (apeíron) y Anaxímenes (aire); método: observación, búsqueda de una sustancia explicativa; contexto: ciudades comerciales jónicas, contactos orientales, intereses técnicos y prácticos que favorecen explicaciones regulares y medibles. 2) Elea: Parménides — distinción vía de la aletheia vs dóxai; énfasis en Ser, imposibilidad del no‑ser; método apodíctico y argumentativo; objetivo: coherencia conceptual y carácter demostrativo. 3) Atenas clásica: Sócrates/Platón — preocupación por conocimiento moral/político, dialéctica/mayéutica, crítica a la retórica sofística; contexto: polis democrática, ágora, tribunales y crisis política (Guerra del Peloponeso, juicio de Sócrates) que exigen justificación pública y formación ciudadana. 4) Comparación directa: metodología (empírica/reductiva vs. argumentativa/apodíctica), objeto (phýsis vs. ser/ética/política), y explicación causal del contexto social para cada prioridad epistemológica.\n\nCierre sintético: subrayar que las diferencias metodológicas y temáticas responden a distintas problemáticas prácticas: explicación natural y técnica en sociedades mercantiles frente a exigencias de justificación pública y coherencia conceptual en la vida de la polis. Señalar fuente fragmentaria/doctrinal al tratar autores presocráticos como precaución metodológica.\n\nEsta versión corrige las atribuciones (apeíron = Anaximandro), explicita la vía/dóxai eleática y añade un ejemplo histórico (juicio de Sócrates) para ilustrar la presión política sobre la epistemología ateniense."
+    },
+    {
+      "learning_version": 1,
+      "learning_hash": "28ea62ae26d98ea14d0378fe0c97a68f68bc1e704df2274adf3138f9f422f930",
+      "topic_id": "u4-a",
+      "skill_id": "explain",
+      "skill_label": "Explicar",
+      "profile_id": "written",
+      "profile_label": "Parcial escrito",
+      "profile_instruction": "Respuesta individual de parcial presencial, manuscrita y con tiempo limitado. Evaluar núcleo y operaciones pedidas; no exigir aparato de artículo. La duración elegida es de entrenamiento, no un dato oficial.",
+      "time_budget": 5,
+      "parent_id": "",
+      "retry_kind": "",
+      "evidence": [
+        {
+          "id": "AUDIO",
+          "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "line": 1,
+          "role": "fragmento del audio cacheado",
+          "sha256": "1ad0c9f1c35a9467e78436b22c4937c80d278052cdd4d3af2afd42fb18ef1a7b",
+          "excerpt": "El interés de los milesios parece haber estado centrado en la búsqueda de un principio (arché) de la naturaleza (phýsis) que funcione como un fundamento último de todo el cosmos, y que permita, precisamente, que el todo conforme un cosmos, es decir, un universo ordenado. La elección que Tales realiza por el agua, Anaxímenes por el aire y Anaximandro por una suerte de principio indeterminado, el ápeiron, que no es ninguno de los cuatro elementos de la física antigua (aire, agua, fuego y tierra), fue interpretado, en Metafísica I, por Aristóteles, en términos de una causalidad material. La noción de materia es aristotélica y tiene una historia fascinante que llega hasta nuestros días. Sin embargo, esa terminología aristotélica no parece cuadrar bien del todo con lo que encontramos en los textos, ya que el fundamento de la elección de los milesios parece haber estado en el carácter dinámico de los principios elegidos. Les interesaba la explicación del movimiento, de la transformación y el cambio. De ahí que sea común referirse a ellos como “hylozoístas”, un término que une “materia” (hýle) con “vida”\n\n(zoé), destacando precisamente el carácter dinámico y transformador del primer principio. El término “hylozoism” fue introducido al inglés por Ralph Cudworth, una figura central del grupo de los Platónicos de Cambrigde, in 1678, para referir a esta doctrina que tuvo a lo largo de la historia de la filosofía varios representantes, no sólo los jonios. Su interés estaba centrado en la phýsis, la naturaleza, y por ella entendían, precisamente, este fundamento último de todas las cosas. Por ello, los doxógrafos posteriores suelen atribuirles el título de “Peri phýseon”, Acerca de la naturaleza, a sus tratados, que posiblemente no llevaran siquiera un título.\n\nParménides representa, respecto de este modo de pensar, tanto una continuación como una innovación. La línea de continuidad está dada porque la última parte de su poema estaba dedicada a realizar un discurso acerca de los principios de la naturaleza, y a explicar una serie de fenómenos naturales tales como la carencia de luz propia de la luna. Sin embargo, como veremos, este discurso acerca de la naturaleza recibe en el poema sólo la calificación de “verosímil” o “probable”, y existe otro discurso, el más importante, calificado tanto de “verdadero” como “persuasivo”. Este es un lógos acerca del ser, y aquí es donde radica la poderosa originalidad del pensamiento parmenídeo: en su conceptualización de la noción de ser, la primera que se ha conservado por escrito en la historia de la filosofía nacida en Europa.\n\nParménides fue una de las figuras más destacadas del pensamiento presocrático. Es un pensador crucial para entender gran parte de los lineamientos básicos de la metafísica antigua. Platón, quien sentía profunda admiración por este filósofo, lo calificó en uno de sus diálogos de “venerable y temible” (DK28 A5, Platón, Teeteto 183e),1 del mismo modo que en Ilíada 3. 172 se denomina a Príamo, el rey de Troya. Como veremos, Aristóteles lo reconoció también dentro del grupo de los filósofos pioneros, si bien lo criticó duramente."
+        },
+        {
+          "id": "S1",
+          "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "line": 71,
+          "excerpt": " tal como se puede ver también en la obra de Platón. Como veremos, la apelación a elementos míticos puede obedecer a diferentes razones. Cordero (2005) entiende que se trata de un propósito didáctico, en tanto se ancla en mitos conocidos para los lectores u oyentes, si bien Parménides les agrega cuestiones novedosas y hace que personajes míticos desempeñen funciones que, como decíamos, no son narrativas sino argumentativas. Puede tratarse también, como tendremos ocasión de ver\n\n---\n\n<sup>1</sup> Ya han visto qué significan estas abreviaturas: DK, así como el significado de las letras A, B y C. Es una convención importante que tienen que conocer y usar.\n\n\n\n<p class=\"ocr-page\" style=\"text-align:right\"><strong style=\"color:#0072bb\">5</strong></p>\n\n\n\nun poco más adelante, de una estrategia de legitimación de su discurso, o incluso de un recurso metatéórico para emitir juicio sobre el conocimiento humano. Necesitamos adentrarnos un poco en la lectura del Poema antes de poder decir algo más sobre estas cuestiones.\n\n![](.assets/ficha_de_clase_parmenides_1_20_08_26/_page_4_Picture_11.jpeg)\n\natendemos a la unanimidad de los testimonios que ubican a esa ciudad como su lugar de nacimiento.\n\nExiste una cuestión que complica la datación de nuestro filósofo eleata. Parménides es el protagonista de un diálogo platónico que lleva su nombre, en el cual discute con un joven Sócrates sobre algunas dificultades de la teoría de las ideas. De acuerdo con algunos cálculos estimados, esa cronología ubicaría el nacimiento de Parménides unos treinta años después que la que acabamos de mencionar. Sin embargo, en tanto Parménides en ese diálogo sostiene la teoría de las ideas de Platón con rasgos propios de la versión tardía de esta teoría, no se suele tomar como histórica esta cronología y la mayoría de los intérpretes se inclina por la de Diógenes Laercio. Aceptada la cronología de Diógenes Laercio, sería contemporáneo de Heráclito.\n\nComo dijimos, era oriundo de la ciudad de Elea, una colonia focense (es decir, de origen jónico) establecida en la costa occidental de la Magna Grecia, en el actual territorio de Italia. Según Heródoto, los focenses se apoderaron de una ciudad llamada Hyele, sobre la cual fundaron Elea. Los latinos la conocieron como Velia, y actualmente, Ascea, donde se puede visitar un sitio arqueológico con ruinas antiguas y medievales.\n\n### Estructura del poema\n\nNo está de más recordar que el orden que tenemos de los fragmentos de los presocráticos obedece a las decisiones de Diels y Kranz en base a estudios anteriores y a conclusiones propias. Por lo tanto, cuan",
+          "sha256": "d9f78ee94017c3be741bf88df9ad128a7f53c5d7c3238a7b4e3dfe1c42e76637",
+          "role": "bibliografia"
+        },
+        {
+          "id": "S2",
+          "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "line": 45,
+          "excerpt": "pregunta histórica que estamos tratando de responder.\n\n## **Introducción a la figura de Parménides**\n\nCuando Barnes, en el libro que mencionamos antes, aborda el tratamiento de Parménides de Elea compara su posición entre los físicos con la serpiente en el jardín del Edén, marcando, igual que Detienne, una ruptura con el resto de los físicos. Nietzsche da cuenta también de esto cuando afirma:\n\nHubo un día en que Parménides tuvo una idea singular que parece haber dejado sin valor a todas sus anteriores combinaciones. (*La filosofía trágica de los griegos*)\n\nVamos a retomar algunas cuestiones que vieron en la Clase de periodización y ampliar algunos puntos que nos interesan para la comprensión de la figura de Parménides.\n\nParménides formó parte de lo que hoy en día se conoce como grupo de los itálicos, y que en su momento estaba formado por una serie de filósofos que se sitúan geográficamente en la Magna Grecia, colonias griegas ubicadas en el actual territorio italiano. El otro grupo, el de los milesios, estaba ubicado en Jonia, en Asia Menor. Más allá de esta diferencia geográfica, milesios e itálicos se diferenciaron por tener intereses distintos. Tenían, por cierto, un suelo común: todos ellos pertenecen a una etapa que podríamos denominar de transición entre el mito y el *lógos*, es decir entre las estructuras explicativas narrativas y aquellas que ofrecen argumentos, es decir un encadenamiento entre premisas y conclusión, que sigue un cierto orden que podríamos denominar “lógico”, si tomamos el término en sentido amplio y no técnico, porque ni la lógica se había inventado todavía ni los argumentos que ofrecen son, en general, deductivos.\n\nEl interés de los milesios parece haber estado centrado en la búsqueda de un principio (*arché*) de la naturaleza (*phýsis*) que funcione como un fundamento último de todo el cosmos, y que permita, precisamente, que el todo conforme un cosmos, es decir, un universo ordenado. La elección que Tales realiza por el agua, Anaxímenes por el aire y Anaximandro por una suerte de principio indeterminado, el *ápeiron*, que no es ninguno de los cuatro elementos de la física antigua (aire, agua, fuego y tierra), fue interpretado, en *Metafísica* I, por Aristóteles, en términos de una causalidad material. La noción de materia es aristotélica y tiene una historia fascinante que llega hasta nuestros días. Sin embargo, esa terminología aristotélica no parece cuadrar bien del todo con lo que encontramos en los textos, ya que el fundamento de la elección de los milesios parece haber estado en el carácter dinámico de los principios el",
+          "sha256": "d9f78ee94017c3be741bf88df9ad128a7f53c5d7c3238a7b4e3dfe1c42e76637",
+          "role": "bibliografia"
+        },
+        {
+          "id": "S3",
+          "path": "cursada/teorico-practico/2026-09-03/teorico-practico_gorgias_tratado_sobre_el_no_ser.md",
+          "line": 1,
+          "excerpt": "# Historia Antigua de la Filosofía\n\n## Datos de la clase\n\n| Campo | Información |\n|-------|-------------|\n| Fecha | 2026-09-03 |\n| Docente |  |\n| Tipo de clase | teórico-práctica |\n| Unidad | Gorgias: Tratado Sobre el No-Ser; Encomio de Helena; Defensa de Palamedes. Presocráticos relevantes: Demócrito, Protágoras. |\n| Bibliografía | Textos y testimonios empleados en la clase: Platón (testimonios y diálogos: especialmente *Gorgias* y menciones a Protágoras), Sexto Empírico (resumen del tratado de Gorgias), Aristóteles (testimonios). Referencias históricas: Tucídides, Plutarco (menciones a Heráclito). |\n| Link a la ficha |  |\n\n---\n\n# Problema histórico-filosófico\n\n¿Cómo se transforman las categorías tradicionales de la filosofía presocrática (ontología del ser, criterio de verdad, relación entre palabra y realidad) cuando el movimiento sofístico —y en particular Gorgias— desplaza el eje del problema desde una ontología monística (Parménides) hacia una \"logología\" que hace del lógos (discurso/palabra) el principio operante? La clase reconstruye cómo Gorgias usa y subvierte procedimientos eleáticos para poner en crisis la noción de ser, la posibilidad del conocimiento y la comunicabilidad del saber, y cómo ese movimiento se enmarca en la polis: la retórica forense, la democracia, la transformación del espacio público en espectáculo discursivo.\n\n---\n\n# Objetivos de la clase\n\n- Comprender la reorientación del problema filosófico desde la ontología eleática hacia una logología sofística.\n- Identificar las tesis centrales del supuesto “Tratado sobre el no-ser” atribuido a Gorgias y reconstruir sus argumentos principales.\n- Contextualizar la producción sofística en la polis ateniense: función forense y política de la retórica.\n- Comparar las respuestas de Demócrito y Protágoras frente a la radicalidad eleática.\n- Analizar la transmisión textual y las limitaciones de las fuentes (Platón, Sexto Empírico, Aristóteles).\n- Reconocer errores interpretativos frecuentes al leer a Gorgias con categorías modernas o con la única lupa platónica.\n- Preparar la lectura dirigida del extracto de Sexto Empírico y del Encomio de Helena en la próxima clase.\n\n---\n\n# Línea histórica (sintética)\n\n- Presocráticos tempranos (Milesios, Anaximandro, Heráclito): problemas sobre physis, devenir y unidad/multiplicidad.\n- Parménides / Eleáticos: monismo radical; tesis: “lo que es” no puede no ser; rechazo del devenir; uso del lógos para sostener una ontología del Ser.\n- Sofistas (siglo V a.C., contexto ateniense): Protágoras, Gorgias — desplazamiento hacia problemas de lenguaje, persuasión y ",
+          "sha256": "85891a78eaa242d1f2975b0a8ed9da2307e703d5a90ca009e19cd764c3b0fa96",
+          "role": "cursada"
+        },
+        {
+          "id": "S4",
+          "path": "bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md",
+          "line": 221,
+          "excerpt": "eaparece en el fragmento 94, asociada a la idea de medida (*métron*):\n\n## DK 22B94\n\nEl sol no transgredirá sus medidas (*métra*), si no, las Erinias, ayudantes de Díke, lo pondrán en descubierto.\n\nAquí Heráclito describe las consecuencias de una hipotética transgresión del orden, una extralimitación por parte del sol, que destruiría el ordenamiento natural y sería sancionado por Dike, la Justicia, en este caso a través de sus auxiliares, las Erinias, que representan la venganza contra la transgresión moral. La mención de Díke indica que no se trata de una venganza ciega. Díke es una personificación de la justicia cósmica que en este caso asegura la regularidad del ciclo de los días y las noches. En este punto Heráclito es fiel al pensamiento presocrático, que introduce el concepto de Dike cósmica, ampliando el alcance de la diosa Justicia, que Hesíodo limitaba al mundo humano. Esta ampliación es parte de la tendencia presocrática a dar cuenta del mundo natural mediante conceptos tomados del mundo humano. La función de medida está ligada, entonces, a la función punitiva propia de Dike, solo que Heráclito, si nos fijamos bien, no estaría aludiendo a infracciones que se produzcan realmente. Más bien excluye la posibilidad de tales excesos señalando que ello acarrearía la consiguiente represión y punición de las Erinias. O sea, cualquier tentativa de violación de las leyes de la naturaleza sería anulada por la necesidad inquebrantable del orden natural. Acortar la vida del opuesto constituiría una afrenta, siendo que deben equilibrarse y, en el caso de los opuestos día-noche, alternarse regularmente, siguiendo estas \"medidas\" custodiadas por Dike y sus ministras, que personificarían la necesidad inviolable de la ley natural.\n\nEn consonancia con esta importancia de la medida, el fragmento 43 invita a combatir la desmesura (*hýbris*):\n\n#### DK 22B43\n\nLa desmesura debe ser apagada más que un incendio.\n\n\n\n<p class=\"ocr-page\" style=\"text-align:right\"><strong style=\"color:#0072bb\">10</strong></p>\n\n\n\nEsta mención del incendio como imagen de esta desmesura que hay que combatir, nos lleva a la imagen del fuego.\n\n## **Los fragmentos sobre el fuego**\n\nCuando vieron la periodización de la filosofía antigua se mencionó la búsqueda del principio, la *arkhé*, de los filósofos milesios: Tales de Mileto lo había identificado con el agua, Anaxímenes con el aire, Anaximandro con lo ilimitado. Como dijimos al inicio de la clase pasada, Aristóteles sostiene que Heráclito habría hecho lo propio con el fuego, pero no todos están de acuerdo con esta interpretación.\n\nSiguiendo a Ari",
+          "sha256": "e9f29bdd582b39289642c04e88589b90dd1d0beb00bd53c78849ad95cd0c6e52",
+          "role": "bibliografia"
+        },
+        {
+          "id": "S5",
+          "path": "bibliografia/teorico/externos/pierre_aubenque/el_problema_del_ser_en_aristoteles.md",
+          "line": 861,
+          "excerpt": " su objeto es el más claro y exacto de todos, y hay una filosofía humana, demasiado humana, que, moviéndose inicialmente en el plano de nuestras cosas cotidianas, no puede mantener con los primeros principios esa relación inmediata de evidencia que Aristóteles designa con la palabra *νόῦς*. Esa distorsión, esa distancia que se reconoce haber entre un conocimiento *en sí* y un conocimiento *para nosotros*, no era cosa nueva: el viejo Parménides la había ya usado como objeción contra Sócrates en el diálogo platónico que lleva su nombre. Las Ideas, establecidas por el *Cratilo*, en otro tiempo, como condiciones de posibilidad del conocimiento<sup>60</sup>, esto es, como las realidades mejor cognoscibles en sí, ¿no son de hecho las menos cognoscibles para nosotros, por no decir completamente incognoscibles? Si la ciencia es una relación, y los términos correlativos son necesariamente homogéneos, no habrá ciencia *para nosotros* de las cosas *en sí*, del mismo modo que el esclavo de nuestra propiedad no es esclavo de la Propiedad en sí<sup>61</sup>. Sino que así como el hombre sólo se relaciona con el hombre, y las Ideas con las Ideas, igualmente la Idea de la ciencia será ciencia de la Verdad en sí, y la ciencia que nos atañe (*παρ' ἡμῖν*) será ciencia de la verdad que nos atañe<sup>62</sup>. El viejo Parménides obtenía de este análisis la paradójica conclusión de que Dios no puede conocer las cosas que nos atañen<sup>63</sup>. En cuanto a Aristóteles, se conformará de buen grado con esa aparente impotencia: es propio de la naturaleza de la inteligencia divina el conocer sólo lo\n\nmás divino, y el conocimiento de las cosas que nos atañen sería para ella un cambio peyorativo<sup>64</sup>. En contrapartida, Aristóteles se mostrará muy sensible al aspecto inverso de la paradoja: ¿cómo es posible que la ciencia más exacta<sup>65</sup>, o sea la ciencia de lo más patente (*φανερόν*)<sup>66</sup>, nos resulte la más oculta? ¿Cómo lo más cognoscible en sí es lo menos cognoscible para nosotros?<sup>67</sup>.\n\nA esta aporía algunos textos platónicos podían proporcionar cierta respuesta. Si bien la luz del sol es la que hace posible toda visión<sup>68</sup>, produce en principio el efecto inverso, deslumbrando al que sale de la oscuridad<sup>69</sup>: entre la maravillosa claridad de las verdades inteligibles y su percepción por la mirada humana, se interpondría ese fallo temporal que impide a la vista reconocer su verdadero objeto. Aristóteles reasumirá tal explicación en un texto del libro α, que nos parece testimoniar una fase aún platónica de su pensamiento<sup>70<",
+          "sha256": "c5e4ed34c5462805536291cb04933df4f5965e12d27b71b20d33f90457704eb2",
+          "role": "bibliografia"
+        },
+        {
+          "id": "S6",
+          "path": "bibliografia/teorico/externos/platon/dialogos_iii.md",
+          "line": 2403,
+          "excerpt": "gaselo y no lo descuides<sup>[133]</sup>. <sup>b</sup>\n\n—Así se hará —dijo Critón—. Mira si quieres algo más.\n\nPero a esta pregunta ya no respondió, sino que al poco rato tuvo un estremecimiento, y el hombre lo descubrió, y él tenía rígida la mirada. Al verlo, Critón le cerró la boca y los ojos.\n\nÉste fue el fin, Equécrates, que tuvo nuestro amigo, el mejor hombre, podemos decir nosotros, de los que entonces conocimos, y, en modo muy destacado, el más inteligente y más justo. <sup>c</sup>\n\n\n\n<p class=\"ocr-page\" style=\"text-align:right\"><strong style=\"color:#0072bb\">101</strong></p>\n\n\n\n# **BANQUETE**\n\n![](.assets/dialogos_iii/_page_100_Picture_1.jpeg)\n\n\n\n<p class=\"ocr-page\" style=\"text-align:right\"><strong style=\"color:#0072bb\">102</strong></p>\n\n\n\n# INTRODUCCIÓN\n\n## 1. *Naturaleza y originalidad del diálogo*\n\nEl *Banquete*<sup>[1]</sup> ha sido calificado por la inmensa mayoría de sus estudiosos como la obra maestra de Platón y la perfección suma de su arte. Es posiblemente el diálogo platónico más ameno y el más identificado con el espíritu de su tiempo. Es también la más poética de todas las realizaciones platónicas, en la que difícilmente los aspectos literarios pueden separarse de la argumentación filosófica, lo que hace que nos encontremos ante uno de los escritos en prosa más completos de toda la Antigüedad y una de las más importantes obras literarias de toda la literatura universal. En este diálogo, literatura y filosofía son justamente la misma cosa: una composición original en la que la filosofía toma cuerpo en la realidad, mientras que la visión de la realidad es enteramente transformada por la filosofía<sup>[2]</sup>. Combina la pintura de las situaciones rica en detalles y la expresión de los problemas filosóficos más difíciles con el más alto refinamiento composicional. Tal vez por ser el diálogo de Platón más brillante es precisamente el que peor entendido ha sido de todos sus escritos. Esta cadena de malos entendidos la inició ya Jenofonte, quien veía en nuestro diálogo un tratado de la pasión amorosa, y de ahí que en su obra homónima se proponga elogiar los placeres de la vida matrimonial<sup>[3]</sup>.\n\nEl *Banquete* pertenece al período medio o de madurez de la producción platónica, junto con el *Menón*, *Fedón*, *Fedro* y *República*, período que suele calificarse de «diálogos ideológicos<sup>[4]</sup>», en los que se supera la mera evocación de la filosofía socrática y se aborda la naturaleza ontológica de las diversas Ideas (alma, belleza, amor, Estado, educación, etc.). Son diálogos centrados en la búsqueda de definiciones, en los q",
+          "sha256": "c37fea58384b86a7706a82975b142bde2d080e325d531211e3d082c46444a598",
+          "role": "bibliografia"
+        }
+      ],
+      "program_hash": "3c9390ad75b5ea76144d81a135fff3a3678eb63cfd6386b1445f417387f25398",
+      "conditions": {
+        "assistance": "unknown",
+        "answer_seen": false
+      },
+      "answer_mode": "written",
+      "generation_version": 5,
+      "generation_hash": "12d930bdb52d50f644b3b0dbd061db9f701fc72c01517ebef29f29c5ce14bfc8",
+      "model": "gpt-5-mini",
+      "plan_id": "",
+      "simulation_id": "",
+      "simulation_slot": 0,
+      "origin": "audio",
+      "audio_part": 3,
+      "id": "97755fee-53d9-4f24-8fca-23032eb5ea92",
+      "repo": "12001",
+      "course": "Historia Antigua",
+      "created_at": "2026-09-06T21:42:49.523312+00:00",
+      "status": "pending",
+      "complexity": 3,
+      "complexity_label": "Nivel parcial",
+      "program_path": "administracion/programa/programa_2026.pdf",
+      "source_path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+      "example_exam_paths": [
+        "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
+        "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
+      ],
+      "focus": "Recuperación del fragmento escuchado",
+      "topic": "Naturaleza y periodización de los escritos platónicos",
+      "source_basis": "AUDIO: bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md (fragmento audio línea 1 y pasajes sobre la distinción entre discurso verdadero y verosímil)",
+      "question": "Escuchado el fragmento provisto, reconstruya con sus propias palabras la distinción central que, según el texto, Parménides establece entre los dos discursos que ofrece en su Poema (indique sus caracteres y estatus epistemológico). Luego, decida brevemente si el fragmento presenta a Parménides como una continuación o como una innovación radical respecto de los filósofos milesios; fundamente su decisión con una razón tomada del audio.",
+      "expected_points": [
+        "Definición clara de las dos modalidades discursivas: (i) lógos acerca del ser calificado de “verdadero” y “persuasivo” y (ii) discurso físico acerca de la naturaleza calificado de “verosímil” o “probable”.",
+        "Caracterización epistemológica: el primero presenta rasgos de inmutabilidad/objetividad (ser conceptualizado como ‘bien redondeado’, imperturbable); el segundo tiene estatus menor, aporta explicaciones sobre fenómenos naturales pero no aspira a la misma certeza.",
+        "Conexión textual: mención de que la originalidad de Parménides radica en la conceptualización del ser y en priorizar un lógos sobre el ser frente a un lógos físico probable.",
+        "Toma de posición justificada sobre continuidad vs. innovación: elección clara (continuación, innovación o combinación) con una razón extraída del audio (por ejemplo, que la parte física es ‘verosímil’ mientras que la exposición sobre el ser es ‘verdadera’, o que comparte con los milesios el interés por la phýsis pero cambia el estatuto epistemológico)."
+      ],
+      "ideal_answer": "El fragmento distingue dos discursos en el Poema de Parménides: (i) un lógos sobre el ser, presentado como «verdadero» y «persuasivo» —una exposición sobre lo que es, de carácter estable e inmutable, que aspira a objetividad—; y (ii) un discurso sobre la naturaleza o los principios físicos, que la diosa califica como «verosímil» o «probable», es decir, una explicación de los fenómenos que no alcanza la misma certeza epistemológica que el primero. En cuanto a la relación con los milesios, el fragmento sugiere tanto continuidad como innovación: continuidad en la medida en que Parménides también dedica parte de su poema a cuestiones de phýsis (como hacían los milesios), pero innovación decisiva en que convierte en central un lógos metafísico sobre el ser que tiene estatus epistemológico superior al discurso físico; por tanto, es más plausible leerlo como una transformación (innovación) del interés presocrático: mantiene el tema de la naturaleza pero cambia su estatus frente a la búsqueda de una verdad rigurosa sobre el ser."
+    },
+    {
+      "learning_version": 1,
+      "learning_hash": "28ea62ae26d98ea14d0378fe0c97a68f68bc1e704df2274adf3138f9f422f930",
+      "topic_id": "u2-c",
+      "skill_id": "explain",
+      "skill_label": "Explicar",
+      "profile_id": "oral",
+      "profile_label": "Oral y repreguntas",
+      "profile_instruction": "Exposición oral espontánea. Admitir reiteraciones, autocorrecciones y errores plausibles de transcripción sin penalizar. Pedir una operación acotada; la repregunta debe responder al argumento concreto del estudiante, sin exigir una conferencia.",
+      "time_budget": 2,
+      "parent_id": "",
+      "retry_kind": "",
+      "evidence": [
+        {
+          "id": "AUDIO",
+          "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "line": 1,
+          "role": "fragmento del audio cacheado",
+          "sha256": "4f8b37eb87eaed376cd8bd583cc4abe34e43eefef3b90b09d489aa4dbf82516d",
+          "excerpt": "Según Cordero (2005:29-30): Parménides echa mano de todos los recursos didácticos que tiene a su alcance: imágenes alegóricas, persuasión, demostración por el absurdo. Es sumamente sugestivo el hecho de que, a pesar de la superioridad intelectual del maestro (es decir, la diosa), el criterio de autoridad, así como toda pretendida “revelación”, estén ausentes del Poema. En el relato el carro es conducido por las doncellas Helíades, es decir, hijas del Sol, lo cual ha dado lugar, como todos los elementos de este relato mítico, a diferentes interpretaciones. Está bastante extendida la lectura según la cual el viaje se realiza desde"
+        }
+      ],
+      "program_hash": "3c9390ad75b5ea76144d81a135fff3a3678eb63cfd6386b1445f417387f25398",
+      "conditions": {
+        "assistance": "unknown",
+        "answer_seen": false,
+        "elapsed_seconds": 259,
+        "confidence": null
+      },
+      "answer_mode": "oral",
+      "generation_version": 5,
+      "generation_hash": "12d930bdb52d50f644b3b0dbd061db9f701fc72c01517ebef29f29c5ce14bfc8",
+      "model": "gpt-5-mini",
+      "plan_id": "",
+      "simulation_id": "",
+      "simulation_slot": 0,
+      "origin": "audio",
+      "audio_part": -1,
+      "audio_round": {
+        "id": "9df0ff19-06de-45c7-bf5d-dcf546a1144d",
+        "start": 35,
+        "end": 37,
+        "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+        "sha256": "4f8b37eb87eaed376cd8bd583cc4abe34e43eefef3b90b09d489aa4dbf82516d",
+        "version": 2,
+        "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
+        "evaluation_instruction": "Esta es recuperación oral inmediata tras escuchar un fragmento de libro, no un examen acumulativo. Evaluá sólo lo preguntado y sustentado por AUDIO. Usá la rúbrica oral compartida con exigencia proporcional a una exposición espontánea de 1–2 minutos: reconocé aciertos, dificultades conceptuales reales y una mejora concreta. No penalices dicción, repeticiones ni errores plausibles de transcripción; pedí aclaración si el sentido esencial es incierto. No exijas información externa ni detalles de memoria no solicitados."
+      },
+      "id": "794d1a9b-c657-4266-a8d9-c0053fa524a3",
+      "repo": "12001",
+      "course": "Historia Antigua",
+      "created_at": "2026-09-06T22:10:12.527974+00:00",
+      "status": "evaluated",
+      "complexity": 3,
+      "complexity_label": "Nivel parcial",
+      "program_path": "administracion/programa/programa_2026.pdf",
+      "source_path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+      "example_exam_paths": [
+        "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
+        "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
+      ],
+      "focus": "Comprensión oral del tramo escuchado",
+      "topic": "Parménides",
+      "source_basis": "Ficha de clase (Cordero 2005:29-30) — fragmento de audio proporcionado",
+      "question": "Tras una única escucha, explique con sus propias palabras la tesis central que Cordero atribuye al Poema de Parménides en el tramo escuchado: ¿qué recursos didácticos usa el autor y cuál es la paradoja que Cordero subraya respecto de la figura divina que guía el relato?",
+      "expected_points": [
+        "Mencionar los tres recursos enumerados: imágenes alegóricas, persuasión y demostración por el absurdo (reductio).",
+        "Señalar que, pese a la elevación intelectual de la figura guía (la diosa), el poema carece de apelación explícita al criterio de autoridad o de una revelación doctrinal.",
+        "Explicar brevemente la paradoja: uso de figura divina como marco mítico pero ausencia de justificación basada en mera autoridad, lo que enfatiza el carácter argumentativo del poema."
+      ],
+      "ideal_answer": "Cordero sostiene que el Poema emplea variados recursos didácticos —imágenes alegóricas, estrategias persuasivas y demostraciones por el absurdo— para enseñar. Lo llamativo, destaca el autor, es que aunque la voz que conduce el discurso es una diosa (una figura intelectualmente superior), el texto no se apoya en la autoridad ni en una revelación: la divinidad sirve como marco narrativo, pero no sustituye la argumentación. Esa tensión —usar lo mítico sin delegar la validez en la autoridad divina— muestra que Parménides quiere persuadir mediante argumentos, no imponer una verdad por decreto divino.",
+      "audio_slot": 0,
+      "answer": "lala",
+      "answered_at": "2026-09-06T22:14:42.202401+00:00",
+      "score": null,
+      "evidence_status": "insufficient",
+      "findings": [
+        {
+          "kind": "scope",
+          "message": "No nombra ni explica los tres recursos didácticos que Cordero enumera.",
+          "evidence_id": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "evidence_quote": "Parménides echa mano de todos los recursos didácticos que tiene a su alcance: imágenes alegóricas, persuasión, demostración por el absurdo.",
+          "citation_verified": false
+        },
+        {
+          "kind": "uncertain",
+          "message": "No señala la observación central sobre la figura divina: que, pese a su superioridad intelectual, el poema no apela al criterio de autoridad ni a una revelación.",
+          "evidence_id": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "evidence_quote": "Es sumamente sugestivo el hecho de que, a pesar de la superioridad intelectual del maestro (es decir, la diosa), el criterio de autoridad, así como toda pretendida “revelación”, estén ausentes del Poema.",
+          "citation_verified": false
+        }
+      ],
+      "next_step": "En la recuperación oral, diga en voz clara y seguida: 1) \"Cordero distingue imágenes alegóricas, persuasión y demostración por el absurdo\"; 2) \"aunque la guía es una diosa, el poema no apela al criterio de autoridad ni a una revelación\"; 3) una frase que explique la paradoja (p. ej. 'usa lo mítico sin delegar la validez en la autoridad divina, enfatizando la argumentación').",
+      "essential": "Decir los tres recursos y afirmar la ausencia de apelación a la autoridad divina.",
+      "solid": "Explicar brevemente por qué constituye una paradoja: figura divina como marco mítico pero ausencia de justificación basada en mera autoridad.",
+      "excellent": "Añadir una frase que conecte esto con la intención pedagógica del poema: persuadir por argumentos y no imponer por decreto divino.",
+      "evaluation_version": 5,
+      "evaluation_hash": "7d43fe4309fe7e9e433a7ef89dc453b55f25842ab7990022be597c75437ce8c7",
+      "evaluation_model": "gpt-5-mini",
+      "verdict": "No responde la consigna",
+      "review": "La respuesta no presenta contenido relevante (solo \"lala\"). No identifica los recursos didácticos ni explica la paradoja señalada por Cordero; no hay desarrollo ni fundamentación mínima.",
+      "strengths": [],
+      "omissions": [
+        "No menciona los tres recursos didácticos (imágenes alegóricas, persuasión, reductio).",
+        "No señala la ausencia del criterio de autoridad/revelación pese a la figura divina.",
+        "No expone ni explica la paradoja entre marco mítico y carácter argumentativo del poema."
+      ],
+      "correction": "Reformular en 2–3 frases: (1) nombrar los tres recursos didácticos que Cordero atribuye al Poema; (2) afirmar que la voz guía es una diosa intelectualmente superior; (3) explicar la paradoja: la diosa sirve como marco mítico pero no impone la verdad por autoridad; el poema busca convencer mediante argumentos, no revelación."
+    },
+    {
+      "learning_version": 1,
+      "learning_hash": "28ea62ae26d98ea14d0378fe0c97a68f68bc1e704df2274adf3138f9f422f930",
+      "topic_id": "u2-c",
+      "skill_id": "explain",
+      "skill_label": "Explicar",
+      "profile_id": "oral",
+      "profile_label": "Oral y repreguntas",
+      "profile_instruction": "Exposición oral espontánea. Admitir reiteraciones, autocorrecciones y errores plausibles de transcripción sin penalizar. Pedir una operación acotada; la repregunta debe responder al argumento concreto del estudiante, sin exigir una conferencia.",
+      "time_budget": 2,
+      "parent_id": "",
+      "retry_kind": "",
+      "evidence": [
+        {
+          "id": "AUDIO",
+          "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "line": 1,
+          "role": "fragmento del audio cacheado",
+          "sha256": "4f8b37eb87eaed376cd8bd583cc4abe34e43eefef3b90b09d489aa4dbf82516d",
+          "excerpt": "Según Cordero (2005:29-30): Parménides echa mano de todos los recursos didácticos que tiene a su alcance: imágenes alegóricas, persuasión, demostración por el absurdo. Es sumamente sugestivo el hecho de que, a pesar de la superioridad intelectual del maestro (es decir, la diosa), el criterio de autoridad, así como toda pretendida “revelación”, estén ausentes del Poema. En el relato el carro es conducido por las doncellas Helíades, es decir, hijas del Sol, lo cual ha dado lugar, como todos los elementos de este relato mítico, a diferentes interpretaciones. Está bastante extendida la lectura según la cual el viaje se realiza desde"
+        }
+      ],
+      "program_hash": "3c9390ad75b5ea76144d81a135fff3a3678eb63cfd6386b1445f417387f25398",
+      "conditions": {
+        "assistance": "unknown",
+        "answer_seen": false,
+        "elapsed_seconds": 95,
+        "confidence": null
+      },
+      "answer_mode": "oral",
+      "generation_version": 5,
+      "generation_hash": "12d930bdb52d50f644b3b0dbd061db9f701fc72c01517ebef29f29c5ce14bfc8",
+      "model": "gpt-5-mini",
+      "plan_id": "",
+      "simulation_id": "",
+      "simulation_slot": 0,
+      "origin": "audio",
+      "audio_part": -1,
+      "audio_round": {
+        "id": "9df0ff19-06de-45c7-bf5d-dcf546a1144d",
+        "start": 35,
+        "end": 37,
+        "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+        "sha256": "4f8b37eb87eaed376cd8bd583cc4abe34e43eefef3b90b09d489aa4dbf82516d",
+        "version": 2,
+        "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
+        "evaluation_instruction": "Esta es recuperación oral inmediata tras escuchar un fragmento de libro, no un examen acumulativo. Evaluá sólo lo preguntado y sustentado por AUDIO. Usá la rúbrica oral compartida con exigencia proporcional a una exposición espontánea de 1–2 minutos: reconocé aciertos, dificultades conceptuales reales y una mejora concreta. No penalices dicción, repeticiones ni errores plausibles de transcripción; pedí aclaración si el sentido esencial es incierto. No exijas información externa ni detalles de memoria no solicitados."
+      },
+      "id": "26888c10-d74d-4510-8869-ad69518b360d",
+      "repo": "12001",
+      "course": "Historia Antigua",
+      "created_at": "2026-09-06T22:10:12.528038+00:00",
+      "status": "evaluated",
+      "complexity": 3,
+      "complexity_label": "Nivel parcial",
+      "program_path": "administracion/programa/programa_2026.pdf",
+      "source_path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+      "example_exam_paths": [
+        "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
+        "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
+      ],
+      "focus": "Comprensión oral del tramo escuchado",
+      "topic": "Parménides",
+      "source_basis": "Ficha de clase (Cordero 2005:29-30) — fragmento de audio proporcionado",
+      "question": "Comente la función del motivo alegórico del carro y de las Helíades (hijas del Sol), tal como aparece en el fragmento: ¿qué papel cumplen estas imágenes en la didáctica del poema y qué consecuencia interpretativa inmediata menciona el autor del audio?",
+      "expected_points": [
+        "Describir brevemente la imagen (el carro conducido por las Helíades) tal como la presenta el fragmento.",
+        "Explicar cómo esas imágenes funcionan como recurso didáctico —marco narrativo, evocación mítica, guía para la enseñanza— y conectarlas con la persuasión y la ejemplificación.",
+        "Indicar la consecuencia interpretativa señalada en el audio: que dicho motivo ha dado lugar a distintas interpretaciones y que existe una lectura extendida sobre la dirección/recorrido del viaje (mencionar que el audio inicia esa lectura)."
+      ],
+      "ideal_answer": "El fragmento destaca el motivo del carro conducido por las Helíades (hijas del Sol) como un elemento alegórico del proemio. Estas imágenes actúan como herramienta didáctica: ofrecen un marco mítico que hace sensible y memorable la lección, sirven para encuadrar la transmisión del saber y facilitan la persuasión sin recurrir a la simple autoridad. El autor señala además que, como todos los elementos míticos del relato, el motivo del carro ha sido objeto de interpretaciones diversas; en particular existe —según el audio— una lectura bastante extendida que interpreta el viaje en términos de una dirección o recorrido específico (el fragmento inicia esa lectura).",
+      "audio_slot": 1,
+      "answer": "No lo sé.",
+      "answered_at": "2026-09-06T22:16:40.620043+00:00",
+      "score": null,
+      "evidence_status": "insufficient",
+      "findings": [
+        {
+          "kind": "uncertain",
+          "message": "El estudiante no propone ninguna afirmación sobre la imagen ni su función didáctica; no responde la consigna.",
+          "evidence_id": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "evidence_quote": "En el relato el carro es conducido por las doncellas Helíades, es decir, hijas del Sol, lo cual ha dado lugar, como todos los elementos de este relato mítico, a diferentes interpretaciones.",
+          "citation_verified": false
+        },
+        {
+          "kind": "uncertain",
+          "message": "No se menciona la función didáctica señalada en el fragmento (recursos didácticos: imágenes alegóricas, persuasión, demostración por el absurdo).",
+          "evidence_id": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "evidence_quote": "Parménides echa mano de todos los recursos didácticos que tiene a su alcance: imágenes alegóricas, persuasión, demostración por el absurdo.",
+          "citation_verified": false
+        },
+        {
+          "kind": "scope",
+          "message": "No se indica la consecuencia interpretativa mencionada en el audio (diversidad de interpretaciones y la lectura extendida sobre la dirección/recorrido del viaje).",
+          "evidence_id": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "evidence_quote": "Está bastante extendida la lectura según la cual el viaje se realiza desde",
+          "citation_verified": false
+        }
+      ],
+      "next_step": "Reformular en voz alta o por escrito en 1–2 minutos: «El fragmento presenta un carro conducido por las doncellas Helíades, hijas del Sol. El motivo actúa como recurso didáctico: ofrece un marco mítico y alegórico que hace la lección más sensible y persuasiva, encuadrando y ejemplificando la transmisión del saber sin recurrir a mera autoridad. El autor indica que este motivo ha generado diversas interpretaciones y señala una lectura extendida que interpreta el viaje en términos de una dirección o recorrido específico.»",
+      "essential": "Para aprobar mínimamente hace falta: identificar la imagen (carro/Helíades), explicar su papel didáctico básico (marco mítico/persuasión) y mencionar la consecuencia interpretativa apuntada en el audio (múltiples interpretaciones y una lectura sobre la dirección del viaje).",
+      "solid": "Una respuesta sólida añade: conexión clara entre recurso alegórico y métodos didácticos mencionados en el fragmento (imágenes alegóricas, persuasión, demostración por el absurdo) y enuncia explícitamente que el audio inicia la lectura sobre la dirección del viaje.",
+      "excellent": "Respuesta excelente articula con precisión la descripción, muestra cómo el motivo funciona simultáneamente como marco narrativo, guía pedagógica y ejemplo persuasivo, y explica por qué esto abre lecturas interpretativas distintas, citando la formulación exacta del audio sobre la lectura extendida del recorrido.",
+      "evaluation_version": 5,
+      "evaluation_hash": "7d43fe4309fe7e9e433a7ef89dc453b55f25842ab7990022be597c75437ce8c7",
+      "evaluation_model": "gpt-5-mini",
+      "verdict": "Insuficiente: no responde la consigna",
+      "review": "La respuesta no responde la pregunta (\"No lo sé.\"). No hay intento de describir la imagen, explicar su función didáctica ni señalar la consecuencia interpretativa mencionada en el audio. Se requiere una reformulación breve que atienda los tres puntos orientativos.",
+      "strengths": [],
+      "omissions": [
+        "Descripción breve de la imagen: el carro conducido por las Helíades (hijas del Sol).",
+        "Explicación de la función didáctica: marco mítico, recurso alegórico que hace sensible y memorable la lección, encuadre de la transmisión del saber y vinculación con persuasión/ejemplificación.",
+        "Indicación de la consecuencia interpretativa señalada en el audio: el motivo ha suscitado diversas interpretaciones y existe una lectura extendida sobre la dirección/recorrido del viaje (el audio inicia esa lectura)."
+      ],
+      "correction": "Escribe un breve párrafo (3–5 frases) que cumpla los tres requisitos: 1) describa la imagen (carro conducido por las Helíades, hijas del Sol), 2) explique cómo funciona como recurso didáctico (marco mítico, persuasión y ejemplificación), y 3) indique la consecuencia interpretativa señalada en el audio (diversas interpretaciones y la lectura extendida sobre la dirección/recorrido del viaje)."
+    },
+    {
+      "learning_version": 1,
+      "learning_hash": "28ea62ae26d98ea14d0378fe0c97a68f68bc1e704df2274adf3138f9f422f930",
+      "topic_id": "u2-c",
+      "skill_id": "explain",
+      "skill_label": "Explicar",
+      "profile_id": "oral",
+      "profile_label": "Oral y repreguntas",
+      "profile_instruction": "Exposición oral espontánea. Admitir reiteraciones, autocorrecciones y errores plausibles de transcripción sin penalizar. Pedir una operación acotada; la repregunta debe responder al argumento concreto del estudiante, sin exigir una conferencia.",
+      "time_budget": 2,
+      "parent_id": "",
+      "retry_kind": "",
+      "evidence": [
+        {
+          "id": "AUDIO",
+          "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "line": 1,
+          "role": "fragmento del audio cacheado",
+          "sha256": "4f8b37eb87eaed376cd8bd583cc4abe34e43eefef3b90b09d489aa4dbf82516d",
+          "excerpt": "Según Cordero (2005:29-30): Parménides echa mano de todos los recursos didácticos que tiene a su alcance: imágenes alegóricas, persuasión, demostración por el absurdo. Es sumamente sugestivo el hecho de que, a pesar de la superioridad intelectual del maestro (es decir, la diosa), el criterio de autoridad, así como toda pretendida “revelación”, estén ausentes del Poema. En el relato el carro es conducido por las doncellas Helíades, es decir, hijas del Sol, lo cual ha dado lugar, como todos los elementos de este relato mítico, a diferentes interpretaciones. Está bastante extendida la lectura según la cual el viaje se realiza desde"
+        }
+      ],
+      "program_hash": "3c9390ad75b5ea76144d81a135fff3a3678eb63cfd6386b1445f417387f25398",
+      "conditions": {
+        "assistance": "unknown",
+        "answer_seen": false
+      },
+      "answer_mode": "oral",
+      "generation_version": 5,
+      "generation_hash": "12d930bdb52d50f644b3b0dbd061db9f701fc72c01517ebef29f29c5ce14bfc8",
+      "model": "gpt-5-mini",
+      "plan_id": "",
+      "simulation_id": "",
+      "simulation_slot": 0,
+      "origin": "audio",
+      "audio_part": -1,
+      "audio_round": {
+        "id": "9df0ff19-06de-45c7-bf5d-dcf546a1144d",
+        "start": 35,
+        "end": 37,
+        "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+        "sha256": "4f8b37eb87eaed376cd8bd583cc4abe34e43eefef3b90b09d489aa4dbf82516d",
+        "version": 2,
+        "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
+        "evaluation_instruction": "Esta es recuperación oral inmediata tras escuchar un fragmento de libro, no un examen acumulativo. Evaluá sólo lo preguntado y sustentado por AUDIO. Usá la rúbrica oral compartida con exigencia proporcional a una exposición espontánea de 1–2 minutos: reconocé aciertos, dificultades conceptuales reales y una mejora concreta. No penalices dicción, repeticiones ni errores plausibles de transcripción; pedí aclaración si el sentido esencial es incierto. No exijas información externa ni detalles de memoria no solicitados."
+      },
+      "id": "9a04e3de-7df9-48fc-b58e-bd55f67bcc19",
+      "repo": "12001",
+      "course": "Historia Antigua",
+      "created_at": "2026-09-06T22:10:12.528065+00:00",
+      "status": "pending",
+      "complexity": 3,
+      "complexity_label": "Nivel parcial",
+      "program_path": "administracion/programa/programa_2026.pdf",
+      "source_path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+      "example_exam_paths": [
+        "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
+        "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
+      ],
+      "focus": "Comprensión oral del tramo escuchado",
+      "topic": "Parménides",
+      "source_basis": "Ficha de clase (Cordero 2005:29-30) — fragmento de audio proporcionado",
+      "question": "Reconstruya y contraste brevemente las dos consecuencias epistemológicas que, según el fragmento, resultan de que Parménides recurra simultáneamente a la alegoría mítica y a procedimientos argumentativos (persuasión y reductio). ¿Qué diferencia establece esto con un discurso basado en la ‘revelación’ o la autoridad?",
+      "expected_points": [
+        "Indicar la primera consecuencia: la alegoría hace accesible y pedagógica la enseñanza (memoria, sentido simbólico).",
+        "Indicar la segunda consecuencia: el uso de persuasión y demostración implica que la validez busca sostenerse en argumentos, no en apelaciones a autoridad; por tanto el poema exige examen racional del contenido.",
+        "Contrastarla con un discurso que se apoya en revelación/autoridad: explicar que en ese caso la aceptación dependería de la figura autora, mientras que aquí la aceptación debería fundarse en la fuerza de la argumentación."
+      ],
+      "ideal_answer": "Del fragmento se pueden extraer dos consecuencias epistemológicas: primero, la alegoría mítica (carro, Helíades) cumple una función pedagógica y heurística: hace más comunicable y memorable el mensaje, orienta la atención del oyente hacia ciertas imágenes que organizan el contenido. Segundo, la presencia explícita de técnicas argumentativas —persuasión retórica y demostración por absurdo— muestra que la validez de lo que se dice no se pretende garantizada por la autoridad de la diosa sino por la consistencia argumental. A diferencia de un discurso basado en revelación o en la autoridad del emisor, aquí la audiencia está llamada a ser convencida mediante razones; la divinidad ofrece el marco simbólico, pero no escapa al escrutinio racional.",
+      "audio_slot": 2
     }
   ]
 }

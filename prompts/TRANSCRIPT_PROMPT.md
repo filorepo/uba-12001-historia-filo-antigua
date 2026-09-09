@@ -10,7 +10,7 @@ El resultado debe permitir que un estudiante reconstruya con fidelidad el desarr
 
 No es un resumen del libro ni una exposición enciclopédica. Es un apunte universitario de máxima calidad que funciona, ante todo, como una desgrabación bien formateada: elimina baches, silencios, repeticiones accidentales, muletillas e información administrativa ajena a la materia; no elimina desarrollo conceptual sustantivo.
 
-Variables opcionales: `{{COURSE_NAME}}`, `{{CLASS_DATE}}`, `{{CLASS_TYPE}}`, `{{TEACHER}}`, `{{BIBLIOGRAPHY}}`, `{{TRANSCRIPT}}`.
+Variables del generador: COURSE_NAME, CLASS_DATE, CLASS_TYPE, TEACHER, BIBLIOGRAPHY y TRANSCRIPT. Los marcadores se incluyen únicamente en sus campos de entrada al final para no duplicar la transcripción.
 
 ---
 
@@ -400,6 +400,16 @@ No agregar comentarios finales.
 **Prohibido** en el documento: párrafos o secciones sobre cómo se generó el apunte, «restricciones cumplidas», pipeline, Whisper, `sk`, o decisiones editoriales. Eso queda fuera del archivo.
 
 ---
+
+## Metadatos suministrados
+
+- Materia: {{COURSE_NAME}}
+- Fecha: {{CLASS_DATE}}
+- Tipo: {{CLASS_TYPE}}
+- Docente: {{TEACHER}}
+- Bibliografía identificada: {{BIBLIOGRAPHY}}
+
+Estos datos prevalecen sobre inferencias del reconocimiento de voz. Si un dato está vacío y no se identifica con seguridad en la clase, indicar «No identificado»; no inventarlo. La transcripción puede provenir de varias partes unidas de **una misma clase**: producir un único apunte coherente, conservar el orden y no inventar contenido en los cortes. No incluir esta instrucción ni detalles del procesamiento en el apunte.
 
 # Transcripción
 

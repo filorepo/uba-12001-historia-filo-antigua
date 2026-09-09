@@ -39,6 +39,221 @@
   ],
   "assignments": [
     {
+      "id": "platon-20260908-primaria",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "platon-20260908-segundo-parcial",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-728869-primaria",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-728869-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-728700-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-728700-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-728701-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico-practico/cordero_acerca_de_la_inexistencia_de_una_tercera_via.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-728701-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico-practico/cordero_acerca_de_la_inexistencia_de_una_tercera_via.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-728850-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-728850-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-728851-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico-practico/cassin_el_numero_de_las_vias.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-728851-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico-practico/cassin_el_numero_de_las_vias.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-729320-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-729397-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_3/brisson_sofistica.md",
+      "full": false,
+      "ranges": [
+        [
+          2,
+          15
+        ]
+      ]
+    },
+    {
+      "id": "campus-20260908-729530-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_i_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-729531-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-729532-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_3/kerferd_el_relativismo_sofistico.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-729533-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_3/bostock_protagoras.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-729603-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-729603-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-729605-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-729605-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-729610-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-729610-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "anti05-secundaria-introduccion-sofistica",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "anti05-secundaria-protagoras-i",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_i_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "anti05-secundaria-protagoras-ii",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "anti05-secundaria-kerferd",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_3/kerferd_el_relativismo_sofistico.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "anti05-secundaria-bostock",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_3/bostock_protagoras.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "anti05-secundaria-brisson",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_3/brisson_sofistica.md",
+      "full": false,
+      "ranges": [[2, 15]]
+    },
+    {
       "id": "94aabc84-0dd0-4546-a073-96d63d63b082",
       "tag_id": "secundaria",
       "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md",
@@ -178,7 +393,7 @@
     },
     {
       "id": "356d2e87-d6f2-42bf-9c14-5fae51d3fd9b",
-      "tag_id": "optativa",
+      "tag_id": "secundaria",
       "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.md",
       "full": false,
       "ranges": [
@@ -202,7 +417,7 @@
     },
     {
       "id": "40441039-eebe-48f7-b689-59ef4f527555",
-      "tag_id": "optativa",
+      "tag_id": "secundaria",
       "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md",
       "full": false,
       "ranges": [

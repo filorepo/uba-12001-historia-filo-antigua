@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "items": {
+    "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md": {
+      "state": "Leído",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md": {
+      "state": "Iniciado",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md": {
+      "state": "Iniciado",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md": {
+      "state": "Iniciado",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md": {
+      "state": "Leído",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md": {
+      "state": "Leído",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md": {
+      "state": "Iniciado",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_i_2026.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md": {
+      "state": "Iniciado",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md": {
+      "state": "Iniciado",
+      "priority": "★★"
+    },
+    "bibliografia/teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.md": {
+      "state": "Iniciado",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.md": {
+      "state": "Por leer",
+      "priority": "★"
+    },
+    "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md": {
+      "state": "Por leer",
+      "priority": "★★"
+    },
+    "bibliografia/teorico/externos/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.md": {
+      "state": "Por leer",
+      "priority": "★"
+    },
+    "bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_i.md": {
+      "state": "Por leer",
+      "priority": "★★"
+    },
+    "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md": {
+      "state": "Por leer",
+      "priority": "★★"
+    },
+    "bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md": {
+      "state": "Por leer",
+      "priority": "★★"
+    },
+    "bibliografia/teorico/externos/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.md": {
+      "state": "Por leer",
+      "priority": "★"
+    },
+    "bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/externos/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.md": {
+      "state": "Por leer",
+      "priority": "★"
+    },
+    "bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.md": {
+      "state": "Por leer",
+      "priority": "★"
+    },
+    "bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.md": {
+      "state": "Por leer",
+      "priority": "★"
+    },
+    "bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.md": {
+      "state": "Por leer",
+      "priority": "★"
+    },
+    "bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.md": {
+      "state": "Por leer",
+      "priority": "★★"
+    },
+    "bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    }
+  }
+}
