@@ -69,6 +69,8 @@ Fuente obligatoria del segundo parcial, prioridad ★★★, incorporada desde e
 Gorgias (03/09 y continuación del 07/09): las copias compartidas se guardan en `teorico/unidad_3/`:
 
 - Ficha de clase: Gorgias I (03/09/2026): [PDF](teorico/unidad_3/ficha_de_clase_gorgias_1_2026.pdf) · [MD](teorico/unidad_3/ficha_de_clase_gorgias_1_2026.md).
+- Ficha de clase: Gorgias II (07/09/2026): [PDF](teorico/unidad_3/ficha_de_clase_gorgias_2_2026.pdf) · [MD](teorico/unidad_3/ficha_de_clase_gorgias_2_2026.md).
+- Spangenberg, “Entre la poesía y la política: la retórica según Gorgias”, cap. VII, pp. 157–178: [PDF](teorico/unidad_3/2012_ps_capitulo_vii.pdf) · [MD](teorico/unidad_3/2012_ps_capitulo_vii.md).
 - Mársico, Argumentar por caminos extremos: [PDF](teorico/unidad_3/marsico_argumentar_por_caminos_extremos.pdf) · [MD](teorico/unidad_3/marsico_argumentar_por_caminos_extremos.md).
 - Breve esquema argumentativo del tratado Sobre el no ser de Gorgias: [PDF](teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.pdf) · [MD](teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.md).
 

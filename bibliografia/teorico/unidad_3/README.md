@@ -4,6 +4,11 @@ Material compartido de **teórico y teórico-práctico**, conservado en una úni
 
 ## Lecturas
 
+Ampliación del 09/09/2026: **Gorgias II** (ficha de la clase del 07/09, 15 páginas) y **Spangenberg, “Entre la poesía y la política: la retórica según Gorgias”** (capítulo VII, pp. impresas 157–178; páginas PDF 2–23, precedidas por un índice). Ambos son lectura obligatoria del primer parcial según el aviso de la docente. Gorgias I y Mársico ya estaban incorporados y no se duplican. [Procedencia y QA](../../../administracion/auditorias/2026-09-09-gorgias.md).
+
+- Ficha de clase: Gorgias II (07/09/2026): [PDF](ficha_de_clase_gorgias_2_2026.pdf) · [MD](ficha_de_clase_gorgias_2_2026.md).
+- Spangenberg, capítulo VII: [PDF](2012_ps_capitulo_vii.pdf) · [MD](2012_ps_capitulo_vii.md).
+
 Ampliación del 08/09/2026: Gorgias I, Mársico y el esquema del tratado, descargados/cotejados con la sección obligatoria del Campus. [Inventario y QA](../../../administracion/auditorias/2026-09-08-campus-bibliografia.md). La ficha corresponde al 03/09 según su cabecera; el enlace web contiene la errata 3/8.
 
 - Ficha de clase: Gorgias I (03/09/2026): [PDF](ficha_de_clase_gorgias_1_2026.pdf) · [MD](ficha_de_clase_gorgias_1_2026.md).
@@ -36,4 +41,5 @@ Fuente de obligatoriedad: aviso de la docente reproducido por el estudiante y [p
 Control de incorporación: seis originales verificados por SHA-256 contra el lote descargado; marcadores completos de 12/9/7 páginas en las fichas, 19 en Kerferd, 14 en Bostock y 15 en Brisson. Los escaneos se cotejaron con una segunda extracción OCR local y revisión visual de páginas iniciales, intermedias y finales. Se corrigieron errores puntuales de reconocimiento y cortes de columna, sin completar texto ausente del PDF. Todos los enlaces nuevos y las etiquetas de secundaria obligatoria fueron verificados. No se regeneraron conceptos, audios ni la Super Guía.
 
 - [Teórico 31/08: apunte](../../../cursada/teorico/2026-08-31/teorico_protagoras_relativismo_y_verdad.md) · [notas y recursos](../../../cursada/teorico/2026-08-31/notas.md).
+- [Teórico 07/09: Gorgias II, apunte](../../../cursada/teorico/2026-09-07/teorico_gorgias_no_ser.md) · [notas y recursos](../../../cursada/teorico/2026-09-07/notas.md).
 - [Índice bibliográfico](../../README.md) · [bibliografía del programa](../../../BIBLIOGRAFIA.md) · [cursada](../../../cursada/README.md).

@@ -39,6 +39,34 @@
   ],
   "assignments": [
     {
+      "id": "campus-20260909-729701-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_2_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260909-729701-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_2_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260909-729702-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.md",
+      "full": false,
+      "ranges": [[2, 23]]
+    },
+    {
+      "id": "campus-20260909-729702-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.md",
+      "full": false,
+      "ranges": [[2, 23]]
+    },
+    {
       "id": "platon-20260908-primaria",
       "tag_id": "primaria",
       "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",

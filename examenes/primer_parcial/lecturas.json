@@ -52,8 +52,13 @@
       "group": "Lista de Historia Antigua"
     },
     {
-      "title": "FICHA: Gorgias",
+      "title": "FICHA: Gorgias I",
       "path": "bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "FICHA: Gorgias II",
+      "path": "bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_2_2026.md",
       "group": "Lista de Historia Antigua"
     },
     {
@@ -74,6 +79,11 @@
     {
       "title": "SECUNDARIA: Argumentar por caminos extremos (Marsico)",
       "path": "bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.md",
+      "group": "Lista de Historia Antigua"
+    },
+    {
+      "title": "SECUNDARIA: Entre la poesía y la política: la retórica según Gorgias (Spangenberg, cap. VII, pp. 157–178; PDF 2–23)",
+      "path": "bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.md",
       "group": "Lista de Historia Antigua"
     },
     {
@@ -164,4 +174,3 @@
   ],
   "note": "Lista personal de lecturas. Respetar los recortes indicados; las páginas de edición no siempre coinciden con páginas OCR."
 }
-

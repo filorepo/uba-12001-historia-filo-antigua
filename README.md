@@ -90,6 +90,8 @@ Listado del programa (fuentes / obligatoria / complementaria) y links a PDFs: [`
 
 Cotejo del Campus (08/09/2026): [32 recursos de lectura para el primer parcial](administracion/auditorias/2026-09-08-campus-bibliografia.md), con originales, Markdown y advertencias de alcance. Procedimiento reutilizable: [incorporación y QA de bibliografía](prompts/CAMPUS_BIBLIOGRAFIA_PROMPT.md).
 
+Ampliación del 09/09/2026: [Gorgias II y Spangenberg, capítulo VII](administracion/auditorias/2026-09-09-gorgias.md), con PDF/MD, clasificación obligatoria, lecturas del primer parcial y vínculos a la clase del 07/09. Gorgias I y Mársico ya estaban disponibles.
+
 ## Links útiles
 
 - [Filo UBA](https://www.filo.uba.ar/)
@@ -99,6 +101,8 @@ Cotejo del Campus (08/09/2026): [32 recursos de lectura para el primer parcial](
 - [Contacto SUIGA / Actas](mailto:departamentodeactas@filo.uba.ar)
 
 ## Criterio de organización de apuntes
+
+Clases del **10/09/2026**, incorporadas sin lectures por pedido expreso: [práctico — Menón, dóxa y epistḗmē](cursada/practico/2026-09-10/practico_menon_doxa_episteme.md) y [teórico — Platón, universal socrático e Ideas](cursada/teorico/2026-09-10/teorico_platon_universal_socratico_ideas.md). Cada clase conserva audio completo, desgrabado TXT, apunte MD y notas con procedencia; recursos en [CURSADA](cursada/README.md).
 
 Índice: [`cursada/README.md`](cursada/README.md).  
 Los artefactos de una clase van en `cursada/<tipo>/<YYYY-MM-DD>/`: audio, `.txt` desgrabado, `.md` apunte, `notas.md` corto y, cuando corresponda, `.mp4` lecture con `.vtt` homónimo obligatorio y verificado. `assets/` es opcional. Las grabaciones cortadas de la misma clase se unen antes de transcribir: un audio y un apunte, no una clase por parte. Se conservan originales y procedencia. El viewer detecta el `.vtt` automáticamente. No hay carpeta `apuntes/` en la raíz.

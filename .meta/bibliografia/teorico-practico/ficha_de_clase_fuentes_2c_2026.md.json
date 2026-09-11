@@ -803,6 +803,24 @@
       "suffix": " En la bibliografía de lectura obligator",
       "created": "2026-09-09T00:27:53.157Z",
       "updated": "2026-09-09T00:27:53.157Z"
+    },
+    {
+      "id": "f4566cd0-81ea-44c5-b847-ab7632b4ea46",
+      "type": "highlight",
+      "quote": "En el caso de Aristóteles, el corpus de sus obras se cita según la edición prusiana de Immanuel Bekker, que es posterior (1831-1836): esta edición contiene solo el texto griego y cada página está dividida en dos columnas que se distinguen mediante las letras a y b.",
+      "prefix": "s al mismo pasaje de la obra de Platón. ",
+      "suffix": " Así, la referencia \"Aristóteles, Metafí",
+      "created": "2026-09-09T00:33:52.058Z",
+      "updated": "2026-09-09T00:33:52.058Z"
+    },
+    {
+      "id": "d0dbf136-b93a-403c-9219-9d5033cac2da",
+      "type": "highlight",
+      "quote": "Dejando de lado la cuestión de la oralidad y concentrándonos solamente en las fuentes escritas, es posible distinguir, según el modo de su transmisión, entre fuentes directas e indirectas. Las fuentes directas son aquellas en cuya edición o publicación de algún modo ha participado el autor o algún allegado. Fuentes indirectas son, en cambio, aquellos documentos en cuya edición el autor no ha tenido ningún tipo de intervención, no se ha enterado de que esas obras fueron editadas de un cierto modo.",
+      "prefix": "municación entre el autor y su público.\n",
+      "suffix": " Como decíamos al comienzo, en el caso d",
+      "created": "2026-09-09T00:37:22.992Z",
+      "updated": "2026-09-09T00:37:22.992Z"
     }
   ]
 }

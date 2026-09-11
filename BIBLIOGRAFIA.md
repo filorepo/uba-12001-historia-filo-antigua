@@ -253,13 +253,17 @@ Publicado en Campus bajo “Selecciones de textos, Fichas de clase y Bibliograf�
 
 ### Unidad 3 — Conocimiento y opinión en la sofística
 
-**Gorgias, incorporado el 08/09 desde Campus — primer parcial:**
+**Gorgias, incorporado el 08/09 y ampliado el 09/09 desde Campus — primer parcial:**
 
 - Ficha de clase: Gorgias I (03/09/2026) — [PDF](bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.pdf) · [MD](bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.md).
+- Ficha de clase: Gorgias II (07/09/2026) — [PDF](bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_2_2026.pdf) · [MD](bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_2_2026.md).
+- Spangenberg, “Entre la poesía y la política: la retórica según Gorgias” (cap. VII, pp. impresas 157–178; PDF 2–23) — [PDF](bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.pdf) · [MD](bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.md).
 - Mársico, Argumentar por caminos extremos — [PDF](bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.pdf) · [MD](bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.md).
 - Breve esquema argumentativo del tratado Sobre el no ser de Gorgias — [PDF](bibliografia/teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.pdf) · [MD](bibliografia/teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.md).
 
 La ficha fecha la clase el 03/09/2026 (el rótulo web dice 3/8) y declara a Mársico bibliografía secundaria obligatoria. El esquema es material didáctico de la cátedra, no una fuente antigua. [Procedencia y paginación](administracion/auditorias/2026-09-08-campus-bibliografia.md).
+
+El aviso de Pilar Spangenberg para las clases del 03/09 y 07/09 confirma la lectura obligatoria de ambas fichas y de Mársico/Spangenberg. Gorgias I y Mársico ya estaban incorporados; se agregan Gorgias II y la copia específica del capítulo VII sin duplicar los anteriores. [Cotejo y QA del 09/09](administracion/auditorias/2026-09-09-gorgias.md).
 
 Material de teórico y teórico-práctico comunicado por Pilar Spangenberg para el **31/08/2026**: las tres fichas siguientes y Kerferd/Bostock son lectura obligatoria según el aviso del Campus. Brisson también es obligatorio según el programa 2026 (U3a). Originales PDF y digitalizaciones: [`bibliografia/teorico/unidad_3/README.md`](bibliografia/teorico/unidad_3/README.md).
 
@@ -296,6 +300,7 @@ Material de teórico y teórico-práctico comunicado por Pilar Spangenberg para 
 - Spangenberg, Pilar, “Estudio introductorio” y “Notas”, en Gorgias, *Sobre el no ser*, Buenos Aires, Winograd, 2011, pp. 58-89, 99-106, 128-141.
   - (externo) n/a
 - Spangenberg, Pilar, “Entre la poesía y la política…” (cap. VII), en *La palabra y la ciudad*, 2012, pp. 157-178.
+  - (bibliografia, copia Campus del capítulo) [PDF](bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.pdf) · [MD](bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.md).
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
 </details>

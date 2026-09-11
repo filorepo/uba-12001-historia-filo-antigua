@@ -100,7 +100,7 @@ Heráclito hace acá eso mismo que atribuye a Apolo: no lo nombra directamente, 
 
 complejidad de significados de modo que sólo la reflexión ulterior sobre lo expresado permite dar con la significación justa. Un oráculo es un tipo de comunicación muy especial, porque quiere decir algo, pero a la vez obliga a un trabajo hermenéutico. Esta modalidad oracular es un modelo del propio estilo que adopta Heráclito. Dice Charles Kahn acerca de este fragmento:
 
-"Este paralelo entre el estilo de Heráclito y la oscuridad de la naturaleza de las cosas, entre la dificultad de entenderlo y la dificultad de la percepción humana, no es arbitraria: hablar claramente acerca de tal cuestión sería falsificarla en el proceso de contarla, porque ninguna compresión genuina podría ser comunicada. La única esperanza para "alcanzar" la audiencia es problematizarla y provocar en ella la reflexión. Por esto el único modo apropiado de explicación es alusivo e indirecto: Heráclito es consciente e inevitablemente oscuro" (p.124).
+"Este paralelo entre el estilo de Heráclito y la oscuridad de la naturaleza de las cosas, entre la dificultad de entenderlo y la dificultad de la percepción humana, no es arbitraria: hablar claramente acerca de tal cuestión sería falsificarla en el proceso de contarla, porque ninguna comprensión genuina podría ser comunicada. La única esperanza para "alcanzar" la audiencia es problematizarla y provocar en ella la reflexión. Por esto el único modo apropiado de explicación es alusivo e indirecto: Heráclito es consciente e inevitablemente oscuro" (p.124).
 
 En el fragmento 92 hay una referencia a la Sibila que es bien enigmática (DK 22B92):
 
@@ -130,7 +130,7 @@ Creo que estas afirmaciones de Kahn nos pueden servir como estímulo para encara
 
 Este mismo autor, en el texto "Acerca de la lectura de Heráclito" (una sección del libro que mencionaba antes) propone una estrategia hermenéutica para la lectura de este autor, basada en tres recursos:
 
- densidad lingüística resonancia orden de los fragmentos 
+ densidad lingüística, resonancia, y orden de los fragmentos 
 
 
 

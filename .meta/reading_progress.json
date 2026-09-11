@@ -10,11 +10,11 @@
       "priority": "★★★"
     },
     "bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md": {
-      "state": "Iniciado",
+      "state": "Incorporado",
       "priority": "★★★"
     },
     "bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md": {
-      "state": "Iniciado",
+      "state": "Incorporado",
       "priority": "★★★"
     },
     "bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md": {
@@ -34,7 +34,7 @@
       "priority": "★★★"
     },
     "bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.md": {
-      "state": "Por leer",
+      "state": "Iniciado",
       "priority": "★★★"
     },
     "bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.md": {
@@ -132,6 +132,10 @@
     "bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md": {
       "state": "Por leer",
       "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_2_2026.md": {
+      "state": "Iniciado",
+      "priority": "Sin marcar"
     }
   }
 }
