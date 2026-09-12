@@ -60,6 +60,12 @@ Pack de Campus del 31/08/2026: [procedencia y alcance](teorico/unidad_3/README.m
 
 ## Unidad 4 · Platón (`teorico/unidad_4/`)
 
+Obligatorios incorporados el 11/09 para el **primer parcial** (clase del 10/09):
+
+- Ficha de clase: Periodización e influencias en el pensamiento platónico — [PDF](teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.pdf) · [MD](teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md).
+- Ross, *Teoría de las ideas de Platón*, cap. X — [PDF](teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.pdf) · [MD](teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md).
+- Canto-Sperber, «Platón» — [PDF](teorico/unidad_4/canto_sperber_platon.pdf) · [MD](teorico/unidad_4/canto_sperber_platon.md).
+
 Fuente obligatoria del segundo parcial, prioridad ★★★, incorporada desde el PDF entregado por el estudiante el 08/09/2026:
 
 - Selección de textos de Platón (2c. 2026), completa, 24 páginas: [PDF](teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.pdf) · [MD](teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md). [Procedencia y control](teorico/unidad_4/README.md).

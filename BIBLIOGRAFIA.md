@@ -355,6 +355,14 @@ Material de teórico y teórico-práctico comunicado por Pilar Spangenberg para 
 <details>
 <summary>U4 · Bibliografía secundaria de lectura obligatoria (teóricos / teórico-prácticos)</summary>
 
+Material de la clase del 10/09/2026, **primer parcial** según indicación del estudiante:
+
+- Ficha de clase: Periodización y caracterización general de los diálogos de Platón. Influencias en su pensamiento — [PDF](bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.pdf) · [MD](bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md). La cabecera confirma 2º cuatrimestre y 10/09/2026; «1c» es el rótulo del archivo recibido.
+- Ross, capítulo X, «El testimonio de Aristóteles sobre la doctrina más temprana de Platón», pp. 183–195 — [PDF](bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.pdf) · [MD](bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md).
+- Canto-Sperber, «Platón», pp. 201–219 — [PDF del extracto](bibliografia/teorico/unidad_4/canto_sperber_platon.pdf) · [MD](bibliografia/teorico/unidad_4/canto_sperber_platon.md).
+
+La ficha también prescribe el texto 1 de la [selección de Platón](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md): Aristóteles, *Metafísica* I, 6. Esto no extiende el primer parcial al resto de esa selección ni a los libros completos de la biblioteca externa.
+
 - Bravo, Francisco, *Teoría platónica de la definición*, Caracas, Ucv, 1985, pp. 65-86.
   - (externo) n/a
 - Canto-Sperber, Monique, “Platón”, en *Filosofía griega*, Buenos Aires, Docencia, vol. I, pp. 201-219.

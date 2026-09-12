@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "source": "bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md",
+  "annotations": [
+    {
+      "id": "1099f0f1-7e22-4d95-b594-a089df4a91bc",
+      "type": "highlight",
+      "quote": "“Ellos no comprenden cómo una cosa acuerda al divergir consigo misma:  una armonía (o un “ensamble conjunto”, harmonie) que se vuelve <sobre sí misma>, como la del arco y la lira”.",
+      "prefix": "glés por Jazmín Ferreiro\nLXXVIII (D.51)\n",
+      "suffix": "\nLa interpretación filosófica de LXXVIII",
+      "created": "2026-09-11T17:04:19.825Z",
+      "updated": "2026-09-11T17:04:19.825Z"
+    },
+    {
+      "id": "0cd53196-317d-44aa-a449-afd90708483c",
+      "type": "highlight",
+      "quote": "Harmonie deriva de una raíz (presente también en los verbos ararisko y harmózo) que significa \"juntar\" o \"reunir conjuntamente\": es usado por Homero. Heródoto y algunos autores tardíos para significar una coyuntura o juntura o un \"ensamblar conjuntamente\", como en los trabajos de carpintería o en la construcción de barcos.",
+      "prefix": " Diels-Kranz.\n2\n\n\n\nmedianamente claros. ",
+      "suffix": " (Od. V. 248, 261; Hdt. II. 96.2). Pero ",
+      "created": "2026-09-11T17:05:00.476Z",
+      "updated": "2026-09-11T17:05:00.476Z"
+    }
+  ]
+}

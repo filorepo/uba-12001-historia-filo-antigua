@@ -1120,6 +1120,634 @@
       ],
       "ideal_answer": "Del fragmento se pueden extraer dos consecuencias epistemológicas: primero, la alegoría mítica (carro, Helíades) cumple una función pedagógica y heurística: hace más comunicable y memorable el mensaje, orienta la atención del oyente hacia ciertas imágenes que organizan el contenido. Segundo, la presencia explícita de técnicas argumentativas —persuasión retórica y demostración por absurdo— muestra que la validez de lo que se dice no se pretende garantizada por la autoridad de la diosa sino por la consistencia argumental. A diferencia de un discurso basado en revelación o en la autoridad del emisor, aquí la audiencia está llamada a ser convencida mediante razones; la divinidad ofrece el marco simbólico, pero no escapa al escrutinio racional.",
       "audio_slot": 2
+    },
+    {
+      "learning_version": 2,
+      "learning_hash": "bee11dc013e21938c72d041ae479ce211209e126418932ed6cc607ce55a34bed",
+      "topic_id": "u3-a",
+      "skill_id": "explain",
+      "skill_label": "Explicar",
+      "profile_id": "oral",
+      "profile_label": "Oral y repreguntas",
+      "profile_instruction": "Exposición oral espontánea. Admitir reiteraciones, autocorrecciones y errores plausibles de transcripción sin penalizar. Pedir una operación acotada; la repregunta debe responder al argumento concreto del estudiante, sin exigir una conferencia.",
+      "time_budget": 2,
+      "parent_id": "",
+      "retry_kind": "",
+      "evidence": [
+        {
+          "id": "AUDIO",
+          "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "line": 1,
+          "role": "fragmento del audio cacheado",
+          "sha256": "5d57f79e7e579571b53eeca7e8ff5c9ca9f9d7693d8e48fb9e660272a9a50503",
+          "excerpt": "Estas condiciones constituyentes de la pólis griega explican en parte la importancia que cobran la sofística y la retórica en los siglos V y IV. Pero para delinear un mapa más preciso en el cual ubicar la emergencia de tal arte debemos referirnos más específicamente a la democracia radical ateniense, contexto en el cual el discurso asumió particular importancia. Atenas constituyó el foco intelectual donde convergieron filósofos, oradores y sofistas en los siglos V y IV a.C.. Un breve recorrido de su historia ayudará a comprender por qué fue el escenario principal en que florecerían la retórica y la sofística. Es necesario 2 Esto condujo a Hannah Arendt a referirse a la ciudad-Estado como \"el más charlatán de todos los cuerpos políticos\" (1993: 40). señalar antes que nada que la forma de gobierno democrática que se impondría en Atenas no constituía el a priori de la vida política como hoy en día, pues aún en el siglo V, se trataba de un fenómeno relativamente reciente que se erigía sobre un trasfondo de patente oposición y de constante tensión."
+        }
+      ],
+      "program_hash": "3c9390ad75b5ea76144d81a135fff3a3678eb63cfd6386b1445f417387f25398",
+      "conditions": {
+        "assistance": "none",
+        "answer_seen": false,
+        "elapsed_seconds": 167,
+        "confidence": 4
+      },
+      "answer_mode": "oral",
+      "generation_version": 5,
+      "generation_hash": "12d930bdb52d50f644b3b0dbd061db9f701fc72c01517ebef29f29c5ce14bfc8",
+      "model": "gpt-5-mini",
+      "plan_id": "",
+      "simulation_id": "",
+      "simulation_slot": 0,
+      "origin": "audio",
+      "audio_part": -1,
+      "audio_round": {
+        "id": "ed07cf5d-8c68-4a08-9552-87cf17a31a2b",
+        "start": 13,
+        "end": 15,
+        "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+        "sha256": "5d57f79e7e579571b53eeca7e8ff5c9ca9f9d7693d8e48fb9e660272a9a50503",
+        "version": 2,
+        "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
+        "evaluation_instruction": "Esta es recuperación oral inmediata tras escuchar un fragmento de libro, no un examen acumulativo. Evaluá sólo lo preguntado y sustentado por AUDIO. Usá la rúbrica oral compartida con exigencia proporcional a una exposición espontánea de 1–2 minutos: reconocé aciertos, dificultades conceptuales reales y una mejora concreta. No penalices dicción, repeticiones ni errores plausibles de transcripción; pedí aclaración si el sentido esencial es incierto. No exijas información externa ni detalles de memoria no solicitados."
+      },
+      "id": "4e3647dd-013c-4f3f-b798-cce732b2f92a",
+      "repo": "12001",
+      "course": "Historia Antigua",
+      "created_at": "2026-09-12T14:29:01.639375+00:00",
+      "status": "evaluated",
+      "complexity": 3,
+      "complexity_label": "Nivel parcial",
+      "program_path": "administracion/programa/programa_2026.pdf",
+      "source_path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+      "example_exam_paths": [
+        "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
+        "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
+      ],
+      "focus": "Comprensión oral del tramo escuchado",
+      "topic": "Introducción a la sofística",
+      "source_basis": "Ficha de clase: introducción a la sofística (audio, líneas provistas)",
+      "question": "Tras una única escucha, explique con sus propias palabras la idea central que el tramo atribuye a la relación entre la pólis ateniense y la emergencia de la sofística y la retórica.",
+      "expected_points": [
+        "Identificar que el pasaje vincula la importancia de la sofística/retórica con las condiciones de la pólis griega, y en particular con Atenas.",
+        "Señalar que Atenas es presentada como el foco intelectual donde convergen filósofos, oradores y sofistas en los siglos V–IV a.C.",
+        "Indicar que el texto considera la democracia radical ateniense como contexto decisivo para la emergencia del discurso retórico."
+      ],
+      "ideal_answer": "El tramo sostiene que la sofística y la retórica adquieren relieve por las condiciones propias de la pólis griega, y que Atenas, por su forma de gobierno y su vida política, fue el escenario principal donde florecieron. En concreto, el audio presenta a la democracia radical ateniense como el contexto que hace cobrar particular importancia al discurso y, por eso, explica la emergencia y centralidad de los sofistas y la retórica en esos siglos.",
+      "audio_slot": 0,
+      "answer": "Bueno, lo que sucede aquí, el tramo habla o describe inicialmente qué es una polis. Para ello hace una comparación entre nuestro entendimiento de polis y Estado moderno. Por ejemplo, distingue que la forma en la cual entendíamos la polis no tiene esa idea de territorialidad que quizás tenemos más definida. Además, dentro de las diferencias que marca, habla de que estas polis estaban formadas justamente por ciudadanos, los politea, y que había una relación muy activa entre el ciudadano y la política. Esto particularmente se visualiza más en Atenas, donde se conformó una especie de democracia radical. Dentro de esta democracia radical, los espacios de oratoria y el poder central que tuvo el logos, la palabra, fue indiscutible y eso implicó que en determinadas instituciones de poder dentro de la polis ateniense, por ejemplo, la Eclesía, la Asamblea, o los diferentes foros, la Justicia también, por ejemplo, tener la tecne, la habilidad, el arte para poder manejar estas palabras, proveía una ventaja para poder salir bien parado de las mismas. Eso lleva a que se genere una emergencia, una necesidad, un surgimiento casi orgánico de la sofística y de la retórica, particularmente de la técnica de la retórica, para poder lograr con mayor éxito operar en estos diferentes aguas, en estos diferentes espacios de poder y de comunicación.",
+      "answered_at": "2026-09-12T14:31:59.207869+00:00",
+      "score": 8,
+      "evidence_status": "sufficient",
+      "findings": [],
+      "next_step": "Reformular en 2–3 frases que: 1) la pólis ateniense (democracia radical) volvió decisiva la palabra pública; 2) por ello surgió y se profesionalizó la retórica/sofística; 3) Atenas fue el foco intelectual donde convergieron filósofos, oradores y sofistas, en un contexto democrático reciente y tenso.",
+      "essential": "Identificar la relación entre pólis y emergencia de la retórica y situar Atenas/democracia como contexto decisivo.",
+      "solid": "Explicar cómo las instituciones públicas atenientes (Asamblea, tribunales) hacen útil la tecné retórica; conectar esto con el surgimiento de sofistas/retórica.",
+      "excellent": "Agregar que Atenas fue foco intelectual de convergencia (filósofos, oradores, sofistas) y subrayar la novedad/tensión de la democracia ateniense tal como lo hace el pasaje.",
+      "evaluation_version": 5,
+      "evaluation_hash": "8430ac528b05473ad209fc9fadf7c82c221eb149757af21775951851c4e56f34",
+      "evaluation_model": "gpt-5-mini",
+      "verdict": "Muy buena respuesta",
+      "review": "La exposición recupera con claridad el núcleo: vincula la emergencia de la sofística/retórica con las condiciones de la pólis y sitúa a Atenas y su democracia radical como el contexto decisivo donde la palabra pública y la tecné retórica se tornan imprescindibles. Bien explicada la relación entre espacios políticos (Eclesía, justicia) y la necesidad de habilidad discursiva. Falta mencionar con más explícito que Atenas fue también el foco intelectual donde convergieron filósofos, oradores y sofistas y subrayar la novedad y la tensión de esa democracia que el pasaje señala.",
+      "strengths": [
+        "Identifica correctamente la conexión entre la forma de la pólis y la importancia de la retórica.",
+        "Reconoce a Atenas como el ejemplo paradigmático donde se desarrolla la democracia radical.",
+        "Explica con ejemplos institucionales pertinentes (Eclesía, asamblea, tribunales) por qué la tecné retórica se vuelve instrumental."
+      ],
+      "omissions": [
+        "No enfatiza con claridad que Atenas funcionó como foco intelectual de convergencia entre filósofos, oradores y sofistas, tal como dice el tramo.",
+        "No recoge la puntualización del texto sobre la recienteidad y la tensión de la forma democrática ateniense (que no era un a priori estable)."
+      ],
+      "correction": "En una reformulación breve incluya la mención explícita de que Atenas concentró filósofos, oradores y sofistas y añada que la democracia ateniense era relativamente nueva y conflictiva; con esas dos precisiones la reconstrucción quedará completa."
+    },
+    {
+      "learning_version": 2,
+      "learning_hash": "bee11dc013e21938c72d041ae479ce211209e126418932ed6cc607ce55a34bed",
+      "topic_id": "u3-a",
+      "skill_id": "explain",
+      "skill_label": "Explicar",
+      "profile_id": "oral",
+      "profile_label": "Oral y repreguntas",
+      "profile_instruction": "Exposición oral espontánea. Admitir reiteraciones, autocorrecciones y errores plausibles de transcripción sin penalizar. Pedir una operación acotada; la repregunta debe responder al argumento concreto del estudiante, sin exigir una conferencia.",
+      "time_budget": 2,
+      "parent_id": "",
+      "retry_kind": "",
+      "evidence": [
+        {
+          "id": "AUDIO",
+          "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "line": 1,
+          "role": "fragmento del audio cacheado",
+          "sha256": "5d57f79e7e579571b53eeca7e8ff5c9ca9f9d7693d8e48fb9e660272a9a50503",
+          "excerpt": "Estas condiciones constituyentes de la pólis griega explican en parte la importancia que cobran la sofística y la retórica en los siglos V y IV. Pero para delinear un mapa más preciso en el cual ubicar la emergencia de tal arte debemos referirnos más específicamente a la democracia radical ateniense, contexto en el cual el discurso asumió particular importancia. Atenas constituyó el foco intelectual donde convergieron filósofos, oradores y sofistas en los siglos V y IV a.C.. Un breve recorrido de su historia ayudará a comprender por qué fue el escenario principal en que florecerían la retórica y la sofística. Es necesario 2 Esto condujo a Hannah Arendt a referirse a la ciudad-Estado como \"el más charlatán de todos los cuerpos políticos\" (1993: 40). señalar antes que nada que la forma de gobierno democrática que se impondría en Atenas no constituía el a priori de la vida política como hoy en día, pues aún en el siglo V, se trataba de un fenómeno relativamente reciente que se erigía sobre un trasfondo de patente oposición y de constante tensión."
+        }
+      ],
+      "program_hash": "3c9390ad75b5ea76144d81a135fff3a3678eb63cfd6386b1445f417387f25398",
+      "conditions": {
+        "assistance": "none",
+        "answer_seen": false,
+        "elapsed_seconds": 158,
+        "confidence": 3
+      },
+      "answer_mode": "oral",
+      "generation_version": 5,
+      "generation_hash": "12d930bdb52d50f644b3b0dbd061db9f701fc72c01517ebef29f29c5ce14bfc8",
+      "model": "gpt-5-mini",
+      "plan_id": "",
+      "simulation_id": "",
+      "simulation_slot": 0,
+      "origin": "audio",
+      "audio_part": -1,
+      "audio_round": {
+        "id": "ed07cf5d-8c68-4a08-9552-87cf17a31a2b",
+        "start": 13,
+        "end": 15,
+        "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+        "sha256": "5d57f79e7e579571b53eeca7e8ff5c9ca9f9d7693d8e48fb9e660272a9a50503",
+        "version": 2,
+        "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
+        "evaluation_instruction": "Esta es recuperación oral inmediata tras escuchar un fragmento de libro, no un examen acumulativo. Evaluá sólo lo preguntado y sustentado por AUDIO. Usá la rúbrica oral compartida con exigencia proporcional a una exposición espontánea de 1–2 minutos: reconocé aciertos, dificultades conceptuales reales y una mejora concreta. No penalices dicción, repeticiones ni errores plausibles de transcripción; pedí aclaración si el sentido esencial es incierto. No exijas información externa ni detalles de memoria no solicitados."
+      },
+      "id": "c2a0cc56-6d7b-4e0d-a073-ccb66ba5cd57",
+      "repo": "12001",
+      "course": "Historia Antigua",
+      "created_at": "2026-09-12T14:29:01.639956+00:00",
+      "status": "evaluated",
+      "complexity": 3,
+      "complexity_label": "Nivel parcial",
+      "program_path": "administracion/programa/programa_2026.pdf",
+      "source_path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+      "example_exam_paths": [
+        "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
+        "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
+      ],
+      "focus": "Comprensión oral del tramo escuchado",
+      "topic": "Introducción a la sofística",
+      "source_basis": "Ficha de clase: introducción a la sofística (audio, líneas provistas)",
+      "question": "Explique la relación causal o argumentativa que el pasaje establece entre la democracia radical ateniense y la prioridad del discurso (retórica/sofística). ¿Qué rasgos del contexto político se insinúan como relevantes para esa conexión?",
+      "expected_points": [
+        "Reconstruir que la democracia otorga mayor peso al discurso público, generando una demanda por habilidades retóricas.",
+        "Mencionar que el pasaje alude a la convergencia en Atenas de diversos actores intelectuales (filósofos, oradores, sofistas) por ese peso del discurso.",
+        "Indicar rasgos señalados o sugeridos: la centralidad de la deliberación pública, la reciente y conflictiva instauración de la democracia, y la tensión o oposición social que acompaña ese proceso."
+      ],
+      "ideal_answer": "El pasaje argumenta que la democracia radical ateniense elevó la importancia del discurso porque la vida política dependía de la persuasión y la deliberación públicas; eso creó un lugar para quienes enseñaban o manejaban el lógos. Se sugiere además que la democracia era relativamente nueva y conflictiva, de modo que la esfera pública y las disputas políticas intensificaron la demanda de oratoria y argumentación, atrayendo a filósofos, oradores y sofistas a Atenas.",
+      "audio_slot": 1,
+      "answer": "A ver, esto continúa un poco con la respuesta anterior, ¿no? Explicar cuál es la... de lo que estamos hablando acá es de cuál es la relación causal o argumentativa entre lo que estábamos leyendo y la democracia que, digamos, que se establece entre la democracia radical ateniense y la prioridad del discurso. A ver, es importante mencionar, ya habíamos hablado de que la democracia ateniense era una democracia radical, donde el discurso, los logos, tomó una importancia preponderante, que diferentes organizaciones políticas y sociales y judiciales, por ejemplo, la Iglesia o los diferentes foros de poder, veían interpelado su funcionamiento y su impacto a través de la palabra, y por ende, eso naturalmente, de forma orgánica, lleva a que se priorice el discurso, ¿sí? Y en esos discursos, tener la habilidad, la técnica de la retórica enseñada por los sofistas, es justamente una forma de poder operar de forma más eficiente en esos ámbitos. ¿Qué rasgos del contexto político se insinúan como relevantes para esa conexión? Bueno, primero lo que acabo de decir, ¿no? La forma en la cual la democracia radical ateniense opera, y además, sí, yo creo que eso, no sé si adicionalmente podría decir algo más allá de... ¿Qué rasgos?",
+      "answered_at": "2026-09-12T14:35:35.456818+00:00",
+      "score": null,
+      "evidence_status": "insufficient",
+      "findings": [
+        {
+          "kind": "uncertain",
+          "message": "Reconstrucción correcta del núcleo: la democracia radical elevó la importancia del discurso y generó demanda por la retórica/sofística.",
+          "evidence_id": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "evidence_quote": "la democracia radical ateniense, contexto en el cual el discurso asumió particular importancia.",
+          "citation_verified": false
+        },
+        {
+          "kind": "scope",
+          "message": "Se reconoce la convergencia en Atenas de filósofos, oradores y sofistas, pero falta desarrollar los rasgos institucionales concretos que explican la conexión causal.",
+          "evidence_id": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "evidence_quote": "Atenas constituyó el foco intelectual donde convergieron filósofos, oradores y sofistas en los siglos V y IV a.C..",
+          "citation_verified": false
+        },
+        {
+          "kind": "scope",
+          "message": "El pasaje alude al carácter relativamente reciente y conflictivo de la democracia; el estudiante menciona esto de forma vaga pero no lo desarrolla como factor causal que intensifica la demanda de discurso.",
+          "evidence_id": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "evidence_quote": "la forma de gobierno democrática que se impondría en Atenas no constituía el a priori de la vida política ... se trataba de un fenómeno relativamente reciente que se erigía sobre un trasfondo de patente oposición y de constante tensión.",
+          "citation_verified": false
+        }
+      ],
+      "next_step": "Reformular la respuesta en 3–4 frases que integren: (a) mecanismo causal (decisiones por persuasión en asamblea/tribunales → demanda de lógos), (b) rasgo contextual clave (democracia reciente y conflictiva), (c) consecuencia observada (convergencia en Atenas de sofistas, oradores y filósofos).",
+      "essential": "Identificar que la democracia aumentó la importancia del discurso y que eso creó demanda por habilidades retóricas.",
+      "solid": "Añadir qué instituciones concretas hacían decisivo el lógos (ekklesia, tribunales) y mencionar el carácter reciente/conflictivo de la democracia.",
+      "excellent": "Articular con precisión la relación causal (instituciones → necesidad de persuasión → mercado de enseñanza retórica) y dar un ejemplo breve del tipo de enseñanza o práctica retórica que respondía a esa demanda.",
+      "evaluation_version": 5,
+      "evaluation_hash": "8430ac528b05473ad209fc9fadf7c82c221eb149757af21775951851c4e56f34",
+      "evaluation_model": "gpt-5-mini",
+      "verdict": "Aceptable (nota 5)",
+      "review": "El estudiante identifica correctamente el núcleo: la democracia radical ateniense elevó la importancia del discurso y eso genera demanda de saberes retóricos/sofísticos, y además reconoce la convergencia en Atenas de filósofos, oradores y sofistas. Sin embargo la explicación es breve, repetitiva y carece de desarrollo sobre los rasgos políticos concretos (p. ej. centralidad de la ekklesia/agogé de la deliberación pública, carácter reciente y conflictivo de la democracia) que vinculan causalmente ambos fenómenos; el estudiante incluso pregunta si debe añadir más. En conjunto resuelve el núcleo pero con imprecisiones y escaso detalle —apropiado para una respuesta oral corta pero insuficiente para puntuación más alta.",
+      "strengths": [
+        "Reconstruye la tesis central: democracia radical aumenta el peso del lógos y crea demanda por retórica/sofística.",
+        "Menciona la atracción/convergencia en Atenas de filósofos, oradores y sofistas.",
+        "Relaciona la prioridad del discurso con la operativa cotidiana de la política (persuasión en foros públicos)."
+      ],
+      "omissions": [
+        "No explica con concreción los rasgos institucionales que hacen sensible la demanda retórica (p. ej. la institución de la asamblea/ekklesia, los tribunales populares/dikasteria, la práctica de la deliberación pública).",
+        "No desarrolla la idea del carácter reciente y conflictivo de la democracia como motor de tensión política que intensifica la lucha por el discurso.",
+        "Falta ejemplificación de cómo la enseñanza sofística respondía a esa demanda (p. ej. enseñanza de técnicas argumentativas, formación de oradores)."
+      ],
+      "correction": "En un párrafo más, explicá: 1) que en la democracia ateniense las decisiones se tomaban en asambleas y tribunales donde la persuasión oral era decisiva; 2) que esa democracia era relativamente nueva y atravesada por conflictos, lo que intensificó contiendas públicas; 3) por ello surgió un mercado para quienes enseñaban técnicas del lógos (sofistas) y para oradores profesionales. Mantener brevedad y concreción. Practicar una formulación de 3–4 frases que integre esos puntos."
+    },
+    {
+      "learning_version": 2,
+      "learning_hash": "bee11dc013e21938c72d041ae479ce211209e126418932ed6cc607ce55a34bed",
+      "topic_id": "u3-a",
+      "skill_id": "explain",
+      "skill_label": "Explicar",
+      "profile_id": "oral",
+      "profile_label": "Oral y repreguntas",
+      "profile_instruction": "Exposición oral espontánea. Admitir reiteraciones, autocorrecciones y errores plausibles de transcripción sin penalizar. Pedir una operación acotada; la repregunta debe responder al argumento concreto del estudiante, sin exigir una conferencia.",
+      "time_budget": 2,
+      "parent_id": "",
+      "retry_kind": "",
+      "evidence": [
+        {
+          "id": "AUDIO",
+          "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "line": 1,
+          "role": "fragmento del audio cacheado",
+          "sha256": "5d57f79e7e579571b53eeca7e8ff5c9ca9f9d7693d8e48fb9e660272a9a50503",
+          "excerpt": "Estas condiciones constituyentes de la pólis griega explican en parte la importancia que cobran la sofística y la retórica en los siglos V y IV. Pero para delinear un mapa más preciso en el cual ubicar la emergencia de tal arte debemos referirnos más específicamente a la democracia radical ateniense, contexto en el cual el discurso asumió particular importancia. Atenas constituyó el foco intelectual donde convergieron filósofos, oradores y sofistas en los siglos V y IV a.C.. Un breve recorrido de su historia ayudará a comprender por qué fue el escenario principal en que florecerían la retórica y la sofística. Es necesario 2 Esto condujo a Hannah Arendt a referirse a la ciudad-Estado como \"el más charlatán de todos los cuerpos políticos\" (1993: 40). señalar antes que nada que la forma de gobierno democrática que se impondría en Atenas no constituía el a priori de la vida política como hoy en día, pues aún en el siglo V, se trataba de un fenómeno relativamente reciente que se erigía sobre un trasfondo de patente oposición y de constante tensión."
+        }
+      ],
+      "program_hash": "3c9390ad75b5ea76144d81a135fff3a3678eb63cfd6386b1445f417387f25398",
+      "conditions": {
+        "assistance": "hint",
+        "answer_seen": false,
+        "hint_used": true,
+        "elapsed_seconds": 185,
+        "confidence": null
+      },
+      "answer_mode": "oral",
+      "generation_version": 5,
+      "generation_hash": "12d930bdb52d50f644b3b0dbd061db9f701fc72c01517ebef29f29c5ce14bfc8",
+      "model": "gpt-5-mini",
+      "plan_id": "",
+      "simulation_id": "",
+      "simulation_slot": 0,
+      "origin": "audio",
+      "audio_part": -1,
+      "audio_round": {
+        "id": "ed07cf5d-8c68-4a08-9552-87cf17a31a2b",
+        "start": 13,
+        "end": 15,
+        "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+        "sha256": "5d57f79e7e579571b53eeca7e8ff5c9ca9f9d7693d8e48fb9e660272a9a50503",
+        "version": 2,
+        "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
+        "evaluation_instruction": "Esta es recuperación oral inmediata tras escuchar un fragmento de libro, no un examen acumulativo. Evaluá sólo lo preguntado y sustentado por AUDIO. Usá la rúbrica oral compartida con exigencia proporcional a una exposición espontánea de 1–2 minutos: reconocé aciertos, dificultades conceptuales reales y una mejora concreta. No penalices dicción, repeticiones ni errores plausibles de transcripción; pedí aclaración si el sentido esencial es incierto. No exijas información externa ni detalles de memoria no solicitados."
+      },
+      "id": "bf242d06-9f17-4470-83ad-91c6473a7332",
+      "repo": "12001",
+      "course": "Historia Antigua",
+      "created_at": "2026-09-12T14:29:01.639984+00:00",
+      "status": "evaluated",
+      "complexity": 3,
+      "complexity_label": "Nivel parcial",
+      "program_path": "administracion/programa/programa_2026.pdf",
+      "source_path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+      "example_exam_paths": [
+        "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
+        "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
+      ],
+      "focus": "Comprensión oral del tramo escuchado",
+      "topic": "Introducción a la sofística",
+      "source_basis": "Ficha de clase: introducción a la sofística (audio, líneas provistas)",
+      "question": "Tras una única escucha, identifique y explique la distinción o implicación que el texto señala sobre la condición histórica de la democracia ateniense —¿por qué el autor subraya que no era un 'a priori' y qué consecuencia inmediata relaciona con la sofística?",
+      "expected_points": [
+        "Reconocer que el texto enfatiza la novedad histórica de la democracia en el siglo V y que no era una condición dada permanentemente.",
+        "Explicar que esa novedad viene acompañada de oposición y tensión social-política.",
+        "Conectar esa condición tensa con una consecuencia: la mayor relevancia del discurso retórico y la emergencia de especialistas en el arte del discurso (sofistas)."
+      ],
+      "ideal_answer": "El tramo subraya que la democracia ateniense del siglo V no era un hecho natural o establecido de siempre, sino una forma relativamente reciente y controvertida. Esa condición de novedad y conflicto implica que la vida política exigía recursos persuasivos para negociar desacuerdos y ejercer la deliberación; por eso, la sofística y la retórica se vuelven especialmente importantes en ese contexto histórico.",
+      "audio_slot": 2,
+      "hint": "Focalizá en la frase clave: la democracia ateniense era reciente y debatida, no un dado natural. Pensá cómo ese carácter temporal y conflictivo exige justificar decisiones públicas y legitimar autoridades: ¿qué necesita la ciudad para resolver disputas y convencer si no hay consenso previo? Esa necesidad es la pista para vincularlo con la aparición de la sofística.",
+      "answer": "Bueno, podemos decir que la democracia ateniense no era un orden político dado de antemano ni considerado natural, sino una construcción histórica relativamente reciente, todavía discutida y en conflicto. Por eso, las decisiones colectivas y las posiciones de autoridad debían justificarse públicamente, en lugar de apoyarse simplemente en una tradición incuestionable. La consecuencia inmediata para la sofística es que este contexto genera una necesidad política del dominio del discurso. Si no existe un consenso previo sobre qué decisión es correcta o quién tiene razón, los ciudadanos deben argumentar, persuadir y defender sus posiciones ante otros, especialmente en la asamblea y los tribunales. Los sofistas aparecen precisamente como maestros de esas capacidades, retórica, argumentación y persuasión, necesarias para intervenir eficazmente en la vida democrática.",
+      "answered_at": "2026-09-12T14:39:57.894665+00:00",
+      "score": 8,
+      "evidence_status": "sufficient",
+      "findings": [
+        {
+          "kind": "scope",
+          "message": "La respuesta no explicitó literalmente 'siglo V' aunque usó 'reciente'; el pasaje subraya esa precisión temporal.",
+          "evidence_id": "AUDIO",
+          "evidence_quote": "pues aún en el siglo V, se trataba de un fenómeno relativamente reciente",
+          "citation_verified": true
+        }
+      ],
+      "next_step": "Añadir en una frase la indicación temporal ('siglo V') y nombrar explícitamente asamblea y tribunales para cerrar la respuesta en el formato de examen.",
+      "essential": "Explicar que la democracia no es un a priori sino una novedad histórica en conflicto y que eso hace necesario el discurso persuasivo.",
+      "solid": "Incluir la referencia al siglo V y señalar los foros concretos (asamblea/tribunal) donde la retórica actúa como herramienta política.",
+      "excellent": "Agregar, si el tiempo lo permite, una breve mención de cómo esa emergencia retórica transformó el status profesional (sofistas como maestros remunerados) o un ejemplo textual del pasaje.",
+      "evaluation_version": 5,
+      "evaluation_hash": "8430ac528b05473ad209fc9fadf7c82c221eb149757af21775951851c4e56f34",
+      "evaluation_model": "gpt-5-mini",
+      "verdict": "Muy buena respuesta",
+      "review": "La intervención recupera correctamente el núcleo del pasaje: la democracia ateniense es una novedad histórica y no un a priori, esto genera fricción política y potencia la necesidad del discurso persuasivo; por eso emergen los sofistas como especialistas en argumentación. Buena conexión entre las tensiones del régimen y la función social de la sofística. Falta alguna precisión temporal y una mención más explícita del escenario institucional (asamblea/tribunales) pero dentro de una exposición oral breve esos son matices menores.",
+      "strengths": [
+        "Identifica correctamente que la democracia no era un orden dado ni natural sino una construcción histórica reciente.",
+        "Explica con claridad la relación entre la falta de consenso previo y la necesidad de justificar públicamente posiciones.",
+        "Vincula de modo pertinente la tensión política con la emergencia práctica y social de la sofística como arte del discurso."
+      ],
+      "omissions": [
+        "No menciona explícitamente 'siglo V' como el momento histórico al que refiere el texto (aunque dice 'reciente').",
+        "Podía enfatizar un poco más los lugares institucionales concretos (asamblea, tribunales) donde la retórica se vuelve decisiva, aunque los alude."
+      ],
+      "correction": "En una reformulación breve: 'El texto subraya que la democracia ateniense del siglo V era una novedad histórica, apoyada en un trasfondo de oposición y tensión; esa precariedad del consenso político convierte al discurso persuasivo en herramienta central, de modo que surgen y se consolidan los sofistas como expertos en retórica para actuar en asamblea y tribunales.' Ensaya esta versión de 1–2 frases antes del examen."
+    },
+    {
+      "learning_version": 2,
+      "learning_hash": "bee11dc013e21938c72d041ae479ce211209e126418932ed6cc607ce55a34bed",
+      "topic_id": "u3-a",
+      "skill_id": "explain",
+      "skill_label": "Explicar",
+      "profile_id": "oral",
+      "profile_label": "Oral y repreguntas",
+      "profile_instruction": "Exposición oral espontánea. Admitir reiteraciones, autocorrecciones y errores plausibles de transcripción sin penalizar. Pedir una operación acotada; la repregunta debe responder al argumento concreto del estudiante, sin exigir una conferencia.",
+      "time_budget": 2,
+      "parent_id": "",
+      "retry_kind": "",
+      "evidence": [
+        {
+          "id": "AUDIO",
+          "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "line": 1,
+          "role": "fragmento del audio cacheado",
+          "sha256": "4448b522d2a84c7e9637b634ffbd0a84c51267d04206a2807f1f0c35a17a45e4",
+          "excerpt": "El primer paso para la conformación de la democracia ateniense se produjo en el siglo VII a.C., cuando Dracón, considerado el primer legislador de la pólis, realizó una transformación del código de costumbres y tradiciones, hasta entonces netamente oral, en un cuerpo de leyes escritas (nómoi). Este hecho, además de evidenciar la transformación en curso hacia una cultura escrita, tiene un importante significado social y democrático, ya que tales leyes fueron escritas en un lenguaje accesible a todos, que pretendía no dejar lugar a la interpretación subjetiva ni al abuso de poder, de modo tal que fueran aplicadas a todos por igual. Así, no sólo sentaron los cimientos para la emergencia de la pólis y el surgimiento de la democracia en Atenas, sino que además jugaron un importante papel en el desarrollo de la retórica al exhibir los dispositivos más fundamentales de la retórica cómo técnica del discurso público. Desde principios del s. VI, con las reformas instauradas por Solón, se dio en Atenas un proceso de democratización progresiva impulsado por la creciente fuerza que fueron asumiendo los sectores populares. Hacia finales de ese siglo, Clístenes introdujo importantes modificaciones de carácter político que implicaban una participación activa del ciudadano en los asuntos públicos al instaurar los démoi (aldeas o barrios) como núcleos básicos de una administración democratizada, cuya Asamblea (ekklesía) estaba integrada por todos los ciudadanos. A través del démos se accedía, además, al Consejo (boulé) y a las magistraturas del estado. Hacia mediados del siglo V, Efialtes profundizó el proceso de democratización al introducir una serie de leyes que limitaban drásticamente los poderes del Areópago, un consejo de origen aristocrático tradicionalmente conservador que retenía importantes atribuciones y que ya desde la época de Solón rivalizaba con el Consejo por las funciones legislativas. Las competencias sacadas al Areópago -controlar la administración pública, garantizar la constitución y juzgar a los magistrados- fueron transferidas a la Asamblea, el Consejo y los tribunales. Estas medidas, junto con la implantación de una remuneración diaria para los jurados, ampliaban aún más el poder del démos. Pericles radicalizó este proceso a través de dos medidas: la primera de ellas fue extender la práctica del sorteo directo entre los ciudadanos, tanto para la determinación de los magistrados como de los miembros del Consejo, suprimiendo así la elección previa de los candidatos; la segunda fue la extensión de la paga diaria a todos los magistrados y cargos elegidos por sorteo, es decir a los miembros del Consejo y a los arcontes. Así se fue ampliando la base democrática al punto de admitir el derecho de participación de aquellos que, aún siendo libres, se dedicaban a tareas manuales tradicionalmente identificadas con la esclavitud. La participación en la Asamblea estaba abierta todos los sectores de la clase de los libres, sea cual fuere el nivel económico y la dedicación del ciudadano. Así, en la democracia ateniense se produjo una diferenciación entre las actividades para las que se requería una tékhne o preparación, por un lado, y la actividad política como tal, desempeñada colectivamente por el démos en la Asamblea, por otro. Sólo eventualmente y ante problemas puntuales se solicitaba la competencia de los especialistas en terrenos no referidos directamente a la decisión política. La actividad pública, por el contrario, no exigía ningún saber específico. Se había roto, pues, la limitación que equiparaba los derechos políticos a la posesión de la tierra, a la nobleza de origen y a una educación cualificada."
+        }
+      ],
+      "program_hash": "3c9390ad75b5ea76144d81a135fff3a3678eb63cfd6386b1445f417387f25398",
+      "conditions": {
+        "assistance": "unknown",
+        "answer_seen": false,
+        "elapsed_seconds": 240,
+        "confidence": 4
+      },
+      "answer_mode": "oral",
+      "generation_version": 5,
+      "generation_hash": "12d930bdb52d50f644b3b0dbd061db9f701fc72c01517ebef29f29c5ce14bfc8",
+      "model": "gpt-5-mini",
+      "plan_id": "",
+      "simulation_id": "",
+      "simulation_slot": 0,
+      "origin": "audio",
+      "audio_part": -1,
+      "audio_round": {
+        "id": "ac32c967-f1a6-411c-91c5-6b1d7bad2e3c",
+        "start": 16,
+        "end": 18,
+        "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+        "sha256": "4448b522d2a84c7e9637b634ffbd0a84c51267d04206a2807f1f0c35a17a45e4",
+        "version": 2,
+        "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
+        "evaluation_instruction": "Esta es recuperación oral inmediata tras escuchar un fragmento de libro, no un examen acumulativo. Evaluá sólo lo preguntado y sustentado por AUDIO. Usá la rúbrica oral compartida con exigencia proporcional a una exposición espontánea de 1–2 minutos: reconocé aciertos, dificultades conceptuales reales y una mejora concreta. No penalices dicción, repeticiones ni errores plausibles de transcripción; pedí aclaración si el sentido esencial es incierto. No exijas información externa ni detalles de memoria no solicitados."
+      },
+      "id": "6fda103f-d061-437e-a611-4859b3fec173",
+      "repo": "12001",
+      "course": "Historia Antigua",
+      "created_at": "2026-09-12T14:50:52.378059+00:00",
+      "status": "evaluated",
+      "complexity": 3,
+      "complexity_label": "Nivel parcial",
+      "program_path": "administracion/programa/programa_2026.pdf",
+      "source_path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+      "example_exam_paths": [
+        "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
+        "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
+      ],
+      "focus": "Comprensión oral del tramo escuchado",
+      "topic": "Introducción a la sofística",
+      "source_basis": "Ficha de clase: Introducción a la sofística (audio proporcionado)",
+      "question": "Tras una única escucha, explique con sus propias palabras cuál es la idea central del tramo sobre la relación histórica entre la aparición de la democracia ateniense y el desarrollo de la retórica/sofística.",
+      "expected_points": [
+        "Indicar que el audio vincula la expansión de prácticas democráticas con el auge de la retórica/sofística",
+        "Mencionar al menos un hito político citado (por ejemplo Dracón, Solón, Clístenes, Efialtes, Pericles) como parte del proceso que genera esfera pública amplia",
+        "Señalar que las leyes escritas y la ampliación de la participación crearon una arena en la que el discurso público y la persuasión adquirieron mayor importancia",
+        "Concluir brevemente por qué ese contexto favorece la emergencia de la técnica retórica"
+      ],
+      "ideal_answer": "El tramo sostiene que la retórica y la sofística surgen como respuesta histórica a la formación y democratización de la pólis: desde la codificación de leyes por Dracón y las reformas de Solón y Clístenes hasta medidas de Efialtes y Pericles, la ampliación de la participación y la institucionalización del debate público crearon una Asamblea y tribunales donde el discurso dirigido a una multitud era decisivo. Las leyes escritas y la inclusión de sectores diversos hicieron del lógos público una herramienta práctica para gobernar y disputar, por lo que se desarrollaron técnicas persuasivas profesionales (retórica/sofística).",
+      "audio_slot": 0,
+      "answer": "Bueno, en el párrafo de lo que se habla es un poco cuál fue la génesis de la democracia ateniense y cómo llevó eso al desarrollo final de la retórica a través de los sofistas. De lo que se habla es que hubo un proceso histórico en el siglo VI a.C. puntualmente en Atenas, donde se fue generando un proceso que podríamos caracterizar como democratizador. El primer paso fue, o uno de los primeros hitos importantes fue la generación de los demos, que eran aldeas o barrios, y estas aldeas o barrios empezaban a captar o a descentralizar el poder que antes estaba en otras organizaciones de tipo aristócrata, como los areópagos. Eso inicialmente fue, antes de eso, perdón, antes de eso, vale mencionar que Solón lo que hizo fue pasar a una ley escrita, un nomoi, con lo cual se fue adicionalmente generando o materializando esa transformación, esa transición de una sociedad donde la justicia era de forma oral a una escrita. Eso fue como una primera forma de justamente, con las ventajas de que algo sea escrito, de ciertas arbitrariedades que podían llegar a filtrarse en la oralidad. Luego estaba lo de los demos que mencioné recién, y luego fueron generándose otras estructuras de poder que fueron, básicamente se les fue sacando poder a la aristocracia existente, conservadora, para distribuirlos en estas nuevas estructuras de poder, por ejemplo la asamblea, los tribunales, etc. Todo eso llevó, también un poco la idea general que podemos decir acá, fue que empezó a generarse una, se empezó a romper ese tejido que unía a estas sociedades aristocráticas bien educadas, la necesidad de una tecné, por ejemplo, y que en la decisión política podían participar muchos otros ciudadanos incluso sin tener el nivel de educación, sin importar el trasfondo económico con el que contaban, y que todos ellos podían formar parte de la base que conformaba el cuerpo decisorio de estas actividades políticas. Todo eso llevó a que claramente aquello que antes era cerrado, ahora fuera abierto, y que todo este tipo de problemáticas sucedieran en ámbitos públicos, y que eso llevara necesariamente a la generación o a la necesidad de que se conformara, de la mejora de ciertas habilidades para poder comunicar de forma eficiente. Y eso lo podemos justamente convertir o podemos relacionarlo con la retórica, y los sofistas venían a ofrecer ese servicio, ese servicio a través del cual diferentes ciudadanos podían mejorar su capacidad de comunicación, y en estos nuevos ámbitos de esta floreciente democracia radical ateniense tener un mayor nivel de impacto. Esa es la relación que podemos hacer histórica entre la aparición de la democracia ateniense, justamente, y el desarrollo de la retórica y la sofística.",
+      "answered_at": "2026-09-12T14:55:06.828493+00:00",
+      "score": null,
+      "evidence_status": "insufficient",
+      "findings": [
+        {
+          "kind": "scope",
+          "message": "El estudiante no mencionó a Dracón, presente en el fragmento como el primer legislador cuyo paso a leyes escritas es explicado como parte del proceso democratizador.",
+          "evidence_id": "AUDIO",
+          "evidence_quote": "Dracón, considerado el primer legislador de la pólis, realizó una transformación del código de costumbres y tradiciones, hasta entonces netamente oral, en un cuerpo de leyes escritas (nómoi).",
+          "citation_verified": true
+        },
+        {
+          "kind": "scope",
+          "message": "No se alude a las reformas de Efialtes ni a las medidas de Pericles que en el audio se presentan como profundizaciones posteriores del proceso democrático.",
+          "evidence_id": "AUDIO",
+          "evidence_quote": "Hacia mediados del siglo V, Efialtes profundizó el proceso de democratización ... Estas medidas, junto con la implantación de una remuneración diaria para los jurados, ampliaban aún más el poder del démos. Pericles radicalizó este proceso a través de dos medidas...",
+          "citation_verified": false
+        },
+        {
+          "kind": "uncertain",
+          "message": "El estudiante propone correctamente la tesis causal pero simplifica el detalle institucional sobre la transferencia de competencias desde el Areópago; sin embargo no comete un error conceptual grave sobre la relación general.",
+          "evidence_id": "AUDIO",
+          "evidence_quote": "Las competencias sacadas al Areópago ... fueron transferidas a la Asamblea, el Consejo y los tribunales.",
+          "citation_verified": false
+        }
+      ],
+      "next_step": "Reescribir en 3–4 líneas la idea central incluyendo: (1) Dracón como introducción de los nómoi; (2) Solón y el nomoi; (3) Clístenes/démos y la Asamblea; y (4) mención de Efialtes o Pericles como profundización final, y concluir por qué eso favorece la retórica.",
+      "essential": "Explica correctamente el vínculo causal entre democratización (leyes escritas, ampliación del démos, asamblea/tribunales) y la demanda de técnicas persuasivas.",
+      "solid": "Faltó incorporar explícitamente a Dracón y a al menos una reforma de la fase media-final (Efialtes o Pericles) que el audio destaca como pasos decisivos.",
+      "excellent": "Para ser excelente habría incluido la secuencia completa de hitos citados en el audio (Dracón, Solón, Clístenes, Efialtes, Pericles) y una frase más precisa sobre cómo la monetización (pago a jurados/cargos) amplió la base de participación.",
+      "evaluation_version": 5,
+      "evaluation_hash": "8430ac528b05473ad209fc9fadf7c82c221eb149757af21775951851c4e56f34",
+      "evaluation_model": "gpt-5-mini",
+      "verdict": "Buena respuesta de examen",
+      "review": "Recuperó con claridad la idea central: la democratización ateniense (leyes escritas, expansión del démos, asamblea y tribunales) creó una esfera pública donde el discurso persuasivo se volvió decisivo, lo que favoreció la aparición de la retórica y los sofistas. Buena articulación causal y referencia a hitos institucionales (Solón, démos, asamblea, tribunales).",
+      "strengths": [
+        "Identifica correctamente la tesis central: vínculo causal entre democratización y auge de la retórica/sofística.",
+        "Menciona hitos y mecanismos institucionales relevantes (Solón, leyes escritas, démos, asamblea y tribunales).",
+        "Expllica por qué la ampliación de la participación elevó la importancia del discurso público y generó demanda de técnicas persuasivas."
+      ],
+      "omissions": [
+        "No menciona a Dracón, aunque aparece en el fragmento como primer legislador y relevante para la transformación hacia la cultura escrita.",
+        "No cita medidas posteriores clave que el audio señala (Efialtes y Pericles) que radicalizaron la transferencia de poder al démos."
+      ],
+      "correction": "En la reformulación añada brevemente a Dracón como antecedente de la escritura legal y mencione al menos una de las reformas de mediados del s. V (Efialtes o Pericles) para completar la cadena histórica que el audio expone."
+    },
+    {
+      "learning_version": 2,
+      "learning_hash": "bee11dc013e21938c72d041ae479ce211209e126418932ed6cc607ce55a34bed",
+      "topic_id": "u3-a",
+      "skill_id": "explain",
+      "skill_label": "Explicar",
+      "profile_id": "oral",
+      "profile_label": "Oral y repreguntas",
+      "profile_instruction": "Exposición oral espontánea. Admitir reiteraciones, autocorrecciones y errores plausibles de transcripción sin penalizar. Pedir una operación acotada; la repregunta debe responder al argumento concreto del estudiante, sin exigir una conferencia.",
+      "time_budget": 2,
+      "parent_id": "",
+      "retry_kind": "",
+      "evidence": [
+        {
+          "id": "AUDIO",
+          "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "line": 1,
+          "role": "fragmento del audio cacheado",
+          "sha256": "4448b522d2a84c7e9637b634ffbd0a84c51267d04206a2807f1f0c35a17a45e4",
+          "excerpt": "El primer paso para la conformación de la democracia ateniense se produjo en el siglo VII a.C., cuando Dracón, considerado el primer legislador de la pólis, realizó una transformación del código de costumbres y tradiciones, hasta entonces netamente oral, en un cuerpo de leyes escritas (nómoi). Este hecho, además de evidenciar la transformación en curso hacia una cultura escrita, tiene un importante significado social y democrático, ya que tales leyes fueron escritas en un lenguaje accesible a todos, que pretendía no dejar lugar a la interpretación subjetiva ni al abuso de poder, de modo tal que fueran aplicadas a todos por igual. Así, no sólo sentaron los cimientos para la emergencia de la pólis y el surgimiento de la democracia en Atenas, sino que además jugaron un importante papel en el desarrollo de la retórica al exhibir los dispositivos más fundamentales de la retórica cómo técnica del discurso público. Desde principios del s. VI, con las reformas instauradas por Solón, se dio en Atenas un proceso de democratización progresiva impulsado por la creciente fuerza que fueron asumiendo los sectores populares. Hacia finales de ese siglo, Clístenes introdujo importantes modificaciones de carácter político que implicaban una participación activa del ciudadano en los asuntos públicos al instaurar los démoi (aldeas o barrios) como núcleos básicos de una administración democratizada, cuya Asamblea (ekklesía) estaba integrada por todos los ciudadanos. A través del démos se accedía, además, al Consejo (boulé) y a las magistraturas del estado. Hacia mediados del siglo V, Efialtes profundizó el proceso de democratización al introducir una serie de leyes que limitaban drásticamente los poderes del Areópago, un consejo de origen aristocrático tradicionalmente conservador que retenía importantes atribuciones y que ya desde la época de Solón rivalizaba con el Consejo por las funciones legislativas. Las competencias sacadas al Areópago -controlar la administración pública, garantizar la constitución y juzgar a los magistrados- fueron transferidas a la Asamblea, el Consejo y los tribunales. Estas medidas, junto con la implantación de una remuneración diaria para los jurados, ampliaban aún más el poder del démos. Pericles radicalizó este proceso a través de dos medidas: la primera de ellas fue extender la práctica del sorteo directo entre los ciudadanos, tanto para la determinación de los magistrados como de los miembros del Consejo, suprimiendo así la elección previa de los candidatos; la segunda fue la extensión de la paga diaria a todos los magistrados y cargos elegidos por sorteo, es decir a los miembros del Consejo y a los arcontes. Así se fue ampliando la base democrática al punto de admitir el derecho de participación de aquellos que, aún siendo libres, se dedicaban a tareas manuales tradicionalmente identificadas con la esclavitud. La participación en la Asamblea estaba abierta todos los sectores de la clase de los libres, sea cual fuere el nivel económico y la dedicación del ciudadano. Así, en la democracia ateniense se produjo una diferenciación entre las actividades para las que se requería una tékhne o preparación, por un lado, y la actividad política como tal, desempeñada colectivamente por el démos en la Asamblea, por otro. Sólo eventualmente y ante problemas puntuales se solicitaba la competencia de los especialistas en terrenos no referidos directamente a la decisión política. La actividad pública, por el contrario, no exigía ningún saber específico. Se había roto, pues, la limitación que equiparaba los derechos políticos a la posesión de la tierra, a la nobleza de origen y a una educación cualificada."
+        }
+      ],
+      "program_hash": "3c9390ad75b5ea76144d81a135fff3a3678eb63cfd6386b1445f417387f25398",
+      "conditions": {
+        "assistance": "unknown",
+        "answer_seen": false,
+        "elapsed_seconds": 5,
+        "confidence": null
+      },
+      "answer_mode": "oral",
+      "generation_version": 5,
+      "generation_hash": "12d930bdb52d50f644b3b0dbd061db9f701fc72c01517ebef29f29c5ce14bfc8",
+      "model": "gpt-5-mini",
+      "plan_id": "",
+      "simulation_id": "",
+      "simulation_slot": 0,
+      "origin": "audio",
+      "audio_part": -1,
+      "audio_round": {
+        "id": "ac32c967-f1a6-411c-91c5-6b1d7bad2e3c",
+        "start": 16,
+        "end": 18,
+        "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+        "sha256": "4448b522d2a84c7e9637b634ffbd0a84c51267d04206a2807f1f0c35a17a45e4",
+        "version": 2,
+        "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
+        "evaluation_instruction": "Esta es recuperación oral inmediata tras escuchar un fragmento de libro, no un examen acumulativo. Evaluá sólo lo preguntado y sustentado por AUDIO. Usá la rúbrica oral compartida con exigencia proporcional a una exposición espontánea de 1–2 minutos: reconocé aciertos, dificultades conceptuales reales y una mejora concreta. No penalices dicción, repeticiones ni errores plausibles de transcripción; pedí aclaración si el sentido esencial es incierto. No exijas información externa ni detalles de memoria no solicitados."
+      },
+      "id": "9acb6c81-7938-43da-9783-19ec6dda6462",
+      "repo": "12001",
+      "course": "Historia Antigua",
+      "created_at": "2026-09-12T14:50:52.378105+00:00",
+      "status": "evaluated",
+      "complexity": 3,
+      "complexity_label": "Nivel parcial",
+      "program_path": "administracion/programa/programa_2026.pdf",
+      "source_path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+      "example_exam_paths": [
+        "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
+        "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
+      ],
+      "focus": "Comprensión oral del tramo escuchado",
+      "topic": "Introducción a la sofística",
+      "source_basis": "Ficha de clase: Introducción a la sofística (audio proporcionado)",
+      "question": "Explique, a partir del audio, cuál es la relación causal o argumentativa que se establece entre medidas concretas de democratización (mención de una o dos) y la creciente prioridad del discurso público. Fundamente su explicación por medio de la cadena causal ofrecida en el texto.",
+      "expected_points": [
+        "Seleccionar al menos una medida concreta (p. ej. leyes escritas de Dracón; sorteo y paga por Pericles; traslado de atribuciones del Areópago a la Asamblea)",
+        "Explicar cómo esa medida transforma quién decide o participa (amplía el démos)",
+        "Articular por qué la ampliación de participantes incrementa la necesidad y el valor práctico del discurso persuasivo",
+        "Cerrar indicando que esa demanda funcional explica el desarrollo de la técnica retórica"
+      ],
+      "ideal_answer": "El audio propone una cadena causal: por ejemplo, la transformación de normas orales en nómoi escritos (Dracón) y las reformas de Pericles (sorteo y pago) ampliaron la base de ciudadanos que participan en la Asamblea y en tribunales. Al multiplicarse los participantes y democratizarse el acceso a la decisión, las controversias políticas dejaron de resolverse por estatus o saber especializado y pasaron a depender del lógos público: así, la capacidad de elaborar y persuadir mediante el discurso se volvió una habilidad política central, lo que explica que surjan y se valoricen prácticas retóricas y enseñanzas sofísticas.",
+      "audio_slot": 1,
+      "answer": "Una medida concreta de democratización es la inclusión de diversos grupos sociales, lo cual se relaciona con la creciente prioridad del discurso público, ya que al permitir diferentes voces en el debate público se fomenta una participación más activa y pluralista.",
+      "answered_at": "2026-09-12T14:56:18.437132+00:00",
+      "score": null,
+      "evidence_status": "insufficient",
+      "findings": [
+        {
+          "kind": "scope",
+          "message": "El estudiante no menciona ninguna de las medidas concretas que el enunciado exige (Dracón, reformas de Pericles, limitación del Areópago, etc.).",
+          "evidence_id": "AUDIO/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "evidence_quote": "Pericles radicalizó este proceso a través de dos medidas: la primera de ellas fue extender la práctica del sorteo directo entre los ciudadanos... la segunda fue la extensión de la paga diaria a todos los magistrados y cargos elegidos por sorteo",
+          "citation_verified": false
+        },
+        {
+          "kind": "uncertain",
+          "message": "No reconstruye la cadena causal ofrecida en el audio (cómo la ampliación del démos transforma la forma de decidir y por qué eso incrementa el valor práctico del discurso persuasivo).",
+          "evidence_id": "AUDIO/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "evidence_quote": "Así, en la democracia ateniense se produjo una diferenciación entre las actividades para las que se requería una tékhne... y la actividad política como tal, desempeñada colectivamente por el démos en la Asamblea",
+          "citation_verified": false
+        }
+      ],
+      "next_step": "Reformular en 3–4 frases: nombrar una medida (ej. Pericles: sorteo y paga), explicar cómo amplía el démos y por qué eso convierte al lógos en el medio decisivo, y cerrar vinculando esa demanda con el desarrollo de la retórica.",
+      "essential": "Debe mencionarse al menos una medida concreta y reconstruirse la cadena causal ofrecida por el audio (medida → ampliación del démos → necesidad práctica del discurso → surgimiento/valoración de la retórica).",
+      "solid": "Además de lo esencial, explicar con claridad por qué la ampliación del démos desplaza la autoridad desde el estatus/especialización hacia la persuasión pública y dar un cierre vinculante con el surgimiento de prácticas retóricas.",
+      "excellent": "Incluir una medida concreta, desarrollar la cadena causal con ejemplos breves (p. ej. sorteo+paga → jurados remunerados → multiplicación de ciudadanos sin formación política → decisiones dependientes del lógos), y matizar con referencia a la distinción entre tékhne y actividad política colectiva presente en el audio.",
+      "evaluation_version": 5,
+      "evaluation_hash": "8430ac528b05473ad209fc9fadf7c82c221eb149757af21775951851c4e56f34",
+      "evaluation_model": "gpt-5-mini",
+      "verdict": "Mínimo aprobatorio: reconoce la relación general pero no aporta medidas ni la cadena causal exigida.",
+      "review": "La respuesta capta la idea general —que la inclusión de nuevas voces eleva la importancia del discurso público— pero es demasiado vaga. Falta mencionar al menos una medida concreta y, sobre todo, reconstruir la cadena causal ofrecida en el audio (qué medida transforma la composición del démos, cómo eso hace que las decisiones dependan del lógos y por qué ello explica el desarrollo de la retórica).",
+      "strengths": [
+        "Reconoce el vínculo general entre mayor pluralidad en la participación y la mayor relevancia del discurso público.",
+        "Tono coherente y pertinente respecto al tema pedido."
+      ],
+      "omissions": [
+        "No se menciona ninguna medida concreta de democratización (Dracón, sorteo y paga de Pericles, limitación del Areópago por Efialtes, etc.).",
+        "No se articula la cadena causal completa: (a) medida → (b) ampliación del démos/quién decide → (c) por qué eso aumenta la necesidad del discurso persuasivo → (d) por qué ello favorece la técnica retórica.",
+        "No se explica cómo la ampliación del démos transforma las bases de legitimidad (de estatus/saber a persuasión pública)."
+      ],
+      "correction": "Enmendar la respuesta mencionando una medida concreta y desarrollando la cadena causal en tres pasos: (1) indicar la reforma concreta y cómo modifica quién participa; (2) explicar por qué el nuevo conjunto de participantes hace necesario el discurso persuasivo (ausencia de autoridad técnica/estatus que decida por todos, mayor diversidad de intereses); (3) concluir que esa necesidad funcional favorece la aparición y valoración de técnicas retóricas y enseñanza sofística."
+    },
+    {
+      "learning_version": 2,
+      "learning_hash": "bee11dc013e21938c72d041ae479ce211209e126418932ed6cc607ce55a34bed",
+      "topic_id": "u3-a",
+      "skill_id": "explain",
+      "skill_label": "Explicar",
+      "profile_id": "oral",
+      "profile_label": "Oral y repreguntas",
+      "profile_instruction": "Exposición oral espontánea. Admitir reiteraciones, autocorrecciones y errores plausibles de transcripción sin penalizar. Pedir una operación acotada; la repregunta debe responder al argumento concreto del estudiante, sin exigir una conferencia.",
+      "time_budget": 2,
+      "parent_id": "",
+      "retry_kind": "",
+      "evidence": [
+        {
+          "id": "AUDIO",
+          "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "line": 1,
+          "role": "fragmento del audio cacheado",
+          "sha256": "4448b522d2a84c7e9637b634ffbd0a84c51267d04206a2807f1f0c35a17a45e4",
+          "excerpt": "El primer paso para la conformación de la democracia ateniense se produjo en el siglo VII a.C., cuando Dracón, considerado el primer legislador de la pólis, realizó una transformación del código de costumbres y tradiciones, hasta entonces netamente oral, en un cuerpo de leyes escritas (nómoi). Este hecho, además de evidenciar la transformación en curso hacia una cultura escrita, tiene un importante significado social y democrático, ya que tales leyes fueron escritas en un lenguaje accesible a todos, que pretendía no dejar lugar a la interpretación subjetiva ni al abuso de poder, de modo tal que fueran aplicadas a todos por igual. Así, no sólo sentaron los cimientos para la emergencia de la pólis y el surgimiento de la democracia en Atenas, sino que además jugaron un importante papel en el desarrollo de la retórica al exhibir los dispositivos más fundamentales de la retórica cómo técnica del discurso público. Desde principios del s. VI, con las reformas instauradas por Solón, se dio en Atenas un proceso de democratización progresiva impulsado por la creciente fuerza que fueron asumiendo los sectores populares. Hacia finales de ese siglo, Clístenes introdujo importantes modificaciones de carácter político que implicaban una participación activa del ciudadano en los asuntos públicos al instaurar los démoi (aldeas o barrios) como núcleos básicos de una administración democratizada, cuya Asamblea (ekklesía) estaba integrada por todos los ciudadanos. A través del démos se accedía, además, al Consejo (boulé) y a las magistraturas del estado. Hacia mediados del siglo V, Efialtes profundizó el proceso de democratización al introducir una serie de leyes que limitaban drásticamente los poderes del Areópago, un consejo de origen aristocrático tradicionalmente conservador que retenía importantes atribuciones y que ya desde la época de Solón rivalizaba con el Consejo por las funciones legislativas. Las competencias sacadas al Areópago -controlar la administración pública, garantizar la constitución y juzgar a los magistrados- fueron transferidas a la Asamblea, el Consejo y los tribunales. Estas medidas, junto con la implantación de una remuneración diaria para los jurados, ampliaban aún más el poder del démos. Pericles radicalizó este proceso a través de dos medidas: la primera de ellas fue extender la práctica del sorteo directo entre los ciudadanos, tanto para la determinación de los magistrados como de los miembros del Consejo, suprimiendo así la elección previa de los candidatos; la segunda fue la extensión de la paga diaria a todos los magistrados y cargos elegidos por sorteo, es decir a los miembros del Consejo y a los arcontes. Así se fue ampliando la base democrática al punto de admitir el derecho de participación de aquellos que, aún siendo libres, se dedicaban a tareas manuales tradicionalmente identificadas con la esclavitud. La participación en la Asamblea estaba abierta todos los sectores de la clase de los libres, sea cual fuere el nivel económico y la dedicación del ciudadano. Así, en la democracia ateniense se produjo una diferenciación entre las actividades para las que se requería una tékhne o preparación, por un lado, y la actividad política como tal, desempeñada colectivamente por el démos en la Asamblea, por otro. Sólo eventualmente y ante problemas puntuales se solicitaba la competencia de los especialistas en terrenos no referidos directamente a la decisión política. La actividad pública, por el contrario, no exigía ningún saber específico. Se había roto, pues, la limitación que equiparaba los derechos políticos a la posesión de la tierra, a la nobleza de origen y a una educación cualificada."
+        }
+      ],
+      "program_hash": "3c9390ad75b5ea76144d81a135fff3a3678eb63cfd6386b1445f417387f25398",
+      "conditions": {
+        "assistance": "unknown",
+        "answer_seen": false
+      },
+      "answer_mode": "oral",
+      "generation_version": 5,
+      "generation_hash": "12d930bdb52d50f644b3b0dbd061db9f701fc72c01517ebef29f29c5ce14bfc8",
+      "model": "gpt-5-mini",
+      "plan_id": "",
+      "simulation_id": "",
+      "simulation_slot": 0,
+      "origin": "audio",
+      "audio_part": -1,
+      "audio_round": {
+        "id": "ac32c967-f1a6-411c-91c5-6b1d7bad2e3c",
+        "start": 16,
+        "end": 18,
+        "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+        "sha256": "4448b522d2a84c7e9637b634ffbd0a84c51267d04206a2807f1f0c35a17a45e4",
+        "version": 2,
+        "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
+        "evaluation_instruction": "Esta es recuperación oral inmediata tras escuchar un fragmento de libro, no un examen acumulativo. Evaluá sólo lo preguntado y sustentado por AUDIO. Usá la rúbrica oral compartida con exigencia proporcional a una exposición espontánea de 1–2 minutos: reconocé aciertos, dificultades conceptuales reales y una mejora concreta. No penalices dicción, repeticiones ni errores plausibles de transcripción; pedí aclaración si el sentido esencial es incierto. No exijas información externa ni detalles de memoria no solicitados."
+      },
+      "id": "9bba7adf-24a3-4f87-81af-3157d8228d59",
+      "repo": "12001",
+      "course": "Historia Antigua",
+      "created_at": "2026-09-12T14:50:52.378121+00:00",
+      "status": "pending",
+      "complexity": 3,
+      "complexity_label": "Nivel parcial",
+      "program_path": "administracion/programa/programa_2026.pdf",
+      "source_path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+      "example_exam_paths": [
+        "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
+        "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
+      ],
+      "focus": "Comprensión oral del tramo escuchado",
+      "topic": "Introducción a la sofística",
+      "source_basis": "Ficha de clase: Introducción a la sofística (audio proporcionado)",
+      "question": "Tras oír el fragmento, distinga y explique la diferencia que el texto establece entre «actividades que requieren tékhne» y la actividad política colectiva del démos; ¿qué implicación epistemológica o práctica se atribuye a esa diferencia respecto del status del saber en la vida pública?",
+      "expected_points": [
+        "Caracterizar brevemente ambas esferas: tékhne (competencia especializada) vs actividad política (participación colectiva sin saber técnico)",
+        "Mencionar la práctica excepcional de recurrir a especialistas solo en casos puntuales según el texto",
+        "Explicar la implicación: que la actividad política no exigía saber técnico y por eso la persuasión verbal se vuelve decisiva; señalar consecuencia sobre el estatus de la opinión pública/retórica"
+      ],
+      "ideal_answer": "El fragmento diferencia dos ámbitos: por un lado, prácticas que exigen una tékhne o preparación especializada; por otro, la actividad política en la Asamblea, ejercida colectivamente por el démos y que no requería saber técnico. La implicación es que, al democratizarse la participación, las decisiones políticas dejaron de basarse en la autoridad de especialistas y se sostuvieron en el intercambio y la persuasión verbal. Eso eleva el papel del lógos público y la dóxa como factores decisivos en la vida de la pólis, explicando la importancia social de la retórica y la aparición de quienes enseñaban a argumentar (los sofistas).",
+      "audio_slot": 2
     }
   ]
 }

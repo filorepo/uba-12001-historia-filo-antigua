@@ -57,14 +57,24 @@
       "tag_id": "secundaria",
       "path": "bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.md",
       "full": false,
-      "ranges": [[2, 23]]
+      "ranges": [
+        [
+          2,
+          23
+        ]
+      ]
     },
     {
       "id": "campus-20260909-729702-primer_parcial",
       "tag_id": "primer_parcial",
       "path": "bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.md",
       "full": false,
-      "ranges": [[2, 23]]
+      "ranges": [
+        [
+          2,
+          23
+        ]
+      ]
     },
     {
       "id": "platon-20260908-primaria",
@@ -279,7 +289,12 @@
       "tag_id": "secundaria",
       "path": "bibliografia/teorico/unidad_3/brisson_sofistica.md",
       "full": false,
-      "ranges": [[2, 15]]
+      "ranges": [
+        [
+          2,
+          15
+        ]
+      ]
     },
     {
       "id": "94aabc84-0dd0-4546-a073-96d63d63b082",
@@ -926,6 +941,48 @@
       "path": "bibliografia/teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.md",
       "full": true,
       "ranges": []
+    },
+    {
+      "id": "platon-20260911-ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "platon-20260911-ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "platon-20260911-ross_teoria_de_las_ideas_de_platon_cap_x-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md",
+      "full": false,
+      "ranges": [[2, 8]]
+    },
+    {
+      "id": "platon-20260911-ross_teoria_de_las_ideas_de_platon_cap_x-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md",
+      "full": false,
+      "ranges": [[2, 8]]
+    },
+    {
+      "id": "platon-20260911-canto_sperber_platon-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_4/canto_sperber_platon.md",
+      "full": false,
+      "ranges": [[2, 11]]
+    },
+    {
+      "id": "platon-20260911-canto_sperber_platon-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_4/canto_sperber_platon.md",
+      "full": false,
+      "ranges": [[2, 11]]
     }
   ]
 }
