@@ -104,6 +104,8 @@ Ampliación del 09/09/2026: [Gorgias II y Spangenberg, capítulo VII](administra
 
 ## Criterio de organización de apuntes
 
+Clase teórica del **14/09/2026**: [Platón: eîdos, refutación, mayéutica y teoría de las Ideas](cursada/teorico/2026-09-14/teorico_platon_eidos_refutacion_mayeutica_ideas.md). Dos grabaciones unidas en un único audio y desgrabado; sin lecture por pedido expreso. [Procedencia y controles](cursada/teorico/2026-09-14/notas.md).
+
 Clases del **10/09/2026**, incorporadas sin lectures por pedido expreso: [práctico — Menón, dóxa y epistḗmē](cursada/practico/2026-09-10/practico_menon_doxa_episteme.md) y [teórico — Platón, universal socrático e Ideas](cursada/teorico/2026-09-10/teorico_platon_universal_socratico_ideas.md). Cada clase conserva audio completo, desgrabado TXT, apunte MD y notas con procedencia; recursos en [CURSADA](cursada/README.md).
 
 Índice: [`cursada/README.md`](cursada/README.md).  
