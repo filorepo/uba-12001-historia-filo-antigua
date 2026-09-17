@@ -11,6 +11,10 @@ Skill: `uba-filo-resumen-bib` · CLI: `sk summary` / `sk lecture` (prompt [`../p
 
 **Formato:** Meta con links `../../…`; Prioridad/No confundir en tablas; tablas de mapa / Commons cuando aporte (sin mermaid: Cursor preview no lo renderiza; ver contrato + `SUMMARY_PROMPT.md`).
 
+## Mapas de estudio
+
+- **Primer parcial:** [Cuadro / resumen interactivo de Historia Antigua](cuadro_sinoptico_primer_parcial/cuadro_sinoptico.html) — mapa desplegable con búsqueda. [Versión Markdown](cuadro_sinoptico_primer_parcial/cuadro_sinoptico.md). Corte: 15/09/2026.
+
 ## Índice
 
 | Fuente | Artefacto |

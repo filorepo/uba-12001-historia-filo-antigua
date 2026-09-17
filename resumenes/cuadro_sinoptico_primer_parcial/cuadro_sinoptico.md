@@ -1,0 +1,938 @@
+# Historia de la Filosofía Antigua · Cuadro sinóptico del primer parcial
+
+**Eje:** conocimiento y opinión en la filosofía griega. **Corte de materiales:** 15/09/2026; incluye las clases disponibles hasta el 14/09. **Práctico:** comisión 3, Julián Macías, *Menón* 70a–100b.
+
+Mapa de estudio detallado, organizado como **autor → problema → conceptos → argumentos → pasajes → interpretaciones**. Cada punto es algo que conviene poder explicar, ejemplificar y relacionar; no basta reconocer su nombre. Los apartados de comentaristas distinguen sus lecturas de las tesis de los filósofos.
+
+**Alcance documentado:** unidades 1–3; introducción a Platón e Ideas trabajada el 10 y 14/09; *Menón* completo y sus cinco lecturas de apoyo. Los otros diálogos aparecen con el alcance con que fueron utilizados en las clases o en esa bibliografía. La selección completa de Platón está catalogada para el segundo parcial: no se presupone que todo su contenido entre ahora. Las alusiones panorámicas a Aristóteles, Epicuro y otras escuelas se separan del estudio de sus sistemas. Este mapa cubre el corpus local revisado; no sustituye una eventual indicación de cierre del repaso del 17/09.
+
+**Precisión inicial:** el poema con proemio y discursos de la verdad y la opinión es el de **Parménides**. Heráclito escribe prosa de estilo poético y oracular; su obra llega fragmentariamente. Sus bloques de este mapa son temáticos, no capítulos originales conservados.
+
+## 0. Árbol general y modo de uso
+
+- **Historia Antigua · conocimiento / opinión**
+    - **Introducción:** periodización → Homero y Hesíodo → mito y lógos → pólis → fuentes y transmisión.
+    - **Presocráticos / preplatónicos:** Heráclito → Parménides → Leucipo y Demócrito.
+    - **Sofística:** condiciones históricas → Protágoras → Gorgias.
+    - **Sócrates y Platón:** problema socrático → definición y refutación → Ideas → *Menón* por secciones.
+    - **Intérpretes:** qué lectura sostiene cada uno, en qué pasajes se apoya y de qué otras lecturas se diferencia.
+    - **Relaciones transversales:** ser–pensar–decir; sentidos y razón; unidad y multiplicidad; verdad, opinión y persuasión; educación y política.
+- **Para considerar trabajado un punto**
+    - Puedo formular la tesis y explicar sus términos.
+    - Puedo reconstruir el argumento, sin saltear sus premisas.
+    - Puedo dar el ejemplo o localizar el fragmento que lo ilustra.
+    - Puedo distinguir texto, testimonio e interpretación.
+    - Puedo explicar una objeción o comparación relevante.
+
+## 1. Introducción · periodización, poetas y nacimiento de la filosofía
+
+Fuentes: ficha de periodización; Brisson; Detienne; Eggers Lan; Guthrie. Véase el índice de fuentes al final.
+
+- **1.1. Qué significa periodizar**
+    - Criterios: intereses filosóficos predominantes y centros geográficos de actividad intelectual.
+    - Carácter convencional y pedagógico: las fechas y etiquetas no representan cortes absolutos; hay continuidad, superposición y polémicas.
+    - **Arcaico / mítico-poético:** siglos IX–VII a. C., según la ficha; Homero y Hesíodo. Preguntar con qué criterio se lo llama filosófico o prefilosófico.
+    - **Cosmológico:** VI y parte del V a. C.; Jonia y Magna Grecia; phýsis, arkhé, kósmos, unidad y multiplicidad.
+    - **Antropológico:** V a. C.; Atenas, sofistas y Sócrates; educación, lenguaje, virtud, justicia y comunidad.
+    - **Sistemático:** IV a. C.; Platón y Aristóteles; articulación de ontología, conocimiento, ética y política.
+    - **Helenístico-romano:** escuelas estoica, epicúrea y escéptica; orientación de la vida y felicidad. Saber ubicarlas como panorama, sin trasladar al parcial sus doctrinas completas.
+    - **Neoplatónico:** Plotino y tradición posterior; siglos III–VI d. C. como orientación de la ficha.
+    - «Presocrático» no equivale a anterior cronológicamente a Sócrates en todos los casos: Demócrito es contemporáneo. Tampoco significa pensamiento primitivo.
+- **1.2. Homero · *Ilíada* y *Odisea***
+    - Poesía como educación y memoria colectiva: valores, modelos de conducta, saberes y relaciones entre dioses y humanos.
+    - Oralidad: fórmulas, epítetos, repetición, ritmo, memorización; distinguir aedo y recitación de la tradición.
+    - Autoridad de las Musas: acceso a lo que el hombre ordinario no presencia; inspiración y transmisión del pasado.
+    - Ideal heroico: honor, gloria y permanencia en la memoria; función del elogio y del silencio del poeta.
+    - **Moîra:** parte o destino asignado; relación entre voluntad divina, mortalidad y legalidad que limita incluso a los dioses.
+    - Ejemplo de la ficha: destino de Héctor y vacilación de Zeus; preguntar por qué puede leerse como antecedente de un orden impersonal.
+    - No reducir los poemas a fantasía sin pensamiento: ofrecen explicaciones y elaboran problemas humanos y cósmicos.
+- **1.3. Hesíodo · *Teogonía* y *Trabajos y días***
+    - **Teogonía:** genealogía de los dioses como ordenamiento del cosmos; surgimiento, diferenciación y sucesión de poderes.
+    - Inicio cosmogónico: Caos, Tierra, Tártaro, Eros; Caos como abertura o abismo, no simplemente desorden moderno.
+    - Proemio de las Musas: capacidad de decir falsedades semejantes a verdades y también verdad; problema de la garantía del decir poético.
+    - **Trabajos y días:** justicia, trabajo y vida humana; distinguir este foco de la genealogía divina.
+    - Díke y desmesura: orden normativo humano; comparación con la extensión cósmica de Díke en Heráclito y Parménides.
+    - Heráclito B57: crítica al maestro que no reconoce la unidad de día y noche; autoridad tradicional no garantiza comprensión.
+- **1.4. Detienne · maestros de verdad**
+    - Poeta, adivino y rey de justicia: posiciones autorizadas del decir verdadero en el mundo arcaico.
+    - Memoria como potencia religiosa y acceso privilegiado, no mero almacenamiento psicológico de información.
+    - **Alétheia / léthe:** verdad–memoria frente a olvido–silencio; articular también luz y oscuridad, elogio y censura.
+    - Doble función del canto: relatar el orden divino y conservar la gloria de los hombres.
+    - **Kléos / kŷdos:** gloria transmitida por el canto / prestigio o éxito con dimensión de favor divino; no tratarlos como sinónimos perfectos.
+    - Eficacia de la palabra: el elogio hace perdurar socialmente al héroe; no es sólo descripción neutral.
+    - Transformación de la autoridad de la verdad al pasar a la argumentación filosófica; continuidades de imágenes religiosas en Parménides.
+- **1.5. Mito y lógos · posiciones historiográficas**
+    - **Problema:** determinar qué cambia en las explicaciones y qué se conserva; no confundir forma en verso con ausencia de argumento.
+    - **Burnet:** tesis de fuerte novedad de la racionalidad griega; ubicar el debate sobre el llamado «milagro griego».
+    - **Cornford:** continuidades entre estructuras mítico-religiosas y explicaciones filosóficas.
+    - **Gigon:** relevancia filosófica de Hesíodo y del problema del origen; posibilidad de situar allí el comienzo.
+    - **Eggers Lan:** el punto de inicio depende de qué se entienda por filosofía; examinar antecedentes poéticos y condiciones histórico-sociales, evitando un comienzo súbito y aislado.
+    - **Guthrie:** atender al contexto conceptual y religioso propio de los primeros filósofos; no leerlos como científicos modernos imperfectos.
+    - **Brisson:** mito → desvío por la razón → regreso y reinterpretación del mito. Saber explicar funciones cognitivas y sociales, aparición de saberes especializados y persistencia de la narración mítica.
+    - **Havelock, citado en la ficha:** poemas como enciclopedia social y vehículo de educación mediante memorización.
+    - **Jaeger y Buxton, citados en la ficha:** proyección de instituciones humanas al orden divino; antropomorfismo y poder de los dioses.
+    - **Eliade y Grimal, citados en el apéndice:** caracterización narrativa del mito; distinguir sus definiciones de la tesis de continuidad mito–lógos.
+    - **Gadamer, citado en el apéndice:** tradición mítica abierta a transformación y crítica; ausencia de un libro dogmático único que cierre la interpretación.
+    - **Adorno y Horkheimer, mención del apéndice:** racionalidad en el mito y posible retorno de la razón a mitología; ejemplo de Odiseo como referencia historiográfica.
+    - **Vernant, como marco de la pólis:** publicidad del debate, preeminencia de la palabra e igualdad entre ciudadanos como condiciones para nuevas prácticas de pensamiento.
+    - Ejemplos que impiden una sustitución lineal: proemio y Díke en Parménides; lógos divino en Heráclito; reminiscencia y mito del alma en Platón.
+- **1.6. Autores de contexto · saber situar su función**
+    - **Tales:** agua como principio; búsqueda de unidad explicativa de lo múltiple.
+    - **Anaximandro:** ápeiron, lo ilimitado; no identificarlo sin más con un elemento sensible determinado.
+    - **Anaxímenes:** aire como principio; las menciones a los milesios sirven para comparar el fuego heraclíteo.
+    - **Pitágoras y pitagóricos:** número, orden y alma; trasfondo de influencias platónicas y crítica heraclítea a la erudición.
+    - **Jenófanes:** crítica a representaciones antropomórficas de lo divino, donde se lo usa como antecedente; también blanco de B40.
+    - **Empédocles y Anaxágoras:** respuesta pluralista al desafío eleático mediante componentes persistentes y combinaciones; no añadir aquí sus sistemas completos como exigencia autónoma.
+    - **Zenón y Meliso:** recepción eleática; problemas de unidad, multiplicidad y movimiento. Distinguir el ilimitado de Meliso del límite/perfección de Parménides.
+    - **Aristóteles:** transmisor e intérprete central de doctrinas anteriores; su propio sistema corresponde a un desarrollo posterior del curso.
+
+## 2. Fuentes · qué significa estudiar textos antiguos
+
+Fuente principal: ficha de fuentes; Canto-Sperber y Brisson; Bernabé.
+
+- **2.1. Tipos de evidencia**
+    - Obra transmitida de manera continua vs fragmentos citados por otros autores.
+    - **Fragmento:** texto que el editor considera cita de palabras del autor; no es necesariamente un trozo material de su manuscrito.
+    - **Testimonio:** información o paráfrasis sobre el autor; puede ser biográfica o doctrinal.
+    - Transmisión directa e indirecta; distancia temporal; dependencia entre fuentes; contexto polémico y vocabulario del transmisor.
+    - Doxografía: recopilación de opiniones filosóficas; papel de Teofrasto y de las reconstrucciones de Diels.
+- **2.2. Soportes y formatos**
+    - Piedra e inscripciones; papiro y pergamino; distinguir material de formato: rollo y códice.
+    - Copias, deterioro, pérdidas, selección de obras y bibliotecas; conservación no equivale a representatividad del pensamiento antiguo.
+    - Palimpsesto: reutilización de un soporte con escritura anterior recuperable.
+    - Oralidad y escritura; escritura continua, separación de palabras, acentuación y puntuación como decisiones con consecuencias filosóficas.
+- **2.3. Crítica textual / ecdótica**
+    - Reunir y cotejar manuscritos; variantes y errores de copia; familias de manuscritos y *stemma*.
+    - Diferenciar lectura conservada, corrección y conjetura editorial.
+    - Aparato crítico: registra alternativas; una traducción depende de una edición y de decisiones interpretativas.
+    - Ejemplos del curso: «siempre» en Heráclito B1; laguna de Parménides B6.3; segmentación «partes iguales/desiguales» en la línea platónica.
+- **2.4. Cómo leer las referencias**
+    - **DK 22 B1:** colección Diels–Kranz; 22 identifica autor, B la sección de fragmentos, 1 el número. A reúne testimonios; C, imitaciones cuando la sección existe.
+    - Numeraciones del curso: Heráclito 22, Parménides 28, Leucipo 67, Demócrito 68, Protágoras 80 y Gorgias 82.
+    - **Platón, Menón 80d:** obra + página y sección Stephanus; no página de la traducción.
+    - **Aristóteles, Metafísica 987b:** referencia Bekker; número de página y columna, con líneas cuando se precisan.
+    - Transliterar no es traducir: reconocer lógos, phýsis, dóxa, alétheia, eîdos, epistḗmē, nómos, noûs.
+- **2.5. Crítica de las fuentes aplicada**
+    - Platón y Aristóteles pueden orientar la recepción de Heráclito hacia el movilismo.
+    - Platón reconstruye y discute a Protágoras: el discurso de la «apología» no es una transcripción del sofista.
+    - Sexto Empírico relee autores anteriores desde problemas escépticos: no identificarlos automáticamente con el escepticismo.
+    - Gorgias: distinguir el texto del *Encomio* de los dos resúmenes del *Sobre el no ser*.
+    - Diels–Kranz ofrece una ordenación editorial; no reconstruye automáticamente el orden de cada obra original.
+
+## 3. Heráclito · lógos, conocimiento y unidad de opuestos
+
+Fuentes: fichas Heráclito I–II; selección preplatónica; Kahn, «Acerca de la lectura», «Lo sabio» y «La armonía»; Kirk–Raven–Schofield.
+
+- **3.1. Obra, estilo y modo de lectura**
+    - Éfeso; horizonte jonio; conservación fragmentaria y testimonios sobre un libro.
+    - **Diógenes Laercio, A1:** título transmitido *Sobre la naturaleza* y tres discursos: sobre el universo, político y teológico; ofrenda del libro al templo de Artemisa.
+    - Esa división tripartita probablemente es posterior: no disponemos de tres partes originales íntegras para distribuir los fragmentos con certeza.
+    - **Diels:** cuestiona el libro unitario y privilegia sentencias; **Kahn:** defiende una composición artística significativa; Aristóteles atestigua un comienzo reconocible en B1.
+    - Biografía como testimonio: akmé en 504–501 a. C., enfrentamiento con los efesios por Hermodoro y retiro; no confundir anécdota transmitida con evidencia directa.
+    - Prosa poética, aforismos, paradojas, enigmas, juegos verbales e imágenes; no atribuirle el poema de Parménides.
+    - El orden temático que usamos no es el orden de un índice original conservado; B1 tiene apoyo en el testimonio aristotélico como comienzo.
+    - B101: investigación de sí mismo; conocer requiere una búsqueda propia.
+    - **B93, Apolo en Delfos:** ni decir de manera directa ni ocultar, sino dar signos; necesidad de interpretación.
+    - **B92, Sibila:** palabra inspirada que no busca simplemente adornar o agradar; problema editorial de dónde termina la cita.
+    - **Kahn: densidad lingüística:** varias ideas en una palabra o frase; ejemplo central: lógos.
+    - **Kahn: resonancia:** un fragmento enriquece a otro por repetición de imágenes o campos semánticos.
+    - **Kahn: orden:** composición significativa del conjunto; crítica al efecto atomizador de la ordenación de Diels por transmisores.
+    - Relación estilo–realidad: la dificultad expresiva obliga a descubrir la unidad que no aparece de inmediato.
+- **3.2. Lógos · tres dimensiones inseparables**
+    - Campo semántico: palabra, discurso, razón, explicación, proporción; conservar la polisemia al interpretar.
+    - **Ontológica/cosmológica:** estructura común de lo real; todo ocurre conforme a ella.
+    - **Gnoseológica:** racionalidad por la que se puede comprender esa estructura.
+    - **Discursiva:** discurso capaz de expresar el orden; distinguir lógos común del mero discurso personal de Heráclito.
+    - **B1:** existencia del lógos, incomprensión de los hombres, experiencia de palabras y acciones, contraste despiertos–dormidos.
+    - Ambigüedad de «siempre» en B1: ¿siempre es el lógos o siempre no lo comprenden los hombres? Explicar ambas posibilidades.
+    - **B50:** escuchar al lógos y homologeîn: convenir o decir lo mismo; reconocer que todas las cosas son una.
+    - Unidad no significa desaparición de diferencias: hay un orden compartido de lo múltiple.
+    - Inmanencia: no imaginar el lógos como una entidad exterior que fabrica el cosmos.
+- **3.3. Lo sabio · B32, B41, B50 y B108**
+    - **B41:** comprender el designio que gobierna todo a través de todo; unidad e interioridad del orden.
+    - **B32:** lo único sabio quiere y no quiere el nombre de Zeus.
+        - Lectura teológica: el nombre conviene por soberanía; no conviene por antropomorfismo.
+        - Lectura de la relación Zeus–vida: insuficiencia de un nombre que privilegia vida si la unidad incluye vida y muerte.
+    - **B108:** «separado/distinto de todas las cosas» o «de todos los hombres» según la lectura del término.
+        - Distinto de cada cosa particular no obliga a postular trascendencia respecto de la totalidad.
+        - Distinto de los hombres destaca la distancia entre sabiduría humana y divina.
+    - Saber relacionar los cuatro fragmentos, como propone Kahn, sin eliminar sus tensiones.
+- **3.4. Lo común, alma y saber humano/divino**
+    - **B2:** lógos común frente a inteligencia privada; lo común no es opinión de la mayoría.
+    - **B45:** profundidad del lógos del alma; búsqueda interior y límites del conocimiento humano.
+    - **B78–79:** sabiduría divina frente a limitación humana; analogía niño–adulto.
+    - **B82–83:** comparación mono–hombre–dios; relatividad de excelencia y perspectiva.
+    - **B102:** perspectiva divina del conjunto frente a valoraciones humanas parciales sobre justicia y bondad.
+    - **B114:** leyes humanas nutridas por una ley divina; analogía entre afirmarse en lo común y la ciudad en su ley.
+    - No concluir escepticismo absoluto: Heráclito exhorta a comprender aunque el conocimiento humano sea limitado.
+- **3.5. Phýsis, sentidos y comprensión**
+    - **B123:** phýsis y ocultamiento; explicar naturaleza o constitución de las cosas y dificultad de acceso.
+    - **B112:** pensar sensatamente, decir verdad y actuar atendiendo a la naturaleza; dimensión práctica de la sabiduría.
+    - **B54:** armonía invisible superior a la visible; lo profundo requiere interpretar lo manifiesto.
+    - **B55 y B101a:** valoración de experiencia sensible y de la vista; no atribuir rechazo total de los sentidos.
+    - **B107:** ojos y oídos como malos testigos para almas bárbaras; falla de interpretación, no simple inutilidad de los órganos.
+- **3.6. Crítica de la opinión corriente y de la erudición**
+    - **B17 y B34:** oír o experimentar no equivale a entender; presentes como ausentes.
+    - **B1, B75 y B89:** despiertos y dormidos; mundo común frente a mundo privado; participación en el orden aun sin comprenderlo.
+    - **B40:** polymathía no enseña inteligencia; blancos: Hesíodo, Pitágoras, Jenófanes y Hecateo.
+    - **B81:** crítica a la jefatura de embaucadores en su contexto de polémica con saberes aparentes.
+    - **B42 y B56:** cuestionamiento de Homero y otros referentes; enigma de los piojos como ejemplo de sabiduría aparente.
+    - **B57:** Hesíodo y la separación de día y noche sin advertir su unidad.
+    - **B29:** elegir una cosa frente a muchas; conectar crítica de la mayoría, unidad, lo sabio y valores.
+    - Distinguir cantidad de información, prestigio social y comprensión del principio común.
+- **3.7. Armonía y tensión de los opuestos**
+    - Harmoníē: ajuste, ensamblaje, conexión; no mera tranquilidad o ausencia de conflicto.
+    - **B51:** arco y lira; tensión contrapuesta que hace funcionar un conjunto.
+    - Variantes interpretativas: armonía de tensiones opuestas / que retorna; atender a las lecturas palíntonos y palíntropos.
+    - **B8:** lo divergente se reúne; armonía a partir de diferencias.
+    - **B10:** conexiones, enteros/no enteros, convergente/divergente; de todo uno y de uno todo.
+    - **Kahn:** unidad dinámica; el vínculo no suprime la oposición, se constituye a través de ella.
+    - No traducir la doctrina como aceptación indiferenciada de cualquier contradicción lógica.
+- **3.8. Cuatro tipos de oposición · clasificación de Kirk–Raven–Schofield**
+    - **Efectos opuestos de una misma cosa — B61:** agua del mar saludable para peces, perjudicial para humanos.
+    - **Aspectos o direcciones opuestas — B60:** camino hacia arriba y hacia abajo; un mismo recorrido bajo relaciones distintas.
+    - **Valoración por contraste — B111:** salud/enfermedad, saciedad/hambre, reposo/fatiga.
+    - **Sucesión y transformación — B88 y B126:** vivo/muerto, despierto/dormido, joven/viejo; frío/caliente, húmedo/seco.
+    - Dos grupos generales: oposición vinculada a un mismo sujeto o situación / fases de un proceso temporal.
+    - **B67:** dios como unidad de opuestos; imagen del fuego y aromas distintos, nombres parciales para una unidad.
+    - Poder explicar para cada ejemplo qué permanece uno, qué se opone y bajo qué relación.
+- **3.9. Pólemos, éris, Díke y métron**
+    - **B53:** guerra como padre y rey; producción de diferenciaciones y posiciones, más allá de un simple elogio bélico.
+    - **B80:** guerra común, justicia como lucha y acontecer por necesidad; conexión con el «todo sucede conforme al lógos» de B1.
+    - **B94:** el sol no excede medidas; Erinias y Díke como expresión de legalidad cósmica.
+    - **B43:** combatir la hýbris; desmesura como ruptura del equilibrio.
+    - Tensión y medida se exigen mutuamente: el orden depende de relaciones reguladas, no de anular un contrario.
+- **3.10. Fuego · tesis y lecturas**
+    - **B30:** cosmos no creado por dioses ni hombres; fuego siempre vivo, encender y apagar con medida.
+    - **B90:** intercambio fuego–cosas como oro–mercancías; unidad y equivalencia a través de transformaciones.
+    - **B66:** fuego que juzga; relación con justicia y orden.
+    - **Aristóteles / Burnet:** interpretación sustancialista, fuego como materia o principio originario.
+    - **Zeller:** interpretación energética, fuego como proceso, transformación y vitalidad.
+    - Lectura articuladora: materia y símbolo del dinamismo; distinguir propuesta interpretativa de afirmación textual inequívoca.
+    - No equiparar un cosmos eterno con una creación temporal inicial.
+- **3.11. Cambio y permanencia · río, ciceón y Crátilo**
+    - **B12:** mismos ríos, aguas diferentes; la continuidad del río requiere el recambio del agua.
+    - **B84a:** descanso en el cambio; **B125:** ciceón que se separa si no se agita.
+    - Permanencia de estructura y cambio de componentes no se excluyen.
+    - Testimonio de **Platón, Crátilo 402a (A6):** recepción movilista; distinguirlo del texto de B12.
+    - **Crátilo según Aristóteles:** radicalización, ni siquiera una vez; dificultad para nombrar y hablar si todo cambia completamente.
+    - «Todo fluye» como fórmula de recepción, no sustituto de la complejidad de los fragmentos.
+    - Comparar con Parménides sin reducirlos al eslogan «uno dice cambio y el otro inmovilidad».
+
+## 4. Parménides · poema, vías, ser y opinión
+
+Fuentes: fichas Parménides I–II; selección preplatónica; clase del 24/08; Cordero. Las posiciones de Gómez Lobo, Cassin y otros se reconstruyen aquí tal como están expuestas en las fichas, sin atribuir lectura directa a bibliografía no cotejada.
+
+- **4.1. Obra y problemas de transmisión**
+    - Elea; poema en hexámetros, con resonancias de Homero y Hesíodo; discurso argumentativo presentado como revelación divina.
+    - Título tradicional *Sobre la naturaleza*; no dar por demostrado que sea título original del autor.
+    - Diecinueve fragmentos en la ordenación tradicional DK; conservación desigual: buena parte de B8 y restos de la cosmología.
+    - Proclo y Simplicio como transmisores; distancia temporal y función de las citas.
+    - El orden es una reconstrucción editorial: distinguir numeración DK, secuencia argumentativa y estructura original.
+    - Mito y argumentación coexisten: la presencia de una diosa no convierte todo el poema en simple relato fabuloso.
+- **4.2. Arquitectura del poema · qué estudiar en cada parte**
+    - **Proemio — B1:** viaje del joven, condiciones de acceso al saber, encuentro con la diosa y programa de aprendizaje.
+    - **Presentación y examen de las vías — B2–B7:** alternativas de investigación; ser–pensar–decir; opiniones de los mortales; exigencia de juzgar por lógos.
+    - **Discurso de la verdad — B8.1–49:** signos de lo que es y argumentos que los fundamentan.
+    - **Cambio de discurso — B8.50 en adelante:** fin de la exposición confiable; orden engañoso de palabras; introducción de la cosmología y problema de su valor.
+    - **Discurso físico / dóxa — final de B8 y fragmentos siguientes:** luz y noche, mezcla, organización del cosmos y procesos naturales.
+    - **Regla fundamental:** tres grandes partes expositivas no implican tres vías de investigación. El número de vías depende de una interpretación argumentada.
+- **4.3. Proemio B1 · escena y funciones**
+    - Joven viajero, carro, yeguas y Helíades: desplazamiento desde la condición ordinaria hacia un saber excepcional.
+    - Casas de la Noche, puertas de los caminos de Noche y Día; umbral y acceso autorizado.
+    - **Díke:** custodia y llaves; persuasión de las guías; necesidad, justicia y legitimidad del recorrido.
+    - Diosa innominada: no identificarla como una deidad específica sin justificarlo.
+    - Recepción del joven y mandato de aprender: corazón de la verdad y opiniones de los mortales.
+    - **B1.28–32:** lugar central de la oposición verdad/opiniones; dificultad de «lo que parece» o tà dokoûnta.
+    - **Cordero:** lectura dicotómica; tà dokoûnta no introduce necesariamente una vía física independiente. El parecer remite a opiniones de mortales, no automáticamente a apariencia ontológica.
+    - **Mourelatos / Solana Dueso, según la ficha:** posibilidad de distinguir un tercer contenido, el discurso físico de la diosa.
+    - **Cordero sobre el mito:** función didáctica, elementos familiares transformados; contraste con el viaje fallido de Faetón como clave de lectura, no identificación literal de ambos relatos.
+    - **Couloubaritsis, según la ficha:** el recurso divino permite un discurso de otro nivel sobre lo que no puede ser objeto de discurso humano.
+- **4.4. B2 · formulación y sentido de las alternativas**
+    - Primera: que es y no es posible no ser; camino de persuasión que acompaña a la verdad.
+    - Segunda: que no es y es necesario no ser; camino que no permite conocer o mencionar lo que no es.
+    - Distinguir afirmación y negación, posibilidad y necesidad: no suprimir los componentes modales.
+    - Problema del **sujeto tácito** de «es»: qué se está afirmando que es o no es.
+    - Problema de **eimí / eînai / ésti**: sentidos existencial, predicativo y veritativo; traducir «existe» ya selecciona una lectura.
+    - **Cordero:** centralidad del hecho de ser; evitar cosificarlo como una cosa separada o «Ser» autónomo.
+    - **Gómez Lobo:** cualquier objeto posible de investigación; negar su ser deja sin recorrido a la indagación.
+    - **Trindade Santos, mencionado en la ficha:** mantener abiertos varios sentidos de ser, sin imponer uno solo a todo el poema.
+    - Problema metalingüístico: ¿cómo puede la diosa mencionar la vía que declara indecible? Distinguir hablar sobre una vía imposible de recorrerla como discurso de un objeto.
+- **4.5. B3 y B6 · ser, pensar y decir**
+    - **B3:** relación entre pensar y ser; traducción de Gómez Lobo «lo mismo es para pensar y para ser».
+    - Leerlo junto a **B8.34–36:** no se encuentra el pensar sin lo que es; prioridad del ser.
+    - No implica que cualquier ficción pensada exista; tampoco equivale al cogito cartesiano.
+    - **Noeîn:** aprehensión de lo que es; explicar la analogía con un verbo de percepción y distinguirla de cualquier operación mental.
+    - **B6.1–2:** necesidad de decir y pensar que hay ser; lenguaje significativo y pensamiento genuino dependen de su objeto.
+    - Triángulo conceptual: ser → pensamiento y lenguaje adecuados; no tres instancias independientes en igualdad de rango.
+- **4.6. B6.3 · laguna editorial y número de vías**
+    - Qué es una laguna, cómo se reconoce y por qué una conjetura cambia la interpretación.
+    - **«Te aparto» — Diels y traducción de Gómez Lobo:** apartamiento de dos vías rechazadas; abre la distinción entre no ser puro y opinión de los mortales.
+    - **«Comenzarás» — Cordero:** recorrer primero la verdad y luego las opiniones; conserva el esquema de dos vías.
+    - Fundamento de la discusión: relacionar B1, B2, B6, B7 y B8; no elegir una cifra sin explicar los pasajes.
+- **4.7. Interpretaciones comparadas · dos, tres y cuatro vías**
+    - **Cordero · dos vías**
+        - Vía de que lo que es, es; vía de mezcla ilegítima de ser y no ser.
+        - La segunda de B2 se identifica con la vía de los mortales: su formulación atribuye no ser a lo que es y mezcla ambos.
+        - En la lectura de *Siendo, se es* expuesta en clase, cosmología y opiniones quedan dentro del campo de la dóxa, sin la verdad estricta.
+        - Ventaja: respeta la dicotomía explícita; dificultad señalada por la ficha: distinguir el valor del discurso físico de la diosa del error vulgar.
+    - **Gómez Lobo · tres vías**
+        - Verdad: afirmar el ser del objeto investigado.
+        - No ser: vía imposible de recorrer, descartada desde el inicio.
+        - Mortales: mezcla de ser y no ser, recorrible pero errónea; no es idéntica al no ser puro de B2.
+        - Conjetura «te aparto» y generalidad del sujeto tácito como piezas de la lectura.
+    - **Cassin · cuatro vías, según la exposición de la ficha**
+        - A: verdad; B: no ser, intransitable; C: opinión errónea de los mortales; D: discurso físico verosímil de la diosa.
+        - Diferencia central C/D: combinación incoherente frente a articulación coherente/verosímil que da cuenta de fenómenos.
+        - Dos caminos quedan para el aprendizaje positivo: A y D; «cuatro distinguidas» no significa «cuatro que deban recorrerse».
+        - Saber justificar el estatuto de D con la transición y el cierre de B8.
+    - **Aristóteles como intérprete**
+        - En *Física*, recepción del monismo e inmovilidad como desafío a una ciencia del cambio.
+        - En *Metafísica* I, reconocimiento de una explicación según razón y otra según fenómenos, con dos principios.
+        - No atribuir sin mediación a Parménides las categorías de causas o los equivalentes fuego/tierra usados por Aristóteles.
+        - El apéndice aristotélico de la ficha está presentado como no obligatorio: sirve como contraste, no como nueva unidad de estudio.
+- **4.8. Mortales · B6, B7 y B8.38–41**
+    - Bicéfalos, sin recursos, errantes, incapaces de juzgar; confunden ser y no ser.
+    - Senda revertiente: circularidad estéril que vuelve sobre sí; no confundir con completud de la verdad.
+    - Menciones a ojos, oídos y lengua: crítica al hábito acrítico y a su uso, sin deducir que todo discurso físico sensible sea inútil.
+    - **B7:** juzgar por lógos el examen propuesto; la revelación exige discernimiento.
+    - Nombres mortales: nacer, perecer, cambiar de lugar y de color; explicar por qué no equivalen a un tránsito absoluto entre ser y nada.
+    - Posible alusión polémica a Heráclito: señalarla como discusión interpretativa, no como identificación demostrada.
+- **4.9. B8 · signos del ser y argumentos**
+    - **Inengendrado:** no nace de no ser porque no hay tal origen; tampoco de ser, pues ya sería.
+    - **Incorruptible:** perecer exigiría devenir no ser, excluido por la disyunción fundamental.
+    - **Sin comienzo ni fin temporal en el sentido discutido:** «no fue ni será, es»; distinguir eternidad como duración y atemporalidad como lectura.
+    - **Todo junto, uno y continuo:** no hay no ser que lo separe; unidad sin imponer de entrada que exista un único objeto físico.
+    - **Indivisible y homogéneo:** no hay ser en mayor o menor grado ni vacíos internos.
+    - **Inmóvil:** no pasa de ser a no ser; distinguir lectura ontológica de inmovilidad física absoluta.
+    - **Idéntico a sí:** permanece en lo mismo; no puede adquirir o perder ser.
+    - **Completo / perfecto / limitado:** no carece; límite como plenitud y determinación, no simple borde espacial.
+    - **Esfera bien redondeada — B8.42 y siguientes:** igualdad y completud; es una comparación, no prueba de que el ser sea una pelota material.
+    - **Díke, Anánke y Moîra:** justicia, necesidad y destino garantizan restricciones; imágenes mítico-políticas dentro del argumento.
+    - Reconstruir **B8.19–20:** si nació o será, introduce el no ser que se excluye; ejemplo especialmente relevante para comentar en parcial.
+    - Principios de identidad, no contradicción y tercero excluido: reconocer anticipaciones interpretativas; no atribuir formalización aristotélica ya completa.
+- **4.10. Discurso físico y opinión · final de B8, B9–B19**
+    - B8.50: cambio de nivel y advertencia de discurso engañoso; problema de por qué la diosa lo enseña.
+    - Dos formas, luz y noche: nomenclatura mortal, oposición y distribución; discusión sobre el error de establecerlas.
+    - **B9:** cosas llenas de luz y noche; mezcla y organización de lo fenoménico.
+    - **B10–B11:** programa cosmológico, éter, sol, luna, cielo y origen/organización de fenómenos.
+    - **B12–B13:** estructura cósmica y poder divino que rige mezcla y generación; lugar de Eros.
+    - **B14–B15:** luz de la luna y relación con el sol; ejemplo de explicación física, no signo del ser de B8.
+    - **B16:** relación entre pensamiento y constitución/mezcla de los miembros; problema del pensar humano en la sección física.
+    - **B17–B18:** fragmentos sobre generación sexuada y mezcla; ubicarlos en la cosmología/biología, sin convertirlos en otra vía de verdad.
+    - **B19:** devenir y denominación según opinión; cierre del discurso físico conservado.
+    - Prioridad explícita de la ficha: especialmente B2–B10, B14 y B19. Los demás completan la localización en el poema.
+    - Pregunta integradora: cómo distinguir verdad necesaria, opinión errónea y explicación verosímil sin igualar verosimilitud y verdad estricta.
+
+## 5. Leucipo y Demócrito · atomismo
+
+Fuentes: ficha de atomismo; selección de textos de atomismo; Kirk–Raven–Schofield. Distinguir tesis compartidas y atribuciones particulares de los testimonios.
+
+- **5.1. Ubicación y problema**
+    - Leucipo como iniciador y Demócrito de Abdera como gran desarrollador; atribución individual de ciertas tesis discutida.
+    - «Salvar los fenómenos»: explicar multiplicidad, movimiento y cambio conservando que nada nace de la nada.
+    - Herencia eleática: constituyentes eternos e inalterables; ruptura: pluralidad de átomos y admisión del vacío.
+- **5.2. Principios del sistema**
+    - **Átomos:** cuerpos plenos, sólidos, indivisibles, inengendrados e incorruptibles; infinitos en número.
+    - **Vacío:** no cuerpo o no átomo; no ser relativo, no nada absoluta; infinito en extensión.
+    - Igual realidad de lleno y vacío: ambos necesarios para explicar lo que hay.
+    - Indivisibilidad por plenitud, sin intersticios de vacío internos; no confundir con el átomo de la física contemporánea.
+    - **Imperceptibilidad y tamaño:** generalmente explicada por pequeñez; los testimonios sobre tamaños posibles no son uniformes.
+    - Testimonios de átomos enormes y contraste con Epicuro: reconocer el problema, sin convertir una versión en unanimidad de las fuentes.
+- **5.3. Diferencias y combinaciones · DK 67 A6**
+    - **Rhysmós / figura:** diferencias de forma, como A y N; propiedad del átomo.
+    - **Diathigḗ / orden:** AN frente a NA; relación entre componentes.
+    - **Tropḗ / posición:** orientación diferente; dimensión relacional.
+    - La traducción figura–orden–posición procede del testimonio aristotélico; no confundir cualidad intrínseca con disposición del compuesto.
+    - Formas ganchudas, cóncavas, convexas y otras: explicación mecánica de enlaces temporales.
+    - Agregación / disgregación: generación y corrupción de compuestos, sin generación ni corrupción de átomos.
+    - Los átomos no pierden su identidad al reunirse: un conglomerado no es fusión en una sustancia única.
+- **5.4. Movimiento, mundos y causalidad**
+    - Movimiento eterno; choques, rebotes, entrelazamientos y separación.
+    - Vacío como **condición de posibilidad**, no motor que empuja; permite movimiento y separación entre cuerpos.
+    - Torbellino y formación de mundos; pluralidad e infinitud de mundos, diferencias, nacimientos y destrucciones de configuraciones.
+    - **Necesidad:** procesos explicados por constitución y relaciones físicas; no voluntad finalista externa.
+    - **Azar:** en críticas finalistas, ausencia de propósito; no equivale automáticamente a ausencia de causa.
+    - **Leucipo B2:** nada acontece en vano, sino por razón y necesidad; «razón» no obliga a postular una mente cósmica providente.
+    - **Aristóteles / Alejandro:** objeción de que los choques no explican el movimiento natural primero; advertir presupuestos ajenos al atomismo.
+    - **Salem, mencionado en la ficha:** precisar el papel del vacío y la necesidad; no adjudicar al atomismo antiguo la ley moderna de inercia.
+- **5.5. Sensación y cualidades**
+    - Sujeto y objeto son configuraciones atómicas: percepción como interacción física.
+    - Visión mediante imágenes/eflujos semejantes al objeto; explicar recepción e impresión en los órganos.
+    - Diferencias de sensación según estado del cuerpo receptor y composición del objeto.
+    - **B9:** dulce, amargo, caliente, frío y color por nómos; átomos y vacío en realidad.
+    - «Por convención» no significa invención caprichosa ni simple mentira: distingue apariencia dependiente del perceptor y constitución fundamental.
+    - No poner dulzura o color como propiedades primarias de cada átomo.
+    - Naturaleza material del alma y del pensar en los testimonios atomistas: la distinción entre razón y sentidos no implica dos sustancias, una corporal y otra incorpórea.
+- **5.6. Conocimiento legítimo y oscuro**
+    - **B11:** oscuro/bastardo = sentidos; legítimo/genuino = pensamiento que investiga donde los sentidos no alcanzan.
+    - Átomos y vacío se justifican racionalmente; imperceptible no equivale a Forma platónica inmaterial.
+    - **B10 y otros testimonios:** límites del conocimiento preciso; razón del interés de Sexto Empírico por Demócrito.
+    - **B125, reproche de los sentidos al intelecto:** la razón usa evidencia sensible para desacreditarla; tensión entre dependencia y superioridad.
+    - No convertirlo en escepticismo total: mantiene una afirmación positiva sobre átomos y vacío.
+    - Estatuto de la física de compuestos: explicación y opinión sobre fenómenos, con diferencia respecto del saber sobre principios.
+    - Comparar con Protágoras: ambos atienden a variaciones perceptivas; Demócrito conserva realidad fundamental independiente del parecer.
+
+## 6. Sofística · marco común
+
+Fuente: ficha de introducción a la sofística; Brisson; lecturas sobre retórica y pólis.
+
+- **6.1. Contexto político y educativo**
+    - Atenas del siglo V a. C., democracia, asamblea, consejo y tribunales; necesidad de argumentar públicamente.
+    - Pólis como comunidad de ciudadanos, no sólo territorio o ciudad edificada; relación entre ciudad y campo.
+    - **Isonomía:** igualdad ante la ley; **isegoría:** derecho a tomar la palabra entre ciudadanos.
+    - Límites de esa igualdad: exclusión política de mujeres, esclavos y extranjeros; muchos sofistas son extranjeros itinerantes.
+    - Hitos de la ficha: Dracón y leyes escritas; Solón; Clístenes; Efialtes y Pericles. Saber su función en la ampliación de participación, sin convertirla en igualdad universal.
+    - Formación para la vida pública y la areté; remuneración de la enseñanza, exhibiciones y competencia por alumnos.
+- **6.2. Qué comparten y qué no**
+    - Profesionales de la educación y la palabra; reflexión sobre lenguaje, normas, conocimiento y vida colectiva.
+    - No constituyen una escuela con un sistema único: distinguir Protágoras y Gorgias.
+    - Cambio histórico de sophós/sophistḗs y carga despectiva posterior; no tomar «sofista» como sinónimo originario de tramposo.
+    - Problema de fuentes: pérdida de obras, reconstrucciones de adversarios, peso de Platón y Aristóteles.
+    - La crítica platónica tiene objetivos filosóficos propios; recuperar función pedagógica y política sin negar las objeciones.
+- **6.3. Phýsis–nómos**
+    - Phýsis: naturaleza; nómos: ley, costumbre y convención; preguntar qué funda normas y valores.
+    - Diversidad de leyes entre comunidades y posibilidad de discutirlas o transformarlas.
+    - Lenguaje: naturalidad o convencionalidad del vínculo palabra–cosa; no asumir que una convención sea por ello falsa.
+    - Relación con justicia, educación y poder del discurso; distinguir análisis descriptivo de defensa de una norma particular.
+- **6.4. Problemas comunes del curso**
+    - ¿Existe una medida independiente del sujeto o de la pólis?
+    - ¿Puede haber opinión falsa si pensar y decir deben referirse a lo que es?
+    - ¿La palabra descubre, representa o produce lo que aparece como verdadero?
+    - Distinguir retórica, antilogía, erística y dialéctica; no usarlas como equivalentes.
+    - Comparar verdad, utilidad y eficacia persuasiva: responden a preguntas distintas.
+
+## 7. Protágoras · medida, relatividad y transformación de opiniones
+
+Fuentes: fichas Protágoras I–II; selección preplatónica; Kerferd; Bostock. El *Teeteto* es aquí fuente mediada por Platón, no una exposición directa escrita por Protágoras.
+
+- **7.1. Textos, actividad y tesis**
+    - Abdera; enseñanza de competencia práctica y política; pretensión de mejorar al alumno.
+    - Obra *Verdad* y sentencia del hombre-medida; relación polémica con la oposición parmenídea entre verdad y dóxa.
+    - Dos lógoi opuestos sobre un mismo asunto: antilogía y posibilidad de discusión.
+    - Agnosticismo sobre los dioses cuando se estudia su fragmento: límites de saber, oscuridad del asunto y brevedad de la vida; distinguirlo de ateísmo.
+- **7.2. Homo-mensura · términos e interpretaciones**
+    - Fórmula: el hombre es medida de todas las cosas, de las que son en cuanto son y de las que no son en cuanto no son.
+    - **Ánthrōpos:** individuo / humanidad o especie / comunidad política.
+        - Individuo: viento frío para uno y no frío para otro.
+        - Comunidad: lo justo y bello para una ciudad mientras así lo juzga.
+        - Especie: lectura genérica vinculada a Gomperz; la ficha objeta que no explica bien la oposición entre pareceres humanos.
+    - **Métron:** criterio; quién o qué decide el modo en que las cosas son para alguien.
+    - **Chrḗmata:** cosas o asuntos que conciernen al ser humano, no sólo objetos físicos.
+        - **Versenyi:** dimensión de uso o valor; algo pasa a ser asunto humano en esa relación.
+    - **Hōs:** «que» o «como/en tanto»; consecuencias de leer existencia o modo de presentarse.
+    - **Ser:** lectura existencial / predicativa / veritativa; la ficha favorece modo de ser y verdad relativos al sujeto frente a producir existencia absoluta.
+    - **Kahn y Untersteiner en la ficha:** problemas de separar sentidos de ser y de desligar existencia de manifestación.
+- **7.3. Sensación, (a)parecer y opinión**
+    - **Aísthēsis:** sensación/percepción; en usos antiguos puede ser más amplia que el registro moderno de los cinco sentidos.
+    - **Phantasía / phaínetai:** (a)parecer; correlación entre algo que aparece y alguien a quien le parece.
+    - **Dóxa:** juicio u opinión; extensión a cuestiones éticas, políticas y teóricas.
+    - *Teeteto* 151e–152c: definición del personaje Teeteto «conocer es percibir» y vinculación platónica con Protágoras.
+    - **Protagorismo restringido:** ámbito perceptivo; **amplio:** cualquier parecer u opinión.
+    - La lectura de **Spangenberg** distingue phantasía de mera sensación: no atribuir a Protágoras toda la reducción platónica.
+    - Testimonio de **Dídimo:** aparecer sentado al presente y no al ausente; alcance del parecer más allá de percepción inmediata.
+    - **Viento:** no hay frío en sí desligado de la relación con el perceptor.
+    - **Vino y enfermedad:** transformación del sujeto y del objeto tal como es percibido; reconstrucción causal en el *Teeteto*.
+    - **Sueño y vigilia:** cada estado sostiene sus pareceres; problema de un criterio último para invalidarlos.
+    - Diferencia sueño/enfermedad: en el sueño no se presupone el mismo objeto presente externo que en el ejemplo del vino; límite de asimilarlos.
+- **7.4. Consecuencias de la verdad de todo parecer**
+    - Ser para alguien; cuestionamiento de un objeto con propiedades completamente desligadas del aparecer.
+    - Opiniones opuestas no obligan a descartar una como falsa si se conservan los relativizadores «para mí/para vos».
+    - No confundir «verdadera para alguien» con «verdadera absolutamente para todos».
+    - Dos razones de la apología: no se puede opinar lo que no es; la opinión corresponde a lo experimentado.
+    - Contraste con Parménides: rehabilitación de la dóxa como verdadera; aprovechamiento polémico de la imposibilidad de pensar el no ser.
+- **7.5. Crítica platónica del igualitarismo · 161c–162d**
+    - Si sentir basta, ¿por qué no es medida el cerdo o el cinocéfalo?
+    - Si todos son infalibles, ¿qué superioridad tiene un maestro y por qué pagarle?
+    - Tensión entre igualdad de participantes y diferencia maestro–alumno.
+    - Carácter ad hominem: enfrenta la doctrina de Protágoras con su práctica profesional; no es sólo un insulto.
+    - Presupuesto cuestionable: identificar valor epistémico con mera verdad y reducir el parecer a sensación.
+- **7.6. Apología de Protágoras · 166a–168c**
+    - Sócrates presta voz al sofista muerto: defensa construida dentro del diálogo.
+    - Mantiene verdad relativa de pareceres; introduce diferencia **mejor/peor**, beneficioso/perjudicial.
+    - **Médico:** cambia estado corporal con phármaka; no vuelve «falsa» retrospectivamente la sensación del enfermo.
+    - **Sofista:** cambia disposición del alma con lógoi; educación como transformación del parecer.
+    - **Agricultor:** analogía del cambio hacia mejor disposición.
+    - **Pólis:** el orador procura que parezcan justas las cosas beneficiosas; dimensión colectiva de la medida.
+    - Saber no sólo como tener una opinión verdadera, sino como capacidad de producir un cambio beneficioso.
+    - Problema interpretativo: ¿beneficioso para quién y según qué criterio? No introducir sin explicación un bien absoluto externo al relativismo.
+    - Lógos productivo y permeabilidad intersubjetiva: la opinión puede cambiar por el discurso ajeno; no son sujetos necesariamente incomunicados.
+- **7.7. Peritropḗ / autorrefutación · 170a–171c**
+    - Primer movimiento: la mayoría juzga falsa la tesis de Protágoras; problema del recurso cuantitativo.
+    - Movimiento decisivo: si toda opinión es verdadera, también lo es la que niega que toda opinión sea verdadera.
+    - Asimetría: los adversarios no están obligados a conceder verdad a la tesis de Protágoras; él parecería obligado a concedérsela a ellos.
+    - **Objeción de los relativizadores:** «falsa para el adversario» no equivale a «falsa para Protágoras» o «falsa sin más».
+    - **Problema de esa defensa:** cómo sostener una tesis discutible en común si cada cual se encierra en su verdad.
+    - **Respuesta desde la apología:** poder del discurso para transformar opiniones; intersubjetividad no exige verdad absoluta idéntica de partida.
+    - **Bostock:** usar su discusión para examinar críticamente relativización, saber del experto y fuerza de la refutación; no presentar el éxito del argumento platónico como indiscutido.
+- **7.8. Crítica de las previsiones · 177c–179b**
+    - Juicios presentes acerca de resultados futuros; diferencia entre experto y no experto.
+    - Objeción: no todas las previsiones se cumplen; ¿puede ser infalible toda opinión?
+    - Réplica posible: distinguir parecer presente y acontecimiento futuro; problema de la relación temporal.
+    - La ficha aclara que no se analizó en clase: se conserva como extensión de la antología, con ese estatus.
+- **7.9. Kerferd y contraste general**
+    - Distinguir relativismo, subjetivismo y escepticismo; negar una medida absoluta no equivale a negar que haya verdad para alguien.
+    - Examinar qué sujeto es medida y qué alcance tienen los juicios: perceptivo, moral y político.
+    - Mantener separados verdad relativa y mejores efectos de una opinión; núcleo de la defensa de la enseñanza.
+    - Comparación con Demócrito: relatividad de percepción con realidad independiente / medida situada en el aparecer humano.
+
+## 8. Gorgias · ruptura ser–pensar–decir y poder del lógos
+
+Fuentes: fichas Gorgias I–II; esquema argumentativo de Sexto; selección preplatónica; Mársico; Spangenberg, capítulo VII.
+
+- **8.1. Obras, transmisión y problema de lectura**
+    - Leontinos, Sicilia; oratoria, enseñanza y exhibición del poder discursivo.
+    - **Sobre el no ser o sobre la naturaleza:** original perdido; versiones de Sexto Empírico y del pseudoaristotélico *Sobre Meliso, Jenófanes y Gorgias* (MXG).
+    - Sexto: mayor claridad expositiva, pero distancia temporal y terminología escéptica; MXG: diferente contexto, intervenciones críticas y lagunas.
+    - **Encomio de Helena:** defensa paradójica y exhibición retórica; estudiar el texto como ejercicio y como reflexión sobre el discurso.
+    - Lecturas del tratado: nihilismo, juego/parodia, ejercicio erístico, crítica de presupuestos eleáticos; formularlas como opciones, no como equivalencias.
+    - Método de la cátedra: reconstruir las dificultades filosóficas aunque haya pasos discutibles; no descartar todo por «sofisma».
+- **8.2. Arquitectura del Sobre el no ser**
+    - **Tesis 1, ontológica:** nada es.
+    - **Tesis 2, gnoseológica:** aunque algo sea, no es cognoscible para el hombre.
+    - **Tesis 3, comunicativa:** aunque sea cognoscible, no puede comunicarse a otro.
+    - Concesiones sucesivas: la segunda y tercera tesis conservan su función aun si se concede lo negado antes.
+    - Contrapunto con Parménides: cuestionamiento de enlaces entre ser, pensar y decir.
+- **8.3. Primera tesis · árbol argumentativo de Sexto, §§67–76**
+    - Alternativas iniciales: lo que es / lo que no es / ambos.
+    - **Lo que no es no es — §67**
+        - Si lo que no es fuera, sería y no sería; contradicción.
+        - Conceder ser al no ser afecta la oposición con lo que es; reconstruir el segundo argumento sin omitir su carácter polémico.
+    - **Lo que es tampoco es — §§68–74**
+        - Eterno / generado / ambos: división de posibilidades.
+        - **No eterno:** eterno → sin principio → ilimitado → no está en ninguna parte → no es.
+            - Si está en otro, el continente sería mayor; si en sí mismo, se duplica en continente y contenido.
+            - Detectar deslizamientos entre inicio temporal y límite espacial; no dar las inferencias por evidentes.
+            - Relación con Meliso y la tradición eleática; distinguir de la esfera limitada de Parménides.
+        - **No generado:** ni de ser, porque ya sería, ni de no ser, porque de nada no nace algo.
+        - **No eterno y generado:** los predicados se excluyen.
+        - **No uno:** cantidad, extensión o cuerpo implican divisibilidad y partes; cuestión del supuesto corporal de lo uno.
+        - **No múltiple:** multiplicidad compuesta de unidades; negada la unidad, se niega el conjunto.
+    - **No ambos, ser y no ser — §§75–76**
+        - Si se identifican, se identifican en el no ser previamente establecido.
+        - Si son lo mismo, no constituyen dos: la identidad elimina la dualidad que se afirmaba.
+    - Resultado: agotadas las opciones que la argumentación acepta, se concluye que nada es; evaluar las divisiones y supuestos utilizados.
+- **8.4. Segunda tesis · §§77–82**
+    - Forma de la reconstrucción de clase: si lo pensado no es lo que es, lo que es no es pensado; lo pensado no es lo que es; por tanto, lo que es no es pensado.
+    - Distinguir validez del esquema condicional y aceptabilidad de las premisas.
+    - Ejemplo: hombres que vuelan o carros que corren por el mar; pensar algo no lo realiza externamente.
+    - Escila y Quimera: contenidos pensados que no corresponden a entes externos.
+    - Problema del paso de «algunas cosas pensadas no existen» a una separación universal de pensamiento y ser.
+    - Supuesto monolítico: o todo pensamiento de ser o todo pensamiento de no ser; examinar por qué no admitir pensamiento verdadero y falso.
+    - Analogía de sentidos y objetos propios: vista–color, oído–sonido; ¿puede el pensamiento tener dominio exclusivo sin control sensible?
+    - Consecuencia crítica: no basta que algo sea pensable para garantizar que sea real; no sustituirla sin justificación por imposibilidad absoluta de todo conocimiento.
+- **8.5. Tercera tesis · §§83–86 · desarrollo especialmente importante**
+    - **Heterogeneidad ser/lógos:** comunicamos palabras, no colores, cuerpos o sabores; oír una palabra no equivale a percibir su referente.
+    - **Unidireccionalidad:** la afección por cosas externas puede originar discurso; de ello no se sigue que el discurso restituya la cosa o la misma afección en otro.
+    - **Lógos como cosa entre cosas:** tiene naturaleza propia; muestra su condición discursiva, no se convierte en el objeto de otra facultad.
+    - Diferencia entre palabra, objeto referido y experiencia del oyente; los tres no son idénticos.
+    - Problema intersubjetivo: identidad de experiencias entre sujetos; no suponerla garantizada por pronunciar el mismo nombre.
+    - Lectura de **Spangenberg:** se niega la transferencia discursiva de la realidad sensible como tal; queda abierta la producción de efectos y opiniones.
+    - Pregunta clave: cómo la imposibilidad de representar/transmitir íntegramente el ser sensible puede coexistir con el poder persuasivo del discurso.
+- **8.6. Encomio de Helena · secciones**
+    - **§§1–2:** orden del discurso, elogio/censura y rectificación de la mala fama; norma que el texto se propone cumplir.
+    - **§§3–5:** origen, belleza y motivos del relato; no necesita negar el viaje a Troya para discutir la responsabilidad.
+    - **§6:** cuatro causas posibles: dioses/necesidad, fuerza, persuasión por palabra, amor.
+    - **§7:** fuerza física y responsabilidad del raptor; la víctima no domina la fuerza superior.
+    - **§§8–14:** núcleo extenso sobre palabra, alma, poesía, opinión, persuasión y fármaco.
+    - **§§15–19:** Eros y efecto de la visión; si es dios, no puede resistirse; si es afección humana, se explica como padecimiento. La ficha no desarrolla esta causa en clase: conocer su función en el conjunto.
+    - **§§20–21:** recapitulación, exoneración y paígnion; «juego» como caracterización de la propia exhibición.
+    - Matriz común: una fuerza superior actúa sobre quien no puede resistirla; no confundir explicación causal con una defensa contemporánea general de irresponsabilidad.
+- **8.7. Encomio §§8–14 · qué saber por parágrafo**
+    - **§8:** lógos como gran soberano, cuerpo pequeñísimo e invisible, efectos poderosos; aliviar miedo/dolor, producir alegría/compasión.
+    - **§9:** poesía como discurso con metro; afecciones propias producidas por relatos de experiencias ajenas.
+    - **§10:** encantamiento y hechizo; poder transformador de la palabra sobre el alma.
+    - **§11:** limitación de memoria del pasado, comprensión del presente y previsión del futuro; dóxa vacilante como consejera.
+    - **§12:** persuasión y coacción; vínculo entre peithṓ y bía; responsabilidad de quien persuade injustamente, exoneración de la persuadida.
+    - **§13:** meteorólogos, combates judiciales y disputas filosóficas; cambio de opinión mediante discurso elaborado, aun sin verdad.
+    - **§14:** lógos–phármakon; relación palabra/alma análoga a fármaco/cuerpo; puede beneficiar, dañar, envalentonar o envenenar.
+    - Transferencia del poder poético al ámbito político: deleite, persuasión y consecuencias en asamblea y tribunales.
+- **8.8. Intérpretes y relación entre las dos obras**
+    - **Mársico:** lectura de la crisis de correspondencia y de la verdad como coherencia de enunciados; saber reconstruir su función en la autonomía discursiva.
+    - **Spangenberg:** complementariedad entre crítica de la representación y eficacia del lógos; coherencia como condición de verosimilitud, sin convertirla automáticamente en nueva definición de verdad.
+    - **Cassin:** «logología» frente a ontología; el discurso produce efectos de ser y configuraciones de sentido.
+    - **Untersteiner:** «tragedia gnoseológica»; precariedad cognitiva que hace vulnerable la opinión a la persuasión.
+    - **Cordero, mencionado en clase:** lectura que cuestiona la conciliación entre tratado y *Encomio*; no confundirla con su interpretación de las vías parmenídeas.
+    - No afirmar que la palabra crea físicamente cualquier objeto: distinguir realidad sensible de sentidos, valoraciones y efectos sociales.
+    - No igualar Gorgias y Protágoras: infalibilidad relativa de toda opinión no es lo mismo que opinión frágil y manipulable.
+
+## 9. Sócrates y Platón · de la definición a las Ideas
+
+Fuentes: ficha de periodización e influencias platónicas; clases del 10 y 14/09; Ross, cap. X; Canto-Sperber, pp. 201–219. Los ejemplos de otros diálogos se incluyen en el alcance trabajado en esas clases.
+
+- **9.1. Problema socrático y forma del diálogo**
+    - Sócrates no dejó obra escrita; distinguir testimonios de Platón, Jenofonte, Aristófanes y Aristóteles.
+    - Sócrates histórico / personaje platónico: no toda tesis que el personaje formula pertenece sin más al maestro histórico.
+    - Diálogo: personajes, escenario, interlocutor, ironía, objeciones, avances y aporías; la forma dramática importa filosóficamente.
+    - Platón no se expresa como narrador de un manual sistemático; identificar quién habla y con qué propósito.
+- **9.2. Periodización platónica**
+    - Tempranos: búsqueda de definiciones éticas, examen de opiniones y frecuentes finales aporéticos.
+    - Transición: *Menón* como caso central; problemas del aprender y método hipotético.
+    - Madurez: desarrollo de Formas, conocimiento, alma, ética y política.
+    - Vejez: revisión y problematización; no leer todas las etapas como una doctrina idéntica sin cambios.
+    - Criterios cronológicos, doctrinales y estilísticos; carácter orientativo de la clasificación.
+- **9.3. Influencias · testimonio de Aristóteles, Metafísica I.6**
+    - **Heraclitismo / Crátilo:** devenir sensible; si todo cambia radicalmente, se dificulta un conocimiento estable.
+    - **Sócrates:** investigación ética, definiciones universales e inducción; búsqueda de un qué es común.
+    - **Paso platónico:** objetos estables de definición y conocimiento con estatuto propio: Ideas o Formas.
+    - **Pitagóricos:** números, orden y vocabulario de imitación; comparar participación e imitación sin reducir Platón al pitagorismo.
+    - **Ross:** reconstrucción y evaluación del testimonio aristotélico; distinguir influencia, afinidad y atribución retrospectiva.
+    - **Canto-Sperber:** comprender obra, diálogo y proyecto filosófico; no separar cuestiones del conocimiento de educación y política.
+- **9.4. Pregunta socrática y eîdos**
+    - **Tí esti:** qué es X; prioridad frente a cómo es, cómo se obtiene o qué casos lo ejemplifican.
+    - Eîdos/idéa: del aspecto visible al carácter común; ousía: esencia buscada en la definición.
+    - Uno, idéntico y común a todos los casos; no mera lista ni nombre.
+    - Función cognitiva: reconocer casos; función normativa: juzgar, actuar y aconsejar con fundamento.
+    - **Eutifrón:** lo pío; acusar a alguien puede ser un ejemplo, no la definición; identificar qué hace piadosos a los actos.
+    - **Laques:** valentía y educación; saber qué es una virtud para aconsejar sobre ella.
+    - **Hipias mayor:** lo bello; distinguir una cosa bella de aquello por lo que es bella; relatividad de comparaciones y búsqueda del absoluto.
+    - **Menón:** enjambre de virtudes; referencia común que atraviesa diferencias sociales y funcionales.
+- **9.5. Ironía, élenchos y mayéutica**
+    - Ironía: distancia entre pretensión de saber del interlocutor y examen efectivo; no sólo burla.
+    - **Élenchos:** obtener una respuesta, explicitar compromisos, extraer consecuencias, confrontarlas con otras creencias admitidas.
+    - Refutar: mostrar inconsistencia o insuficiencia; no prueba automáticamente la tesis contraria.
+    - **Aporía:** reconocer el no saber; condición para volver a investigar.
+    - **Mayéutica:** ayudar al interlocutor a elaborar y examinar sus respuestas; metáfora del parto intelectual, desarrollada en *Teeteto*.
+    - Distinguir la descripción mayéutica del método y la teoría de la reminiscencia; están relacionadas, no son términos idénticos.
+    - Diferencia con erística: examen orientado a verdad y transformación del interlocutor, no mero triunfo verbal.
+- **9.6. Intelectualismo socrático**
+    - Vínculo virtud–saber y vicio–ignorancia; nadie desea el mal en cuanto mal que lo hace desdichado.
+    - Distinguir saber efectivo de tener información o repetir una regla.
+    - Relación con unidad de las virtudes y con enseñabilidad; señalar el problema, no dar por resuelta toda la ética.
+    - Tensión con experiencia de actuar contra lo que se dice saber; problema de debilidad de voluntad.
+    - En el *Menón*, opinión verdadera como guía acertada obliga a matizar «sólo el conocimiento permite actuar bien».
+- **9.7. Ideas en la introducción de madurez**
+    - Entidades inteligibles, universales, estables, idénticas y perfectas; no imágenes psicológicas privadas.
+    - Estatuto en sí: independencia respecto de cada ejemplar sensible y de opiniones individuales.
+    - Lo Bello, lo Justo y otras Formas como modelos; las cosas sensibles exhiben propiedades mediante relación con ellas.
+    - **Participación / presencia / imitación:** modos de formular el vínculo; no tratarlos como mecanismo ya explicado sin problemas.
+    - Función causal: por qué algo es bello o justo; no confundir con fabricación física del objeto.
+    - Carácter hipotético de la propuesta: fundamento de investigación, no hallazgo por observación empírica.
+    - Ámbito sensible / inteligible: diferencia de nivel y estatuto; evitar dos lugares espaciales incomunicados.
+    - Problema «de qué cosas hay Ideas»: no decidir automáticamente que cualquier palabra garantiza una Forma.
+    - Idea del Bien como fundamento y orientación ético-política, con el alcance introductorio visto.
+    - Referencias al *Banquete* y Alcibíades: Sócrates, deseo, apariencia y dimensión dramática; conocer la función del ejemplo sin asumir lectura integral obligatoria del diálogo.
+    - Sol, línea, caverna y crisis del *Parménides*: no se incorporan como unidades autónomas completas del primer parcial sólo porque figuren en el programa general. Sí se estudian sus usos en las lecturas del *Menón* indicados abajo.
+
+## 10. Platón · Menón completo por secciones
+
+Fuente: *Menón* 70a–100b, edición Losada; prácticos de Macías, material autónomo de clase 3 y cuadernillo. Las subdivisiones son herramientas de estudio, no capítulos titulados por Platón.
+
+- **10.1. Apertura · 70a–71d · problema de la virtud**
+    - Interlocutores y marco: Menón, Sócrates; posterior ingreso del esclavo y Ánito.
+    - Pregunta inicial: ¿virtud por enseñanza, ejercicio, naturaleza u otro modo? Precisar la alternativa final abierta.
+    - Areté: excelencia; no reducir de entrada al sentido moral moderno de «ser buena persona».
+    - Influencia de Gorgias en Menón: confianza para responder y gusto por discursos elaborados.
+    - Sócrates desplaza la cuestión: antes de cómo se adquiere, qué es la virtud.
+    - Ignorancia declarada y prioridad de esencia frente a propiedades; qué se exige para reconocer una respuesta.
+- **10.2. Primera respuesta · 71e–73c · enumeración de virtudes**
+    - Virtud del varón, mujer, niño, anciano, libre y esclavo; diferencias de función o condición.
+    - Objeción del enjambre: recibe muchas virtudes cuando pide aquello por lo que todas son virtud.
+    - Analogía de abejas: diferencias particulares compatibles con una misma naturaleza.
+    - Comparaciones con salud, tamaño o fuerza para examinar si la esencia cambia con el portador.
+    - Exigencia de **hèn eîdos tautón:** una misma forma común e idéntica.
+    - No basta unificar verbalmente con un nombre: buscar el carácter objetivo que justifica la clasificación.
+- **10.3. Segunda respuesta · 73c–74b · gobernar**
+    - «Capacidad de gobernar a los hombres» como intento de unidad.
+    - Problema de extensión: niños y esclavos no quedan adecuadamente incluidos.
+    - Problema normativo: gobernar injustamente no es virtud.
+    - Añadir «con justicia» abre el problema todo/parte: ¿justicia es la virtud o una virtud?
+    - No definir el todo mediante una parte que presupone el concepto buscado.
+- **10.4. Interludio de figura y color · 74b–77a**
+    - Figura en general frente a redondez y otras figuras particulares: analogía metodológica.
+    - Primera definición: figura como aquello que acompaña al color; objeción de usar un término no aclarado.
+    - Segunda: figura como límite de un sólido; papel de términos comprendidos y aceptados por el interlocutor.
+    - Condiciones de diálogo: decir verdad y usar términos reconocidos por quien responde.
+    - Definición de color mediante efluvios proporcionados a la visión; trasfondo empedocleo y estilo apreciado por Menón.
+    - Distinguir preferencia por un discurso ornamentado y adecuación dialéctica de una definición.
+    - Saber usar los ejemplos para explicar las reglas de Bravo, no memorizarlos como digresión irrelevante.
+- **10.5. Tercera respuesta · 77b–79e · desear y procurar bienes**
+    - Virtud como desear cosas bellas/buenas y poder procurárselas.
+    - Examen del deseo: quien desea lo malo, ¿lo reconoce como malo o cree que es bueno?
+    - Relación mal–daño–desdicha: nadie quiere ser miserable por querer el mal como tal.
+    - Si todos desean lo bueno, ese deseo no distingue al virtuoso; queda la capacidad de adquisición.
+    - Bienes enumerados: riqueza, honores y otros; examen del modo justo o injusto de obtenerlos.
+    - Procurarse bienes con justicia, y abstenerse cuando no sea justo, pueden contar como virtud: no basta la capacidad de adquirir.
+    - Regreso de la circularidad: la justicia se entiende como parte de la virtud que se intenta definir.
+    - Balance de las tres respuestas: pluralidad sin unidad / generalidad defectuosa / definición circular.
+- **10.6. Pez torpedo y paradoja de la investigación · 79e–81a**
+    - Menón compara a Sócrates con torpedo que adormece; paso de seguridad discursiva a aporía.
+    - Sócrates acepta la comparación sólo si él mismo está perplejo: búsqueda compartida, no superioridad fingida sin más.
+    - **Preguntas de Menón:** cómo buscar lo desconocido, qué escoger como objeto y cómo reconocerlo si se lo encuentra.
+    - **Reformulación erística:** no se busca lo sabido, porque ya se sabe; ni lo ignorado, porque no se sabe qué buscar.
+    - Supuesto problemático: alternativa exhaustiva entre conocimiento completo e ignorancia total.
+    - Distinguir bloqueo de búsqueda, problema de reconocimiento y desconocimiento de definición.
+- **10.7. Respuesta de la reminiscencia · 81a–82a**
+    - Sacerdotes, sacerdotisas y Píndaro; saber religioso con pretensión de dar razón de su práctica.
+    - Alma inmortal, múltiples vidas y aprendizaje; papel de la preexistencia en la narración.
+    - Parentesco de la naturaleza: a partir de un recuerdo se puede investigar lo restante.
+    - Buscar y aprender como recordar; no transmisión de saber desde cero.
+    - Necesidad de esfuerzo, valentía y perseverancia; oposición a la pereza que produce el argumento erístico.
+    - Precisar qué parte del relato funciona como explicación y qué convicción práctica Sócrates sostiene con mayor firmeza en 86b–c.
+- **10.8. Esclavo geómetra · 82b–85b · cada etapa**
+    - Condiciones: habla griego, no recibió instrucción geométrica según Menón; Sócrates interroga con apoyo de un dibujo.
+    - Problema: duplicar área de un cuadrado de lado 2, área 4; construir uno de área 8.
+    - Primera respuesta: duplicar el lado a 4; refutación: área 16, cuatro veces la original.
+    - Segundo intento: lado 3; área 9, no 8.
+    - Aporía: reconoce no saber; comparar su estado con el de Menón y la imagen del torpedo.
+    - Beneficio de la refutación: antes no sabía y creía saber; ahora no sabe y sabe que no sabe.
+    - Construcción con diagonales: cada diagonal divide un cuadrado en mitades; el cuadrado sobre la diagonal tiene área doble.
+    - Resultado: el lado buscado es la diagonal del cuadrado original. No exigir calcular una raíz decimal que el argumento no necesita.
+    - **Estado obtenido:** opiniones verdaderas despertadas, todavía como un sueño; no atribuirle ciencia firme al terminar una única secuencia.
+    - Preguntas reiteradas y por distintos caminos como condición del paso posterior a saber estable.
+    - Problema interpretativo: ¿Sócrates sólo pregunta o también orienta decisivamente? Distinguir la declaración del personaje de la evaluación pedagógica.
+- **10.9. Balance de la prueba · 85b–86c**
+    - Las respuestas son presentadas como recuperadas desde el propio sujeto; relación entre interrogación y reminiscencia.
+    - Si no lo aprendió ahora ni en esta vida, el relato infiere posesión anterior del saber.
+    - Distinguir preexistencia, inmortalidad y fuerza efectiva del argumento; un ejemplo de aprendizaje no prueba sin más toda la biografía del alma.
+    - Posición intermedia saber latente / saber explícito que permite responder a la paradoja.
+    - Convicción de Sócrates: buscar nos hace mejores, más valientes y menos inactivos; grado de compromiso distinto de todos los detalles míticos.
+- **10.10. Método hipotético · 86c–89a**
+    - Menón vuelve a si la virtud es enseñable; Sócrates acepta investigar sin definición concluida, por hipótesis.
+    - Analogía geométrica: examinar una cuestión bajo una condición previa; no confundir esta analogía con el problema de duplicar el cuadrado.
+    - Hipótesis: si virtud es conocimiento, es enseñable; si no lo es, el análisis cambia.
+    - Virtud como bien; los bienes son beneficiosos si están guiados correctamente.
+    - Salud, fuerza, belleza y riqueza pueden dañar si se usan mal; también cualidades del alma requieren sensatez.
+    - Valentía sin prudencia puede ser temeridad; el conocimiento dirige el uso beneficioso.
+    - Conclusión provisional: virtud es conocimiento/sensatez, en todo o en parte; por ello parece enseñable.
+    - No afirmar que ya se alcanzó definición definitiva: resultado dependiente de hipótesis y premisas que después se revisan.
+- **10.11. Naturaleza, maestros y Ánito · 89a–95a**
+    - Si se fuera bueno por naturaleza, podrían reconocerse y preservarse los naturalmente buenos; reconstruir el argumento y sus supuestos.
+    - Si virtud es enseñable, deben existir maestros y discípulos; buscar evidencia de enseñanza efectiva.
+    - **Ánito:** rechazo de sofistas sin haber aprendido con ellos; contraste entre convicción y conocimiento.
+    - Opinión de Ánito: cualquier buen ciudadano puede educar en virtud; examen de ese supuesto.
+    - Políticos destacados y sus hijos: Temístocles, Arístides, Pericles y Tucídides; diferencia entre enseñar destrezas y transmitir virtud política.
+    - Función del ejemplo: capacidad de actuar bien no garantiza capacidad de enseñar por qué.
+    - Amenaza o malestar de Ánito y dimensión dramática: vínculo con la vulnerabilidad pública de Sócrates.
+- **10.12. Ausencia de enseñanza · 95a–96d**
+    - Menón no tiene criterio estable para reconocer maestros; caso de Gorgias y su enseñanza del discurso.
+    - Teognis y afirmaciones en tensión sobre educar a los buenos: no se obtiene una autoridad uniforme.
+    - Argumento: si no hay maestros ni discípulos, se concluye que no es enseñable; evaluar fuerza de la evidencia y generalización.
+    - Aparente contradicción con virtud–conocimiento–enseñabilidad; no cerrarla con «Platón cambió de opinión» sin reconstruir la revisión.
+    - Pregunta que abre la sección final: si los buenos no son buenos por ciencia, ¿cómo actúan acertadamente?
+- **10.13. Opinión verdadera y conocimiento · 96d–98b**
+    - Revisión del supuesto: no sólo conocimiento guía rectamente; también opinión verdadera.
+    - **Camino a Larisa:** quien opina correctamente el camino puede guiar tan bien como quien lo conoce.
+    - Igualdad en éxito práctico mientras la opinión sea verdadera; no igualdad en fundamento o estabilidad.
+    - **Dédalo:** estatuas que escapan si no se atan; valor de posesión estable frente a acierto fugaz.
+    - **Aitías logismós:** razonamiento de la causa / explicación del porqué; no mero recitado ni acumulación de seguridad subjetiva.
+    - **Desmós:** atadura o concatenación; opinión verdadera vinculada mediante explicación se convierte en conocimiento.
+    - Relación explícita con reminiscencia; reconectar 98a con la experiencia del esclavo.
+    - No identificar opinión verdadera con acertar por azar en todos los casos; puede orientar bien aun sin fundamento suficiente.
+    - Sócrates afirma con especial firmeza que opinión correcta y conocimiento son distintos.
+- **10.14. Cierre · 98b–100b**
+    - Gobernantes que aciertan por opinión verdadera, comparados con adivinos, profetas y poetas inspirados.
+    - **Don/asignación divina:** explicación provisional del acierto sin conocimiento; no una solución religiosa que borra el resto del diálogo.
+    - Incapacidad de explicar y enseñar lo que hacen bien; diferencia con quien podría volver virtuoso a otro.
+    - Excepción del verdadero político capaz de formar a otro: saber situar la condición abierta.
+    - Regreso final a qué es la virtud: la investigación sobre su origen depende de resolver la esencia.
+    - **Aporía final:** no hay definición definitiva, pero sí resultados sobre búsqueda, educación y diferencia opinión/conocimiento.
+
+## 11. Menón · mapa de comentaristas y debates del práctico
+
+Estas ramas son parte del estudio del práctico, no lecturas intercambiables. Separar siempre «en el diálogo ocurre X» de «el comentarista interpreta X como Y». Los desarrollos de *Fedón*, *Fedro* y *República* de esta sección entran como argumentos de las lecturas asignadas; no presuponen que esos diálogos completos sean objeto de este parcial.
+
+- **11.1. Francisco Bravo (2004) · teoría de la definición**
+    - **Objeto del artículo:** reconstruir qué se define, para qué, con qué método y bajo qué reglas en el *Menón*.
+    - **Definiendum:** lo que se quiere definir; **definiens:** expresión que ofrece la definición.
+    - **Ousía:** distinguir existencia/realidad, esencia/naturaleza y sustancia; la pregunta tí esti busca primordialmente esencia.
+    - **Eîdos:** característica universal, idéntica y objetiva; no sólo aspecto sensible, nombre o imagen mental.
+    - Trayectoria semántica: aspecto, constitución, característica conceptual, concepto, género/especie y realidad objetiva; contextualizar el uso pertinente.
+    - **Objetivo semántico:** determinar extensión, cuáles casos son X.
+    - **Objetivo lógico-epistemológico:** una definición permite razonar sobre propiedades; prioridad del qué sobre el cómo.
+    - Nombre, definición y cosa: nombrar no equivale a conocer; función preparatoria de la aclaración nominal.
+    - **Tres reglas formales**
+        - Claridad: no definir lo oscuro con términos desconocidos.
+        - Economía: evitar palabras superfluas o retóricamente vistosas que no aclaran.
+        - Acuerdo: no presuponer una teoría que el interlocutor no admite.
+    - **Cinco reglas materiales**
+        - Definir el todo, no una parte: hólon frente a mórion.
+        - No circularidad: el concepto por definir no debe reaparecer directa o indirectamente en la definición.
+        - Identidad del correlato: definición y definido deben referir a la misma realidad; coextensividad e intercambiabilidad.
+        - **Omni definito:** aplicarse a todos los casos; contraejemplo de niños/esclavos para «gobernar».
+        - **Soli definito:** aplicarse sólo a esos casos; excluir gobernar injustamente.
+    - **Método:** fase catártica de refutación; investigación con ejemplos y contraejemplos; inducción de particulares a universal; formulación en lógos.
+    - Dos circularidades: vicio de definición / dificultad de seleccionar ejemplos sin poseer todavía criterio completo.
+    - Comparación con reunión y división platónicas posteriores: continuidad y diferencias, sin trasladar todo el método tardío al *Menón*.
+    - **Antístenes según Bravo:** nominalismo y restricción de predicación a identidad; oposición a universales y definición esencial.
+    - Explicar por qué «A es A» no proporciona el lógos definitorio requerido por el proyecto platónico.
+- **11.2. Carlos Benavides (2025) · memoria como saber olvidado**
+    - **Tesis:** aprender es recuperar activamente un saber latente; articular alma, olvido, búsqueda y conocimiento.
+    - **Menón:** paradoja, mito de preexistencia, parentesco de la naturaleza y experiencia del esclavo.
+    - Ignorancia no reconocida → reconocimiento de ignorancia → opinión verdadera → posible ciencia fundada.
+    - No llamar aporía al simple no saber que no se sabe: la aporía reflexiva aparece al descubrir el propio desconocimiento.
+    - **Dar razón:** poder explicar; diferencia entre poseer una respuesta y comprenderla.
+    - Interconexión parte/todo: un conocimiento recuperado abre investigación de otros; no recuerdo aislado de una anécdota.
+    - **Fedón:** experiencia de iguales sensibles e Igual en sí; recuerdo presupone conocimiento anterior; relación con preexistencia del alma.
+    - Sensibles compuestos/cambiantes y formas simples/estables; afinidad de alma e inteligible en la explicación del recordar.
+    - **Fedro:** alma y automovimiento, imagen del carro alado y acceso a lo inteligible; reconocer su papel en el argumento del artículo.
+    - **Anámnesis / hypómnesis:** recuperación interior frente a recordatorio externo; escritura como phármakon en relato de Theuth y Thamus.
+    - Discurso vivo: puede responder, defenderse y ajustarse al interlocutor; escrito necesita uso reflexivo.
+    - Olvido negativo: extravío o alejamiento; olvido como latencia: condición de que algo sea recuperable.
+    - Actividad y purificación: rememorar requiere esfuerzo y orden del alma, no recepción automática.
+    - No borrar diferencias entre diálogos: la relación con las Ideas aparece articulada de modo distinto en cada contexto.
+- **11.3. Juan Pablo Correa Rosell (2025) · recordar lo eterno**
+    - **Tesis:** lectura fenomenológica/hermenéutica de la anámnesis; recuperar el ser inteligible de lo experimentado aquí y ahora.
+    - **Tres objeciones a lectura prenatal literal**
+        - Desatiende la reserva socrática de 86b frente a detalles del discurso mítico.
+        - Depende de una interpretación discutible de Formas como cosas en un segundo mundo.
+        - No encuentra apoyo en las críticas aristotélicas a esa supuesta lectura literal de la reminiscencia.
+    - **Gadamer y Perl:** formas como «ser tal» de las cosas, dimensión inteligible de su presencia.
+    - Inmanencia: se accede a la forma en la experiencia de las cosas; trascendencia: no se reduce a ningún ejemplar particular.
+    - Figura y abeja: reconocer algo como tal implica unidad inteligible más allá de rasgos sensibles aislados.
+    - **Intencionalidad:** pensar es pensar algo; no acontece en un recinto mental autosuficiente desligado del ser.
+    - **Siempre ya:** para preguntar qué es algo ya se lo reconoce como algo, aunque indeterminadamente.
+    - De «algo» a «tal cosa»: regreso reflexivo a la intuición inicial mediante múltiples experiencias y determinación conceptual.
+    - Dos movimientos: comprensión total de partida y retorno en cada paso de investigación; proceso recurrente, no salto mágico.
+    - Eternidad como atemporalidad y presencia, no como un pasado remotísimo; prioridad ontológica frente a cronológica.
+    - Lectura del esclavo: explicitación del ser cuadrado y sus relaciones, no evocación autobiográfica prenatal.
+    - **Bien:** principio de unidad e inteligibilidad; entender «más allá de la ousía» en la función del argumento, no como sitio físico.
+    - **Lenguaje:** nombres como rastro de una comprensión inicial; determinación del significado vinculada a la comprensión de la cosa.
+    - Línea y carro alado: imágenes interpretadas como continuidad de acceso a lo inteligible, no duplicación espacial del mundo.
+    - Conexión con fenomenología de Heidegger y hermenéutica de Gadamer; señalar que es una lectura contemporánea de Platón.
+    - Contrastar con Benavides: latencia, mito y preexistencia no reciben necesariamente el mismo peso o estatuto.
+- **11.4. Daniel T. Devereux (1978) · naturaleza y enseñanza**
+    - **Problema:** aparente choque entre virtud-conocimiento, enseñabilidad y conclusión negativa del diálogo.
+    - **Distinción decisiva:** enseñanza como transmisión externa / enseñanza como interrogación que activa capacidades o saberes del alma.
+    - Naturaleza y enseñanza no son necesariamente excluyentes: potencial innato puede requerir desarrollo.
+    - Menón entiende lo natural como ya poseído sin necesidad de adquisición; examinar esa premisa antes de universalizar las conclusiones.
+    - Reminiscencia permite reconsiderar qué significa aprender; no es una tercera caja independiente que deja intactas las dos primeras.
+    - Argumentos **ad hominem**: refutación de supuestos de Menón acerca de enseñanza y naturaleza; no simples ataques personales.
+    - Virtud basada en conocimiento / virtud por opinión verdadera: modos diferentes de explicar el buen obrar y su transmisión.
+    - Si es conocimiento, puede ser enseñable en sentido socrático; que no pueda transferirse como información no refuta esa posibilidad.
+    - Maestros, políticos e hijos: qué prueba realmente la ausencia de transmisión observada y qué no prueba.
+    - Hábito, ejercicio y experiencia: saber ubicar la pregunta del cuadernillo y distinguirlos de adquisición racional; no imponer una solución que el diálogo no establece.
+    - Comparación con *Protágoras*: tensión entre quien defiende enseñar virtud y quien la identifica con saber; función de esa comparación en la interpretación.
+    - Final abierto: la definición pendiente impide cerrar definitivamente el origen de la virtud; hay resultados metodológicos positivos.
+- **11.5. Francisco Bravo (2009) · dóxa y epistḗmē**
+    - **Tesis:** la distinción permanece, pero cambia el criterio entre *Menón* y *República* V.
+    - Polisemia de dóxa: parecer/apariencia, opinión y creencia; epistḗmē: saber, pericia o ciencia según contexto.
+    - **Menón: criterio lógico-epistemológico**
+        - Mismo asunto puede ser primero opinado y luego conocido.
+        - Opinión verdadera orienta bien; conocimiento la ata mediante explicación.
+        - Desmós, aitías logismós, estabilidad e integración de juicios.
+        - No reducir diferencia a «uno es verdadero y otro falso».
+    - **República V: criterio ontológico**
+        - Lo plenamente real → conocimiento; lo que no es → ignorancia; intermedio → opinión.
+        - Formas como objetos de ciencia; particulares que admiten predicaciones opuestas como objetos de opinión.
+        - Diferencia de facultades y objetos; en esa reconstrucción, una misma cosa no sería objeto de ambos.
+        - Contraste con continuidad epistémica del *Menón*; explicación evolutiva mediante desarrollo de la ontología de Formas.
+    - **Objeción de Bravo, con Cross–Woozley:** predicados opuestos pueden ser relacionales; de ellos no se sigue sin más contradicción ontológica ni grado intermedio de existencia.
+    - **Timeo, comparación del artículo:** ciencia por enseñanza / opinión por persuasión; ciencia con razón / opinión sin ella; resistencia / cambio ante persuasión.
+    - Proyección política: conocimiento del gobernante filósofo y conservación de opiniones correctas por auxiliares; explicar funciones, sin asumir estudio integral de la *República*.
+    - **Filebo:** problema de si hay ciencia también de lo que nace y perece; contraste con una separación rígida de objetos.
+    - Debate de intérpretes: lectura del *Menón* ya desde Formas / lectura centrada en fundamentación; no proyectar automáticamente la ontología madura al experimento geométrico.
+
+## 12. Relaciones transversales · preguntas que conectan las ramas
+
+- **12.1. Ser, pensamiento y lenguaje**
+    - Heráclito: unidad estructurada por lógos; comprender y hablar de acuerdo con lo común.
+    - Parménides: prioridad de ser como condición de pensamiento y decir legítimos.
+    - Demócrito: realidad fundamental de átomos y vacío, alcanzada racionalmente desde fenómenos.
+    - Protágoras: ser para alguien y verdad del parecer; discurso que transforma disposiciones.
+    - Gorgias: heterogeneidad ser–pensar–decir; eficacia del discurso sobre alma y opinión.
+    - Platón: búsqueda de fundamento estable para definición y saber; dar razón y estatuto de Formas.
+- **12.2. Estatuto de la opinión**
+    - Heráclito: incomprensión de lo común, perspectivas privadas y erudición insuficiente.
+    - Parménides: distinguir, según intérprete, error mortal y discurso físico verosímil de verdad necesaria.
+    - Demócrito: saber perceptivo de compuestos y cualidades frente a átomos/vacío.
+    - Protágoras: verdad relativa; jerarquía por utilidad, no refutación de un parecer como absolutamente falso.
+    - Gorgias: inestabilidad y vulnerabilidad de la dóxa; persuasión y hechizo.
+    - Menón: opinión verdadera como guía recta; diferencia con ciencia por fundamento y estabilidad.
+- **12.3. Unidad y multiplicidad**
+    - Heráclito: unidad de opuestos sin anularlos.
+    - Parménides: unidad y continuidad sin no ser; desacuerdo sobre alcance ontológico/físico.
+    - Atomismo: muchos plenos indivisibles separados por vacío.
+    - Platón: una forma común y múltiples casos; universal socrático e Idea separada no son idénticos sin matiz.
+- **12.4. Educación y poder de la palabra**
+    - Poetas: memoria, inspiración y autoridad.
+    - Heráclito: signos que exigen búsqueda propia.
+    - Parménides: revelación con exigencia de discernir racionalmente.
+    - Protágoras: cambio beneficioso de disposición.
+    - Gorgias: lógos soberano, persuasión y posible violencia.
+    - Sócrates: refutación de falsa seguridad, aporía y búsqueda.
+    - Menón: interrogación, reminiscencia y paso de opinión a explicación.
+- **12.5. Imágenes que tenés que poder explicar**
+    - Musas y Memoria; Moîra de los héroes: autoridad del poeta.
+    - Heráclito: oráculo, dormidos, niño, mono, arco/lira, camino, mar, fuego/oro, río y ciceón.
+    - Parménides: viaje, puertas, llaves, cadenas, bicéfalos y esfera.
+    - Demócrito: letras combinadas, átomos enlazados y torbellino.
+    - Protágoras: viento, vino del enfermo, sueño, cerdo, médico y agricultor.
+    - Gorgias: Helena, soberano invisible, hechizo y fármaco.
+    - Menón: abejas, figura/color, torpedo, cuadrado/diagonal, Larisa y estatuas de Dédalo.
+- **12.6. Confusiones que el mapa debe ayudarte a evitar**
+    - Poema de Parménides atribuido a Heráclito.
+    - Número de partes del poema confundido con número de vías.
+    - Cordero, Gómez Lobo y Cassin presentados como si dijeran lo mismo.
+    - Ser parmenídeo convertido sin advertencia en un cuerpo esférico.
+    - Heráclito reducido a cambio absoluto sin medida ni permanencia.
+    - Vacío como nada absoluta o causa que empuja átomos.
+    - Relativismo de Protágoras confundido con negar toda verdad.
+    - Gorgias reducido a «no se puede comunicar nada» sin explicar el alcance de la tercera tesis.
+    - Opinión verdadera identificada con conocimiento, o con mera falsedad.
+    - Esclavo que ya sabe científicamente apenas encuentra la diagonal.
+    - Final del Menón convertido en solución definitiva sobre qué es la virtud.
+    - Uso de otros diálogos por un comentarista convertido en exigencia de leerlos enteros.
+
+## 13. Fuentes, cobertura y límites
+
+**Base del alcance:** programa 2026, lecturas del primer parcial, fichas disponibles y cursada hasta el 14/09. El parcial histórico se utilizó para calibrar la exigencia de comentar fragmentos y comparar tesis; sus consignas de prácticos sobre el *Gorgias* no reemplazan el *Menón* de tu comisión actual.
+
+**Cómo usar las fuentes:** en cada rama filosófica se indicaron fragmentos DK o pasajes cuando correspondía. Los enlaces siguientes permiten volver al desarrollo completo. Las interpretaciones mencionadas sólo en una ficha se atribuyen a esa exposición, no se presentan como lectura directa de libros no cotejados. Los resúmenes locales se usaron como orientación junto a fichas, clases y guías; el mapa corrige formulaciones confusas como equiparar aporía con ignorancia no reconocida.
+
+**Cobertura y comprobaciones:** se contrastaron los índices temáticos de las fichas de periodización, fuentes, Heráclito, Parménides, atomismo y sofística; las guías de las cinco clases de *Menón*; el alcance de lecturas del parcial; y las clases de Platón del 10 y 14/09. Las menciones de contexto no se convierten en doctrinas autónomas obligatorias. No se asignan probabilidades de examen ni estados personales de aprendizaje.
+
+**Límite de actualidad:** no incorpora indicaciones aún no disponibles del repaso del 17/09. La rama de Platón del 14/09 se incluye por haber sido vista, aunque el etiquetado bibliográfico de la selección completa siga siendo segundo parcial. No se afirma que todo el programa anual sea materia del primero.
+
+### Índice de fuentes locales
+
+- FICHA: Periodización de la filosofía antigua: [MD](../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md) · [PDF](../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf).
+- FICHA: El problema de las fuentes y la transmisión de los textos antiguos: [MD](../../bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md) · [PDF](../../bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf).
+- FICHA: Heráclito(I): [MD](../../bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md) · [PDF](../../bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.pdf).
+- FICHA: Heráclito(II): [MD](../../bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md) · [PDF](../../bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.pdf).
+- FICHA: Parménides(I): [MD](../../bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md) · [PDF](../../bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.pdf).
+- FICHA: Parménides (II): [MD](../../bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md) · [PDF](../../bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.pdf).
+- FICHA: Atomismo: [MD](../../bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md) · [PDF](../../bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.pdf).
+- FICHA: Introducción a la sofistica: [MD](../../bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md) · [PDF](../../bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.pdf).
+- FICHA: Protágoras(I): [MD](../../bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_i_2026.md) · [PDF](../../bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_i_2026.pdf).
+- FICHA: Protágoras(II): [MD](../../bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.md) · [PDF](../../bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.pdf).
+- FICHA: Gorgias I: [MD](../../bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.md) · [PDF](../../bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.pdf).
+- FICHA: Gorgias II: [MD](../../bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_2_2026.md) · [PDF](../../bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_2_2026.pdf).
+- FUENTE: Seleccion de textos preplatonicos: [MD](../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md) · [PDF](../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf).
+- FUENTE: Seleccion de textos de atomismo: [MD](../../bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md) · [PDF](../../bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.pdf).
+- FUENTE: Breve esquema argumentativo del tratado sobre el no ser de Gorgias (Sexto Empirico): [MD](../../bibliografia/teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.md) · [PDF](../../bibliografia/teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.pdf).
+- SECUNDARIA: Argumentar por caminos extremos (Marsico): [MD](../../bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.md) · [PDF](../../bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.pdf).
+- SECUNDARIA: Entre la poesía y la política: la retórica según Gorgias (Spangenberg, cap. VII, pp. 157–178; PDF 2–23): [MD](../../bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.md) · [PDF](../../bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.pdf).
+- SECUNDARIA: Mito y Saber (Brisson): [MD](../../bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md) · [PDF](../../bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.pdf).
+- [SECUNDARIA: Los maestros de la verdad en la Grecia arcaica (Detienne, pp. 18–38 y 142–146.)](../../bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md).
+- [SECUNDARIA: Sobre el problema del comienzo histórico de la filosofía en Grecia (Eggers Lan, pp. 5–67)](../../bibliografia/teorico/externos/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.md).
+- [SECUNDARIA: Historia de la filosofía Griega (W.K.C. Guthrie, pp. 14–35, 379–432 y 437–441)](../../bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_i.md).
+- SECUNDARIA: Introducción a la filosofía antigua (FILO): [MD](../../bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md) · [PDF](../../bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.pdf).
+- [SECUNDARIA: Qué es necesario saber antes de abordar el estudio del pensamiento antiguo (Canto Sperber, Brisson)](../../bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md).
+- [SECUNDARIA: Colección de fragmentos filosóficos (Canto Sperber, Brisson)](../../bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md).
+- [SECUNDARIA: La crítica textual (Bernabé)](../../bibliografia/teorico/externos/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.md).
+- [SECUNDARIA: Los filósofos presocráticos (Kirk, Raven, Schofield, pp. 236–284, 373–431 y 537–579)](../../bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md).
+- [SECUNDARIA: La Palabra y la Ciudad (Livov, Spangenberg, pp. 129–150)](../../bibliografia/teorico/externos/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.md).
+- SECUNDARIA: Acerca de la lectura de Heráclito (Kahn): [MD](../../bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.md) · [PDF](../../bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.pdf).
+- SECUNDARIA: La armonía heraclítea (Kahn): [MD](../../bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md) · [PDF](../../bibliografia/teorico-practico/kahn_la_armonia_heraclitea.pdf).
+- SECUNDARIA: Teoria de la definición de Menon (Bravo): [MD](../../bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.md) · [PDF](../../bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.pdf).
+- SECUNDARIA: La memoria como saber olvidado (Benavides): [MD](../../bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.md) · [PDF](../../bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf).
+- SECUNDARIA: Recordar lo eterno: una propuesta interpretativa de la anámnesis platónica (Correa Rosell): [MD](../../bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.md) · [PDF](../../bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.pdf).
+- SECUNDARIA: Naturaleza y enseñanza en el Menón de Platón (Deveraux): [MD](../../bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.md) · [PDF](../../bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf).
+- SECUNDARIA: La distinción entre doxa y epistêmê. Del Menón a la República (Bravo): [MD](../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.md) · [PDF](../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf).
+- FICHA: Periodización e influencias en el pensamiento platónico (10/09/2026): [MD](../../bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md) · [PDF](../../bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.pdf).
+- SECUNDARIA: Ross — El testimonio de Aristóteles sobre la doctrina más temprana de Platón (cap. X, pp. 183–195): [MD](../../bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md) · [PDF](../../bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.pdf).
+- SECUNDARIA: Canto-Sperber — Platón (pp. 201–219): [MD](../../bibliografia/teorico/unidad_4/canto_sperber_platon.md) · [PDF](../../bibliografia/teorico/unidad_4/canto_sperber_platon.pdf).
+- [Programa oficial 2026](../../administracion/programa/programa_2026.pdf).
+- [Cronograma y alcance del práctico](../../CRONOGRAMA.md).
+- Kahn — Lo sabio: [MD](../../bibliografia/teorico-practico/kahn_lo_sabio_en_heraclito.md) · [PDF](../../bibliografia/teorico-practico/kahn_lo_sabio_en_heraclito.pdf).
+- Platón — Menón (fuente, 70a–100b): [MD](../../bibliografia/practica/primario/platon_menon_laques_losada.md) · [PDF](../../bibliografia/practica/primario/platon_menon_laques_losada.pdf).
+- Cuadernillo de ejercitación Menón: [MD](../../tps/01_bloque_i_platon/cuadernillo_ejercitacion_menon_hfa2026.md) · [PDF](../../tps/01_bloque_i_platon/cuadernillo_ejercitacion_menon_hfa2026.pdf).
+- [Parménides — clase 24/08](../../cursada/teorico/2026-08-24/teorico_parmenides.md).
+- [Platón — clase 10/09](../../cursada/teorico/2026-09-10/teorico_platon_universal_socratico_ideas.md).
+- [Platón — clase 14/09](../../cursada/teorico/2026-09-14/teorico_platon_eidos_refutacion_mayeutica_ideas.md).
+- clase_01_guia_preguntas_bravo_2004: [MD](../../bibliografia/practica/complementario/clase_01_guia_preguntas_bravo_2004.md) · [PDF](../../bibliografia/practica/complementario/clase_01_guia_preguntas_bravo_2004.pdf).
+- clase_02_guia_preguntas_benavides_2025: [MD](../../bibliografia/practica/complementario/clase_02_guia_preguntas_benavides_2025.md) · [PDF](../../bibliografia/practica/complementario/clase_02_guia_preguntas_benavides_2025.pdf).
+- clase_03_guia_preguntas_correa_rosell_2025: [MD](../../bibliografia/practica/complementario/clase_03_guia_preguntas_correa_rosell_2025.md) · [PDF](../../bibliografia/practica/complementario/clase_03_guia_preguntas_correa_rosell_2025.pdf).
+- clase_04_guia_preguntas_devereux_1978: [MD](../../bibliografia/practica/complementario/clase_04_guia_preguntas_devereux_1978.md) · [PDF](../../bibliografia/practica/complementario/clase_04_guia_preguntas_devereux_1978.pdf).
+- clase_05_guia_preguntas_bravo_2009: [MD](../../bibliografia/practica/complementario/clase_05_guia_preguntas_bravo_2009.md) · [PDF](../../bibliografia/practica/complementario/clase_05_guia_preguntas_bravo_2009.pdf).

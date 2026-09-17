@@ -12,7 +12,7 @@ Cuadernillo de ejercitación, comisión 3 (Macías), 2ºc 2026. Índice: [`../RE
 | Citas | Notación de Stephanus. Griego: transliteración *cursiva* + traducción en la primera mención |
 | Devolución | Grupal al inicio de la clase siguiente; individual por mail ([jmacias@uba.ar](mailto:jmacias@uba.ar)) antes de la clase |
 | Textos | *Menón* · [PDF](../../bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class="ocr-md" href="../../bibliografia/practica/primario/platon_menon_laques_losada.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
-| Entregas redactadas | [`consigna_01.md`](consigna_01.md) (C1) · [`consigna_02.md`](consigna_02.md) (C2) · [`consigna_03.md`](consigna_03.md) (C3) · C4: copiar plantilla al abrir la consigna |
+| Entregas redactadas | [`consigna_01.md`](consigna_01.md) (C1) · [`consigna_02.md`](consigna_02.md) (C2) · [`consigna_03.md`](consigna_03.md) (C3) · [`consigna_04.md`](consigna_04.md) (C4, borrador generado para revisión) |
 
 ## Cronograma de consignas
 
@@ -62,7 +62,7 @@ Contextualice la introducción del método hipotético en 86d–87b (¿en qué m
 
 ## Consigna 4 — 96d–100b
 
-**Entrega:** 2026-09-16.
+**Entrega indicada:** 2026-09-16. El original la denomina «martes», aunque esa fecha cae miércoles; confirmar en Campus. [Respuesta 4 — borrador para revisión](consigna_04.md), agregado el 15/09/2026 y contrastado con *Menón* y el práctico del 10/09. No se modificaron las respuestas previas ni se registró entrega.
 
 **Pregunta 1** *[Tipo G — síntesis comparativa]*
 

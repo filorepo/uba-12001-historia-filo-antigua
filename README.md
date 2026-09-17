@@ -64,6 +64,8 @@ Horario semanal, fechas de clases/parciales y PDFs de cronograma: [`CRONOGRAMA.m
 
 ## Trabajos prácticos
 
+Cuadernillo de *Menón* cotejado el 15/09/2026: ya estaba incorporado en PDF y MD. Se completó la [respuesta de la consigna 4](tps/01_bloque_i_platon/consigna_04.md) como borrador para revisar; respuestas 1–3 conservadas. Ver [índice de TPs](tps/README.md) para la discordancia entre fecha y día de entrega del original.
+
 Cuadernillo y consignas: [`tps/README.md`](tps/README.md). Bloque I (Platón · *Menón*): [`tps/01_bloque_i_platon/`](tps/01_bloque_i_platon/). Notas: [`CALIFICACIONES.md`](CALIFICACIONES.md).
 
 ## Exámenes de ejemplo

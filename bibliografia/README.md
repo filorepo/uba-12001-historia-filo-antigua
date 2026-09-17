@@ -97,6 +97,7 @@ Packs Campus “Selecciones de textos, Fichas de clase y Bibliografía obligator
 | Ficha de clase: Parménides I (20/08 · 2ºc 2026) | [PDF](teorico-practico/ficha_de_clase_parmenides_1_20_08_26.pdf) · <a class="ocr-md" href="teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 | Ficha de clase: Parménides II (24/08 · 2ºc 2026) | [PDF](teorico-practico/ficha_de_clase_parmenides_2_24_08_26.pdf) · <a class="ocr-md" href="teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 | Cassin, “El número de las vías” | [PDF](teorico-practico/cassin_el_numero_de_las_vias.pdf) · <a class="ocr-md" href="teorico-practico/cassin_el_numero_de_las_vias.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Gómez-Lobo, “Parménides y la diosa” — obligatoria, primer parcial (pp. 49–66) | [PDF](teorico-practico/gomez_lobo_parmenides_y_la_diosa.pdf) · <a class="ocr-md" href="teorico-practico/gomez_lobo_parmenides_y_la_diosa.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 | Cordero, “Acerca de la inexistencia de una tercera vía de investigación en Parménides” | [PDF](teorico-practico/cordero_acerca_de_la_inexistencia_de_una_tercera_via.pdf) · <a class="ocr-md" href="teorico-practico/cordero_acerca_de_la_inexistencia_de_una_tercera_via.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 
 ## Práctico Macías

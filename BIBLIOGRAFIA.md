@@ -195,6 +195,8 @@ Publicado en Campus bajo “Selecciones de textos, Fichas de clase y Bibliograf�
   - (bibliografia) [PDF](bibliografia/teorico-practico/cordero_acerca_de_la_inexistencia_de_una_tercera_via.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/cordero_acerca_de_la_inexistencia_de_una_tercera_via.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Eggers Lan, Conrado y Juliá, Victoria, *Los filósofos presocráticos*, Madrid, Gredos, 1981, vol. I, pp. 399-484.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Gómez-Lobo, Alfonso, “Parménides y la diosa. Breve historia de la interpretación de un texto”, pp. 49–66 (18 páginas PDF). **Secundaria obligatoria del primer parcial**, confirmada por el estudiante el 16/09/2026.
+  - (bibliografia) [PDF](bibliografia/teorico-practico/gomez_lobo_parmenides_y_la_diosa.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/gomez_lobo_parmenides_y_la_diosa.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Gómez-Lobo, Alfonso, *Parménides*, Buenos Aires, Charcas, 1985, pp. 58-76; 116-152.
   - (externo) n/a
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, pp. 346-376.

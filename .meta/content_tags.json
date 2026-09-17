@@ -961,28 +961,62 @@
       "tag_id": "secundaria",
       "path": "bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md",
       "full": false,
-      "ranges": [[2, 8]]
+      "ranges": [
+        [
+          2,
+          8
+        ]
+      ]
     },
     {
       "id": "platon-20260911-ross_teoria_de_las_ideas_de_platon_cap_x-primer_parcial",
       "tag_id": "primer_parcial",
       "path": "bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md",
       "full": false,
-      "ranges": [[2, 8]]
+      "ranges": [
+        [
+          2,
+          8
+        ]
+      ]
     },
     {
       "id": "platon-20260911-canto_sperber_platon-secundaria",
       "tag_id": "secundaria",
       "path": "bibliografia/teorico/unidad_4/canto_sperber_platon.md",
       "full": false,
-      "ranges": [[2, 11]]
+      "ranges": [
+        [
+          2,
+          11
+        ]
+      ]
     },
     {
       "id": "platon-20260911-canto_sperber_platon-primer_parcial",
       "tag_id": "primer_parcial",
       "path": "bibliografia/teorico/unidad_4/canto_sperber_platon.md",
       "full": false,
-      "ranges": [[2, 11]]
+      "ranges": [
+        [
+          2,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "usuario-20260916-gomez-lobo-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico-practico/gomez_lobo_parmenides_y_la_diosa.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "usuario-20260916-gomez-lobo-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico-practico/gomez_lobo_parmenides_y_la_diosa.md",
+      "full": true,
+      "ranges": []
     }
   ]
 }
