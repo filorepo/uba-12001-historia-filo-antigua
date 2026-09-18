@@ -1,6 +1,6 @@
 # Incorporación y cotejo de bibliografía del Campus
 
-Versión: 1 · 08/09/2026
+Versión: 2 · 18/09/2026
 
 ## Parámetros
 
@@ -23,6 +23,14 @@ Compará exhaustivamente los recursos publicados en la sección indicada con el 
 8. Actualizá BIBLIOGRAFIA.md, bibliografia/README.md, README de unidad/materia y referencias de cursada. Fichas con nombre reconocible ficha_de_clase; para fechas discrepantes usá la cabecera del PDF y documentá el rótulo del Campus, sin inventar una clase.
 9. Dejá informe con tabla recurso → PDF/MD → estado, método de comparación y límites. Verificá enlaces locales y HTTP del viewer, JSON de etiquetas y ausencia de duplicados. Entregá links directos a los MD nuevos, con PDF accesible desde el índice.
 10. No regeneres conceptos, audios, lectures o Super Guía incidentalmente ni afirmes que ya incorporan las nuevas fuentes. Si corresponde actualizar esos derivados, seguí su contrato y comunicá expresamente qué se regeneró y qué queda pendiente.
+
+## Controles adicionales de extractos y fichas
+
+- Dos fichas de una misma fecha pueden ser bloques sucesivos de una sola clase: conservar ambas y sus horarios, vincularlas a la misma fila de cursada y no duplicar audio/desgrabado.
+- El nombre «cap. 1» no certifica un capítulo completo. Cotejar páginas impresas con la bibliografía indicada en la ficha; mantener el extracto recibido sin añadir continuación desde otra edición. Una frase cortada al final del recorte no es necesariamente un fallo de OCR.
+- Una capa de texto presente puede ser un OCR viejo defectuoso: si hay letras cambiadas o griego corrupto, repetir con OCR forzado y comparar. En dos columnas verificar especialmente las continuaciones y llamadas de notas; conservar erratas reales de la fuente, sin corregir doctrina ni referencias por conjetura.
+- Conservar diagramas como imágenes enlazadas en `.assets/<stem>/`, verificar legibilidad y preservar al menos una vez la atribución/licencia del original, aunque se supriman pies repetidos.
+- Si el segundo parcial deriva su lista de etiquetas, no crear un manifiesto parcial que oculte los materiales ya presentes. Incorporar tipo + parcial sin tocar estados personales ni la selección del primer parcial.
 
 ## Criterio de aceptación
 

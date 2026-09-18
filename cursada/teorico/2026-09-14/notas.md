@@ -2,7 +2,7 @@
 
 Apunte: [Platón: eîdos, refutación, mayéutica y teoría de las Ideas](teorico_platon_eidos_refutacion_mayeutica_ideas.md).  
 Lecture: no generada por pedido expreso.  
-Ficha específica del 14/09: no identificada entre los archivos incorporados.
+Fichas del 14/09 incorporadas el 18/09: [Pregunta socrática y definición universal](../../../bibliografia/teorico/unidad_4/ficha_de_clase_pregunta_socratica_y_definicion_universal_2c_2026.md) (14–16 h) y [Caracterización de las Ideas](../../../bibliografia/teorico/unidad_4/ficha_de_clase_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.md) (16–18 h). Ambas pertenecen a esta misma clase teórica y al **segundo parcial**.
 
 ## De qué se trató
 
@@ -20,6 +20,9 @@ Continuación de la introducción a Platón del 10/09: la pregunta socrática po
 
 ## Recursos
 
+- Ficha de pregunta socrática — [MD](../../../bibliografia/teorico/unidad_4/ficha_de_clase_pregunta_socratica_y_definicion_universal_2c_2026.md) · [PDF](../../../bibliografia/teorico/unidad_4/ficha_de_clase_pregunta_socratica_y_definicion_universal_2c_2026.pdf).
+- Ficha de caracterización de las Ideas — [MD](../../../bibliografia/teorico/unidad_4/ficha_de_clase_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.md) · [PDF](../../../bibliografia/teorico/unidad_4/ficha_de_clase_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.pdf).
+- Vlastos — [MD](../../../bibliografia/teorico/unidad_4/bibliografia_vlastos.md) · [PDF](../../../bibliografia/teorico/unidad_4/bibliografia_vlastos.pdf); Grube, pp. 19–48 — [MD](../../../bibliografia/teorico/unidad_4/grube_el_pensamiento_de_platon_cap_1.md) · [PDF](../../../bibliografia/teorico/unidad_4/grube_el_pensamiento_de_platon_cap_1.pdf). Ambos obligatorios del segundo parcial; no se extiende el alcance al libro completo.
 - [Audio completo](teorico_platon_eidos_refutacion_mayeutica_ideas.m4a) · [Desgrabado único](teorico_platon_eidos_refutacion_mayeutica_ideas.txt).
 - [Selección de textos de Platón — MD](../../../bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md) · [PDF](../../../bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.pdf): apoyo para los pasajes de *Eutifrón*, *Laques*, *Hipias Mayor*, *Menón* y el testimonio aristotélico trabajados en clase. La exposición también recurre a otros pasajes platónicos; no todos están en esta selección.
 - [Clase precedente, 10/09](../2026-09-10/teorico_platon_universal_socratico_ideas.md).

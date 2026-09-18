@@ -357,6 +357,15 @@ Material de teórico y teórico-práctico comunicado por Pilar Spangenberg para 
 <details>
 <summary>U4 · Bibliografía secundaria de lectura obligatoria (teóricos / teórico-prácticos)</summary>
 
+Material de la clase del **14/09/2026**, **segundo parcial** según indicación del estudiante y las lecturas de las fichas:
+
+- Ficha de clase: Pregunta socrática y definición universal (14–16 h) — [PDF](bibliografia/teorico/unidad_4/ficha_de_clase_pregunta_socratica_y_definicion_universal_2c_2026.pdf) · [MD](bibliografia/teorico/unidad_4/ficha_de_clase_pregunta_socratica_y_definicion_universal_2c_2026.md).
+- Ficha de clase: Caracterización de las Ideas en los diálogos de madurez (16–18 h) — [PDF](bibliografia/teorico/unidad_4/ficha_de_clase_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.pdf) · [MD](bibliografia/teorico/unidad_4/ficha_de_clase_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.md).
+- Vlastos, «¿Qué podía entender Sócrates por la pregunta “¿Qué es F?”?» — [PDF](bibliografia/teorico/unidad_4/bibliografia_vlastos.pdf) · [MD](bibliografia/teorico/unidad_4/bibliografia_vlastos.md).
+- Grube, «La teoría de las Ideas», *El pensamiento de Platón*, **pp. 19–48**, extracto del capítulo I — [PDF](bibliografia/teorico/unidad_4/grube_el_pensamiento_de_platon_cap_1.pdf) · [MD](bibliografia/teorico/unidad_4/grube_el_pensamiento_de_platon_cap_1.md). Este recorte de clase no equivale al rango más amplio del programa ni al libro completo externo.
+
+Las fichas remiten respectivamente a los textos **2–7** y **11–12** de la selección de Platón ya incorporada. [Procedencia y control](administracion/auditorias/2026-09-18-platon.md).
+
 Material de la clase del 10/09/2026, **primer parcial** según indicación del estudiante:
 
 - Ficha de clase: Periodización y caracterización general de los diálogos de Platón. Influencias en su pensamiento — [PDF](bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.pdf) · [MD](bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md). La cabecera confirma 2º cuatrimestre y 10/09/2026; «1c» es el rótulo del archivo recibido.
@@ -380,6 +389,7 @@ La ficha también prescribe el texto 1 de la [selección de Platón](bibliografi
 - Fine, Gail, “Cuestiones platónicas”, *Lecturas sobre Platón y Aristóteles IV*, Buenos Aires, OPFyL, 2002, pp. 5-46.
   - (externo) n/a
 - Grube, G. M. A., *El pensamiento de Platón*, Madrid, Gredos, 1973, pp. 19-89.
+  - Extracto de la ficha del 14/09: **pp. 19–48** — [PDF](bibliografia/teorico/unidad_4/grube_el_pensamiento_de_platon_cap_1.pdf) · [MD](bibliografia/teorico/unidad_4/grube_el_pensamiento_de_platon_cap_1.md).
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/g_m_a_grube/el_pensamiento_de_platon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1990, vol. IV, pp. 331-335 y 485-491.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_iv.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
@@ -402,7 +412,7 @@ La ficha también prescribe el texto 1 de la [selección de Platón](bibliografi
 - Soares, Lucas, “Potencia emotiva, perversión psicológica y distancia epistémica…”, *RLF* 36 (2010), pp. 87-109.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/lucas_soares/potencia_emotiva_perversion_psicologica_y_distancia_epistemica.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Vlastos, Gregory, “¿Qué podía entender Sócrates por la pregunta ‘¿Qué es F?’”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 7-17.
-  - (externo) n/a
+  - (copia de cátedra) [PDF](bibliografia/teorico/unidad_4/bibliografia_vlastos.pdf) · [MD](bibliografia/teorico/unidad_4/bibliografia_vlastos.md). Incorporada para el segundo parcial de teóricos; no implica una nueva asignación de alcance en prácticos.
 
 </details>
 
@@ -434,7 +444,7 @@ La ficha también prescribe el texto 1 de la [selección de Platón](bibliografi
 - Shanon, Benny, “El *Menón*: una concepción de psicología cognitiva”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 28-44.
   - (externo) n/a
 - Vlastos, Gregory, “¿Qué podía entender Sócrates por la pregunta ‘¿qué es F?’”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 7-17.
-  - (externo) n/a
+  - (copia de cátedra) [PDF](bibliografia/teorico/unidad_4/bibliografia_vlastos.pdf) · [MD](bibliografia/teorico/unidad_4/bibliografia_vlastos.md). Incorporada para el segundo parcial de teóricos; no implica una nueva asignación de alcance en prácticos.
 - Wilkes, K. V., “Conclusiones en el *Menón*”, en *En torno al Menón de Platón*, OPFyL, 1999, pp. 77-88.
   - (externo) n/a
 - Benavides, C. (2025), “La memoria como saber olvidado…” (cronograma Macías, clase 2; no figura en el programa 2026).

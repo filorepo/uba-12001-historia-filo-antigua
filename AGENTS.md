@@ -75,6 +75,8 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 
 ## OCR de fuentes (`sk ocr`)
 
+- Para nuevas fichas y extractos, aplicar también los controles de [`prompts/CAMPUS_BIBLIOGRAFIA_PROMPT.md`](prompts/CAMPUS_BIBLIOGRAFIA_PROMPT.md): bloques sucesivos de una misma clase, alcance por páginas impresas, calidad de la capa textual, orden de notas en columnas, diagramas y atribución/licencia. Caso de referencia: [`14/09/2026 — Platón`](administracion/auditorias/2026-09-18-platon.md).
+
 - Ejecutar los trabajos `--force-ocr` **en serie**: el backend local Surya/llama puede compartirse entre procesos y cerrarse al terminar uno, interrumpiendo otro. No aceptar salidas con errores de conexión; repetir el documento afectado de forma aislada. Verificar cantidad de marcadores de página, orden en escaneos dobles y comienzo/centro/final contra el PDF; corregir sólo errores comprobables. Escapar signos `<…>` literales para que no desaparezcan como HTML en el viewer.
 
 - CLI: `sk ocr PATH --target md --force-ocr` (repo `~/Documents/personal/sk`). Skill: `sk-ocr`.

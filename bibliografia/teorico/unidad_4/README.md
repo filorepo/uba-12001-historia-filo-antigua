@@ -1,4 +1,17 @@
-# Unidad 4 — Selección de textos de Platón
+# Unidad 4 — Platón
+
+## Clase del 14/09/2026 — segundo parcial
+
+Cuatro documentos obligatorios, incorporados desde `Downloads/14-09/fichas` el 18/09/2026. Las dos fichas corresponden a la misma clase teórica, en bloques sucesivos; no se crean clases ni grabaciones separadas.
+
+- Ficha de clase: **La pregunta socrática y la búsqueda de la definición universal en los primeros diálogos platónicos** (14–16 h; Lucas Soares y María Angélica Fierro), 16 páginas — [MD](ficha_de_clase_pregunta_socratica_y_definicion_universal_2c_2026.md) · [PDF](ficha_de_clase_pregunta_socratica_y_definicion_universal_2c_2026.pdf).
+- Ficha de clase: **Caracterización de las Ideas en los diálogos platónicos de madurez** (16–18 h; Lucas Soares), 28 páginas — [MD](ficha_de_clase_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.md) · [PDF](ficha_de_clase_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.pdf).
+- **Vlastos**, «¿Qué podía entender Sócrates por la pregunta “¿Qué es F?”?» — [MD](bibliografia_vlastos.md) · [PDF](bibliografia_vlastos.pdf). Copia de 7 páginas PDF: portada y artículo en dos columnas; la ficha lo referencia como OPFyL, 1999, pp. 7–17, pero esa paginación bibliográfica no es la numeración PDF de esta copia.
+- **Grube**, *El pensamiento de Platón*, capítulo I, «La teoría de las Ideas», **pp. 19–48** — [MD](grube_el_pensamiento_de_platon_cap_1.md) · [PDF](grube_el_pensamiento_de_platon_cap_1.pdf). 31 páginas PDF: portada + 30 páginas impresas. Es el extracto prescrito por la ficha, no el capítulo entero. La imagen de la última página termina en «mentalidad común ateniense»; se descarta el texto invisible adicional de la capa OCR vieja, que excedía ese recorte.
+
+Lecturas primarias indicadas en las fichas: textos **2–7** y **11–12** de la [selección de Platón](seleccion_de_textos_de_platon_2c_2026.md), que ya está incorporada y etiquetada para el segundo parcial. No se altera el alcance del primer parcial ni se etiqueta como obligatorio el libro completo externo de Grube.
+
+[Clase y desgrabado](../../../cursada/teorico/2026-09-14/notas.md) · [Informe de incorporación y QA](../../../administracion/auditorias/2026-09-18-platon.md).
 
 ## Clase del 10/09/2026 — primer parcial
 

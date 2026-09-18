@@ -85,6 +85,8 @@ Cada página de parcial permite abrir los materiales y elegir **Por leer → Ini
 
 ## Bibliografía
 
+Material obligatorio de la clase teórica del **14/09/2026**, para el **segundo parcial**: dos fichas (pregunta socrática y caracterización de las Ideas), Vlastos y Grube, pp. 19–48. [PDFs, Markdown y alcance](bibliografia/teorico/unidad_4/README.md#clase-del-14092026--segundo-parcial).
+
 Material del 10/09 para el **primer parcial**: [ficha de periodización e influencias de Platón](bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md), [Ross, capítulo X](bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md) y [Canto-Sperber, Platón](bibliografia/teorico/unidad_4/canto_sperber_platon.md). Originales y alcance en el [informe de incorporación](administracion/auditorias/2026-09-11-platon.md).
 
 Nueva fuente obligatoria para el **segundo parcial**, prioridad ★★★: Selección de textos de Platón (2c. 2026), 24 páginas — [Markdown](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md) · [PDF](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.pdf).

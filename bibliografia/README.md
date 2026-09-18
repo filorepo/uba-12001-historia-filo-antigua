@@ -60,6 +60,15 @@ Pack de Campus del 31/08/2026: [procedencia y alcance](teorico/unidad_3/README.m
 
 ## Unidad 4 · Platón (`teorico/unidad_4/`)
 
+Clase del **14/09/2026**, material obligatorio del **segundo parcial**:
+
+- Ficha de clase: Pregunta socrática y definición universal — [PDF](teorico/unidad_4/ficha_de_clase_pregunta_socratica_y_definicion_universal_2c_2026.pdf) · [MD](teorico/unidad_4/ficha_de_clase_pregunta_socratica_y_definicion_universal_2c_2026.md).
+- Ficha de clase: Caracterización de las Ideas en los diálogos de madurez — [PDF](teorico/unidad_4/ficha_de_clase_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.pdf) · [MD](teorico/unidad_4/ficha_de_clase_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.md).
+- Vlastos, «¿Qué podía entender Sócrates por la pregunta “¿Qué es F?”?» — [PDF](teorico/unidad_4/bibliografia_vlastos.pdf) · [MD](teorico/unidad_4/bibliografia_vlastos.md).
+- Grube, *El pensamiento de Platón*, cap. I, **pp. 19–48** — [PDF](teorico/unidad_4/grube_el_pensamiento_de_platon_cap_1.pdf) · [MD](teorico/unidad_4/grube_el_pensamiento_de_platon_cap_1.md).
+
+[Alcance y procedencia](teorico/unidad_4/README.md#clase-del-14092026--segundo-parcial).
+
 Obligatorios incorporados el 11/09 para el **primer parcial** (clase del 10/09):
 
 - Ficha de clase: Periodización e influencias en el pensamiento platónico — [PDF](teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.pdf) · [MD](teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md).
