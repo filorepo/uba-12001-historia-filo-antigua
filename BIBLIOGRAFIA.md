@@ -10,7 +10,7 @@ Pendientes: [`TODO.md`](TODO.md) · datos: [`README.md`](README.md) · cronogram
 · Referencia previa: [programa_2024.pdf](administracion/programa/programa_2024.pdf) (2ºc 2024).
 · Tipos: **fuentes**, **secundaria obligatoria** (puede cambiar en la cursada), **complementaria** y **general**.
 · PDFs locales: [`bibliografia/README.md`](bibliografia/README.md) — layout `practica/` · `teorico/unidad_N/` · `teorico-practico/`. Pack práctico Macías: [`bibliografia/practica/`](bibliografia/practica/) (`primario` / `secundario` / `complementario`).
-· Guías de lectura del práctico (listas + preguntas; muchas obras citadas **no** están como PDF en el repo): [Platón](bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [Aristóteles](bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+· Guías de lectura del práctico (listas + preguntas; muchas obras citadas **no** están como PDF en el repo): [Platón](bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · **Aristóteles 2, obligatorio para el segundo parcial:** [PDF](bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
 
 Para cada lectura **obligatoria** (y, cuando hay copia local, también complementaria):
 
@@ -357,6 +357,20 @@ Material de teórico y teórico-práctico comunicado por Pilar Spangenberg para 
 <details>
 <summary>U4 · Bibliografía secundaria de lectura obligatoria (teóricos / teórico-prácticos)</summary>
 
+Material de la clase del **24/09/2026**, **segundo parcial** según la bibliografía obligatoria indicada en la ficha:
+
+- Ficha de clase: «El símil de la caverna» (14–16 h) — [PDF](bibliografia/teorico/unidad_4/ficha_de_clase_el_simil_de_la_caverna_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_4/ficha_de_clase_el_simil_de_la_caverna_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+- Guthrie, *Historia de la filosofía griega*, vol. IV, **pp. 492–506** — [PDF](bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+
+La ficha prescribe además los textos **15 y 16** de la [selección de Platón](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md). [Registro de clase](cursada/teorico/2026-09-24/notas.md) · [Alcance](bibliografia/teorico/unidad_4/README.md#clase-del-24092026--segundo-parcial).
+
+Material de la clase del **21/09/2026**, **segundo parcial** según el aviso del docente y la bibliografía de la ficha:
+
+- Ficha de clase: «Los símiles del sol y la línea dividida» (14–18 h) — [PDF](bibliografia/teorico/unidad_4/ficha_de_clase_similes_del_sol_y_la_linea_dividida_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_4/ficha_de_clase_similes_del_sol_y_la_linea_dividida_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+- Vallejo Campos, *Adonde nos lleve el logos. Para leer la República de Platón*, **pp. 182–202**, «La analogía del bien con el sol» y «La línea dividida y la dialéctica» — [PDF](bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+
+La ficha indica como lectura primaria los textos **13, 14 y 16** de la [selección de Platón](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md), ya incorporada. [Clase sin audio](cursada/teorico/2026-09-21/notas.md) · [Procedencia y control](administracion/auditorias/2026-09-24-similes-sol-linea.md).
+
 Material de la clase del **14/09/2026**, **segundo parcial** según indicación del estudiante y las lecturas de las fichas:
 
 - Ficha de clase: Pregunta socrática y definición universal (14–16 h) — [PDF](bibliografia/teorico/unidad_4/ficha_de_clase_pregunta_socratica_y_definicion_universal_2c_2026.pdf) · [MD](bibliografia/teorico/unidad_4/ficha_de_clase_pregunta_socratica_y_definicion_universal_2c_2026.md).
@@ -392,6 +406,7 @@ La ficha también prescribe el texto 1 de la [selección de Platón](bibliografi
   - Extracto de la ficha del 14/09: **pp. 19–48** — [PDF](bibliografia/teorico/unidad_4/grube_el_pensamiento_de_platon_cap_1.pdf) · [MD](bibliografia/teorico/unidad_4/grube_el_pensamiento_de_platon_cap_1.md).
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/g_m_a_grube/el_pensamiento_de_platon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Guthrie, W. K. C., *Historia de la filosofía griega*, Madrid, Gredos, 1990, vol. IV, pp. 331-335 y 485-491.
+  - Recorte de la ficha del 24/09: **pp. 492–506** — [PDF](bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.pdf) · [MD](bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.md).
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_iv.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Kahn, Charles H., “La motivación para la doctrina de las formas de Platón” (trad. inédita).
   - (externo) n/a
@@ -538,7 +553,7 @@ La ficha también prescribe el texto 1 de la [selección de Platón](bibliografi
 <details>
 <summary>U5 · Bibliografía secundaria de lectura obligatoria (prácticos — dialéctica / opinión / Pnc)</summary>
 
-> Pack Macías (com. 3): artículos en [`bibliografia/practica/secundario/`](bibliografia/practica/secundario/). Guía / lista: [guia_de_lectura_bibliografia_aristoteles.pdf](bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+> Pack Macías (com. 3): artículos en [`bibliografia/practica/secundario/`](bibliografia/practica/secundario/). **Guías de Lectura Aristóteles 2, obligatorias para el segundo parcial:** [PDF](bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. La [copia previa](bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.md) contiene las mismas preguntas en otro orden y se conserva como antecedente.
 
 - Berti, Enrico, “La dialéctica en Aristóteles”, *Lecturas sobre Platón y Aristóteles II*, OPFyL, 2001, pp. 101-113; “Apodíctica y dialéctica”, en *Las razones de Aristóteles*, Buenos Aires, Oinos, 2008, pp. 23-57.
   - (externo) n/a

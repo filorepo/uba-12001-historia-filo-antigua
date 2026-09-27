@@ -1,5 +1,23 @@
 # Unidad 4 — Platón
 
+## Clase del 24/09/2026 — segundo parcial
+
+La ficha de Lucas Soares identifica la clase del jueves 24/09/2026, de 14 a 16 h, y prescribe los textos **15 y 16** de la [selección de Platón](seleccion_de_textos_de_platon_2c_2026.md) y Guthrie, vol. IV, **pp. 492–506**. Ambos documentos recibidos corresponden a esta clase y al segundo parcial.
+
+- **Ficha de clase: El símil de la caverna**, 20 páginas PDF — [MD](ficha_de_clase_el_simil_de_la_caverna_2c_2026.md) · [PDF](ficha_de_clase_el_simil_de_la_caverna_2c_2026.pdf).
+- **Guthrie**, *Historia de la filosofía griega*, vol. IV, recorte prescrito **pp. 492–506**, 16 páginas PDF incluida la portada — [MD](guthrie_hist_filo_griega_iv_la_caverna.md) · [PDF](guthrie_hist_filo_griega_iv_la_caverna.pdf). La copia no sustituye el volumen completo externo.
+
+[Registro de clase](../../../cursada/teorico/2026-09-24/notas.md) · [Procedencia y control](../../../administracion/auditorias/2026-09-26-caverna.md).
+
+## Clase del 21/09/2026 — segundo parcial
+
+El aviso de Lucas Soares confirma como obligatorias la ficha de la clase del lunes 21/09 (14–18 h) y la bibliografía de Vallejo Campos. La propia ficha especifica *Adonde nos lleve el logos. Para leer la República de Platón*, pp. 182–202, y los textos primarios 13, 14 y 16 de la selección de Platón.
+
+- **Ficha de clase: Los símiles del sol y la línea dividida**, 31 páginas PDF — [MD](ficha_de_clase_similes_del_sol_y_la_linea_dividida_2c_2026.md) · [PDF](ficha_de_clase_similes_del_sol_y_la_linea_dividida_2c_2026.pdf). Incluye diagramas conservados como imágenes y lectura textual del gráfico sol–Bien.
+- **Vallejo Campos**, «La analogía del bien con el sol» y «La línea dividida y la dialéctica», extracto pp. 182–202, 11 hojas PDF a dos páginas por hoja — [MD](vallejo_campos_sol_y_linea_dividida.md) · [PDF](vallejo_campos_sol_y_linea_dividida.pdf).
+
+El Grube recibido en la misma carpeta coincide byte por byte con el [extracto pp. 19–48](grube_el_pensamiento_de_platon_cap_1.md) ya incorporado en la clase del 14/09. [Registro de clase](../../../cursada/teorico/2026-09-21/notas.md) · [Informe de incorporación y QA](../../../administracion/auditorias/2026-09-24-similes-sol-linea.md).
+
 ## Clase del 14/09/2026 — segundo parcial
 
 Cuatro documentos obligatorios, incorporados desde `Downloads/14-09/fichas` el 18/09/2026. Las dos fichas corresponden a la misma clase teórica, en bloques sucesivos; no se crean clases ni grabaciones separadas.

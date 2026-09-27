@@ -57,6 +57,7 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 - **Práctico elegido:** **Comisión 3**, jueves 10-12, aula B-402 — **Mg. Julián Macías** ([jmacias@uba.ar](mailto:jmacias@uba.ar)). Confirmado.
 - Alternativa (no cursada): Comisión 4, jueves 16-18, aula 234 (Forciniti).
 - Cronograma del práctico (Macías): [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf). Textos: [`bibliografia/practica/`](bibliografia/practica/).
+- **Segundo parcial:** [Guías de Lectura Aristóteles 2](bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.md), obligatorias según indicación del estudiante ([PDF](bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.pdf)).
 
 ## Calendario de la materia
 
@@ -84,6 +85,10 @@ La vista **EXÁMENES** del viewer reúne originales PDF y transcripciones Markdo
 Cada página de parcial permite abrir los materiales y elegir **Por leer → Iniciado → Leído → Aprendido → Incorporado**, además de criticidad **★★★ / ★★ / ★** (inicialmente sin marcar). Son estados personales, no evaluaciones automáticas. La tecla `'` abre los bookmarks de la materia; HOME y popup permiten quitarlos sin borrar el documento. [Persistencia y mantenimiento](../uba-filo-base/docs/agent-contratos/lecturas-parcial.md).
 
 ## Bibliografía
+
+Material obligatorio de la clase teórica del **24/09/2026**, para el **segundo parcial**: [ficha sobre el símil de la caverna](bibliografia/teorico/unidad_4/ficha_de_clase_el_simil_de_la_caverna_2c_2026.md) y [Guthrie IV, pp. 492–506](bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.md). La ficha indica también los textos 15 y 16 de la selección de Platón. [PDFs y alcance](bibliografia/teorico/unidad_4/README.md#clase-del-24092026--segundo-parcial).
+
+Material obligatorio de la clase teórica del **21/09/2026**, para el **segundo parcial**: [ficha de los símiles del sol y la línea dividida](bibliografia/teorico/unidad_4/ficha_de_clase_similes_del_sol_y_la_linea_dividida_2c_2026.md) y [Vallejo Campos, pp. 182–202](bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.md). [PDFs y controles](bibliografia/teorico/unidad_4/README.md#clase-del-21092026--segundo-parcial). No hay audio de esa clase.
 
 Material obligatorio de la clase teórica del **14/09/2026**, para el **segundo parcial**: dos fichas (pregunta socrática y caracterización de las Ideas), Vlastos y Grube, pp. 19–48. [PDFs, Markdown y alcance](bibliografia/teorico/unidad_4/README.md#clase-del-14092026--segundo-parcial).
 

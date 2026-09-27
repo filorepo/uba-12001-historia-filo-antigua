@@ -60,6 +60,20 @@ Pack de Campus del 31/08/2026: [procedencia y alcance](teorico/unidad_3/README.m
 
 ## Unidad 4 · Platón (`teorico/unidad_4/`)
 
+Clase del **24/09/2026**, material obligatorio del **segundo parcial**:
+
+- Ficha de clase: El símil de la caverna — [PDF](teorico/unidad_4/ficha_de_clase_el_simil_de_la_caverna_2c_2026.pdf) · [MD](teorico/unidad_4/ficha_de_clase_el_simil_de_la_caverna_2c_2026.md).
+- Guthrie, *Historia de la filosofía griega*, vol. IV, pp. 492–506 — [PDF](teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.pdf) · [MD](teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.md).
+
+[Alcance y procedencia](teorico/unidad_4/README.md#clase-del-24092026--segundo-parcial).
+
+Clase del **21/09/2026**, material obligatorio del **segundo parcial**:
+
+- Ficha de clase: Los símiles del sol y la línea dividida — [PDF](teorico/unidad_4/ficha_de_clase_similes_del_sol_y_la_linea_dividida_2c_2026.pdf) · [MD](teorico/unidad_4/ficha_de_clase_similes_del_sol_y_la_linea_dividida_2c_2026.md).
+- Vallejo Campos, *Adonde nos lleve el logos*, pp. 182–202 — [PDF](teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.pdf) · [MD](teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.md).
+
+[Alcance y procedencia](teorico/unidad_4/README.md#clase-del-21092026--segundo-parcial).
+
 Clase del **14/09/2026**, material obligatorio del **segundo parcial**:
 
 - Ficha de clase: Pregunta socrática y definición universal — [PDF](teorico/unidad_4/ficha_de_clase_pregunta_socratica_y_definicion_universal_2c_2026.pdf) · [MD](teorico/unidad_4/ficha_de_clase_pregunta_socratica_y_definicion_universal_2c_2026.md).
@@ -112,6 +126,8 @@ Packs Campus “Selecciones de textos, Fichas de clase y Bibliografía obligator
 ## Práctico Macías
 
 Ver [`practica/README.md`](practica/README.md).
+
+**Obligatorio para el segundo parcial:** [Guías de Lectura Aristóteles 2 — PDF](practica/complementario/guias_de_lectura_aristoteles_2.pdf) · <a class="ocr-md" href="practica/complementario/guias_de_lectura_aristoteles_2.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. Incluye las preguntas sobre Zanatta, Mié, Zagal y Marcos de Pinotti. La copia previa contiene las mismas preguntas en distinto orden; se conserva sin duplicarla en la lista del parcial.
 
 Clase 3 (27/08; presencial no dictada por paro): [apunte PDF](practica/complementario/clase_03_apunte_de_clase.pdf) · <a class="ocr-md" href="practica/complementario/clase_03_apunte_de_clase.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [PPTX](practica/complementario/clase_03_ppt_menon_81a_86c.pptx) · <a class="ocr-md" href="practica/complementario/clase_03_ppt_menon_81a_86c.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
 
