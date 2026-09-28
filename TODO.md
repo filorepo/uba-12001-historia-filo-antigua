@@ -2,6 +2,9 @@
 
 ## Items
 
+- [ ] Para el práctico del jueves 01/10: leer *Tópicos* I, 10, 11 y 12 (llevar texto impreso o digital).
+  - Leer antes el [apunte docente sobre I, 3–9](bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md). [Guías Aristóteles](bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.md). El texto primario de *Tópicos* aún no está en el repo.
+
 - [x] Cotejar la sección obligatoria del Campus — 08/09/2026
   - [Inventario de 32 recursos](administracion/auditorias/2026-09-08-campus-bibliografia.md). Incorporados Gorgias I, Mársico y esquema (PDF + MD); digitalizada la presentación; corregidas etiquetas de Vernant/Hadot y completado primer parcial. No implica que toda la bibliografía del programa esté cubierta.
 - [ ] Confirmar discrepancia de paginación de Mársico

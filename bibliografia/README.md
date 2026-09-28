@@ -24,6 +24,8 @@ Una sola copia por archivo. Si un texto sirve a teórico y práctico, priorizar 
 
 La ficha de **presentación de la materia** vive solo en administración: [PDF](../administracion/ficha_presentacion_materia_2c2026.pdf) · [MD](../administracion/ficha_presentacion_materia_2c2026.md).
 
+**Aristóteles, práctico clases 7 y 8 — obligatorio para el segundo parcial:** [*Tópicos* I, 1–2](practica/complementario/clase_07_aristoteles_topicos_i_1_2.md) · [Método diaporemático](practica/complementario/clase_07_aristoteles_metodo_diaporematico.md) · [Eje conocimiento y opinión](practica/complementario/clase_07_eje_conocimiento_y_opinion.md) · [apunte *Tópicos* I, 3–9](practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md). Originales PPTX/PDF disponibles en el [índice del práctico](practica/README.md).
+
 **Práctico com. 3 (Macías):** cronograma PDF en [`../administracion/cronograma_practicos_macias_hfa_2026.pdf`](../administracion/cronograma_practicos_macias_hfa_2026.pdf) · índice: [`practica/README.md`](practica/README.md).
 
 ## Teórico · Unidad 1 (`teorico/unidad_1/`)

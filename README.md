@@ -86,6 +86,9 @@ Cada página de parcial permite abrir los materiales y elegir **Por leer → Ini
 
 ## Bibliografía
 
+**Práctico Aristóteles, clases 7–8 — obligatorio para el segundo parcial:** [*Tópicos* I, 1–2](bibliografia/practica/complementario/clase_07_aristoteles_topicos_i_1_2.md) · [Método diaporemático](bibliografia/practica/complementario/clase_07_aristoteles_metodo_diaporematico.md) · [Eje conocimiento y opinión](bibliografia/practica/complementario/clase_07_eje_conocimiento_y_opinion.md) · [apunte *Tópicos* I, 3–9](bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md). Para el jueves **01/10**: llevar leídos *Tópicos* I, 10–12. [Detalle y originales](bibliografia/practica/README.md).
+
+
 Material obligatorio de la clase teórica del **24/09/2026**, para el **segundo parcial**: [ficha sobre el símil de la caverna](bibliografia/teorico/unidad_4/ficha_de_clase_el_simil_de_la_caverna_2c_2026.md) y [Guthrie IV, pp. 492–506](bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.md). La ficha indica también los textos 15 y 16 de la selección de Platón. [PDFs y alcance](bibliografia/teorico/unidad_4/README.md#clase-del-24092026--segundo-parcial).
 
 Material obligatorio de la clase teórica del **21/09/2026**, para el **segundo parcial**: [ficha de los símiles del sol y la línea dividida](bibliografia/teorico/unidad_4/ficha_de_clase_similes_del_sol_y_la_linea_dividida_2c_2026.md) y [Vallejo Campos, pp. 182–202](bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.md). [PDFs y controles](bibliografia/teorico/unidad_4/README.md#clase-del-21092026--segundo-parcial). No hay audio de esa clase.

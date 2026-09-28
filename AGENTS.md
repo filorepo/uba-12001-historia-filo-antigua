@@ -6,6 +6,8 @@ Instrucciones mínimas para agentes que operan en este repositorio.
 
 **Listas de lectura por parcial:** seguir [contrato de lecturas](../uba-filo-base/docs/agent-contratos/lecturas-parcial.md) y el prompt compartido `uba-filo-base/prompts/READING_LIST_PROMPT.md`. Catálogo en `examenes/<instancia>/lecturas.json`; estados/criticidad personales en `.meta/reading_progress.json`. Preservar rangos, grupos, faltantes y progreso; no inferir aprendizaje ni alcance. Bookmarks: tecla `'`, quitar en HOME/popup sin borrar documentos.
 
+**Títulos de los materiales en vistas de parcial:** al etiquetar un documento en `.meta/content_tags.json`, asignar `title` legible al assignment del examen. Para fichas de clase usar `FICHA: DD/MM/AAAA - Descripción` con la fecha real de la clase. Para papers, artículos y recortes de autor usar `Título del texto - Nombre del autor`, respetando el título y la firma de la fuente, no el nombre del archivo. Para presentaciones, apuntes, guías y selecciones usar un título descriptivo con el tipo de material; no atribuirles un autor inexistente. Conservar rutas, rangos OCR y estados personales. Verificar los títulos en `/api/content-tag-view` después de incorporarlos.
+
 ## Qué es este repo
 
 Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA, código 12001). Espacio de trabajo del estudiante; no reemplaza el campus ni el programa oficial.
