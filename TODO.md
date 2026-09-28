@@ -2,8 +2,11 @@
 
 ## Items
 
+- [x] Completar archivos de la comisión 3 en Campus · 28/09/2026
+  - [Cotejo](administracion/auditorias/2026-09-28-comision-3-macias.md): *Tópicos* I y *Metafísica* IV (segundo parcial); dos DOCX, cinco PPTX y guía de preguntas de Platón (primer parcial). Originales y MD en [índice práctico](bibliografia/practica/README.md).
+
 - [ ] Para el práctico del jueves 01/10: leer *Tópicos* I, 10, 11 y 12 (llevar texto impreso o digital).
-  - Leer antes el [apunte docente sobre I, 3–9](bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md). [Guías Aristóteles](bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.md). El texto primario de *Tópicos* aún no está en el repo.
+  - Leer antes el [apunte docente sobre I, 3–9](bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md). [Guías Aristóteles](bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.md). El [texto primario de *Tópicos* I](bibliografia/practica/primario/aristoteles_topicos_i.md) ya está disponible en el repo.
 
 - [x] Cotejar la sección obligatoria del Campus — 08/09/2026
   - [Inventario de 32 recursos](administracion/auditorias/2026-09-08-campus-bibliografia.md). Incorporados Gorgias I, Mársico y esquema (PDF + MD); digitalizada la presentación; corregidas etiquetas de Vernant/Hadot y completado primer parcial. No implica que toda la bibliografía del programa esté cubierta.
@@ -60,4 +63,4 @@
   - Cordero, *Siendo, se es* — hay [PDF](bibliografia/teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf) + [resumen](resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md); falta OCR `.md` para rangos
   - Poratti, *Los filósofos presocráticos* III pp. 139–422 — hay MD; falta mapear páginas OCR
   - U3–U6 (sofística / Platón teórico / Aristóteles teórico): pack `segundo_parcial` todavía no armado
-  - Práctico Bloque II: faltan fuentes primarias (*Tópicos* I, *Met.* IV) en `bibliografia/practica/primario/`
+  - Práctico Bloque II: [*Tópicos* I](bibliografia/practica/primario/aristoteles_topicos_i.md) y [*Metafísica* IV](bibliografia/practica/primario/aristoteles_metafisica_iv.md) incorporados del Campus el 28/09/2026; aún falta delimitar si el programa exige otros pasajes fuera de estas copias.

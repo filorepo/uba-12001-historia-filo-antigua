@@ -434,8 +434,6 @@ La ficha también prescribe el texto 1 de la [selección de Platón](bibliografi
 <details>
 <summary>U4 · Bibliografía secundaria de lectura obligatoria (prácticos — Menón)</summary>
 
-> **Material docente obligatorio para el segundo parcial, clases 7–8:** [*Tópicos* I, 1–2](bibliografia/practica/complementario/clase_07_aristoteles_topicos_i_1_2.md) · [Método diaporemático](bibliografia/practica/complementario/clase_07_aristoteles_metodo_diaporematico.md) · [Eje conocimiento y opinión](bibliografia/practica/complementario/clase_07_eje_conocimiento_y_opinion.md) · [apunte *Tópicos* I, 3–9](bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md). [Originales e índice](bibliografia/practica/README.md).
-
 > Pack Macías (com. 3): artículos en [`bibliografia/practica/secundario/`](bibliografia/practica/secundario/). Guía / lista: [guia_de_lectura_bibliografia_platon.pdf](bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/guia_de_lectura_bibliografia_platon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. Cronograma: [cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf).
 
 - Bravo, Francisco, “Prioridad de la cuestión ‘¿qué es x?’”, “Método platónico”, *Teoría platónica de la definición*, Caracas, Ucv, 1985, pp. 65-86, 157-166; “La distinción entre dóxa y epistêmê…”, *Apuntes Filosóficos* 34 (2009), pp. 27-44; “Menón: la ontología de la definición…”, *Hypnos* 13 (2004), pp. 40-5.
@@ -515,7 +513,7 @@ La ficha también prescribe el texto 1 de la [selección de Platón](bibliografi
   - (bibliografia) n/a (pendiente de publicación en campus)
   - (externo) n/a
 - Aristóteles, selección de *Tópicos*, *Refutaciones sofísticas*, *Ética Nicomáquea* y *Metafísica* (prácticos).
-  - (bibliografia) n/a
+  - (copia de Campus, com. 3; **segundo parcial**) [*Tópicos* I PDF](bibliografia/practica/primario/aristoteles_topicos_i.pdf) · [MD](bibliografia/practica/primario/aristoteles_topicos_i.md) · [*Metafísica* IV PDF](bibliografia/practica/primario/aristoteles_metafisica_iv.pdf) · [MD](bibliografia/practica/primario/aristoteles_metafisica_iv.md). El pack de la comisión no incluye aquí *Refutaciones sofísticas* ni *Ética Nicomáquea*.
   - (externo) n/a
 
 </details>
@@ -554,6 +552,8 @@ La ficha también prescribe el texto 1 de la [selección de Platón](bibliografi
 
 <details>
 <summary>U5 · Bibliografía secundaria de lectura obligatoria (prácticos — dialéctica / opinión / Pnc)</summary>
+
+> **Material docente obligatorio para el segundo parcial, clases 7–8:** [*Tópicos* I, 1–2](bibliografia/practica/complementario/clase_07_aristoteles_topicos_i_1_2.md) · [Método diaporemático](bibliografia/practica/complementario/clase_07_aristoteles_metodo_diaporematico.md) · [Eje conocimiento y opinión](bibliografia/practica/complementario/clase_07_eje_conocimiento_y_opinion.md) · [apunte *Tópicos* I, 3–9](bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md). [Originales e índice](bibliografia/practica/README.md).
 
 > Pack Macías (com. 3): artículos en [`bibliografia/practica/secundario/`](bibliografia/practica/secundario/). **Guías de Lectura Aristóteles 2, obligatorias para el segundo parcial:** [PDF](bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. La [copia previa](bibliografia/practica/complementario/guia_de_lectura_bibliografia_aristoteles.md) contiene las mismas preguntas en otro orden y se conserva como antecedente.
 

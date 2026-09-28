@@ -45,3 +45,7 @@ La clase retomó la anámnesis y el episodio del esclavo para concentrarse en el
 
 - La grabación tiene pasajes de baja inteligibilidad; el apunte conserva el recorrido conceptual y evita fijar como seguras expresiones que no pudieron reconstruirse con suficiente respaldo.
 - Entrega TP C3: martes 09/09.
+
+## Presentación docente del Campus
+
+- [Markdown](../../../bibliografia/practica/complementario/clase_04_ppt_menon_85b_96c.md) · [PPTX](../../../bibliografia/practica/complementario/clase_04_ppt_menon_85b_96c.pptx)

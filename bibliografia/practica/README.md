@@ -11,8 +11,8 @@ En el cronograma Macías, los artículos asignados clase a clase figuran como **
 | Archivo | Contenido | Notas |
 | --- | --- | --- |
 | [PDF](primario/platon_menon_laques_losada.pdf) · <a class="ocr-md" href="primario/platon_menon_laques_losada.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> | Platón, *Laques* / *Menón* (Losada; trad. M. Divenosa) | Edición local del *Menón* para prácticos. Cronograma también recomienda Boeri (Losada 2009) u Olivieri (Gredos). |
-
-Aristóteles (*Tópicos*, *Metafísica*): el cronograma indica ediciones de referencia (Gredos / Tecnos); **no** vinieron PDFs de fuente en este pack.
+| [PDF](primario/aristoteles_topicos_i.pdf) · [MD](primario/aristoteles_topicos_i.md) | Aristóteles, *Tópicos* I (Gredos) | **Segundo parcial**, bloque II del práctico. Copia de Campus, 33 páginas PDF. |
+| [PDF](primario/aristoteles_metafisica_iv.pdf) · [MD](primario/aristoteles_metafisica_iv.md) | Aristóteles, *Metafísica* IV (Gredos) | **Segundo parcial**, bloque II del práctico. Copia de Campus, 34 páginas PDF; termina durante IV, 5 (aprox. 1011a), por lo que no contiene el libro IV completo. |
 
 ## `secundario/` — artículos (bloque Platón / Aristóteles)
 
@@ -39,10 +39,18 @@ Asignados en el cronograma como material de cada clase. Falta en el pack (sí ci
 
 ## `complementario/` — guías (listas / preguntas)
 
-PDFs de **guía de lectura** de la bibliografía del práctico. Abrirlos para ver el listado y las preguntas; muchas referencias de esas guías **no** están copiadas como PDF en este repo.
+Guías, apuntes y presentaciones docentes del práctico. Abrirlos para ver el listado y las preguntas; muchas referencias de esas guías **no** están copiadas como PDF en este repo.
 
 | Archivo | Uso |
 | --- | --- |
+| [DOCX](complementario/clase_01_apunte_de_clase_1_temas_centrales.docx) · [MD](complementario/clase_01_apunte_de_clase_1_temas_centrales.md) | Clase 1: temas centrales (*Menón* 70a–79e); primer parcial. |
+| [DOCX](complementario/clase_01_apunte_de_clase_2_anexo_bravo_2004.docx) · [MD](complementario/clase_01_apunte_de_clase_2_anexo_bravo_2004.md) | Clase 1: anexo Bravo (2004); primer parcial. |
+| [PPTX](complementario/clase_01_ppt_1_introduccion_a_platon.pptx) · [MD](complementario/clase_01_ppt_1_introduccion_a_platon.md) | Clase 1: introducción a Platón; primer parcial. |
+| [PPTX](complementario/clase_01_ppt_2_menon_70a_79e.pptx) · [MD](complementario/clase_01_ppt_2_menon_70a_79e.md) | Clase 1: *Menón* 70a–79e; primer parcial. |
+| [PPTX](complementario/clase_02_ppt_1_menon_79e_84d.pptx) · [MD](complementario/clase_02_ppt_1_menon_79e_84d.md) | Clase 2: *Menón* 79e–84d; primer parcial. |
+| [PPTX](complementario/clase_04_ppt_menon_85b_96c.pptx) · [MD](complementario/clase_04_ppt_menon_85b_96c.md) | Clase 4: *Menón* 85b–96c; primer parcial. |
+| [PPTX](complementario/clase_05_ppt_menon_96d_100b.pptx) · [MD](complementario/clase_05_ppt_menon_96d_100b.md) | Clase 5: *Menón* 96d–100b; primer parcial. |
+| [PDF](complementario/guia_tipos_de_pregunta_hfa2026.pdf) · [MD](complementario/guia_tipos_de_pregunta_hfa2026.md) | Guía docente de tipos de pregunta: indica expresamente primer parcial. |
 | [PDF](complementario/guia_de_lectura_bibliografia_platon.pdf) · <a class="ocr-md" href="complementario/guia_de_lectura_bibliografia_platon.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> | Guía / lista de lectura — bibliografía Platón (práctico Macías) |
 | [PDF](complementario/clase_08_apunte_resumen_topicos_i_3_9.pdf) · [MD](complementario/clase_08_apunte_resumen_topicos_i_3_9.md) | **Obligatorio para el segundo parcial.** Apunte docente de clase 8: *Tópicos* I, 3–9; lectura preparatoria para I, 10–12. |
 | [PPTX](complementario/clase_07_aristoteles_topicos_i_1_2.pptx) · [MD](complementario/clase_07_aristoteles_topicos_i_1_2.md) | **Obligatorio para el segundo parcial.** Presentación docente de clase 7: *Tópicos* I, 1–2. |

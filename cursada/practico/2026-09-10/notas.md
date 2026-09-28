@@ -30,3 +30,7 @@ Lectura del cierre del *Menón* y discusión de la virtud, la opinión correcta 
 Fuente: `Downloads/10-09/antigua-practica/clase.m4a`, una sola grabación de **1:10:10.325**, AAC mono a 48 kHz. Copia canónica idéntica al original, que se conserva. Transcripción local con Whisper large-v3-turbo (MLX), sin arrastre de texto entre ventanas; fallback acelerado frente al procesamiento CPU de `sk`. Un único TXT y un único apunte; sin video ni subtítulos de lecture por pedido del usuario.
 
 Espacio para dudas y observaciones personales.
+
+## Presentación docente del Campus
+
+- [Markdown](../../../bibliografia/practica/complementario/clase_05_ppt_menon_96d_100b.md) · [PPTX](../../../bibliografia/practica/complementario/clase_05_ppt_menon_96d_100b.pptx)

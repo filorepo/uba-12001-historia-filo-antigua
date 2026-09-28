@@ -42,3 +42,7 @@ Trabajo sobre la paradoja de Menón (cómo investigar lo que no se sabe) y la re
 
 - Audio fuente etiquetado en Downloads como `fundamentos_filo` / «José Bonifacio»; el contenido es el **práctico HFA** del 20/08 (Menón).
 - Entrega TP C1: mar 26/08.
+
+## Presentación docente del Campus
+
+- [Markdown](../../../bibliografia/practica/complementario/clase_02_ppt_1_menon_79e_84d.md) · [PPTX](../../../bibliografia/practica/complementario/clase_02_ppt_1_menon_79e_84d.pptx)

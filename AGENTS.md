@@ -79,6 +79,8 @@ Repositorio personal de cursada de **Historia de la Filosofía Antigua** (FI UBA
 
 ## OCR de fuentes (`sk ocr`)
 
+- **Conversión obligatoria al incorporar PDF:** el `.md` homónimo debe producirse con `sk ocr PATH --target md` (usar `--force-ocr` cuando la capa textual sea defectuosa). No fabricar el MD con `pdftotext`, extracción plana, una imagen por página ni una síntesis: eso no sustituye la conversión estructurada. Conservar el PDF original. Si `sk ocr` falla, dejar el caso pendiente y no presentar el MD como digitalización terminada. Auditar con la misma regla los PDF de un lote antes de darlo por completo.
+
 - Para nuevas fichas y extractos, aplicar también los controles de [`prompts/CAMPUS_BIBLIOGRAFIA_PROMPT.md`](prompts/CAMPUS_BIBLIOGRAFIA_PROMPT.md): bloques sucesivos de una misma clase, alcance por páginas impresas, calidad de la capa textual, orden de notas en columnas, diagramas y atribución/licencia. Caso de referencia: [`14/09/2026 — Platón`](administracion/auditorias/2026-09-18-platon.md).
 
 - Ejecutar los trabajos `--force-ocr` **en serie**: el backend local Surya/llama puede compartirse entre procesos y cerrarse al terminar uno, interrumpiendo otro. No aceptar salidas con errores de conexión; repetir el documento afectado de forma aislada. Verificar cantidad de marcadores de página, orden en escaneos dobles y comienzo/centro/final contra el PDF; corregir sólo errores comprobables. Escapar signos `<…>` literales para que no desaparezcan como HTML en el viewer.

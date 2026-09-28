@@ -5,6 +5,7 @@
 | Fecha | Tipo | Contenido | Notas |
 | --- | --- | --- | --- |
 | 2026-10-01 | practico | Lectura indicada: *Tópicos* I, 10–12 · [apunte I, 3–9](../bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md) · [guías Aristóteles](../bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.md) | [preparación](practico/2026-10-01/notas.md) |
+| 2026-08-13 | practico | [Material docente clase 1](practico/2026-08-13/notas.md): dos apuntes y dos presentaciones de *Menón* 70a–79e | [notas.md](practico/2026-08-13/notas.md) |
 | 2026-09-24 | practico | Presentaciones: [*Tópicos* I, 1–2](../bibliografia/practica/complementario/clase_07_aristoteles_topicos_i_1_2.md) · [Método diaporemático](../bibliografia/practica/complementario/clase_07_aristoteles_metodo_diaporematico.md) · [Eje conocimiento y opinión](../bibliografia/practica/complementario/clase_07_eje_conocimiento_y_opinion.md) | [notas.md](practico/2026-09-24/notas.md) |
 | 2026-09-24 | teorico | [ficha caverna](../bibliografia/teorico/unidad_4/ficha_de_clase_el_simil_de_la_caverna_2c_2026.md) · [Guthrie pp. 492–506](../bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.md) · [selección de Platón, textos 15 y 16](../bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md) | [notas.md](teorico/2026-09-24/notas.md) |
 | 2026-09-21 | teorico | [ficha sol y línea](../bibliografia/teorico/unidad_4/ficha_de_clase_similes_del_sol_y_la_linea_dividida_2c_2026.md) · [Vallejo Campos](../bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.md) | [notas.md](teorico/2026-09-21/notas.md) |
@@ -54,6 +55,7 @@
 
 | Fecha | Contenido | Notas |
 | --- | --- | --- |
+| 2026-08-13 | [Material docente clase 1](practico/2026-08-13/notas.md): dos apuntes y dos presentaciones de *Menón* 70a–79e | [notas.md](practico/2026-08-13/notas.md) |
 | 2026-10-01 | Lectura indicada: *Tópicos* I, 10–12 · [apunte I, 3–9](../bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md) · [guías Aristóteles](../bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.md) | [preparación](practico/2026-10-01/notas.md) |
 | 2026-09-24 | Presentaciones: [*Tópicos* I, 1–2](../bibliografia/practica/complementario/clase_07_aristoteles_topicos_i_1_2.md) · [Método diaporemático](../bibliografia/practica/complementario/clase_07_aristoteles_metodo_diaporematico.md) · [Eje conocimiento y opinión](../bibliografia/practica/complementario/clase_07_eje_conocimiento_y_opinion.md) | [notas.md](practico/2026-09-24/notas.md) |
 | 2026-09-10 | [apunte](practico/2026-09-10/practico_menon_doxa_episteme.md) · [desgrabado](practico/2026-09-10/practico_menon_doxa_episteme.txt) · [audio](practico/2026-09-10/practico_menon_doxa_episteme.m4a) · [bibliografía Menón](../bibliografia/practica/primario/platon_menon_laques_losada.md) · [guía clase 5](../bibliografia/practica/complementario/clase_05_guia_preguntas_bravo_2009.md) | [notas.md](practico/2026-09-10/notas.md) |

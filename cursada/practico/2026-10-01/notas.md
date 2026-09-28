@@ -4,6 +4,6 @@
 
 - [Apunte docente de los capítulos I, 3–9](../../../bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md) · [PDF](../../../bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.pdf). El propio apunte lo recomienda como preparación para comprender I, 10–11.
 - [Guías de lectura Aristóteles](../../../bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.md) · [PDF](../../../bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.pdf). Copia ya existente; el archivo de la descarga es idéntico.
-- Texto primario *Tópicos* I: pendiente de incorporar; el pack recibido no lo incluye.
+- Texto primario [*Tópicos* I](../../../bibliografia/practica/primario/aristoteles_topicos_i.md) · [PDF](../../../bibliografia/practica/primario/aristoteles_topicos_i.pdf), incorporado del Campus de la comisión.
 
 Esta es una ficha de preparación de una clase futura; no registra contenido efectivamente dictado.
