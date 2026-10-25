@@ -6,12 +6,12 @@ Material compartido de **teórico y teórico-práctico**, conservado en una úni
 
 Ampliación del 09/09/2026: **Gorgias II** (ficha de la clase del 07/09, 15 páginas) y **Spangenberg, “Entre la poesía y la política: la retórica según Gorgias”** (capítulo VII, pp. impresas 157–178; páginas PDF 2–23, precedidas por un índice). Ambos son lectura obligatoria del primer parcial según el aviso de la docente. Gorgias I y Mársico ya estaban incorporados y no se duplican. [Procedencia y QA](../../../administracion/auditorias/2026-09-09-gorgias.md).
 
-- Ficha de clase: Gorgias II (07/09/2026): [PDF](ficha_de_clase_gorgias_2_2026.pdf) · [MD](ficha_de_clase_gorgias_2_2026.md).
+- Ficha de clase: Gorgias II (07/09/2026): [PDF](FICHA_gorgias_2_2026.pdf) · [MD](FICHA_gorgias_2_2026.md).
 - Spangenberg, capítulo VII: [PDF](2012_ps_capitulo_vii.pdf) · [MD](2012_ps_capitulo_vii.md).
 
 Ampliación del 08/09/2026: Gorgias I, Mársico y el esquema del tratado, descargados/cotejados con la sección obligatoria del Campus. [Inventario y QA](../../../administracion/auditorias/2026-09-08-campus-bibliografia.md). La ficha corresponde al 03/09 según su cabecera; el enlace web contiene la errata 3/8.
 
-- Ficha de clase: Gorgias I (03/09/2026): [PDF](ficha_de_clase_gorgias_1_2026.pdf) · [MD](ficha_de_clase_gorgias_1_2026.md).
+- Ficha de clase: Gorgias I (03/09/2026): [PDF](FICHA_gorgias_1_2026.pdf) · [MD](FICHA_gorgias_1_2026.md).
 - Mársico, Argumentar por caminos extremos: [PDF](marsico_argumentar_por_caminos_extremos.pdf) · [MD](marsico_argumentar_por_caminos_extremos.md).
 - Breve esquema argumentativo del tratado Sobre el no ser de Gorgias: [PDF](breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.pdf) · [MD](breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.md).
 
@@ -19,9 +19,9 @@ Los tres se etiquetan como secundaria obligatoria y primer parcial. Mársico es 
 
 | Material | Original y digitalización | Obligatoriedad |
 | --- | --- | --- |
-| Ficha: Introducción a la sofística | [PDF](ficha_de_clase_introduccion_a_la_sofistica_2026.pdf) · [MD](ficha_de_clase_introduccion_a_la_sofistica_2026.md) | Aviso de Pilar Spangenberg: 31/8 |
-| Ficha: Protágoras I | [PDF](ficha_de_clase_protagoras_i_2026.pdf) · [MD](ficha_de_clase_protagoras_i_2026.md) | Aviso de Pilar Spangenberg: 31/8 |
-| Ficha: Protágoras II | [PDF](ficha_de_clase_protagoras_ii_2026.pdf) · [MD](ficha_de_clase_protagoras_ii_2026.md) | Aviso de Pilar Spangenberg: 31/8 |
+| Ficha: Introducción a la sofística | [PDF](FICHA_introduccion_a_la_sofistica_2026.pdf) · [MD](FICHA_introduccion_a_la_sofistica_2026.md) | Aviso de Pilar Spangenberg: 31/8 |
+| Ficha: Protágoras I | [PDF](FICHA_protagoras_i_2026.pdf) · [MD](FICHA_protagoras_i_2026.md) | Aviso de Pilar Spangenberg: 31/8 |
+| Ficha: Protágoras II | [PDF](FICHA_protagoras_ii_2026.pdf) · [MD](FICHA_protagoras_ii_2026.md) | Aviso de Pilar Spangenberg: 31/8 |
 | G. B. Kerferd, El relativismo sofístico | [PDF](kerferd_el_relativismo_sofistico.pdf) · [MD](kerferd_el_relativismo_sofistico.md) | Aviso y programa 2026, U3b |
 | David Bostock, La discusión con Protágoras en el Teeteto de Platón | [PDF](bostock_protagoras.pdf) · [MD](bostock_protagoras.md) | Aviso y programa 2026, U3b; pp. impresas 31–56 |
 | Luc Brisson, Los sofistas | [PDF](brisson_sofistica.pdf) · [MD](brisson_sofistica.md) | Programa 2026, U3a; también incluido en el lote |

@@ -1,6 +1,6 @@
 # Notas — Teórico · 07/09/2026
 
-**Apunte:** [Gorgias: ser, pensamiento y lenguaje](teorico_gorgias_no_ser.md) · **Ficha de esta clase:** [Gorgias II (07/09)](../../../bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_2_2026.md) · **Ficha antecedente:** [Gorgias I (03/09)](../../../bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.md).
+**Apunte:** [Gorgias: ser, pensamiento y lenguaje](teorico_gorgias_no_ser.md) · **Ficha de esta clase:** [Gorgias II (07/09)](../../../bibliografia/teorico/unidad_3/FICHA_gorgias_2_2026.md) · **Ficha antecedente:** [Gorgias I (03/09)](../../../bibliografia/teorico/unidad_3/FICHA_gorgias_1_2026.md).
 
 ## De qué se trató
 
@@ -22,7 +22,7 @@ Esquema argumentativo de *Sobre el no ser* de Gorgias, en la versión de Sexto E
 
 ## Recursos
 
-- [Ficha Gorgias II — MD](../../../bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_2_2026.md) · [PDF](../../../bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_2_2026.pdf).
+- [Ficha Gorgias II — MD](../../../bibliografia/teorico/unidad_3/FICHA_gorgias_2_2026.md) · [PDF](../../../bibliografia/teorico/unidad_3/FICHA_gorgias_2_2026.pdf).
 - [Spangenberg: Entre la poesía y la política: la retórica según Gorgias — MD](../../../bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.md) · [PDF](../../../bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.pdf). Cap. VII, pp. impresas 157–178 (PDF 2–23); lectura obligatoria.
 
 - [Esquema argumentativo original de la cátedra — MD](../../../bibliografia/teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.md) · [PDF](../../../bibliografia/teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.pdf).

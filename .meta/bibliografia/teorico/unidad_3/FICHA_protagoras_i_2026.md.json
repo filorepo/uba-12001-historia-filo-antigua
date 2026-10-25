@@ -1,0 +1,847 @@
+{
+  "version": 1,
+  "source": "bibliografia/teorico/unidad_3/FICHA_protagoras_i_2026.md",
+  "annotations": [
+    {
+      "id": "b564091a-2dd9-47f7-8193-3201a4fbcd4f",
+      "type": "concept",
+      "quote": "HISTORIA DE LA FILOSOFÍA ANTIGUA – 2º cuatrimestre 2026Ficha de clase: lunes 31/8/2026Prof. Pilar Spangenberg",
+      "prefix": "1\n",
+      "suffix": "\nProtágoras I 1\nÍNDICE ANALÍTICO DE TEMA",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Ficha de clase de Historia de la Filosofía Antigua (2.º cuatrimestre 2026), sesión del lunes 31/8/2026, a cargo de la Prof. Pilar Spangenberg.",
+      "source_quote": "HISTORIA DE LA FILOSOFÍA ANTIGUA – 2º cuatrimestre 2026\nFicha de clase: lunes 31/8/2026\nProf. Pilar Spangenberg"
+    },
+    {
+      "id": "6ddd8459-b264-4c42-b553-ac0d2b91762e",
+      "type": "concept",
+      "quote": "ÍNDICE ANALÍTICO DE TEMAS",
+      "prefix": "\nProf. Pilar Spangenberg\nProtágoras I 1\n",
+      "suffix": "\n[La tesis del \"hombre-medida\" de Protág",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Encabezamiento: índice analítico de los temas tratados en la clase.",
+      "source_quote": "ÍNDICE ANALÍTICO DE TEMAS"
+    },
+    {
+      "id": "e9c2e414-8571-4fac-83d5-23c581b5a1b7",
+      "type": "concept",
+      "quote": "[La tesis del \"hombre-medida\" de Protágoras y sus posibles interpretaciones. Sensación, (a)parecer, opinión y lógos. Imposibilidad de la opinión falsa]",
+      "prefix": "rotágoras I 1\nÍNDICE ANALÍTICO DE TEMAS\n",
+      "suffix": "\nLa tesis de la homo-mensura\nEn esta cla",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Temas centrales: la tesis protagórica del «hombre‑medida» y sus lecturas posibles; distinciones epistemológicas entre sensación, parecer (phantasía), opinión (dóxa) y lógos; y la cuestión de la aparente imposibilidad de la opinión falsa.",
+      "source_quote": "[La tesis del \"hombre-medida\" de Protágoras y sus posibles interpretaciones. Sensación, (a)parecer, opinión y lógos. Imposibilidad de la opinión falsa]"
+    },
+    {
+      "id": "f7cc05c7-531b-4469-89a4-41703a657a37",
+      "type": "concept",
+      "quote": "En esta clase abordaremos algunos pasajes del Teeteto, el diálogo platónico que constituye la fuente principal (y, se podría decir, casi exclusiva) del pensamiento epistemológico y ontológico de Protágoras que se encarna en la sentencia del hombre-medida. Según nos transmite Platón, tal sentencia encabezaría una obra de Protágoras llamada \"Alétheia\" (Verdad, Teet. 161c4). Este nombre ya es bastante sugestivo, porque evocaría un directo enfrentamiento a la tradición eleática: si efectivamente \"Alétheia\" y \"Dóxa\" (opinión) eran los títulos de las dos partes del poema parmenídeo, el de la obra de Protágoras remitiría polémicamente a él. En el proemio del poema de Parménides la diosa distingue claramente dos vías o caminos de investigación (DK28B2), que luego se revelarán como la vía de la verdad y la de las opiniones de los mortales. La verdad desempeña así un papel capital en el sistema de pensamiento parmenídeo, porque toda su filosofía se dirige a alcanzar el ser y la verdad es la vía a transitar para lograrlo. El camino de la verdad no puede confundirse con el de la dóxa, que es aquel que siguen los mortales que nada saben, para quienes el ser y el no ser son considerados lo mismo y no lo mismo (DK28B6, 8-9). Esta escisión entre verdad y dóxa acompaña otra de naturaleza ontológica a la que los mortales son indiferentes, aquella que se da entre ser y no ser, tal que la primera se presenta como una encrucijada que, aunque paralela a esta última, compromete la elección de los mortales. En Parménides encontramos entonces tres elementos centrales para comprender en qué contexto y frente a qué doctrina se erige la posición protagórica: el ser (tò ón) como único objeto del verdadero pensar, la verdad entendida como el camino que devela el ser y la dóxa como el ámbito de la dualidad y el engaño. Tales elementos, como veremos, operan en el pensamiento de Protágoras como un trasfondo frente al cual se situará polémicamente.",
+      "prefix": "nión falsa]\nLa tesis de la homo-mensura\n",
+      "suffix": "\nVayamos ahora a la doctrina del hombre-",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "El Teeteto es la fuente principal del pensamiento de Protágoras: Platón atribuye la sentencia «el hombre‑medida» a una obra titulada Alétheia, título que sugiere una polémica contra Parménides; en Parménides confluyen tres elementos (tò ón como único objeto del verdadero pensar, la verdad como camino que devela el ser, y la dóxa como ámbito de dualidad y engaño) que funcionan como telón de fondo frente al cual se sitúa la posición protagórica.",
+      "source_quote": "En esta clase abordaremos algunos pasajes del Teeteto, el diálogo platónico que constituye la fuente principal (y, se podría decir, casi exclusiva) del pensamiento epistemológico y ontológico de Protágoras que se encarna en la sentencia del hombre-medida. Según nos transmite Platón, tal sentencia encabezaría una obra de Protágoras llamada \"Alétheia\" (Verdad, Teet. 161c4). Este nombre ya es bastante sugestivo, porque evocaría un directo enfrentamiento a la tradición eleática: si efectivamente \"Alétheia\" y \"Dóxa\" (opinión) eran los títulos de las dos partes del poema parmenídeo, el de la obra de Protágoras remitiría polémicamente a él. En el proemio del poema de Parménides la diosa distingue claramente dos vías o caminos de investigación (DK28B2), que luego se revelarán como la vía de la verdad y la de las opiniones de los mortales. La verdad desempeña así un papel capital en el sistema de pensamiento parmenídeo, porque toda su filosofía se dirige a alcanzar el ser y la verdad es la vía a transitar para lograrlo. El camino de la verdad no puede confundirse con el de la dóxa, que es aquel que siguen los mortales que nada saben, para quienes el ser y el no ser son considerados lo mismo y no lo mismo (DK28B6, 8-9). Esta escisión entre verdad y dóxa acompaña otra de naturaleza ontológica a la que los mortales son indiferentes, aquella que se da entre ser y no ser, tal que la primera se presenta como una encrucijada que, aunque paralela a esta última, compromete la elección de los mortales. En Parménides encontramos entonces tres elementos centrales para comprender en qué contexto y frente a qué doctrina se erige la posición protagórica: el ser (tò ón) como único objeto del verdadero pensar, la verdad entendida como el camino que devela el ser y la dóxa como el ámbito de la dualidad y el engaño. Tales elementos, como veremos, operan en el pensamiento de Protágoras como un trasfondo frente al cual se situará polémicamente."
+    },
+    {
+      "id": "1a2b6e68-a2ac-4622-b3ba-6605e6caff13",
+      "type": "concept",
+      "quote": "Vayamos ahora a la doctrina del hombre-medida. En el diálogo Teeteto el personaje de Sócrates le dirige al joven matemático Teeteto la pregunta ¿qué es el conocimiento (epistéme)? A lo cual Teeteto responde que el conocimiento (epistéme) se identifica con la percepción (aísthesis). Frente a ello Sócrates observa que tal respuesta en el fondo establece lo mismo que la de Protágoras cuando afirmaba:",
+      "prefix": "rente al cual se situará polémicamente.\n",
+      "suffix": "\n1 Texto elaborado sobre la base de los ",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "En el Teeteto la identificación de epistéme con aísthesis por parte de Teeteto refleja, según Sócrates, la misma tesis que atribuye a Protágoras en su máxima del hombre‑medida.",
+      "source_quote": "Vayamos ahora a la doctrina del hombre-medida. En el diálogo Teeteto el personaje de Sócrates le dirige al joven matemático Teeteto la pregunta ¿qué es el conocimiento (epistéme)? A lo cual Teeteto responde que el conocimiento (epistéme) se identifica con la percepción (aísthesis). Frente a ello Sócrates observa que tal respuesta en el fondo establece lo mismo que la de Protágoras cuando afirmaba:"
+    },
+    {
+      "id": "d12523ca-7c10-44f0-9fee-e545b8bcfae4",
+      "type": "concept",
+      "quote": "1 Texto elaborado sobre la base de los trabajos de P. Spangenberg, \"Phantasía y verdad en Protágoras\" y \"Las críticas de Platón y Aristóteles a la phantasía de Protágoras\" en El surgimiento de la phantasía en la Grecia clásica, Graciela Marcos y María Elena Díaz (eds.), Buenos Aires, Editorial Prometeo, 2009.",
+      "prefix": "o que la de Protágoras cuando afirmaba:\n",
+      "suffix": "\n2\n\"El hombre (ánthropon) es medida (mét",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Texto elaborado a partir de los trabajos de P. Spangenberg: «Phantasía y verdad en Protágoras» y «Las críticas de Platón y Aristóteles a la phantasía de Protágoras» (2009).",
+      "source_quote": "1 Texto elaborado sobre la base de los trabajos de P. Spangenberg, \"Phantasía y verdad en Protágoras\" y \"Las críticas de Platón y Aristóteles a la phantasía de Protágoras\" en El surgimiento de la phantasía en la Grecia clásica, Graciela Marcos y María Elena Díaz (eds.), Buenos Aires, Editorial Prometeo, 2009."
+    },
+    {
+      "id": "2deca8ff-13b2-42fa-9b56-1bb8506fb6a8",
+      "type": "concept",
+      "quote": "\"El hombre (ánthropon) es medida (métron) de todas las cosas (pánton chremáton), de las que son en tanto que son (tôn mèn ónton hos ésti), de las que no son en tanto que no son (tôn dè mè ónton hos ouk éstin).\" (Teet 152a2-4)",
+      "prefix": "enos Aires, Editorial Prometeo, 2009.\n2\n",
+      "suffix": "\nEs imposible pasar por alto ciertos pun",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "\"El hombre (ánthropon) es medida (métron) de todas las cosas (pánton chremáton), de las que son en tanto que son (tôn mèn ónton hos ésti), de las que no son en tanto que no son (tôn dè mè ónton hos ouk éstin).\" (Teet. 152a2‑4) — formulación canónica de la tesis protagórica.",
+      "source_quote": "\"El hombre (ánthropon) es medida (métron) de todas las cosas (pánton chremáton), de las que son en tanto que son (tôn mèn ónton hos ésti), de las que no son en tanto que no son (tôn dè mè ónton hos ouk éstin).\" (Teet 152a2-4)"
+    },
+    {
+      "id": "dd090938-37d7-4b08-ac92-82c6e5061191",
+      "type": "concept",
+      "quote": "Es imposible pasar por alto ciertos puntos a la hora de evaluar su alcance y proponer una interpretación de esta célebre sentencia atribuida a Protágoras. Nos guiaremos principalmente por las pistas que nos otorga Platón. Hay tres cuestiones conflictivas que surgen inmediatamente:",
+      "prefix": "è ónton hos ouk éstin).\" (Teet 152a2-4)\n",
+      "suffix": " \n\na. En primer lugar, es necesario esta",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Para evaluar la amplitud e interpretación de la sentencia es indispensable atender las pistas platónicas: Platón plantea tres cuestiones conflictivas inmediatas que condicionan cómo leer la homo‑ménsura.",
+      "source_quote": "Es imposible pasar por alto ciertos puntos a la hora de evaluar su alcance y proponer una interpretación de esta célebre sentencia atribuida a Protágoras. Nos guiaremos principalmente por las pistas que nos otorga Platón. Hay tres cuestiones conflictivas que surgen inmediatamente:"
+    },
+    {
+      "id": "0fedd560-b9c5-4f00-b483-ac677f77e5c0",
+      "type": "concept",
+      "quote": "hombre al que se refería Protágoras como individuo (tú percibes el viento cálido y yo percibo el viento frío). Como más adelante, sin embargo, Sócrates señala que sobre la base de la doctrina protagórica se podría establecer como medida al cerdo (Teet. 161c5), se ha interpretado que análogamente podría tomar al hombre en sentido genérico.2 Por último, en la \"apología\" que Sócrates hace de Protágoras, parece interpretarlo políticamente, i.e. con referencia a un determinado grupo humano que conforma una pólis, al afirmar que es ésta la legítima medida de lo justo e injusto (Teet. 167c4-5), de modo que este podría ser un tercer sentido que alude a una cierta comunidad de hombres. Tal diversidad de sentidos de ánthropos no representa, sin embargo, ningún problema, si interpretamos chrémata como aquellos asuntos que nos conciernen, porque en cada caso 'hombre' significará el correlato subjetivo frente al cual algo asume su carácter de chréma. Se tratará, pues, de una suerte de función en la cual la cosa en cuestión determinará cuál es la medida: mientras que en algunos casos podría hacer referencia a un hombre individual .-p.e. en el contexto de la percepción-, en otros se referiría a un sujeto colectivo, esto es, a los hombres que conforman esta ciudad particular. Con respecto a tomar \"hombre\" en sentido genérico, y en oposición al cerdo o al cinocéfalo al que refiere Platón en Teet. 161c5, en cambio, no parece del todo lícito si se toma en cuenta otro fragmento del sofista que establece que \"acerca de cualquier asunto es posible ofrecer dos lógoi contradictorios\" –contradicción que no afecta al hombre como especie–. Por otro lado, 'cerdo' guarda, a nuestro juicio, la misma ambigüedad que el término 'hombre', pudiendo asumir un sentido genérico o individual. La pregunta socrática sería, pues, por qué cada hombre es medida en tanto sujeto de percepción y no lo es cada cerdo. Si esto es así, habría que descartar la posibilidad de que \"todos los hombres\" conformen a priori una medida única respecto de algún asunto particular. Si así fuera, sería puramente azaroso ya que, según el fragmento recién citado, no hay ningún asunto que de suyo sea incontrovertible.",
+      "prefix": "epción, Platón parece interpretar al\n\n3\n",
+      "suffix": "\n\nc. En tercer lugar, es necesario aclar",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "«Ánthropos» puede entenderse como individuo perceptivo, como humano en sentido genérico o como colectivo político (la pólis) y, si se lee chrémata como 'asuntos que nos conciernen', cada sentido designa el correlato subjetivo que constituye la medida; sin embargo, otros testimonios platónicos (p. ej. la posibilidad de dos lógoi contradictorios sobre cualquier asunto) y la objeción socrática del 'cerdo' socavan la idea de una medida única a priori por 'todos los hombres', de modo que la interpretación debe respetar la ambigüedad contextual del término y la imposibilidad de universalizarla sin más.",
+      "source_quote": "hombre al que se refería Protágoras como individuo (tú percibes el viento cálido y yo percibo el viento frío). Como más adelante, sin embargo, Sócrates señala que sobre la base de la doctrina protagórica se podría establecer como medida al cerdo (Teet. 161c5), se ha interpretado que análogamente podría tomar al hombre en sentido genérico.2 Por último, en la \"apología\" que Sócrates hace de Protágoras, parece interpretarlo políticamente, i.e. con referencia a un determinado grupo humano que conforma una pólis, al afirmar que es ésta la legítima medida de lo justo e injusto (Teet. 167c4-5), de modo que este podría ser un tercer sentido que alude a una cierta comunidad de hombres. Tal diversidad de sentidos de ánthropos no representa, sin embargo, ningún problema, si interpretamos chrémata como aquellos asuntos que nos conciernen, porque en cada caso 'hombre' significará el correlato subjetivo frente al cual algo asume su carácter de chréma. Se tratará, pues, de una suerte de función en la cual la cosa en cuestión determinará cuál es la medida: mientras que en algunos casos podría hacer referencia a un hombre individual .-p.e. en el contexto de la percepción-, en otros se referiría a un sujeto colectivo, esto es, a los hombres que conforman esta ciudad particular. Con respecto a tomar \"hombre\" en sentido genérico, y en oposición al cerdo o al cinocéfalo al que refiere Platón en Teet. 161c5, en cambio, no parece del todo lícito si se toma en cuenta otro fragmento del sofista que establece que \"acerca de cualquier asunto es posible ofrecer dos lógoi contradictorios\" –contradicción que no afecta al hombre como especie–. Por otro lado, 'cerdo' guarda, a nuestro juicio, la misma ambigüedad que el término 'hombre', pudiendo asumir un sentido genérico o individual. La pregunta socrática sería, pues, por qué cada hombre es medida en tanto sujeto de percepción y no lo es cada cerdo. Si esto es así, habría que descartar la posibilidad de que \"todos los hombres\" conformen a priori una medida única respecto de algún asunto particular. Si así fuera, sería puramente azaroso ya que, según el fragmento recién citado, no hay ningún asunto que de suyo sea incontrovertible."
+    },
+    {
+      "id": "308889f2-fcba-4b6a-9890-fae9f1fc70cf",
+      "type": "concept",
+      "quote": "2 Esta interpretación neokantiana es defendida por Gomperz 1893.",
+      "prefix": "a verdad es relativa al sujeto. Así lo\n\n",
+      "suffix": "\n3 Podría suponerse que de 'métron', per",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Interpretación neokantiana de la lectura «hombre» como sujeto trascendental defendida por Gomperz (1893).",
+      "source_quote": "2 Esta interpretación neokantiana es defendida por Gomperz 1893."
+    },
+    {
+      "id": "5f1bb521-c6e7-4c1a-a0df-6a9a443a204e",
+      "type": "concept",
+      "quote": "3 Podría suponerse que de 'métron', pero éste no admite con claridad una completiva. Habría que traducir: \"El hombre es medida de que sean las cosas que son\", lo cual resulta algo forzado.",
+      "prefix": "kantiana es defendida por Gomperz 1893.\n",
+      "suffix": "\n4\npresenta Platón en Teet. 161d2-3: \"lo",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "La lectura sintáctica de 'métron' como núcleo con una completiva es problemática: traducir literalmente «El hombre es medida de que sean las cosas que son» resulta forzado, lo que apunta a una dificultad interpretativa del verbo/estructura en la sentencia protoágórica.",
+      "source_quote": "3 Podría suponerse que de 'métron', pero éste no admite con claridad una completiva. Habría que traducir: \"El hombre es medida de que sean las cosas que son\", lo cual resulta algo forzado."
+    },
+    {
+      "id": "ae520c2d-fe2c-4851-8e2e-4452dc13469a",
+      "type": "concept",
+      "quote": "presenta Platón en Teet. 161d2-3: \"lo que un individuo juzga por medio de la percepción es verdadero para él\". Aristóteles, a su vez, sostiene que \"quien sostiene que todo lo que aparece (phainómenon) es verdadero convierte en relativas todas las cosas\" (Met. IV 6, 1011a 19-20). Tales testimonios de Platón y Aristóteles abonarían una interpretación del ser de la sentencia de Protágoras en sentido veritativo. Por otro lado, todos los ejemplos brindados a lo largo del Teeeto (lo frío y lo cálido, lo justo y lo injusto, etc.) conducen a pensar que Protágoras se refería al modo en el cual las cosas se nos presentan y no a su existencia, de manera que no estaríamos en principio comprometidos con la existencia de las cosas, sino con el modo en que ellas se nos aparecen. Untersteiner va aún más lejos al afirmar que incluso si 'ser' significara existencia, igualmente no sería posible sustraerse al modo en que las cosas se hacen cognoscibles, pues en tanto chrémata implican siempre una manifestación.4 De modo que estaría en juego en principio un sentido veritativo o predicativo, pero deberíamos descartar un sentido existencial.",
+      "prefix": "e son\", lo cual resulta algo forzado.\n4\n",
+      "suffix": "\nA partir de la lectura brindada, la int",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Testimonios de Platón (Teet. 161d2‑3) y Aristóteles (Met. IV 6) permiten leer la frase en clave veritativa/predicativa —la verdad depende de lo que a cada individuo le parece—; sin embargo, los ejemplos del Teeteto y la observación de Untersteiner indican que lo pertinente es el modo en que las cosas se nos aparecen (aparecer/percepción), por lo que debe descartarse, a priori, un sentido estrictamente existencial del 'ser'.",
+      "source_quote": "presenta Platón en Teet. 161d2-3: \"lo que un individuo juzga por medio de la percepción es verdadero para él\". Aristóteles, a su vez, sostiene que \"quien sostiene que todo lo que aparece (phainómenon) es verdadero convierte en relativas todas las cosas\" (Met. IV 6, 1011a 19-20). Tales testimonios de Platón y Aristóteles abonarían una interpretación del ser de la sentencia de Protágoras en sentido veritativo. Por otro lado, todos los ejemplos brindados a lo largo del Teeeto (lo frío y lo cálido, lo justo y lo injusto, etc.) conducen a pensar que Protágoras se refería al modo en el cual las cosas se nos presentan y no a su existencia, de manera que no estaríamos en principio comprometidos con la existencia de las cosas, sino con el modo en que ellas se nos aparecen. Untersteiner va aún más lejos al afirmar que incluso si 'ser' significara existencia, igualmente no sería posible sustraerse al modo en que las cosas se hacen cognoscibles, pues en tanto chrémata implican siempre una manifestación.4 De modo que estaría en juego en principio un sentido veritativo o predicativo, pero deberíamos descartar un sentido existencial."
+    },
+    {
+      "id": "5e5892a6-0d5b-45c6-90bb-be2d69b21efc",
+      "type": "concept",
+      "quote": "A partir de la lectura brindada, la interpretación de la sentencia sería la siguiente: el hombre (que según el caso se tratará o de un individuo o de un determinado grupo de ellos) es medida de todas las cosas o asuntos que le conciernen, de lo que es X en tanto es X y de lo que no es X en tanto no es X.",
+      "prefix": "íamos descartar un sentido existencial.\n",
+      "suffix": "\nA pesar de la excesiva apertura que com",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Interpretación sintética: ‘el hombre’ —individual o colectivo— es medida de todas las cosas que le conciernen, es decir, determina lo que es X en cuanto es X y lo que no es X en cuanto no es X.",
+      "source_quote": "A partir de la lectura brindada, la interpretación de la sentencia sería la siguiente: el hombre (que según el caso se tratará o de un individuo o de un determinado grupo de ellos) es medida de todas las cosas o asuntos que le conciernen, de lo que es X en tanto es X y de lo que no es X en tanto no es X."
+    },
+    {
+      "id": "ee35e71c-9414-4c72-a1fa-1586e6e930e4",
+      "type": "concept",
+      "quote": "A pesar de la excesiva apertura que comporta esta frase, hay un primer rasgo que se patentiza: el rol central asignado por Protágoras al sujeto, ya sea individual o colectivo. El ser y el no ser (\"de lo que es y de lo que no es\") es determinado por el hombre y, más específicamente, por el \"parecer\" del hombre, según nos transmite Platón:",
+      "prefix": "X y de lo que no es X en tanto no es X.\n",
+      "suffix": "\n\n\"¿Acaso no dice algo así como que las ",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "La formulación revela el papel central del sujeto (individual o colectivo) en Protágoras: el ser y el no ser quedan determinados por el hombre, más concretamente por su 'parecer'.",
+      "source_quote": "A pesar de la excesiva apertura que comporta esta frase, hay un primer rasgo que se patentiza: el rol central asignado por Protágoras al sujeto, ya sea individual o colectivo. El ser y el no ser (\"de lo que es y de lo que no es\") es determinado por el hombre y, más específicamente, por el \"parecer\" del hombre, según nos transmite Platón:"
+    },
+    {
+      "id": "03fe2fe5-4e05-414a-a5cf-5b39d292854d",
+      "type": "concept",
+      "quote": "\"¿Acaso no dice algo así como que las cosas son para mí tal como a mí me parece que son y son para ti tal como a ti te parece que son? ¿No somos tú y yo hombres?\" (Teet. 152a6-8)",
+      "prefix": "el hombre, según nos transmite Platón:\n\n",
+      "suffix": "\n\nEl verbo que traducimos como \"parece\" ",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Platón presenta la tesis como relacional y plural: «las cosas son para mí tal como a mí me parece y para ti tal como a ti te parece», subrayando que la variación se debe a que ambos somos hombres.",
+      "source_quote": "\"¿Acaso no dice algo así como que las cosas son para mí tal como a mí me parece que son y son para ti tal como a ti te parece que son? ¿No somos tú y yo hombres?\" (Teet. 152a6-8)"
+    },
+    {
+      "id": "6e62a135-3e8a-42a6-8f57-59c9e3e3648f",
+      "type": "concept",
+      "quote": "El verbo que traducimos como \"parece\" es \"phaínetai\", término medular en el pensamiento de Protágoras, del que proviene el sustantivo verbal \"phantasía\" que aparece poco después en el diálogo platónico que nos concierne, cuando Sócrates afirma:",
+      "prefix": "omos tú y yo hombres?\" (Teet. 152a6-8)\n\n",
+      "suffix": "\n\n\"La apariencia (phantasía) y la percep",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "El verbo clave es phaínetai ('parecer'), raíz de phantasía; su presencia en el Teeteto confirma que la noción de aparición/percepción es central en la posición atribuida a Protágoras.",
+      "source_quote": "El verbo que traducimos como \"parece\" es \"phaínetai\", término medular en el pensamiento de Protágoras, del que proviene el sustantivo verbal \"phantasía\" que aparece poco después en el diálogo platónico que nos concierne, cuando Sócrates afirma:"
+    },
+    {
+      "id": "165d4338-9711-49b0-bee5-58b45d5a1f97",
+      "type": "concept",
+      "quote": "\"La apariencia (phantasía) y la percepción (aísthesis) son lo mismo en lo concerniente al calor y a todas las cosas de este tipo\" (Teet. 152c1-2)",
+      "prefix": "nos concierne, cuando Sócrates afirma:\n\n",
+      "suffix": "\n\nNos referiremos aquí a un (a)parecer p",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "En el Teeteto Sócrates equipara phantasía (apariencia) con aísthesis (percepción) respecto de casos sensibles como el calor, lo que refuerza la lectura perceptual de la homo‑mensa.",
+      "source_quote": "\"La apariencia (phantasía) y la percepción (aísthesis) son lo mismo en lo concerniente al calor y a todas las cosas de este tipo\" (Teet. 152c1-2)"
+    },
+    {
+      "id": "65114c50-d2bc-4ad4-9f63-572e3d38b2db",
+      "type": "concept",
+      "quote": "Nos referiremos aquí a un (a)parecer para dar cuenta de la phantasía, poniendo el acento en la bidireccionalidad que supone este término. Según subraya Heidegger, la phantasía es el \"llegar a aparecer de lo presente como tal para el hombre que está a su vez presente para lo que aparece\". Envuelve, pues, un proceso particular que da cuenta tanto de algo que se devela (aparece) como de alguien que lo devela (parece), requiriendo la presencia simultánea de dos polos, uno objetivo y otro subjetivo. La importancia del (a)parecer en el pensamiento de Protágoras es confirmada por dos testimonios más. El primero de ellos es de Aristóteles, quien afirma que según el sofista,",
+      "prefix": "as cosas de este tipo\" (Teet. 152c1-2)\n\n",
+      "suffix": "\n\n\"aquellas cosas que son creídas y que ",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Concebir phantasía como (a)parecer enfatiza su bidireccionalidad: algo se devela y alguien lo devela simultáneamente, requiriendo polos objetivo y subjetivo; este carácter explicita por qué Protágoras centra la medida en el (a)parecer y recibe apoyo testimonial (p. ej. Aristóteles).",
+      "source_quote": "Nos referiremos aquí a un (a)parecer para dar cuenta de la phantasía, poniendo el acento en la bidireccionalidad que supone este término. Según subraya Heidegger, la phantasía es el \"llegar a aparecer de lo presente como tal para el hombre que está a su vez presente para lo que aparece\". Envuelve, pues, un proceso particular que da cuenta tanto de algo que se devela (aparece) como de alguien que lo devela (parece), requiriendo la presencia simultánea de dos polos, uno objetivo y otro subjetivo. La importancia del (a)parecer en el pensamiento de Protágoras es confirmada por dos testimonios más. El primero de ellos es de Aristóteles, quien afirma que según el sofista,"
+    },
+    {
+      "id": "71de1256-d348-4d8d-85bf-5de732fe4c11",
+      "type": "concept",
+      "quote": "\"aquellas cosas que son creídas y que (a)parecen son verdaderas\" (Met. IV 5, 1009a 6-8)",
+      "prefix": "es, quien afirma que según el sofista,\n\n",
+      "suffix": "\n\n4 Untersteiner 1967: 78.\n5\nEste pasaje",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Aristóteles reporta la tesis así: «aquellas cosas que son creídas y que (a)parecen son verdaderas», vinculando verdad con creencia/apariencia.",
+      "source_quote": "\"aquellas cosas que son creídas y que (a)parecen son verdaderas\" (Met. IV 5, 1009a 6-8)"
+    },
+    {
+      "id": "d66ba3eb-c4ee-476b-8577-40596cc2b6f8",
+      "type": "concept",
+      "quote": "4 Untersteiner 1967: 78.",
+      "prefix": "son verdaderas\" (Met. IV 5, 1009a 6-8)\n\n",
+      "suffix": "\n5\nEste pasaje aporta un nuevo elemento:",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Cita de respaldo: Untersteiner 1967, p. 78.",
+      "source_quote": "4 Untersteiner 1967: 78."
+    },
+    {
+      "id": "b82232ce-a66f-482a-b9db-09e596236324",
+      "type": "concept",
+      "quote": "Este pasaje aporta un nuevo elemento: las cosas creídas u opiniones (tà dokoûnta) son tan verdaderas como las cosas que (a)parecen (tà phainómena). El participio del verbo dokéo que brinda el texto es equivalente al sustantivo dóxa y va a ocupar un lugar central en los planteos atribuidos a Protágoras. Así lo testimonia también Platón cuando en el Teeteto reemplaza el verbo 'phaínetai' por 'doxázei' y reformula la posición de Protágoras en estos términos: \"cada uno juzga sólo las cosas que le son propias, las cuales son todas correctas y verdaderas\" (Teet. 161d 6-7).",
+      "prefix": " 1009a 6-8)\n\n4 Untersteiner 1967: 78.\n5\n",
+      "suffix": "\nEl otro pasaje relevante para dar cuent",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Protágoras atribuye a τα δοκοῦντα (dóxa/phantasía: las opiniones) el mismo estatuto de verdad que a τα φαινόμενα; Platón lo reformula como «cada uno juzga lo que le es propio y eso es verdadero» (Teet.161d), subrayando la centralidad de la dóxa en la tesis homo-mensura.",
+      "source_quote": "Este pasaje aporta un nuevo elemento: las cosas creídas u opiniones (tà dokoûnta) son tan verdaderas como las cosas que (a)parecen (tà phainómena). El participio del verbo dokéo que brinda el texto es equivalente al sustantivo dóxa y va a ocupar un lugar central en los planteos atribuidos a Protágoras. Así lo testimonia también Platón cuando en el Teeteto reemplaza el verbo 'phaínetai' por 'doxázei' y reformula la posición de Protágoras en estos términos: \"cada uno juzga sólo las cosas que le son propias, las cuales son todas correctas y verdaderas\" (Teet. 161d 6-7)."
+    },
+    {
+      "id": "51c3cd6c-dcc0-4df4-a974-9207836edc6c",
+      "type": "concept",
+      "quote": "El otro pasaje relevante para dar cuenta de la phantasía en el pensamiento de Protágoras es testimonio transmitido por Dídimo el Ciego:",
+      "prefix": "rrectas y verdaderas\" (Teet. 161d 6-7).\n",
+      "suffix": "\n\n\"Para ti que estás presente (a)parezco",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Existe un testimonio de Dídimo el Ciego que aporta un pasaje relevante sobre la función de la phantasia en Protágoras.",
+      "source_quote": "El otro pasaje relevante para dar cuenta de la phantasía en el pensamiento de Protágoras es testimonio transmitido por Dídimo el Ciego:"
+    },
+    {
+      "id": "a6ece5bf-70bd-4481-a1a5-90d1bed71265",
+      "type": "concept",
+      "quote": "\"Para ti que estás presente (a)parezco sentado, pero para el ausente no (a)parezco sentado; no es evidente si estoy sentado o no estoy sentado\".",
+      "prefix": "monio transmitido por Dídimo el Ciego:\n\n",
+      "suffix": "\n\nDe estos tres testimonios surge con cl",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Dídimo recoge una formulación relativista: para A parezco sentado y para B no, de modo que no es evidente objetivamente si estoy sentado o no.",
+      "source_quote": "\"Para ti que estás presente (a)parezco sentado, pero para el ausente no (a)parezco sentado; no es evidente si estoy sentado o no estoy sentado\"."
+    },
+    {
+      "id": "ab46e9a7-b267-4a4a-8acd-c7182f99bd94",
+      "type": "concept",
+      "quote": "De estos tres testimonios surge con claridad el importante rol atribuido por Protágoras a la phantasía: el parecer y las opiniones de los hombres vendrán a ocupar el espacio de la verdad. Dado que la medida no es nada externo al emisor del discurso, no será posible encontrar una referencia exterior frente a la cual contrastar los pareceres.",
+      "prefix": " si estoy sentado o no estoy sentado\".\n\n",
+      "suffix": "\nLa interpretación del pasaje transmitid",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "De los testimonios se desprende que Protágoras convierte el parecer y la dóxa en criterio de verdad y, al hacer la medida dependiente del emisor, niega la posibilidad de una referencia exterior que contraste los pareceres.",
+      "source_quote": "De estos tres testimonios surge con claridad el importante rol atribuido por Protágoras a la phantasía: el parecer y las opiniones de los hombres vendrán a ocupar el espacio de la verdad. Dado que la medida no es nada externo al emisor del discurso, no será posible encontrar una referencia exterior frente a la cual contrastar los pareceres."
+    },
+    {
+      "id": "a86ac0b1-4e36-4197-bda4-373ae6530bd0",
+      "type": "concept",
+      "quote": "La interpretación del pasaje transmitido por Dídimo plantea un problema. Hasta aquí hemos hecho hincapié en la importancia de la phantasía como medida de todas las cosas, sin embargo hay un elemento que asume gran importancia en el testimonio de Platón -y que es rechazado como elemento de juicio en el fragmento transmitido por Dídimo- y es el de la percepción (aísthesis) cómo única fuente de verdad. Este elemento ha sido dejado de lado en el análisis precedente para dar cuenta de aquello que es medida última, privilegiando así la phantasía y la dóxa. Con todo, Platón introduce la doctrina de Protágoras en el Teeteto justamente para asimilarla a la definición de conocimiento brindada por el personaje de Teeteto, según la cual la epistéme se identifica con la percepción (aísthesis), para después identificar aísthesis y phantasía. En vista de tales elementos de juicio, ¿por qué no postular la aísthesis como la instancia que provee la medida o el criterio? Para responder a esta pregunta es necesario investigar, en primer lugar, qué significa este término 'aísthesis'. El hecho de que Teeteto lo brinde con total naturalidad como respuesta a la pregunta por el conocimiento conduce a pensar que difícilmente se identifique con nuestra \"percepción\". En general, relacionamos este término con el descubrimiento, mediante los sentidos, de la existencia y de las propiedades del mundo externo. Los griegos, sin embargo, lo entendían en un sentido bastante más amplio. En primer lugar, el griego no posee palabras diferentes para dar cuenta de la sensación (mera conciencia de datos sensoriales), por un lado, y de la percepción de objetos externos que deriva de ella, por otro. En segundo lugar, según atestigua Platón en Teet. 156b3-7, junto con la vista, el oído y el gusto, lo frío y lo cálido, son también consideradas aisthéseis los placeres, los dolores, los deseos y los temores y –añade- existen otras innumerables sensaciones, de las cuales sólo algunas poseen nombre. Las aisthetá incluyen, pues, nuestro mundo en su totalidad y cualquier cosa que acontece en él. Como señala Heidegger, 'aísthesis' debe entenderse como un \"tener inmediatamente frente a sí\", lo cual no implica una concepción sensualista, pues excede el ámbito de la mera sensibilidad. En tercer lugar, el sentido relevante que \"percepción\" asume aquí es el que implica una creencia o juicio, en la medida en que no percibo algo de cierto modo si no juzgo que es de ese modo. La aísthesis no está entendida aquí, al menos en un principio, como una instancia separada del juicio o de la opinión, sino absolutamente adherida a estos últimos.",
+      "prefix": "nte a la cual contrastar los pareceres.\n",
+      "suffix": "\n6\nAhora bien, aun cuando comprendamos l",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Surge un problema interpretativo porque Platón, al presentar la doctrina, la asocia con la identificación epistéme=aísthesis; conviene precisar que aísthesis en griego es más amplia que la noción moderna de 'percepción': abarca sensaciones, afectos y cualquier 'tener inmediatamente frente a sí' y, además, en el contexto platónico implica creencia o juicio, no una mera impresión sensorial separada.",
+      "source_quote": "La interpretación del pasaje transmitido por Dídimo plantea un problema. Hasta aquí hemos hecho hincapié en la importancia de la phantasía como medida de todas las cosas, sin embargo hay un elemento que asume gran importancia en el testimonio de Platón -y que es rechazado como elemento de juicio en el fragmento transmitido por Dídimo- y es el de la percepción (aísthesis) cómo única fuente de verdad. Este elemento ha sido dejado de lado en el análisis precedente para dar cuenta de aquello que es medida última, privilegiando así la phantasía y la dóxa. Con todo, Platón introduce la doctrina de Protágoras en el Teeteto justamente para asimilarla a la definición de conocimiento brindada por el personaje de Teeteto, según la cual la epistéme se identifica con la percepción (aísthesis), para después identificar aísthesis y phantasía. En vista de tales elementos de juicio, ¿por qué no postular la aísthesis como la instancia que provee la medida o el criterio? Para responder a esta pregunta es necesario investigar, en primer lugar, qué significa este término 'aísthesis'. El hecho de que Teeteto lo brinde con total naturalidad como respuesta a la pregunta por el conocimiento conduce a pensar que difícilmente se identifique con nuestra \"percepción\". En general, relacionamos este término con el descubrimiento, mediante los sentidos, de la existencia y de las propiedades del mundo externo. Los griegos, sin embargo, lo entendían en un sentido bastante más amplio. En primer lugar, el griego no posee palabras diferentes para dar cuenta de la sensación (mera conciencia de datos sensoriales), por un lado, y de la percepción de objetos externos que deriva de ella, por otro. En segundo lugar, según atestigua Platón en Teet. 156b3-7, junto con la vista, el oído y el gusto, lo frío y lo cálido, son también consideradas aisthéseis los placeres, los dolores, los deseos y los temores y –añade- existen otras innumerables sensaciones, de las cuales sólo algunas poseen nombre. Las aisthetá incluyen, pues, nuestro mundo en su totalidad y cualquier cosa que acontece en él. Como señala Heidegger, 'aísthesis' debe entenderse como un \"tener inmediatamente frente a sí\", lo cual no implica una concepción sensualista, pues excede el ámbito de la mera sensibilidad. En tercer lugar, el sentido relevante que \"percepción\" asume aquí es el que implica una creencia o juicio, en la medida en que no percibo algo de cierto modo si no juzgo que es de ese modo. La aísthesis no está entendida aquí, al menos en un principio, como una instancia separada del juicio o de la opinión, sino absolutamente adherida a estos últimos."
+    },
+    {
+      "id": "db90741c-377f-4c09-ae71-c7a4da1ff395",
+      "type": "concept",
+      "quote": "Ahora bien, aun cuando comprendamos la aísthesis en sentido amplio, entendemos que si hay un término que debió figurar en el texto de Protágoras, ese término es 'phantasía'. Así lo sugiere el hecho de que Platón en primer lugar se refiera a la doctrina de Teeteto según la cual el conocimiento es idéntico a la percepción, luego a la sentencia del hombre-medida de Protágoras, de la cual se deduce una doctrina acerca de la phantasía, para por fin asimilar una a otra. Es significativo que inmediatamente después de identificar aísthesis y phantasía, Platón mismo le fije un límite: la identificación se da sólo \"en lo relativo al calor y a todas las cosas de este género\" (Teet. 152c1-2), lo que sugiere que el concepto de phantasía podría ser considerado más amplio que el de aísthesis. El hecho de señalar esta excedencia de la phantasía respecto de la aísthesis resulta relevante puesto que hacia el final de la primera parte del diálogo, Platón reducirá la aísthesis a mera sensación rechazando, por un lado, que ella incluya otros objetos aparte de lo material captable a través de los órganos de los sentidos y, por otro lado, que envuelva creencia o juicio. Platón pretenderá que la percepción por sí misma no produce creencias, punto sobre el que se apoya justamente su principal crítica a la identificación entre epistéme y aísthesis trazada por Teeteto.5 El juicio se desligará así de la percepción.",
+      "prefix": "solutamente adherida a estos últimos.\n6\n",
+      "suffix": "\nEn resumen, Platón realiza dos operacio",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Aunque la aísthesis entendida ampliamente se aproxima a la función normativa, el término decisivo para Protágoras es phantasia: Platón primero articula la definición de Teeteto (epistéme=aísthesis), luego deduce de la sentencia del hombre‑medida una doctrina sobre la phantasia y finalmente las asimila sólo en ámbitos limitados, lo que indica que la phantasia es más amplia y que Platón posteriormente restringe aísthesis a sensación y la separa del juicio.",
+      "source_quote": "Ahora bien, aun cuando comprendamos la aísthesis en sentido amplio, entendemos que si hay un término que debió figurar en el texto de Protágoras, ese término es 'phantasía'. Así lo sugiere el hecho de que Platón en primer lugar se refiera a la doctrina de Teeteto según la cual el conocimiento es idéntico a la percepción, luego a la sentencia del hombre-medida de Protágoras, de la cual se deduce una doctrina acerca de la phantasía, para por fin asimilar una a otra. Es significativo que inmediatamente después de identificar aísthesis y phantasía, Platón mismo le fije un límite: la identificación se da sólo \"en lo relativo al calor y a todas las cosas de este género\" (Teet. 152c1-2), lo que sugiere que el concepto de phantasía podría ser considerado más amplio que el de aísthesis. El hecho de señalar esta excedencia de la phantasía respecto de la aísthesis resulta relevante puesto que hacia el final de la primera parte del diálogo, Platón reducirá la aísthesis a mera sensación rechazando, por un lado, que ella incluya otros objetos aparte de lo material captable a través de los órganos de los sentidos y, por otro lado, que envuelva creencia o juicio. Platón pretenderá que la percepción por sí misma no produce creencias, punto sobre el que se apoya justamente su principal crítica a la identificación entre epistéme y aísthesis trazada por Teeteto.5 El juicio se desligará así de la percepción."
+    },
+    {
+      "id": "72b0e9ab-b318-4afa-89ff-0c2335c07969",
+      "type": "concept",
+      "quote": "En resumen, Platón realiza dos operaciones: por un lado, restringe el sentido que le asigna originariamente a la aísthesis reduciéndola a mera sensación, por otro lado, produce un deslizamiento, que considera legítimo y natural, desde lo que podríamos llamar un protagorismo reducido, que viene a dar cuenta de la teoría expuesta anteriormente por Teeteto y postula que el hombre es la medida en el ámbito de la percepción, a un protagorismo amplio, que considera que cualquier parecer u opinión es verdadero. Es claro que es la phantasía la que oficia de hilo conductor entre la posición de Teeteto y la de Protágoras, aun cuando la noción de phantasía no admita la reducción operada por Platón con respecto a la aísthesis. Ya hemos visto, al referirnos a las chrémata cuya medida era establecida por el hombre y, más específicamente, por la phantasía, que abarcaba todas las cosas que competen al ámbito de lo humano, incluyendo sus opiniones respecto de juicios ético-políticos, filosóficos, etc., tópicos que poco tienen que ver con una aprehensión por medio de los sentidos. Es importante, pues, advertir la asimetría entre la posición de Teeteto y la de Protágoras, dado que la primera implica la segunda, pero no a la inversa: si el conocimiento es percepción, el hombre (en tanto individuo esta vez) será necesariamente medida, pero sin que de esto se siga que el único conocimiento posible sea brindado por la aísthesis. Subrayemos, una vez más, que es Platón mismo quien nos da la pauta de que la relación entre ambas doctrinas no es de implicación mutua, lo que no ha impedido que la tradición, empezando por Sexto Empírico,6 se haga eco de tal asimilación entre phantasía y aísthesis. Por otro lado, el fragmento transmitido por Dídimo el Ciego pone en evidencia la primacía de la phantasía sobre la aísthesis, al afirmar que es incierto si estoy sentado o no, pues a uno le (a)parezco sentado, mientras que al otro no, aun cuando el primero se apoye en una aísthesis y el segundo no. Esto significa, de acuerdo con nuestra interpretación, que a los ojos de Protágoras, el testimonio que se apoya en los sentidos tiene el mismo estatus que el parecer que no se apoya en ninguna percepción, de lo contrario, Dídimo no afirmaría que \"es incierto\" o \"no es evidente\" si está o no sentado.",
+      "prefix": "icio se desligará así de la percepción.\n",
+      "suffix": "\nUn análisis de los ejemplos ofrecidos p",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Platón realiza dos movimientos: reduce aísthesis a mera sensación y desplaza un protagorismo 'reducido' (el hombre es medida en la percepción) hacia un protagorismo amplio (cualquier parecer u opinión es verdadero), vinculando ambos mediante la phantasia sin reducir esta última a la aísthesis; esto crea una asimetría —epistéme=aísthesis implica hombre‑medida, pero no al revés— que el testimonio de Dídimo confirma al equiparar el testimonio sensorial y el no‑sensorial.",
+      "source_quote": "En resumen, Platón realiza dos operaciones: por un lado, restringe el sentido que le asigna originariamente a la aísthesis reduciéndola a mera sensación, por otro lado, produce un deslizamiento, que considera legítimo y natural, desde lo que podríamos llamar un protagorismo reducido, que viene a dar cuenta de la teoría expuesta anteriormente por Teeteto y postula que el hombre es la medida en el ámbito de la percepción, a un protagorismo amplio, que considera que cualquier parecer u opinión es verdadero. Es claro que es la phantasía la que oficia de hilo conductor entre la posición de Teeteto y la de Protágoras, aun cuando la noción de phantasía no admita la reducción operada por Platón con respecto a la aísthesis. Ya hemos visto, al referirnos a las chrémata cuya medida era establecida por el hombre y, más específicamente, por la phantasía, que abarcaba todas las cosas que competen al ámbito de lo humano, incluyendo sus opiniones respecto de juicios ético-políticos, filosóficos, etc., tópicos que poco tienen que ver con una aprehensión por medio de los sentidos. Es importante, pues, advertir la asimetría entre la posición de Teeteto y la de Protágoras, dado que la primera implica la segunda, pero no a la inversa: si el conocimiento es percepción, el hombre (en tanto individuo esta vez) será necesariamente medida, pero sin que de esto se siga que el único conocimiento posible sea brindado por la aísthesis. Subrayemos, una vez más, que es Platón mismo quien nos da la pauta de que la relación entre ambas doctrinas no es de implicación mutua, lo que no ha impedido que la tradición, empezando por Sexto Empírico,6 se haga eco de tal asimilación entre phantasía y aísthesis. Por otro lado, el fragmento transmitido por Dídimo el Ciego pone en evidencia la primacía de la phantasía sobre la aísthesis, al afirmar que es incierto si estoy sentado o no, pues a uno le (a)parezco sentado, mientras que al otro no, aun cuando el primero se apoye en una aísthesis y el segundo no. Esto significa, de acuerdo con nuestra interpretación, que a los ojos de Protágoras, el testimonio que se apoya en los sentidos tiene el mismo estatus que el parecer que no se apoya en ninguna percepción, de lo contrario, Dídimo no afirmaría que \"es incierto\" o \"no es evidente\" si está o no sentado."
+    },
+    {
+      "id": "f3a8d928-e12d-4b34-9c49-766bb74de247",
+      "type": "concept",
+      "quote": "Un análisis de los ejemplos ofrecidos por Platón en el Teeteto para ilustrar la tesis que establece que las cosas son como aparecen a cada uno puede echar luz sobre la doctrina de",
+      "prefix": " \"no es evidente\" si está o no sentado.\n",
+      "suffix": "\n5 Cf. Teet. 184b-186e.\n6 A la tendencia",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Analizar los ejemplos que ofrece Platón en el Teeteto puede iluminar la doctrina de la homo‑mensura.",
+      "source_quote": "Un análisis de los ejemplos ofrecidos por Platón en el Teeteto para ilustrar la tesis que establece que las cosas son como aparecen a cada uno puede echar luz sobre la doctrina de"
+    },
+    {
+      "id": "9ed8477c-e18e-4718-84a4-13d2a1ee20c3",
+      "type": "concept",
+      "quote": "5 Cf. Teet. 184b-186e.",
+      "prefix": "no puede echar luz sobre la doctrina de\n",
+      "suffix": "\n6 A la tendencia de Sexto Empírico a re",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Referencia bibliográfica: Teet. 184b-186e.",
+      "source_quote": "5 Cf. Teet. 184b-186e."
+    },
+    {
+      "id": "daf7147c-640a-4ba4-8a09-1c0b0f2a5f73",
+      "type": "concept",
+      "quote": "6 A la tendencia de Sexto Empírico a reformular las teorías que transmite a partir de sus propias categorías de pensamiento escépticas, se suma el haber tomado como fuente fidedigna el testimonio platónico. Al respecto cf. Cornford 1935: 39 y Lee 2005: 24. Contra Untersteiner 1967: 75-76.",
+      "prefix": "e la doctrina de\n5 Cf. Teet. 184b-186e.\n",
+      "suffix": "\n7\nProtágoras. Tal análisis pone en evid",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Observación historiográfica: Sexto Empírico tiende a readaptar las teorías según su marco escéptico y toma el testimonio platónico como fuente principal (cf. Cornford 1935:39; Lee 2005:24), postura cuestionada por Untersteiner 1967:75-76.",
+      "source_quote": "6 A la tendencia de Sexto Empírico a reformular las teorías que transmite a partir de sus propias categorías de pensamiento escépticas, se suma el haber tomado como fuente fidedigna el testimonio platónico. Al respecto cf. Cornford 1935: 39 y Lee 2005: 24. Contra Untersteiner 1967: 75-76."
+    },
+    {
+      "id": "4b9b2fd2-d051-4140-a2e6-51b2666f3430",
+      "type": "concept",
+      "quote": "Protágoras. Tal análisis pone en evidencia la contradicción que subyace a la interpretación platónica que identifica tal tesis con la de Teeteto, equivalencia que deriva finalmente en una asimilación entre aísthesis y phantasía. En 157e1-158a3, Sócrates expone una posible objeción a la identificación protagórica entre ser y (a)parecer: los casos de percepciones falsas o ilusorias en que \"se dice que se oye mal o se ve mal o se percibe defectuosamente cualquier cosa de que se trate\", como por ejemplo, los sueños o las enfermedades. Estas situaciones permitirían afirmar que \"nada es lo que parece ser\" (158a3), disolviendo así la ecuación defendida por el Abderita. Frente a esta objeción, Teeteto asiente afirmando que él no podría poner en duda que \"en la locura y en el sueño se tienen opiniones falsas\" (158b1-2). Este es el primer pasaje del diálogo en que se opera el deslizamiento desde la aísthesis a la phantasía y desde la phantasía a la dóxa: el problema, planteado originariamente en términos de la posibilidad de percepciones falsas (aisthéseis, 158a1), en seguida es reformulado en términos de pareceres al afirmar que si existen percepciones falsas, \"nada es lo que parece ser\" (phaínetai, 158a3), para finalmente retomarlo Teeteto en términos de la posibilidad de opiniones falsas (pseudê doxázousin, 158b2). La identificación entre estos tres planos implicada en tales deslizamientos se hará manifiesta en varios pasajes a lo largo del diálogo. Sócrates defiende la doctrina protagórica frente a la objeción de las opiniones falsas y replica que es imposible esgrimir una prueba ante quien nos pregunte si estamos dormidos y soñamos todo lo que pensamos, o si estamos despiertos y dialogamos, pues \"el alma siempre se empeña en afirmar la verdad de sus opiniones presentes por encima de cualquier otra consideración\" (158d3-4). Este argumento será importantísimo para toda la tradición posterior: ¿qué garantía tenemos para afirmar que estamos despiertos? Lo que cuenta aquí es que para quien está despierto la realidad es aquello que se está viviendo, pero lo mismo sucede en el caso de quien está dormido, aunque desde cada uno de estos estados, el otro se presente como ilusorio. En suma, no contamos con un criterio ni garantía a partir de lo cual decretar una vivencia como verdadera y la otra como ilusoria. Con esto no se estaría negando la posibilidad de distinguir entre lo soñado y lo real estando despierto, sino una garantía última de realidad. Así, el sueño oficiaría de caso paradigmático para establecer la imposibilidad de determinar la falsedad de las opiniones.",
+      "prefix": " 24. Contra Untersteiner 1967: 75-76.\n7\n",
+      "suffix": "\nSócrates intenta presentar como casos a",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "La lectura platónica que identifica la tesis protagórica con la de Teeteto conduce a asimilar aísthesis, phantasia y dóxa; Sócrates plantea la objeción de las percepciones falsas (sueños, enfermedades) para mostrar que, si existen experiencias contradictorias sin criterio último de verificación, no hay garantía que permita declarar una vivencia como verdaderamente real y otra como ilusoria, convirtiendo el sueño en caso paradigmático de esa imposibilidad.",
+      "source_quote": "Protágoras. Tal análisis pone en evidencia la contradicción que subyace a la interpretación platónica que identifica tal tesis con la de Teeteto, equivalencia que deriva finalmente en una asimilación entre aísthesis y phantasía. En 157e1-158a3, Sócrates expone una posible objeción a la identificación protagórica entre ser y (a)parecer: los casos de percepciones falsas o ilusorias en que \"se dice que se oye mal o se ve mal o se percibe defectuosamente cualquier cosa de que se trate\", como por ejemplo, los sueños o las enfermedades. Estas situaciones permitirían afirmar que \"nada es lo que parece ser\" (158a3), disolviendo así la ecuación defendida por el Abderita. Frente a esta objeción, Teeteto asiente afirmando que él no podría poner en duda que \"en la locura y en el sueño se tienen opiniones falsas\" (158b1-2). Este es el primer pasaje del diálogo en que se opera el deslizamiento desde la aísthesis a la phantasía y desde la phantasía a la dóxa: el problema, planteado originariamente en términos de la posibilidad de percepciones falsas (aisthéseis, 158a1), en seguida es reformulado en términos de pareceres al afirmar que si existen percepciones falsas, \"nada es lo que parece ser\" (phaínetai, 158a3), para finalmente retomarlo Teeteto en términos de la posibilidad de opiniones falsas (pseudê doxázousin, 158b2). La identificación entre estos tres planos implicada en tales deslizamientos se hará manifiesta en varios pasajes a lo largo del diálogo. Sócrates defiende la doctrina protagórica frente a la objeción de las opiniones falsas y replica que es imposible esgrimir una prueba ante quien nos pregunte si estamos dormidos y soñamos todo lo que pensamos, o si estamos despiertos y dialogamos, pues \"el alma siempre se empeña en afirmar la verdad de sus opiniones presentes por encima de cualquier otra consideración\" (158d3-4). Este argumento será importantísimo para toda la tradición posterior: ¿qué garantía tenemos para afirmar que estamos despiertos? Lo que cuenta aquí es que para quien está despierto la realidad es aquello que se está viviendo, pero lo mismo sucede en el caso de quien está dormido, aunque desde cada uno de estos estados, el otro se presente como ilusorio. En suma, no contamos con un criterio ni garantía a partir de lo cual decretar una vivencia como verdadera y la otra como ilusoria. Con esto no se estaría negando la posibilidad de distinguir entre lo soñado y lo real estando despierto, sino una garantía última de realidad. Así, el sueño oficiaría de caso paradigmático para establecer la imposibilidad de determinar la falsedad de las opiniones."
+    },
+    {
+      "id": "74bbc439-b2b2-432a-9a0f-cb46550671e1",
+      "type": "concept",
+      "quote": "Sócrates intenta presentar como casos análogos al del sueño, el de la enfermedad y el de la locura. En tales situaciones, afirma, se puede emplear el mismo argumento con la sola diferencia de que mientras que en el caso del sueño la cantidad de tiempo es prácticamente la misma que en el de la vigilia, en el de la enfermedad -y de la locura, que parece entenderse como un caso específico de enfermedad- el tiempo es menor. No conforme, sin embargo, con este argumento, Sócrates ofrece uno nuevo con el objetivo de probar que la apariencia siempre es verdadera, recurriendo ahora a la doctrina de la percepción expuesta en Teet. 156a-157c. Tal teoría establece una interacción entre dos movimientos que conformaban un polo objetivo y otro subjetivo, de cuyo contacto se originan dos ítems gemelos, un acto de percepción y un objeto percibido. Aplicando este esquema al caso de la enfermedad, Sócrates afirma que si el vino, dulce y agradable para el sano, le sabe amargo al enfermo, es porque él se ha convertido en un sujeto diferente, el cual al ingerir el vino origina un producto diferente,  a saber, la sensación de acidez en su lengua y la acidez en el vino. No entraremos aquí en detalle en la doctrina de la percepción que opera en este argumento, vinculada con la asimilación llevada a cabo por Platón entre la doctrina atribuida a Protágoras y a los \"heraclíteos\", que será objeto de análisis en el próximo capítulo. Sólo subrayemos que aquello que vulgarmente se entiende como una percepción ilusoria a causa de un factor como la enfermedad es explicado esta vez en términos causales. Señala, pues, Sócrates que \"cuando llegue a percibir, es necesario que llegue a percibir algo, pues es imposible llegar a percibir si no se percibe nada\" (160a9-b1), i.e. para que se produzca la percepción es necesaria la",
+      "prefix": "eterminar la falsedad de las opiniones.\n",
+      "suffix": " \n8\nexistencia efectiva de un polo objet",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Frente a la objeción del sueño, Sócrates amplía la analogía a enfermedad y locura pero luego propone otro argumento: invoca la teoría de la percepción (Teet. 156a‑157c) según la cual percepción nace de la interacción de un polo objetivo y uno subjetivo, de cuyo contacto emergen acto y objeto gemelos, y aplica ese esquema al caso de la enfermedad para explicar causalmente por qué una misma cosa (vino) produce sensaciones distintas en sujetos distintos.",
+      "source_quote": "Sócrates intenta presentar como casos análogos al del sueño, el de la enfermedad y el de la locura. En tales situaciones, afirma, se puede emplear el mismo argumento con la sola diferencia de que mientras que en el caso del sueño la cantidad de tiempo es prácticamente la misma que en el de la vigilia, en el de la enfermedad -y de la locura, que parece entenderse como un caso específico de enfermedad- el tiempo es menor. No conforme, sin embargo, con este argumento, Sócrates ofrece uno nuevo con el objetivo de probar que la apariencia siempre es verdadera, recurriendo ahora a la doctrina de la percepción expuesta en Teet. 156a-157c. Tal teoría establece una interacción entre dos movimientos que conformaban un polo objetivo y otro subjetivo, de cuyo contacto se originan dos ítems gemelos, un acto de percepción y un objeto percibido. Aplicando este esquema al caso de la enfermedad, Sócrates afirma que si el vino, dulce y agradable para el sano, le sabe amargo al enfermo, es porque él se ha convertido en un sujeto diferente, el cual al ingerir el vino origina un producto diferente,  a saber, la sensación de acidez en su lengua y la acidez en el vino. No entraremos aquí en detalle en la doctrina de la percepción que opera en este argumento, vinculada con la asimilación llevada a cabo por Platón entre la doctrina atribuida a Protágoras y a los \"heraclíteos\", que será objeto de análisis en el próximo capítulo. Sólo subrayemos que aquello que vulgarmente se entiende como una percepción ilusoria a causa de un factor como la enfermedad es explicado esta vez en términos causales. Señala, pues, Sócrates que \"cuando llegue a percibir, es necesario que llegue a percibir algo, pues es imposible llegar a percibir si no se percibe nada\" (160a9-b1), i.e. para que se produzca la percepción es necesaria la"
+    },
+    {
+      "id": "bf56723b-9734-48f7-8013-4c6d73dd6eba",
+      "type": "concept",
+      "quote": "existencia efectiva de un polo objetivo. Por otro lado, añade Sócrates, \"es necesario que al llegar a ser dulce o algo por el estilo, llegue a serlo para alguien. Es imposible, en efecto, que llegue a ser dulce, si no es dulce para alguien\" (160b1-3), lo que apunta a la necesidad de un polo subjetivo en el acto de la percepción. Es por la interacción de ambos polos que llega a ser tanto la amargura o la dulzura en el vino y la correspondiente sensación en Sócrates, de manera que ambos polos estarían enlazados el uno al otro.",
+      "prefix": "oduzca la percepción es necesaria la \n8\n",
+      "suffix": "\nAhora bien, a partir de los ejemplos ex",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Sócrates sostiene que la percepción exige tanto un polo objetivo existente (algo que llegue a ser dulce o amargo) como un polo subjetivo (alguien para quien sea dulce o amargo), y que la interacción de ambos produce simultáneamente la cualidad en el objeto y la sensación en el sujeto.",
+      "source_quote": "existencia efectiva de un polo objetivo. Por otro lado, añade Sócrates, \"es necesario que al llegar a ser dulce o algo por el estilo, llegue a serlo para alguien. Es imposible, en efecto, que llegue a ser dulce, si no es dulce para alguien\" (160b1-3), lo que apunta a la necesidad de un polo subjetivo en el acto de la percepción. Es por la interacción de ambos polos que llega a ser tanto la amargura o la dulzura en el vino y la correspondiente sensación en Sócrates, de manera que ambos polos estarían enlazados el uno al otro."
+    },
+    {
+      "id": "6460cd0f-f8a5-48a5-b327-71f182d7a185",
+      "type": "concept",
+      "quote": "Ahora bien, a partir de los ejemplos examinados se descubre con claridad que los casos no son análogos como lo pretende Sócrates, lo cual repercute en una brecha entre la phantasía y la aísthesis. La necesidad de un polo objetivo en la percepción, como el señalado por Sócrates en 160a-b, estaría ausente en el caso del sueño, lo que indica que el caso de la phantasía y de sus objetos no puede explicarse en función de una teoría causal. En el caso del sueño, no hay un objeto actual que interactúe con el organismo para producir las creencias que se generan. El análisis de estos ejemplos evidencia, a nuestro entender, que no es posible asimilar la aísthesis -por lo menos en los términos en que la explica Platón- a la phantasía. Si bien es posible que los dos ejemplos hayan sido tomados del mismo Protágoras e ilustren muy bien la imposibilidad de encontrar un criterio para invalidar un parecer, los términos del segundo argumento platónico, asociados a la doctrina causal de la percepción, no deberían atribuírsele a Protágoras.",
+      "prefix": "olos estarían enlazados el uno al otro.\n",
+      "suffix": "\nA partir de lo dicho hasta aquí es posi",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "El análisis advierte que los casos no son análogos: la phantasia onírica carece del polo objetivo causal que caracteriza a la aísthesis, de modo que los objetos del sueño no pueden explicarse por una teoría causal de la percepción y, por tanto, la assimilación platónica de aísthesis a phantasia y la atribución de ese argumento causal a Protágoras son problemáticas.",
+      "source_quote": "Ahora bien, a partir de los ejemplos examinados se descubre con claridad que los casos no son análogos como lo pretende Sócrates, lo cual repercute en una brecha entre la phantasía y la aísthesis. La necesidad de un polo objetivo en la percepción, como el señalado por Sócrates en 160a-b, estaría ausente en el caso del sueño, lo que indica que el caso de la phantasía y de sus objetos no puede explicarse en función de una teoría causal. En el caso del sueño, no hay un objeto actual que interactúe con el organismo para producir las creencias que se generan. El análisis de estos ejemplos evidencia, a nuestro entender, que no es posible asimilar la aísthesis -por lo menos en los términos en que la explica Platón- a la phantasía. Si bien es posible que los dos ejemplos hayan sido tomados del mismo Protágoras e ilustren muy bien la imposibilidad de encontrar un criterio para invalidar un parecer, los términos del segundo argumento platónico, asociados a la doctrina causal de la percepción, no deberían atribuírsele a Protágoras."
+    },
+    {
+      "id": "d2de3a81-b58d-4870-ad54-d7f3464ca3fb",
+      "type": "concept",
+      "quote": "A partir de lo dicho hasta aquí es posible ofrecer algunas conclusiones relevantes para el estudio de la phantasía y la verdad en Protágoras. La primera de ellas, extraída con maestría por Platón a partir de la sentencia del homo-mensura y de la prioridad de la phantasía, es de carácter ontológico (o más bien anti-ontológico): no hay ninguna cosa que sea en sí, sino que todas las cosas son con relación al hombre. El viento en sí mismo, había sostenido Protágoras, no es frío ni no frío: no tiene sentido atribuirle propiedades al viento \"en sí mismo\", sino que a lo sumo podemos decir que es frío para ti y no frío para mí. La identificación entre ser y (a)parecer reduce todo ser a ser para alguien. En definitiva, junto con la exaltación de la dóxa, la doctrina de Protágoras disuelve un polo ontológico \"puro\", \"en sí\", que permita hablar de verdad en el sentido propiciado por la tradición metafísica iniciada por Parménides. En términos platónicos, Protágoras aniquila \"las cosas en sí (prágmata kath' hautá, Crát. 386e4) en favor de las cosas \"en relación con nosotros\" (prágmata pròs hemâs, Crát. 386e1). La postulación de tà chrémata, que consideramos equivalente a tà prágmata pròs hemâs, disuelve la posibilidad de prágmata kath'hautá.",
+      "prefix": " no deberían atribuírsele a Protágoras.\n",
+      "suffix": "\nEn segundo lugar, es importante adverti",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "De la sentencia homo‑mensura y la primacía de la phantasia se extrae una conclusión ontológica anti‑ontológica: no hay prágmata kath' hautá sino únicamente prágmata pròs hemâs, es decir, las cosas no existen ‘en sí’ sino solo en relación con el hombre, con lo que la doctrina protagórica disuelve la posibilidad de verdades ‘en sí’ defendidas por la tradición parmenídea.",
+      "source_quote": "A partir de lo dicho hasta aquí es posible ofrecer algunas conclusiones relevantes para el estudio de la phantasía y la verdad en Protágoras. La primera de ellas, extraída con maestría por Platón a partir de la sentencia del homo-mensura y de la prioridad de la phantasía, es de carácter ontológico (o más bien anti-ontológico): no hay ninguna cosa que sea en sí, sino que todas las cosas son con relación al hombre. El viento en sí mismo, había sostenido Protágoras, no es frío ni no frío: no tiene sentido atribuirle propiedades al viento \"en sí mismo\", sino que a lo sumo podemos decir que es frío para ti y no frío para mí. La identificación entre ser y (a)parecer reduce todo ser a ser para alguien. En definitiva, junto con la exaltación de la dóxa, la doctrina de Protágoras disuelve un polo ontológico \"puro\", \"en sí\", que permita hablar de verdad en el sentido propiciado por la tradición metafísica iniciada por Parménides. En términos platónicos, Protágoras aniquila \"las cosas en sí (prágmata kath' hautá, Crát. 386e4) en favor de las cosas \"en relación con nosotros\" (prágmata pròs hemâs, Crát. 386e1). La postulación de tà chrémata, que consideramos equivalente a tà prágmata pròs hemâs, disuelve la posibilidad de prágmata kath'hautá."
+    },
+    {
+      "id": "29d59640-3b13-417d-a22b-3645f3c1c281",
+      "type": "concept",
+      "quote": "En segundo lugar, es importante advertir, una vez afirmada la ecuación entre dóxa y phantasía, la afrenta a la filosofía parmenídea implícita en el pensamiento de Protágoras: la oposición entre dóxa y alétheia constitutiva del pensamiento del eleata no sólo es anulada, sino que en su lugar se ofrece una unión necesaria entre ambas al afirmar que toda dóxa es verdadera.",
+      "prefix": " la posibilidad de prágmata kath'hautá.\n",
+      "suffix": "\nPor último, quisiéramos subrayar un ter",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Si se identifica dóxa con phantasia, la oposición parmenídea entre dóxa y alétheia queda anulada: Protágoras no solo niega la prioridad de la alétheia sino que implica que toda dóxa es verdadera, borrando la distinción epistemológica fundamental del eleatismo.",
+      "source_quote": "En segundo lugar, es importante advertir, una vez afirmada la ecuación entre dóxa y phantasía, la afrenta a la filosofía parmenídea implícita en el pensamiento de Protágoras: la oposición entre dóxa y alétheia constitutiva del pensamiento del eleata no sólo es anulada, sino que en su lugar se ofrece una unión necesaria entre ambas al afirmar que toda dóxa es verdadera."
+    },
+    {
+      "id": "f5545438-0806-4abb-9ba2-c9f514aa2fc9",
+      "type": "concept",
+      "quote": "Por último, quisiéramos subrayar un tercer punto, señalado también por Platón, que se sigue del anterior: la phantasía, al igual que la dóxa, deviene infalible, tal que su objeto no puede ser otro que lo que es. La posición de Protágoras, afirma Sócrates, conlleva que la aísthesis implica siempre un conocimiento de lo que es (tò ón) y es infalible (apseudés) (152c5-6). A partir del cuestionamiento realizado a la identificación trazada por Platón entre aísthesis y phantasía, reformularemos aquí la conclusión platónica en otros términos: la phantasía es siempre de lo que es y es infalible. Esta posición se sigue directamente de lo que Platón ha presentado como doctrina protagórica: lo que le (a)parece a una persona (en tanto verdadero) es de hecho verdadero, lo que equivale a postular al ser como su correlato necesario. Es muy",
+      "prefix": " al afirmar que toda dóxa es verdadera.\n",
+      "suffix": " \n9\nprobable que este haya sido el polém",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "El corolario platónico es que la phantasia (como la dóxa) resulta infalible y su objeto coincide con tò ón; reformulado críticamente, la doctrina protagórica implica que lo que a alguien le parece verdadero es efectivamente verdadero, de modo que el ser queda constituido como correlato necesario de la apariencia—una conclusión polémica derivada de la presentación platónica.",
+      "source_quote": "Por último, quisiéramos subrayar un tercer punto, señalado también por Platón, que se sigue del anterior: la phantasía, al igual que la dóxa, deviene infalible, tal que su objeto no puede ser otro que lo que es. La posición de Protágoras, afirma Sócrates, conlleva que la aísthesis implica siempre un conocimiento de lo que es (tò ón) y es infalible (apseudés) (152c5-6). A partir del cuestionamiento realizado a la identificación trazada por Platón entre aísthesis y phantasía, reformularemos aquí la conclusión platónica en otros términos: la phantasía es siempre de lo que es y es infalible. Esta posición se sigue directamente de lo que Platón ha presentado como doctrina protagórica: lo que le (a)parece a una persona (en tanto verdadero) es de hecho verdadero, lo que equivale a postular al ser como su correlato necesario. Es muy"
+    },
+    {
+      "id": "c59d392e-5229-433c-a9ed-4578eea8d432",
+      "type": "concept",
+      "quote": "probable que este haya sido el polémico punto de llegada del trabajo de Protágoras, cuyo nombre, recordemos, era \"Alétheia\".",
+      "prefix": " como su correlato necesario. Es muy \n9\n",
+      "suffix": "\nContinuamos con el pensamiento del sofi",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Es plausible, aunque polémico, que ese punto extremo —la infalibilidad de lo aparente— fuera la meta del pensamiento de Protágoras, interpretación que resuena con su sobrenombre tradicional «Alétheia», si bien debe considerarse como hipótesis interpretativa.",
+      "source_quote": "probable que este haya sido el polémico punto de llegada del trabajo de Protágoras, cuyo nombre, recordemos, era \"Alétheia\"."
+    },
+    {
+      "id": "f6ee5d24-8988-475d-b4f0-904008bde5c2",
+      "type": "concept",
+      "quote": "Continuamos con el pensamiento del sofista la clase que viene.",
+      "prefix": "uyo nombre, recordemos, era \"Alétheia\".\n",
+      "suffix": "\nBibliografía primaria (fuentes) de lect",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "La exposición del pensamiento del sofista se interrumpe y continuará en la siguiente clase.",
+      "source_quote": "Continuamos con el pensamiento del sofista la clase que viene."
+    },
+    {
+      "id": "6a3d9c62-7261-40ce-b8ea-1f9cdced3c8f",
+      "type": "concept",
+      "quote": "Selección de textos de preplatónicos. Sofistas: fragmentos y testimonios leídos en clase",
+      "prefix": "maria (fuentes) de lectura obligatoria:\n",
+      "suffix": "\nBibliografía secundaria de lectura obli",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Lectura obligatoria: selección de textos preplatónicos —fragmentos y testimonios de los sofistas trabajados en clase— como fuentes primarias.",
+      "source_quote": "Selección de textos de preplatónicos. Sofistas: fragmentos y testimonios leídos en clase"
+    },
+    {
+      "id": "0b84f6df-c35b-4de8-937f-004d51e29f3c",
+      "type": "concept",
+      "quote": "KERFERD, G., \"El relativismo sofístico\", Lecturas sobre Sofística, Buenos Aires, OPFyL, 2001, pp. 5-30;",
+      "prefix": "afía secundaria de lectura obligatoria:\n",
+      "suffix": "\nMaterial didáctico de circulación inter",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Lectura obligatoria: KERFERD, G., “El relativismo sofístico”, en Lecturas sobre Sofística (OPFyL, Buenos Aires, 2001), pp. 5–30; referencia puntual sobre el tema del relativismo en la sofística incluida en la bibliografía del curso.",
+      "source_quote": "KERFERD, G., \"El relativismo sofístico\", Lecturas sobre Sofística, Buenos Aires, OPFyL, 2001, pp. 5-30;"
+    },
+    {
+      "id": "a1d1b4dd-2810-47e3-8d7b-5d970ef16ddd",
+      "type": "concept",
+      "quote": "Material didáctico de circulación interna de Historia de la filosofía antigua, Facultad de Filosofía y Letras, Universidad de Buenos Aires.",
+      "prefix": "a, Buenos Aires, OPFyL, 2001, pp. 5-30;\n",
+      "suffix": "",
+      "created": "2026-09-11T17:05:18.572Z",
+      "updated": "2026-09-11T17:05:18.572Z",
+      "concept": "Lectura obligatoria: material didáctico de circulación interna de la cátedra de Historia de la filosofía antigua (Facultad de Filosofía y Letras, UBA), destinado a la enseñanza y uso exclusivo del curso.",
+      "source_quote": "Material didáctico de circulación interna de Historia de la filosofía antigua, Facultad de Filosofía y Letras, Universidad de Buenos Aires."
+    },
+    {
+      "id": "8b14d7e4-ed64-4203-96d4-6495d49dab08",
+      "type": "highlight",
+      "quote": "En esta clase abordaremos algunos pasajes del Teeteto, el diálogo platónico que constituye la fuente principal (y, se podría decir, casi exclusiva) del pensamiento epistemológico y ontológico de Protágoras que se encarna en la sentencia del hombre-medida.",
+      "prefix": "nión falsa]\nLa tesis de la homo-mensura\n",
+      "suffix": " Según nos transmite Platón, tal sentenc",
+      "created": "2026-09-12T16:24:42.239Z",
+      "updated": "2026-09-12T16:24:42.239Z"
+    },
+    {
+      "id": "baae36b6-644d-4c31-8f63-c64a8488e521",
+      "type": "highlight",
+      "quote": "En el proemio del poema de Parménides la diosa distingue claramente dos vías o caminos de investigación (DK28B2), que luego se revelarán como la vía de la verdad y la de las opiniones de los mortales.",
+      "prefix": "rotágoras remitiría polémicamente a él. ",
+      "suffix": " La verdad desempeña así un papel capita",
+      "created": "2026-09-12T16:26:23.414Z",
+      "updated": "2026-09-12T16:26:23.414Z"
+    },
+    {
+      "id": "a7cbe769-e844-4ec6-8394-6bf50be2c420",
+      "type": "highlight",
+      "quote": " El camino de la verdad no puede confundirse con el de la dóxa, que es aquel que siguen los mortales que nada saben, para quienes el ser y el no ser son considerados lo mismo y no lo mismo (DK28B6, 8-9).",
+      "prefix": "dad es la vía a transitar para lograrlo.",
+      "suffix": " Esta escisión entre verdad y dóxa acomp",
+      "created": "2026-09-12T16:26:56.326Z",
+      "updated": "2026-09-12T16:26:56.326Z"
+    },
+    {
+      "id": "680e2403-8d4b-4ebe-a5c1-bd3c0947a8b5",
+      "type": "highlight",
+      "quote": "En Parménides encontramos entonces tres elementos centrales para comprender en qué contexto y frente a qué doctrina se erige la posición protagórica: el ser (tò ón) como único objeto del verdadero pensar, la verdad entendida como el camino que devela el ser y la dóxa como el ámbito de la dualidad y el engaño.",
+      "prefix": "compromete la elección de los mortales. ",
+      "suffix": " Tales elementos, como veremos, operan e",
+      "created": "2026-09-12T16:27:57.837Z",
+      "updated": "2026-09-12T16:27:57.837Z"
+    },
+    {
+      "id": "27817414-8383-4273-86cc-5aba09b8fbc9",
+      "type": "highlight",
+      "quote": "\"El hombre (ánthropon) es medida (métron) de todas las cosas (pánton chremáton), de las que son en tanto que son (tôn mèn ónton hos ésti), de las que no son en tanto que no son (tôn dè mè ónton hos ouk éstin).\" (Teet 152a2-4)",
+      "prefix": "s Aires, Editorial Prometeo, 2009.\n2\n\n\n\n",
+      "suffix": "\nEs imposible pasar por alto ciertos pun",
+      "created": "2026-09-12T16:29:43.740Z",
+      "updated": "2026-09-12T16:29:43.740Z"
+    },
+    {
+      "id": "003a64bc-351e-401d-b217-0acf58b4d465",
+      "type": "comment",
+      "quote": "Protágoras I",
+      "prefix": " lunes 31/8/2026Prof. Pilar Spangenberg\n",
+      "suffix": " 1\nÍNDICE ANALÍTICO DE TEMAS\n[La tesis d",
+      "created": "2026-09-12T16:32:54.309Z",
+      "updated": "2026-09-12T16:32:54.309Z",
+      "comment": "Este texto entra de lleno en **Protágoras** y, más específicamente, en la tesis del **“hombre-medida”**. El problema central ya no es simplemente histórico, como en la introducción a la sofística, sino epistemológico y ontológico: **¿qué significa decir que el hombre es medida de todas las cosas? ¿Implica que cada percepción es verdadera? ¿Que toda opinión es verdadera? ¿Que no existe una realidad “en sí” independiente de cómo aparece a alguien?** \n\n# Protágoras I — explicación extensa y didáctica\n\n## 1. El punto de partida: Protágoras contra el trasfondo parmenídeo\n\nLa ficha empieza situando a Protágoras frente a Parménides. Esto es fundamental porque la tesis protagórica parece construirse justamente como una respuesta polémica a la separación parmenídea entre:\n\n* **alétheia** = verdad;\n* **dóxa** = opinión.\n\nEn Parménides, la verdad conduce al ser, mientras que la opinión pertenece al ámbito incierto de los mortales. Protágoras, en cambio, va a desarmar esa jerarquía. \n\nPodemos esquematizar:\n\n```text\nPARMÉNIDES\n\nVERDAD ------------------> SER\n   │\n   └── camino legítimo del pensamiento\n\nOPINIÓN -----------------> apariencia / engaño\n```\n\nProtágoras va hacia algo muy diferente:\n\n```text\nPROTÁGORAS\n\nPARECER / OPINIÓN\n        │\n        ▼\n     VERDAD\n```\n\nÉsta es una de las rupturas más radicales de toda la filosofía del siglo V.\n\n---\n\n# 2. La famosa tesis del hombre-medida\n\nPlatón atribuye a Protágoras la siguiente formulación:\n\n> “El hombre es medida de todas las cosas, de las que son en tanto que son y de las que no son en tanto que no son.”\n\n\n\nEn griego:\n\n> **ánthropos métron pánton chrēmátōn**\n\nLa dificultad está en que prácticamente cada palabra de la frase necesita interpretación.\n\nLa ficha analiza especialmente cuatro problemas:\n\n1. ¿Qué son las “cosas” (*chrémata*)?\n2. ¿Qué significa “hombre” (*ánthropos*)?\n3. ¿Qué significa el *hōs* (“como”, “en tanto”)?\n4. ¿Qué significa aquí el verbo “ser”?\n\n---\n\n# 3. ¿Qué son las chrémata?\n\nA primera vista, uno podría traducir:\n\n> “todas las cosas”.\n\nPero la ficha insiste en que *chrēmata* tiene un sentido más específico.\n\nProviene de un verbo relacionado con:\n\n> usar, tratar con, valerse de algo.\n\nPor eso no refiere simplemente a cualquier objeto abstractamente considerado, sino más bien a:\n\n> **las cosas en cuanto entran en relación con nosotros.**\n\n\n\nEsto es importantísimo.\n\nUna piedra considerada absolutamente en sí misma sería simplemente una piedra.\n\nPero cuando aparece como:\n\n* herramienta;\n* proyectil;\n* pisapapeles;\n* objeto decorativo;\n\nentra en una relación humana determinada.\n\nAhí se vuelve *chréma*.\n\nEntonces la palabra ya contiene implícitamente una relación:\n\n> **cosa ↔ sujeto humano.**\n\n---\n\n# 4. Por eso “hombre-medida” no significa simplemente “el ser humano decide arbitrariamente”\n\nNo conviene interpretar a Protágoras como:\n\n> “cada uno inventa la realidad como quiere”.\n\nLa idea es más sofisticada.\n\nLo que importa es que:\n\n> **las cosas aparecen siempre en relación con alguien.**\n\nNo tenemos acceso a:\n\n> cosa absolutamente en sí.\n\nTenemos:\n\n> cosa-para-un-sujeto.\n\n---\n\n# 5. El ejemplo del viento\n\nPlatón utiliza el ejemplo:\n\n> el mismo viento puede parecer frío a una persona y no frío a otra.\n\n\n\nSupongamos:\n\nJuan:\n\n> “El viento es frío.”\n\nSofía:\n\n> “El viento no es frío.”\n\nUna concepción objetivista buscaría responder:\n\n> ¿cuál de los dos tiene razón realmente?\n\nProtágoras, según esta lectura, respondería:\n\n> para Juan el viento es frío;\n> para Sofía no lo es.\n\nNo necesitamos declarar a uno falso.\n\n---\n\n# 6. La formulación decisiva: “para mí” y “para ti”\n\nPlatón resume el pensamiento protagórico:\n\n> las cosas son para mí como me parecen a mí, y para ti como te parecen a ti.\n\n\n\nÉsta es probablemente la formulación más clara de toda la doctrina.\n\nNo tenemos:\n\n```text\nOBJETO\n  │\n  ├── verdad objetiva única\n  ▼\nSUJETOS\n```\n\nsino:\n\n```text\nOBJETO\n  │\n  ├──── relación con A ────> aparece X\n  │\n  └──── relación con B ────> aparece Y\n```\n\nLa verdad queda ligada a esa relación.\n\n---\n\n# 7. ¿Quién es “el hombre”?\n\nLa segunda gran dificultad es *ánthropos*.\n\nPuede entenderse de varias maneras.\n\n### Sentido 1 — individuo\n\nEjemplo:\n\n> Juan siente frío.\n> Pedro siente calor.\n\nAquí cada individuo sería medida.\n\n### Sentido 2 — comunidad\n\nCuando hablamos de:\n\n* justo;\n* injusto;\n* piadoso;\n* conveniente;\n\nla medida puede ser una **pólis**.\n\nPor ejemplo:\n\n> una ley puede ser justa para Atenas según las normas de Atenas.\n\n### Sentido 3 — humanidad como especie\n\nTambién se ha propuesto interpretar “hombre” genéricamente:\n\n> la especie humana.\n\nPero la ficha considera menos convincente esta interpretación como explicación general. \n\n---\n\n# 8. La interpretación más flexible\n\nLa ficha propone una solución elegante:\n\n> quién funciona como “medida” depende del tipo de asunto.\n\nPor ejemplo:\n\n| Tipo de asunto      | Medida            |\n| ------------------- | ----------------- |\n| sensación térmica   | individuo         |\n| gusto               | individuo         |\n| justicia política   | comunidad         |\n| norma               | pólis             |\n| valoración práctica | individuo o grupo |\n\nEs decir:\n\n> no hay una única medida universal.\n\nLa medida depende de la relación concreta.\n\n---\n\n# 9. Esto ya introduce relativismo\n\nEl término clave es:\n\n> **relación**.\n\nAlgo no es simplemente:\n\n> X.\n\nEs:\n\n> X **para alguien**.\n\nPor eso la doctrina suele interpretarse como una forma de **relativismo**.\n\nPero cuidado:\n\nrelativismo aquí no significa necesariamente:\n\n> “todo da lo mismo”.\n\nSignifica:\n\n> **la verdad de ciertos predicados depende del sujeto o comunidad respecto de los cuales se predican.**\n\n---\n\n# 10. ¿Qué significa el verbo “ser”?\n\nEste es uno de los apartados más técnicos de la ficha.\n\nEl griego *eînai* / *esti* puede tener varios sentidos:\n\n1. **existencial** → “X existe”;\n2. **predicativo** → “X es frío”;\n3. **veritativo** → “es verdad que X”.\n\nLa ficha considera que en Protágoras probablemente no está en juego principalmente la existencia de las cosas.\n\n\n\nEs decir, Protágoras no estaría diciendo simplemente:\n\n> “si yo pienso que una mesa existe, existe”.\n\nMás bien:\n\n> “si algo me aparece como frío, es verdadero para mí que es frío”.\n\nPor eso cobra importancia el sentido **veritativo/predicativo**.\n\n---\n\n# 11. Entonces: no se relativiza tanto la existencia como el modo de ser\n\nEsto es importantísimo.\n\nNo tenemos necesariamente:\n\n> “el viento existe para mí y no existe para ti”.\n\nTenemos:\n\n> “el viento es frío para mí y no frío para ti”.\n\nEs decir:\n\n> **lo relativo es cómo la cosa se presenta.**\n\nLa ficha sostiene que los ejemplos platónicos apuntan justamente al **modo en que las cosas aparecen**, más que a su existencia desnuda. \n\n---\n\n# 12. La formulación interpretativa de la ficha\n\nLa ficha propone reconstruir la sentencia aproximadamente así:\n\n> el hombre es medida de todas las cosas o asuntos que le conciernen, de aquello que es X en tanto es X y de aquello que no es X en tanto no es X.\n\n\n\nParece abstracto, pero significa algo bastante concreto.\n\nEjemplo:\n\n> el viento es frío **para mí**.\n\nEntonces:\n\n> mi parecer funciona como medida de la verdad de “el viento es frío para mí”.\n\n---\n\n# 13. El concepto clave: phantasía\n\nAhora llegamos al corazón conceptual de la ficha.\n\nPlatón usa el verbo:\n\n> **phaínetai**\n\nque significa:\n\n> aparece / parece.\n\nDe ahí:\n\n> **phantasía**.\n\n\n\nLa ficha propone traducirlo gráficamente como:\n\n> **(a)parecer**\n\npara mantener las dos dimensiones.\n\n¿Por qué?\n\nPorque *phantasía* implica simultáneamente:\n\n1. algo **aparece**;\n2. algo **le parece** a alguien.\n\n---\n\n# 14. La estructura bipolar del aparecer\n\nNo hay apariencia sin:\n\n* algo que aparece;\n* alguien ante quien aparece.\n\nEntonces:\n\n```text\nOBJETO\n  │\n  │ aparece\n  ▼\nSUJETO\n  │\n  ▼\nPARECER\n```\n\nPero es mejor pensarlo como relación:\n\n```text\nOBJETO  <------->  SUJETO\n          │\n          ▼\n      PHANTASÍA\n```\n\nLa *phantasía* no pertenece exclusivamente al objeto ni exclusivamente al sujeto.\n\nEs un **acontecimiento relacional**.\n\n---\n\n# 15. Heidegger y la bidireccionalidad\n\nLa ficha utiliza una interpretación de Heidegger para expresar esto:\n\nla *phantasía* es la aparición de algo para un hombre que está presente ante aquello que aparece.\n\n\n\nLo importante no es memorizar la frase de Heidegger, sino entender:\n\n> **el aparecer necesita ambos polos.**\n\nSin sujeto:\n\n> no hay “aparecer para”.\n\nSin algo que aparezca:\n\n> no hay contenido del parecer.\n\n---\n\n# 16. Phantasía y dóxa\n\nAhora aparece otra identificación fundamental:\n\n> **phantasía ≈ dóxa**\n\nes decir:\n\n> parecer ≈ opinión.\n\nAristóteles transmite que para Protágoras:\n\n> lo que aparece y lo que se cree es verdadero.\n\nPlatón también vincula:\n\n* *phaínetai*;\n* *doxázei*.\n\n\n\nPor eso el sistema empieza a quedar así:\n\n```text\nAPARECER\n   ≈\nPARECER\n   ≈\nOPINIÓN\n   ≈\nVERDAD PARA EL SUJETO\n```\n\nY esto es devastador para Parménides.\n\n---\n\n# 17. Parménides vs Protágoras\n\nPodemos verlo con una tabla:\n\n| Parménides               | Protágoras                               |\n| ------------------------ | ---------------------------------------- |\n| verdad ≠ opinión         | opinión y verdad se aproximan            |\n| el ser es independiente  | el ser aparece en relación               |\n| la dóxa puede engañar    | la dóxa es verdadera para quien la tiene |\n| hay vía objetiva del ser | no hay criterio externo al parecer       |\n\nEsto explica por qué la ficha presenta la posición protagórica como una afrenta directa al eleatismo.\n\n---\n\n# 18. El caso del hombre sentado\n\nLa ficha cita un testimonio muy interesante:\n\n> para quien está presente aparezco sentado;\n> para quien está ausente no aparezco sentado;\n> no es evidente si estoy o no sentado.\n\n\n\nEl objetivo del ejemplo es radical.\n\nNo hay un criterio completamente externo al aparecer que determine:\n\n> “esta apariencia es la verdadera y aquella la falsa”.\n\nEsto anticipa la tesis:\n\n> **el parecer mismo ocupa el lugar del criterio.**\n\n---\n\n# 19. ¿Y la percepción? Aísthesis\n\nAquí aparece un problema interpretativo importantísimo.\n\nEn el *Teeteto*, Teeteto afirma:\n\n> conocimiento = percepción.\n\nPlatón conecta esta tesis con Protágoras.\n\nEntonces parecería:\n\n> Protágoras dice que todo conocimiento es percepción.\n\nPero la ficha cuestiona fuertemente esa identificación.\n\n\n\n---\n\n# 20. Aísthesis no significa exactamente nuestra “sensación”\n\nEl término griego *aísthesis* es más amplio que nuestro uso moderno de “sensación”.\n\nPuede incluir:\n\n* vista;\n* oído;\n* gusto;\n* frío;\n* calor;\n* placer;\n* dolor;\n* deseo;\n* temor.\n\n\n\nPor eso no debemos imaginarla como:\n\n> estímulo físico elemental.\n\nPuede tener una dimensión más rica de experiencia.\n\n---\n\n# 21. Pero phantasía es todavía más amplia\n\nÉste es uno de los puntos centrales de la ficha.\n\nPlatón intenta acercar:\n\n> *aísthesis* = *phantasía*.\n\nPero la ficha sostiene que **phantasía tiene un alcance mayor**.\n\nPorque puedo tener:\n\n* pareceres políticos;\n* pareceres éticos;\n* opiniones filosóficas;\n* juicios;\n\nque no son simples percepciones sensibles.\n\n\n\nEntonces:\n\n```text\nAÍSTHESIS\n   ⊂\nPHANTASÍA\n```\n\naproximadamente.\n\nNo toda *phantasía* es percepción sensible.\n\n---\n\n# 22. Por eso Teeteto y Protágoras no dicen exactamente lo mismo\n\nLa ficha distingue:\n\n### Teeteto\n\n> conocimiento = percepción.\n\n### Protágoras\n\n> el hombre es medida;\n> el parecer/opinión es verdadero para quien lo tiene.\n\nEsto es más amplio.\n\n\n\nAsí que:\n\n> Teeteto → puede conducir al hombre-medida.\n\nPero:\n\n> hombre-medida ≠ necesariamente “todo conocimiento es percepción”.\n\nÉsta es una distinción muy importante.\n\n---\n\n# 23. Platón realiza dos operaciones\n\nLa ficha acusa a Platón, por decirlo así, de hacer dos movimientos interpretativos.\n\nPrimero:\n\n> restringe *aísthesis* hasta convertirla en mera sensación.\n\nSegundo:\n\n> amplía el protagorismo desde percepción hacia todo parecer/opinión.\n\n\n\nEl resultado es que Platón puede construir una versión de Protágoras que necesita para discutir en el *Teeteto*.\n\nPero no necesariamente esa versión coincide perfectamente con el Protágoras histórico.\n\n---\n\n# 24. El problema de la opinión falsa\n\nAhora entramos en una de las consecuencias más fuertes.\n\nSi:\n\n> lo que me parece es verdadero para mí,\n\nentonces:\n\n> **¿cómo puede haber una opinión falsa?**\n\nÉste es el gran problema final de la ficha.\n\n---\n\n# 25. El caso del sueño\n\nPlatón plantea:\n\n> ¿qué pasa cuando sueño?\n\nMientras estoy soñando, el sueño me parece real.\n\nEjemplo:\n\nEstoy soñando que estoy en París.\n\nDentro del sueño:\n\n> no digo “esto parece un sueño”.\n\nLo experimento como:\n\n> realidad.\n\n\n\nCuando despierto digo:\n\n> era falso.\n\nPero el problema filosófico es:\n\n> ¿qué criterio absolutamente seguro tengo ahora para demostrar que no estoy soñando?\n\n---\n\n# 26. Éste es el famoso problema escéptico del sueño\n\nLa estructura es:\n\n```text\nDESPIERTO\n\"esto es real\"\n```\n\npero:\n\n```text\nSOÑANDO\n\"esto es real\"\n```\n\nDesde cada estado:\n\n> la experiencia presente se impone como verdadera.\n\nEntonces no parece haber un criterio interno inmediato que garantice:\n\n> “este estado sí es definitivamente real”.\n\nLa ficha señala que este argumento tendrá una enorme fortuna posterior. \n\nY efectivamente recuerda mucho al problema que siglos después aparecerá con Descartes.\n\n---\n\n# 27. Pero atención: la ficha no dice que sueño y vigilia sean indistinguibles en la práctica\n\nEl punto es más preciso.\n\nPodemos distinguir sueño y vigilia.\n\nLo problemático es:\n\n> **encontrar una garantía última, absoluta y externa de realidad.**\n\nEso es distinto.\n\n---\n\n# 28. El caso de la enfermedad\n\nOtro ejemplo:\n\nUn vino sabe:\n\n* dulce al sano;\n* amargo al enfermo.\n\n¿Quién percibe correctamente?\n\nUna respuesta habitual:\n\n> el sano.\n\nPero la reconstrucción protagórica diría:\n\n> para el sano es dulce;\n> para el enfermo es amargo.\n\nAmbos fenómenos son reales en relación con cada sujeto.\n\n\n\n---\n\n# 29. La explicación causal de Platón\n\nPlatón introduce una teoría bastante sofisticada.\n\nLa percepción surge de una interacción entre:\n\n* sujeto;\n* objeto.\n\nEntonces:\n\n```text\nvino + sujeto sano\n       ↓\n    dulzor\n```\n\npero:\n\n```text\nvino + sujeto enfermo\n       ↓\n   amargor\n```\n\nEl sujeto cambió.\n\nPor tanto, la relación produce otro fenómeno.\n\n---\n\n# 30. Ninguna percepción existe “en el vacío”\n\nPara que exista percepción necesitamos:\n\n> algo percibido + alguien que percibe.\n\nLa ficha subraya esto:\n\n> no puede haber dulzura sin ser dulce para alguien.\n\n\n\nAsí:\n\n```text\nOBJETO + SUJETO = EXPERIENCIA\n```\n\nNo hay propiedad fenoménica completamente separada de la relación.\n\n---\n\n# 31. Pero sueño y enfermedad no son casos iguales\n\nLa ficha hace una crítica importante a Platón.\n\nEn enfermedad:\n\n> existe un objeto actual, por ejemplo el vino.\n\nEn sueño:\n\n> no necesariamente hay un objeto externo actual correspondiente.\n\nEntonces no podemos explicar ambos casos exactamente mediante la misma teoría causal.\n\n\n\nEsto refuerza la distinción:\n\n> *aísthesis* ≠ *phantasía*.\n\nLa *phantasía* puede darse incluso sin un objeto perceptivo presente.\n\n---\n\n# 32. La gran consecuencia ontológica\n\nLlegamos al punto filosóficamente más profundo de toda la ficha.\n\nProtágoras estaría sosteniendo:\n\n> **no hay cosas en sí.**\n\nHay:\n\n> cosas en relación con alguien.\n\n\n\nEl viento no sería:\n\n> frío en sí.\n\nNi:\n\n> caliente en sí.\n\nSería:\n\n> frío para Juan;\n> caliente para Pedro.\n\n---\n\n# 33. Ontología relacional\n\nEsto puede expresarse así.\n\nLa ontología tradicional quiere:\n\n```text\nCOSA EN SÍ\n   │\n   ▼\npropiedades\n```\n\nProtágoras introduce:\n\n```text\nCOSA\n │\n ├── respecto de A → X\n │\n ├── respecto de B → Y\n │\n └── respecto de C → Z\n```\n\nPor eso la ficha habla incluso de una consecuencia:\n\n> **anti-ontológica**.\n\nNo porque Protágoras diga que no hay nada.\n\nSino porque disuelve la idea de un:\n\n> ser puro independiente de toda relación.\n\n---\n\n# 34. “Ser” se convierte en “ser para”\n\nÉsta es probablemente la fórmula más importante para memorizar:\n\n> **ser = ser para alguien.**\n\nNo tenemos:\n\n> X es frío.\n\nTenemos:\n\n> X es frío para A.\n\nEsto destruye, desde la perspectiva platónica, la noción de:\n\n> *prágmata kath' hautá*\n\n“cosas en sí mismas”.\n\nY las reemplaza por:\n\n> cosas en relación con nosotros.\n\n\n\n---\n\n# 35. Primera gran conclusión: relativismo ontológico\n\nPor eso podemos hablar de:\n\n> **relativismo ontológico**.\n\nNo existe un modo de ser totalmente independiente del polo respecto del cual algo aparece.\n\nPero es importante formularlo bien.\n\nNo:\n\n> “las cosas no existen”.\n\nSí:\n\n> “no podemos atribuirles determinadas propiedades independientemente de toda relación”.\n\n---\n\n# 36. Segunda gran conclusión: dóxa y alétheia dejan de oponerse\n\nEn Parménides:\n\n```text\nALÉTHEIA\n   ≠\nDÓXA\n```\n\nEn Protágoras:\n\n```text\nDÓXA\n   → verdadera\n```\n\nLa ficha dice que la oposición parmenídea queda anulada.\n\n\n\nÉsta es una ruptura enorme.\n\nLa opinión ya no es simplemente un nivel inferior que debe ser superado por la verdad.\n\nLa verdad se da **en el parecer mismo**.\n\n---\n\n# 37. Tercera conclusión: la phantasía es infalible\n\nSi:\n\n> lo que aparece a alguien es verdadero para ese alguien,\n\nentonces:\n\n> **la phantasía no puede ser falsa.**\n\nLa ficha formula:\n\n> la *phantasía* es siempre de lo que es y es infalible.\n\n\n\nNo significa:\n\n> “cada persona posee una descripción universalmente correcta del universo”.\n\nSignifica:\n\n> su aparecer no puede ser declarado falso desde un punto de vista externo absoluto.\n\n---\n\n# 38. ¿Por qué entonces no puedo decir “estás equivocado”?\n\nÉsta es una consecuencia complicada.\n\nSupongamos:\n\nJuan:\n\n> “Este vino es dulce.”\n\nPedro:\n\n> “Este vino es amargo.”\n\nDesde el esquema protagórico:\n\nJuan no está equivocado respecto de:\n\n> cómo el vino es para Juan.\n\nPedro tampoco está equivocado respecto de:\n\n> cómo el vino es para Pedro.\n\nEntonces no tenemos:\n\n> verdadero vs falso.\n\nTenemos:\n\n> una relación vs otra relación.\n\n---\n\n# 39. ¿Y en política?\n\nAhora la cuestión se vuelve mucho más importante.\n\nEjemplo:\n\nAtenas dice:\n\n> esta ley es justa.\n\nEsparta dice:\n\n> esta ley es injusta.\n\nSi la ciudad es medida de justicia:\n\n> cada norma puede ser justa para la comunidad que la sostiene.\n\nÉsta es la dimensión ético-política que la ficha considera central para Protágoras. \n\nPor eso el hombre-medida no es una teoría simplemente sobre:\n\n> frío y calor.\n\nEl ejemplo perceptivo sirve para ilustrar una tesis mucho más amplia.\n\n---\n\n# 40. El verdadero interés de Protágoras parece político\n\nLa ficha dice algo fundamental:\n\naunque la percepción sea el ejemplo paradigmático, probablemente **no era el ámbito principal de interés de Protágoras**.\n\nSu doctrina parece dirigirse especialmente hacia:\n\n* justo/injusto;\n* conveniente/inconveniente;\n* virtud;\n* política.\n\n\n\nEso conecta perfectamente con la ficha anterior:\n\n> Protágoras como maestro de *areté politiké*.\n\n---\n\n# 41. El problema que queda abierto\n\nSi toda opinión es verdadera:\n\n> ¿por qué escuchar al sabio?\n\n¿Por qué pagarle a Protágoras?\n\n¿Por qué alguien sería mejor consejero?\n\nSi:\n\n> mi opinión es verdadera\n\ny:\n\n> la de Protágoras también,\n\n¿qué ventaja tiene Protágoras?\n\nEste problema no queda desarrollado completamente en esta ficha, pero es la gran dificultad que se abre para la continuación.\n\nLa salida protagórica será distinguir probablemente entre:\n\n> opiniones verdaderas\n\ny\n\n> opiniones mejores / más útiles / más convenientes.\n\nEs decir:\n\n> la oposición deja de ser verdadero/falso y pasa a ser mejor/peor.\n\nPero eso pertenece al desarrollo posterior.\n\n---\n\n# 42. El movimiento completo de la ficha\n\nPodemos reconstruirlo así:\n\n## Paso 1\n\nParménides separa:\n\n> verdad / opinión.\n\n↓\n\n## Paso 2\n\nProtágoras afirma:\n\n> hombre = medida.\n\n↓\n\n## Paso 3\n\nEso significa:\n\n> las cosas son como aparecen para alguien.\n\n↓\n\n## Paso 4\n\nEl aparecer se conceptualiza como:\n\n> *phantasía*.\n\n↓\n\n## Paso 5\n\nLa *phantasía* se relaciona con:\n\n> *dóxa*.\n\n↓\n\n## Paso 6\n\nSi el parecer determina la verdad:\n\n> toda opinión es verdadera para quien la tiene.\n\n↓\n\n## Paso 7\n\nEntonces desaparece un criterio externo absoluto.\n\n↓\n\n## Paso 8\n\nNo tiene sentido hablar de:\n\n> propiedad en sí.\n\n↓\n\n## Paso 9\n\nTenemos:\n\n> ser para alguien.\n\n↓\n\n## Resultado\n\n> relativismo + imposibilidad de la opinión falsa.\n\n---\n\n# 43. Cuadro de conceptos fundamentales\n\n| Concepto      | Significado en la ficha                                    |\n| ------------- | ---------------------------------------------------------- |\n| *ánthropos*   | hombre, individuo o comunidad según el caso                |\n| *métron*      | medida, criterio                                           |\n| *chrémata*    | cosas/asuntos en relación con el hombre                    |\n| *aísthesis*   | percepción en sentido amplio                               |\n| *phantasía*   | aparecer/parecer                                           |\n| *dóxa*        | opinión                                                    |\n| *alétheia*    | verdad                                                     |\n| *phaínetai*   | aparece / parece                                           |\n| hombre-medida | la medida del ser/verdad está en relación con el sujeto    |\n| relativismo   | X es de determinada manera para alguien                    |\n| infalibilidad | el parecer presente no puede ser falso para quien lo tiene |\n\n---\n\n# 44. Protágoras vs Demócrito\n\nEsta comparación te conviene mucho porque venís de la ficha anterior.\n\n## Demócrito\n\nDice aproximadamente:\n\n> las apariencias son relativas.\n\nPero debajo existe una realidad objetiva:\n\n> átomos + vacío.\n\nEntonces:\n\n```text\nAPARIENCIA\n   ↓\nrelativa\n\nREALIDAD\n   ↓\nátomos + vacío\n```\n\n## Protágoras\n\nDa un paso mucho más radical.\n\nNo conserva claramente un nivel objetivo independiente detrás de las apariencias.\n\nTenemos:\n\n```text\nAPARECER\n   =\nSER PARA ALGUIEN\n```\n\nLa ficha anterior justamente preparaba esta diferencia.\n\n---\n\n# 45. Demócrito puede decir “en realidad…”\n\nDemócrito:\n\n> por convención dulce;\n> en realidad átomos y vacío.\n\nProtágoras, según esta lectura, no tendría ese mismo recurso.\n\nNo puede decir:\n\n> parece frío, pero en realidad no es frío.\n\nPorque preguntar:\n\n> “¿qué es el viento en realidad independientemente de todo sujeto?”\n\npierde sentido dentro del planteo.\n\n---\n\n# 46. Parménides, Demócrito y Protágoras\n\nEsta comparación es excelente para entender la secuencia del curso:\n\n| Autor      | Verdad            | Opinión                    | Realidad   |\n| ---------- | ----------------- | -------------------------- | ---------- |\n| Parménides | acceso al ser     | vía inferior               | ser uno    |\n| Demócrito  | átomos y vacío    | fenómenos relativos        | objetiva   |\n| Protágoras | ligada al parecer | verdadera para quien opina | relacional |\n\nMuy esquemáticamente:\n\n```text\nPARMÉNIDES\nverdad > opinión\n\nDEMÓCRITO\nrealidad objetiva > apariencia\n\nPROTÁGORAS\napariencia / opinión → verdad relativa\n```\n\n---\n\n# 47. Lo más importante para un parcial\n\nSi te preguntan:\n\n> **Explique la tesis del hombre-medida.**\n\nNo conviene responder solamente:\n\n> “Protágoras dice que todo es relativo.”\n\nEso es demasiado vago.\n\nUna respuesta buena debería decir:\n\n> La sentencia del hombre-medida establece que el sujeto, individual o colectivo según el asunto, funciona como medida de aquello que le concierne. Los ejemplos platónicos muestran que no se trata principalmente de decidir si las cosas existen o no, sino del modo en que son o aparecen para alguien. La noción central es la *phantasía*, entendida como aparecer/parecer, que presupone una relación entre algo que aparece y el sujeto para quien aparece. De allí surge una concepción relacional del ser: algo no es simplemente frío o caliente en sí mismo, sino frío para uno y caliente para otro. Al identificarse la *phantasía* con la *dóxa* y considerarse verdadero todo parecer, desaparece la oposición parmenídea entre opinión y verdad y se vuelve problemática la posibilidad misma de la opinión falsa.\n\nEse párrafo sintetiza prácticamente toda la ficha. \n\n---\n\n# 48. Posible pregunta: “¿Protágoras sostiene que conocimiento = percepción?”\n\nLa respuesta correcta sería:\n\n> **No necesariamente.**\n\nPlatón vincula la definición de Teeteto:\n\n> *epistéme = aísthesis*\n\ncon Protágoras.\n\nPero la ficha insiste en que la doctrina protagórica es más amplia.\n\nLa *phantasía* puede abarcar:\n\n* percepción;\n* opinión;\n* juicio político;\n* valoración ética.\n\nPor tanto:\n\n> reducir Protágoras a sensualismo o percepcionismo sería excesivo.\n\n\n\n---\n\n# 49. Posible pregunta: “¿Qué diferencia hay entre aísthesis y phantasía?”\n\n### Aísthesis\n\n> percepción o experiencia sensible, aunque en griego antiguo pueda tener un sentido amplio.\n\n### Phantasía\n\n> aparecer/parecer en general.\n\nEntonces:\n\n> toda percepción puede implicar un parecer;\n\npero:\n\n> no todo parecer tiene que ser una percepción sensible.\n\nPor ejemplo:\n\n> “esta ley es justa”\n\nes una *dóxa/phantasía* política, no una sensación visual o táctil.\n\n---\n\n# 50. Posible pregunta: “¿Por qué la opinión falsa es imposible?”\n\nEl razonamiento sería:\n\n1. toda opinión es un parecer;\n2. el parecer expresa cómo algo es para ese sujeto;\n3. el sujeto es medida;\n4. por tanto, aquello que le parece es verdadero para él;\n5. entonces no puede haber una opinión falsa en el sentido absoluto.\n\nEjemplo:\n\nSi el vino me sabe amargo:\n\n> “el vino es amargo para mí”\n\nes verdadero.\n\nNo importa que a vos te sepa dulce.\n\n---\n\n# 51. Posible pregunta: “¿Qué función cumple el sueño?”\n\nEl sueño sirve para cuestionar la existencia de un criterio absoluto de verdad.\n\nMientras sueño:\n\n> mis experiencias se presentan como reales.\n\nCuando estoy despierto:\n\n> las experiencias de vigilia también.\n\nPor eso:\n\n> desde la experiencia presente no disponemos automáticamente de una garantía absoluta que permita declarar un parecer verdadero y otro falso.\n\n\n\n---\n\n# 52. Mapa conceptual final\n\n```text\n                    PROTÁGORAS\n                        │\n                        ▼\n               HOMBRE = MEDIDA\n                        │\n          ┌─────────────┴─────────────┐\n          ▼                           ▼\n      INDIVIDUO                    COMUNIDAD\n    percepción                    política\n          │                           │\n          └─────────────┬─────────────┘\n                        ▼\n                    CHRÉMATA\n           cosas en relación con nosotros\n                        │\n                        ▼\n                    PHANTASÍA\n                 aparecer / parecer\n                        │\n           ┌────────────┴────────────┐\n           ▼                         ▼\n       AÍSTHESIS                   DÓXA\n      percepción                 opinión\n           │                         │\n           └────────────┬────────────┘\n                        ▼\n                    VERDAD\n                        │\n                        ▼\n             “verdad para alguien”\n                        │\n                        ▼\n                 SER = SER PARA\n                        │\n                        ▼\n          no hay propiedades “en sí”\n                        │\n                        ▼\n              RELATIVISMO\n                        │\n                        ▼\n          IMPOSIBILIDAD DE DÓXA FALSA\n```\n\n# 53. Si tuvieras que recordar sólo seis cosas\n\n1. **“Hombre-medida” no significa simplemente subjetivismo caprichoso, sino que las cosas son siempre en relación con un sujeto o comunidad.**\n2. **El ejemplo del viento muestra que algo puede ser frío para uno y no frío para otro sin que una de las experiencias deba declararse falsa.**\n3. **La noción central es *phantasía*: aparecer y parecer al mismo tiempo.**\n4. **La *phantasía* es más amplia que la mera percepción sensible y puede incluir opiniones éticas y políticas.**\n5. **Protágoras rompe con Parménides porque la *dóxa* deja de estar enfrentada a la verdad: el parecer es verdadero para quien lo tiene.**\n6. **La consecuencia radical es que ya no hablamos fácilmente de cosas “en sí”, sino de cosas “para alguien”; por eso la opinión falsa se vuelve problemática.**\n\nLa idea más profunda del texto es ésta: **Protágoras desplaza el centro de gravedad de la filosofía desde un ser independiente que debe ser descubierto hacia la relación entre lo que aparece y aquel para quien aparece.** Por eso su pensamiento afecta simultáneamente la teoría del conocimiento, la ontología, la noción de verdad y, finalmente, la política.\n"
+    },
+    {
+      "id": "d9f533d0-25a7-41fb-8210-6bfa6d4cc342",
+      "type": "highlight",
+      "quote": "una piedra no sería chréma hasta tanto un hombre no lo use para darle un piedrazo en la cabeza a otro o lo use para abrir una nuez. Cuando pasa a integrar el plexo de los objetos con los que lidia el hombre, se convierte en chréma.",
+      "prefix": "nyi, resulta prácticamente tautológico: ",
+      "suffix": " A pesar del sentido amplio que asume el",
+      "created": "2026-09-12T16:34:18.589Z",
+      "updated": "2026-09-12T16:34:18.589Z"
+    },
+    {
+      "id": "8a0650e6-4e18-4723-8a50-942442cb38d9",
+      "type": "highlight",
+      "quote": ". A pesar del sentido amplio que asume el término desde esta perspectiva, en la medida en que todas las cosas que constituyen nuestro entorno son chrémata, es comprensible que el acento haya sido puesto por Protágoras en el ámbito de la percepción, la cual resulta paradigmática con respecto a la imposibilidad de encontrar un criterio objetivo para medir la corrección o incorrección del parecer a ella ligado. ",
+      "prefix": " lidia el hombre, se convierte en chréma",
+      "suffix": "Nadie discutiría, en efecto, el juicio \"",
+      "created": "2026-09-12T16:34:35.706Z",
+      "updated": "2026-09-12T16:34:35.706Z"
+    },
+    {
+      "id": "d219ecfb-dee2-4a61-b4d6-bc617677c213",
+      "type": "highlight",
+      "quote": "Al partir en el Teeteto de una identificación entre conocimiento y percepción, Platón parece interpretar al\n\n3\n\n\n\nhombre al que se refería Protágoras como individuo (tú percibes el viento cálido y yo percibo el viento frío).",
+      "prefix": "tarlo en sentido genérico o individual. ",
+      "suffix": " Como más adelante, sin embargo, Sócrate",
+      "created": "2026-09-12T16:36:51.523Z",
+      "updated": "2026-09-12T16:36:51.523Z"
+    },
+    {
+      "id": "1f6ed87e-4f75-4e08-a269-8e3a02d213fe",
+      "type": "comment",
+      "quote": "Platón parece interpretar al\n\n3\n\n\n\nhombre al que se refería Protágoras como individuo (tú percibes el viento cálido y yo percibo el viento frío). Como más adelante, sin embargo, Sócrates señala que sobre la base de la doctrina protagórica se podría establecer como medida al cerdo (Teet. 161c5), se ha interpretado que análogamente podría tomar al hombre en sentido genérico.2 Por último, en la \"apología\" que Sócrates hace de Protágoras, parece interpretarlo políticamente, i.e. con referencia a un determinado grupo humano que conforma una pólis, al afirmar que es ésta la legítima medida de lo justo e injusto (Teet. 167c4-5), de modo que este podría ser un tercer sentido que alude a una cierta comunidad de hombres. Tal diversidad de sentidos de ánthropos no representa, sin embargo, ningún problema, si interpretamos chrémata como aquellos asuntos que nos conciernen, porque en cada caso 'hombre' significará el correlato subjetivo frente al cual algo asume su carácter de chréma. Se tratará, pues, de una suerte de función en la cual la cosa en cuestión determinará cuál es la medida: mientras que en algunos casos podría hacer referencia a un hombre individual .-p.e. en el contexto de la percepción-, en otros se referiría a un sujeto colectivo, esto es, a los hombres que conforman esta ciudad particular. Con respecto a tomar \"hombre\" en sentido genérico, y en oposición al cerdo o al cinocéfalo al que refiere Platón en Teet. 161c5, en cambio, no parece del todo lícito si se toma en cuenta otro fragmento del sofista que establece que \"acerca de cualquier asunto es posible ofrecer dos lógoi contradictorios\" –contradicción que no afecta al hombre como especie–. Por otro lado, 'cerdo' guarda**,** a nuestro juicio, la misma ambigüedad que el término 'hombre*', pudiendo asumir un sentido genérico o individual. La pregunta socrática sería,* pues**,** por qué cada hombre es medida en tanto sujeto de percepción y no lo es cada cerdo. Si esto es así, habría que descartar la posibilidad de que \"todos los hombres\" conformen a priori una medida única respecto de algún asunto particular. Si así fuera, sería puramente azaroso ya que, según el fragmento recién citado, no hay ningún asunto que de suyo sea incontrovertible.",
+      "prefix": "cación entre conocimiento y percepción, ",
+      "suffix": "\n\nc. En tercer lugar, es necesario aclar",
+      "created": "2026-09-12T16:39:55.727Z",
+      "updated": "2026-09-12T16:39:55.727Z",
+      "comment": "El problema es **qué significa “hombre” (ánthropos)** en la famosa frase de Protágoras:\n\n> **“El hombre es la medida de todas las cosas.”**\n\nEl texto dice que Platón parece interpretar “hombre” de **tres maneras posibles**:\n\n1. **El individuo** → cada persona es medida de lo que experimenta.\n   Ejemplo: el mismo viento **a mí me parece frío y a vos caliente**. No habría un “frío en sí” independiente de nosotros.\n\n2. **Una comunidad o pólis** → una sociedad puede ser la medida de cuestiones políticas y morales.\n   Ejemplo: algo puede ser considerado **justo en Atenas** e injusto en otra ciudad. Cada comunidad establece qué cuenta como justo.\n\n3. **La especie humana en general** → “el ser humano” frente a otros animales.\n   Esta interpretación es la que el autor considera **problemática**.\n\n### ¿Por qué rechaza la tercera?\n\nPorque Protágoras también sostiene que:\n\n> **“Sobre cualquier asunto pueden darse dos lógoi (discursos/argumentos) opuestos.”**\n\nEntonces los seres humanos **no forman necesariamente una única medida colectiva**. Pueden estar en desacuerdo sobre cualquier asunto.\n\nPor eso, la mejor lectura sería:\n\n**“Hombre” no significa siempre lo mismo. Depende del asunto del que estemos hablando.**\n\n* Percepción → la medida puede ser **el individuo**.\n* Justicia/política → la medida puede ser **la comunidad**.\n* Pero no hay razón para decir que **“la humanidad entera”** constituye una única medida.\n\n### En una fórmula\n\n**Algo no es X “en sí mismo”, sino que es X en relación con alguien que funciona como medida.**\n\nPor ejemplo:\n\n**viento → individuo → “frío”**\n**ley → pólis → “justa”**\n\nEse “alguien” puede cambiar según el tipo de *chréma* (el asunto/cosa que nos concierne).\n"
+    },
+    {
+      "id": "61fbb42b-7048-4e73-b86f-2cfeabb8b49c",
+      "type": "comment",
+      "quote": "c. En tercer lugar, es necesario aclarar brevemente qué sentido debemos conferirle al \"hos\" que aparece dos veces en la sentencia. Lo hemos traducido por \"en tanto\". Este término asume fundamentalmente dos valores: el de adverbio de modo o de comparación, caso en que se traduce por \"como\" o \"en tanto\", y el de conjunción de subordinación completiva, es decir aquella que depende de verbos de decir, saber, pensar, etc. y se traduce por \"que…\". En este último caso no es evidente de qué término dependería.3 Por otra parte, tendríamos que Protágoras se referiría al hombre fundamentalmente en cuanto medida de la existencia de las cosas (pues el hos no supondría ningún tipo de cualificación), mientras que si asume el valor de un adverbio, se lo hace medida de la cualidad o el modo de las cosas y ese parece ser el caso si nos atenemos a los ejemplos que brinda Sócrates. El punto siguiente contribuirá a esclarecer esto último.",
+      "prefix": "unto que de suyo sea incontrovertible.\n\n",
+      "suffix": "\nd. Estrechamente vinculado con el senti",
+      "created": "2026-09-12T16:42:37.132Z",
+      "updated": "2026-09-12T16:42:37.132Z",
+      "comment": "Acá el problema es **cómo traducir la palabra griega *hōs*** en la frase de Protágoras.\n\nLa sentencia sería aproximadamente:\n\n> **“El hombre es medida de todas las cosas: de las que son, en tanto son; y de las que no son, en tanto no son.”**\n\nEl texto dice que *hōs* puede entenderse de dos maneras:\n\n1. **Como “que”** → Protágoras estaría hablando principalmente de **existencia**:\n\n   * “el hombre es medida de **que** algo existe o no existe”.\n   * Ejemplo: *yo determino que el viento existe*.\n\n2. **Como “en tanto / como”** → Protágoras estaría hablando de **cómo o de qué manera es algo**:\n\n   * “el hombre es medida de las cosas **en tanto son de determinada manera**”.\n   * Ejemplo: *el viento es frío para mí y caliente para vos*.\n\nEl autor considera **más plausible la segunda interpretación**, porque encaja mejor con los ejemplos que Platón pone en boca de Sócrates.\n\n### La diferencia clave\n\n**Lectura existencial:**\n\n> El hombre determina **si la cosa existe**.\n\n**Lectura cualitativa:**\n\n> El hombre determina **cómo es la cosa para él**.\n\nAsí, cuando Protágoras dice que el hombre es “medida”, probablemente **no quiere decir que yo hago existir las cosas**, sino que **cómo son las cosas —frías, calientes, agradables, justas, etc.— depende de su relación con quien las experimenta o juzga**.\n"
+    },
+    {
+      "id": "04d1e570-6bc1-4cd9-ae9e-4edd41f2d467",
+      "type": "highlight",
+      "quote": "Platón en Teet. 161d2-3: \"lo que un individuo juzga por medio de la percepción es verdadero para él\".",
+      "prefix": "ual resulta algo forzado.\n4\n\n\n\npresenta ",
+      "suffix": " Aristóteles, a su vez, sostiene que \"qu",
+      "created": "2026-09-12T17:25:00.086Z",
+      "updated": "2026-09-12T17:25:00.086Z"
+    },
+    {
+      "id": "1a2d3d72-e4c0-4d0c-97fb-0cb54a5f9f24",
+      "type": "highlight",
+      "quote": "Aristóteles, a su vez, sostiene que \"quien sostiene que todo lo que aparece (phainómenon) es verdadero convierte en relativas todas las cosas\"",
+      "prefix": "de la percepción es verdadero para él\". ",
+      "suffix": " (Met. IV 6, 1011a 19-20). Tales testimo",
+      "created": "2026-09-12T17:25:11.578Z",
+      "updated": "2026-09-12T17:25:11.578Z"
+    },
+    {
+      "id": "987c93ee-e9a6-4088-ae0c-42bef2b989a3",
+      "type": "highlight",
+      "quote": "ivas todas las cosas\" (Met. IV 6, 1011a 19-20). Tales testimonios de Platón y Aristóteles abonarían una interpretación del ser de la sentencia de Protágoras en sentido veritativo. Por otro lado, todos los ejemplos brindados a lo largo del Teeeto (lo frío y lo cálido, lo justo y lo injusto, etc.) conducen a pensar que Protágoras se refería al modo en el cual las cosas se nos presentan y no a su existencia, de manera que no estaríamos en principio comprometidos con la existencia de las cosas, sino con el modo en que ellas se nos aparecen.",
+      "prefix": "nómenon) es verdadero convierte en relat",
+      "suffix": " Untersteiner va aún más lejos al afirma",
+      "created": "2026-09-12T17:25:47.370Z",
+      "updated": "2026-09-12T17:25:47.370Z"
+    },
+    {
+      "id": "e294d086-acbb-4950-ac88-7b66d440db33",
+      "type": "highlight",
+      "quote": "A partir de la lectura brindada, la interpretación de la sentencia sería la siguiente: el hombre (que según el caso se tratará o de un individuo o de un determinado grupo de ellos) es medida de todas las cosas o asuntos que le conciernen, de lo que es X en tanto es X y de lo que no es X en tanto no es X.",
+      "prefix": "íamos descartar un sentido existencial.\n",
+      "suffix": "\nA pesar de la excesiva apertura que com",
+      "created": "2026-09-12T17:26:20.558Z",
+      "updated": "2026-09-12T17:26:20.558Z"
+    },
+    {
+      "id": "0335c579-c0b5-47d6-ae11-f2e23546818f",
+      "type": "highlight",
+      "quote": "\"¿Acaso no dice algo así como que las cosas son para mí tal como a mí me parece que son y son para ti tal como a ti te parece que son? ¿No somos tú y yo hombres?\" (Teet. 152a6-8)",
+      "prefix": "el hombre, según nos transmite Platón:\n\n",
+      "suffix": "\n\nEl verbo que traducimos como \"parece\" ",
+      "created": "2026-09-12T17:27:03.867Z",
+      "updated": "2026-09-12T17:27:03.867Z"
+    },
+    {
+      "id": "724012a5-d36f-4c11-b454-275158e22477",
+      "type": "highlight",
+      "quote": "El verbo que traducimos como \"parece\" es \"phaínetai\", término medular en el pensamiento de Protágoras, del que proviene el sustantivo verbal \"phantasía\" que aparece poco después en el diálogo platónico que nos concierne, cuando Sócrates afirma:\n\n\"La apariencia (phantasía) y la percepción (aísthesis) son lo mismo en lo concerniente al calor y a todas las cosas de este tipo\" (Teet. 152c1-2)",
+      "prefix": "omos tú y yo hombres?\" (Teet. 152a6-8)\n\n",
+      "suffix": "\n\nNos referiremos aquí a un (a)parecer p",
+      "created": "2026-09-12T17:27:19.425Z",
+      "updated": "2026-09-12T17:27:19.425Z"
+    },
+    {
+      "id": "63449148-f6d0-4f68-9907-22cd2cde92f7",
+      "type": "highlight",
+      "quote": "Nos referiremos aquí a un (a)parecer para dar cuenta de la phantasía, poniendo el acento en la bidireccionalidad que supone este término. Según subraya Heidegger, la phantasía es el \"llegar a aparecer de lo presente como tal para el hombre que está a su vez presente para lo que aparece\". Envuelve, pues, un proceso particular que da cuenta tanto de algo que se devela (aparece) como de alguien que lo devela (parece), requiriendo la presencia simultánea de dos polos, uno objetivo y otro subjetivo. La importancia del (a)parecer en el pensamiento de Protágoras es confirmada por dos testimonios más. El primero de ellos es de Aristóteles, quien afirma que según el sofista,\n\n\"aquellas cosas que son creídas y que (a)parecen son verdaderas\" (Met. IV 5, 1009a 6-8)",
+      "prefix": "as cosas de este tipo\" (Teet. 152c1-2)\n\n",
+      "suffix": "\n\n4 Untersteiner 1967: 78.\n5\n\n\n\nEste pas",
+      "created": "2026-09-12T17:28:57.439Z",
+      "updated": "2026-09-12T17:28:57.439Z"
+    },
+    {
+      "id": "85a3f5ca-927f-4555-8136-07a67d65f9a0",
+      "type": "highlight",
+      "quote": "Así lo testimonia también Platón cuando en el Teeteto reemplaza el verbo 'phaínetai' por 'doxázei' y reformula la posición de Protágoras en estos términos: \"cada uno juzga sólo las cosas que le son propias, las cuales son todas correctas y verdaderas\" (Teet. 161d 6-7).",
+      "prefix": "n los planteos atribuidos a Protágoras. ",
+      "suffix": "\nEl otro pasaje relevante para dar cuent",
+      "created": "2026-09-12T17:30:03.707Z",
+      "updated": "2026-09-12T17:30:03.707Z"
+    },
+    {
+      "id": "b3152ffd-4d05-45cf-92ec-2c3e5c5e91e0",
+      "type": "highlight",
+      "quote": "\"Para ti que estás presente (a)parezco sentado, pero para el ausente no (a)parezco sentado; no es evidente si estoy sentado o no estoy sentado\".",
+      "prefix": "monio transmitido por Dídimo el Ciego:\n\n",
+      "suffix": "\n\nDe estos tres testimonios surge con cl",
+      "created": "2026-09-12T17:30:20.228Z",
+      "updated": "2026-09-12T17:30:20.228Z"
+    },
+    {
+      "id": "71efb2bc-c87f-4071-a2a8-5a265264e0ff",
+      "type": "highlight",
+      "quote": "De estos tres testimonios surge con claridad el importante rol atribuido por Protágoras a la phantasía: el parecer y las opiniones de los hombres vendrán a ocupar el espacio de la verdad. Dado que la medida no es nada externo al emisor del discurso, no será posible encontrar una referencia exterior frente a la cual contrastar los pareceres.",
+      "prefix": " si estoy sentado o no estoy sentado\".\n\n",
+      "suffix": "\nLa interpretación del pasaje transmitid",
+      "created": "2026-09-12T17:39:16.496Z",
+      "updated": "2026-09-12T17:39:16.496Z"
+    },
+    {
+      "id": "f74c733e-afa5-4811-b15b-1c73ee6de1b1",
+      "type": "highlight",
+      "quote": "Hasta aquí hemos hecho hincapié en la importancia de la phantasía como medida de todas las cosas",
+      "prefix": "smitido por Dídimo plantea un problema. ",
+      "suffix": ", sin embargo hay un elemento que asume ",
+      "created": "2026-09-12T17:40:35.505Z",
+      "updated": "2026-09-12T17:40:35.505Z"
+    },
+    {
+      "id": "e667f8f7-fbc4-4b0a-88d2-13cc8ca688da",
+      "type": "comment",
+      "quote": "La interpretación del pasaje transmitido por Dídimo plantea un problema. Hasta aquí hemos hecho hincapié en la importancia de la phantasía como medida de todas las cosas, sin embargo hay un elemento que asume gran importancia en el testimonio de Platón -y que es rechazado como elemento de juicio en el fragmento transmitido por Dídimo- y es el de la percepción (aísthesis) cómo única fuente de verdad. Este elemento ha sido dejado de lado en el análisis precedente para dar cuenta de aquello que es medida última, privilegiando así la phantasía y la dóxa. Con todo, Platón introduce la doctrina de Protágoras en el Teeteto justamente para asimilarla a la definición de conocimiento brindada por el personaje de Teeteto, según la cual la epistéme se identifica con la percepción (aísthesis), para después identificar aísthesis y phantasía.",
+      "prefix": "nte a la cual contrastar los pareceres.\n",
+      "suffix": " En vista de tales elementos de juicio, ",
+      "created": "2026-09-12T17:41:22.397Z",
+      "updated": "2026-09-12T17:42:57.896Z",
+      "comment": "Acá el texto está señalando una **tensión entre dos maneras de reconstruir a Protágoras**. Te lo ordeno fácil.\n\n### 1. Hasta ahora: la *phantasía* y la *dóxa*\n\nLa interpretación que venían desarrollando decía que, para Protágoras, la medida de las cosas no sería exclusivamente lo que **percibimos con los sentidos** (*aísthesis*), sino, de manera más amplia, **cómo algo se nos presenta** (*phantasía*) y, a partir de ello, **lo que juzgamos/opinamos** (*dóxa*).\n\nPor ejemplo:\n\n> A mí **me parece** que X es justo → para mí, X es justo.\n\nEsto permite aplicar el relativismo protagórico no solamente a cosas sensibles como **“el viento está frío”**, sino también a cuestiones como **“esta ley es justa”**.\n\n### 2. Pero Platón presenta a Protágoras de otra manera\n\nEn el *Teeteto*, Teeteto propone:\n\n> **conocimiento (*epistéme*) = percepción (*aísthesis*)**\n\nY Platón conecta inmediatamente esa tesis con Protágoras y su famosa doctrina:\n\n> **“El hombre es la medida de todas las cosas.”**\n\nLa conexión sería aproximadamente:\n\n**Percibo X de determinada manera → X es así para mí → eso es verdadero para mí.**\n\nPor ejemplo:\n\n**siento el viento frío → el viento es frío para mí → es verdad que el viento es frío para mí.**\n\n### 3. ¿Cómo encaja entonces la *phantasía*?\n\nAhí está la clave del último tramo:\n\n> Platón termina identificando *aísthesis* y *phantasía*.\n\nEs decir, en su reconstrucción inicial de Protágoras:\n\n**aísthesis (percepción) → phantasía (cómo aparece algo) → verdad para el sujeto**\n\nPor ejemplo:\n\n> Percibo el viento como frío = el viento **me aparece** frío = es verdadero para mí que está frío.\n\n### 4. ¿Cuál es el problema con Dídimo?\n\nEl testimonio transmitido por **Dídimo parece rechazar que la percepción sensible sea el criterio decisivo**. Por eso surge una tensión:\n\n**Platón:** pone muchísimo énfasis en la *aísthesis* y la vincula con *phantasía*.\n\n**Dídimo:** no acepta la *aísthesis* como criterio último.\n\nPor eso el autor del texto que estás leyendo prefiere una interpretación **más amplia**: lo fundamental en Protágoras no sería estrictamente **“lo que percibo con los sentidos”**, sino **“cómo las cosas se me presentan y cómo las juzgo”**.\n\nEn fórmula:\n\n**No:** verdad = percepción sensible.\n\n**Más bien:** verdad = *phantasía/dóxa* del sujeto.\n\nEsto último permite explicar por qué Protágoras puede hablar no solo de **frío/caliente**, sino también de **justo/injusto, bueno/malo, conveniente/inconveniente**, etc."
+    },
+    {
+      "id": "7d15bf63-b613-41fd-8594-f0ea315f4000",
+      "type": "comment",
+      "quote": "La interpretación del pasaje transmitido por Dídimo plantea un problema. Hasta aquí hemos hecho hincapié en la importancia de la phantasía como medida de todas las cosas, sin embargo hay un elemento que asume gran importancia en el testimonio de Platón -y que es rechazado como elemento de juicio en el fragmento transmitido por Dídimo- y es el de la percepción (aísthesis) cómo única fuente de verdad. Este elemento ha sido dejado de lado en el análisis precedente para dar cuenta de aquello que es medida última, privilegiando así la phantasía y la dóxa. Con todo, Platón introduce la doctrina de Protágoras en el Teeteto justamente para asimilarla a la definición de conocimiento brindada por el personaje de Teeteto, según la cual la epistéme se identifica con la percepción (aísthesis), para después identificar aísthesis y phantasía. En vista de tales elementos de juicio, ¿por qué no postular la aísthesis como la instancia que provee la medida o el criterio? Para responder a esta pregunta es necesario investigar, en primer lugar, qué significa este término 'aísthesis'. El hecho de que Teeteto lo brinde con total naturalidad como respuesta a la pregunta por el conocimiento conduce a pensar que difícilmente se identifique con nuestra \"percepción\". En general, relacionamos este término con el descubrimiento, mediante los sentidos, de la existencia y de las propiedades del mundo externo. Los griegos, sin embargo, lo entendían en un sentido bastante más amplio. En primer lugar, el griego no posee palabras diferentes para dar cuenta de la sensación (mera conciencia de datos sensoriales), por un lado, y de la percepción de objetos externos que deriva de ella, por otro. En segundo lugar, según atestigua Platón en Teet. 156b3-7, junto con la vista, el oído y el gusto, lo frío y lo cálido, son también consideradas aisthéseis los placeres, los dolores, los deseos y los temores y –añade- existen otras innumerables sensaciones, de las cuales sólo algunas poseen nombre. Las aisthetá incluyen, pues, nuestro mundo en su totalidad y cualquier cosa que acontece en él. Como señala Heidegger, 'aísthesis' debe entenderse como un \"tener inmediatamente frente a sí\", lo cual no implica una concepción sensualista, pues excede el ámbito de la mera sensibilidad. En tercer lugar, el sentido relevante que \"percepción\" asume aquí es el que implica una creencia o juicio, en la medida en que no percibo algo de cierto modo si no juzgo que es de ese modo. La aísthesis no está entendida aquí, al menos en un principio, como una instancia separada del juicio o de la opinión, sino absolutamente adherida a estos últimos.",
+      "prefix": "nte a la cual contrastar los pareceres.\n",
+      "suffix": "\n6\n\n\n\nAhora bien, aun cuando comprendamo",
+      "created": "2026-09-12T17:53:42.776Z",
+      "updated": "2026-09-12T17:53:42.776Z",
+      "comment": "La clave del pasaje es que el autor está diciendo: **cuidado con traducir *aísthesis* simplemente como “percepción sensorial” en nuestro sentido moderno**, porque eso hace parecer a Protágoras mucho más sensualista de lo que probablemente es.\n\n### 1. La pregunta que quiere resolver\n\nVenían diciendo que para Protágoras el criterio último sería la ***phantasía*** —cómo algo se me presenta— junto con la ***dóxa*** —lo que juzgo/opino acerca de ello—.\n\nPero aparece un problema: Platón parece decir:\n\n> **conocimiento (*epistéme*) = *aísthesis***\n\nEntonces uno podría preguntar:\n\n> ¿Por qué complicarnos con *phantasía* y *dóxa*? ¿Por qué no decir directamente que para Protágoras **la *aísthesis* es la medida de la verdad**?\n\nLa respuesta es: **se puede dar mucha importancia a la *aísthesis*, pero hay que entender qué significaba para los griegos.**\n\n---\n\n### 2. *Aísthesis* no significa solamente “los cinco sentidos”\n\nNosotros normalmente pensamos:\n\n**sensación → percepción → juicio**\n\nPor ejemplo:\n\n> Mis ojos reciben determinados estímulos → percibo una mesa → juzgo “hay una mesa”.\n\nParecerían ser tres niveles distintos.\n\nEl autor dice que **no debemos proyectar automáticamente esa división sobre los griegos**.\n\n*Aísthesis* tiene un sentido muchísimo más amplio.\n\nPlatón incluye entre las *aisthéseis*:\n\n* ver,\n* oír,\n* gustar,\n* sentir frío o calor,\n* sentir placer,\n* sentir dolor,\n* tener deseos,\n* tener temores, etc.\n\nPor lo tanto, no significa simplemente **“captar información del mundo externo mediante los cinco sentidos”**.\n\n---\n\n### 3. La expresión de Heidegger lo resume bien\n\nHeidegger propone entender *aísthesis* como:\n\n> **“tener inmediatamente frente a sí” algo.**\n\nEs decir: **la manera inmediata en que algo se me hace presente**.\n\nPor ejemplo:\n\n> Siento frío.\n> Tengo miedo.\n> Algo me parece agradable.\n> Veo algo rojo.\n> Siento dolor.\n\nTodo eso puede entrar en el campo de la *aísthesis*.\n\nPor eso no debemos pensar que Protágoras está diciendo simplemente:\n\n> “Todo conocimiento proviene de los cinco sentidos”.\n\nEso sería una interpretación **sensualista** demasiado estrecha.\n\n---\n\n### 4. Y viene la parte más importante: *aísthesis* incluye juicio\n\nEsta es probablemente **la idea central del párrafo**.\n\nEl autor dice:\n\n> “no percibo algo de cierto modo si no juzgo que es de ese modo.”\n\nPor ejemplo, cuando digo:\n\n> **“Siento el viento frío”**\n\nno habría que imaginar:\n\n**① sensación pura:** recibo determinados estímulos\n↓\n**② después juzgo:** “el viento está frío”.\n\nEn el sentido de *aísthesis* relevante para este pasaje, ambas cosas están **estrechamente unidas**:\n\n> **percibo-el-viento-como-frío.**\n\nMi percepción ya presenta al viento **como siendo de determinada manera**.\n\nY por eso *aísthesis* queda muy cerca de:\n\n**aísthesis** → percibir algo como X\n**phantasía** → algo se me presenta/aparece como X\n**dóxa** → juzgo/creo que algo es X\n\nNo son necesariamente tres procesos independientes.\n\n---\n\n### 5. Entonces, ¿por qué privilegiar *phantasía* y *dóxa*?\n\nPorque permiten expresar mejor **qué es lo decisivo para el relativismo de Protágoras**.\n\nNo es simplemente:\n\n> **“Mis sentidos determinan la verdad.”**\n\nEs algo más amplio:\n\n> **“Tal como algo se me presenta y es juzgado por mí, así es verdadero para mí.”**\n\nPor eso el famoso ejemplo:\n\n**Juan:** el viento se me presenta frío → juzgo/siento que está frío → **es frío para mí**.\n\n**Pedro:** el mismo viento se le presenta cálido → juzga/siente que está cálido → **es cálido para Pedro**.\n\nNo hay que buscar detrás de esas apariciones cuál es **“la verdadera temperatura sentida”** independiente de ambos. En la lectura protagórica que reconstruye Platón, **cada aparición es verdadera relativamente al sujeto**.\n\n### En una frase\n\nEl pasaje está diciendo que ***aísthesis* sí es fundamental para entender a Protágoras, pero no debe entenderse como mera sensación corporal**: es una experiencia mucho más amplia en la que **percibir, que algo se nos aparezca de cierta manera y juzgarlo de esa manera están inicialmente unidos**.\n\nEso explica además por qué Platón puede pasar con relativa facilidad de ***aísthesis*** a ***phantasía*** y de ahí al relativismo de **“el hombre es la medida”**.\n"
+    },
+    {
+      "id": "d88b1a21-c855-4e1e-8024-c6fe7253e57a",
+      "type": "highlight",
+      "quote": "Platón mismo le fije un límite: la identificación se da sólo \"en lo relativo al calor y a todas las cosas de este género\" (Teet. 152c1-2), lo que sugiere que el concepto de phantasía podría ser considerado más amplio que el de aísthesis.",
+      "prefix": "s de identificar aísthesis y phantasía, ",
+      "suffix": " El hecho de señalar esta excedencia de ",
+      "created": "2026-09-12T19:05:35.072Z",
+      "updated": "2026-09-12T19:05:35.072Z"
+    },
+    {
+      "id": "c4a89a75-e5bc-419a-b936-3677b5db94ef",
+      "type": "highlight",
+      "quote": " de la primera parte del diálogo, Platón reducirá la aísthesis a mera sensación rechazando, por un lado, que ella incluya otros objetos aparte de lo material captable a través de los órganos de los sentidos y, por otro lado, que envuelva creencia o juicio.",
+      "prefix": "ulta relevante puesto que hacia el final",
+      "suffix": " Platón pretenderá que la percepción por",
+      "created": "2026-09-12T19:05:54.977Z",
+      "updated": "2026-09-12T19:05:54.977Z"
+    },
+    {
+      "id": "aaaa07ac-6df6-4c03-a193-3bfe6ee73006",
+      "type": "comment",
+      "quote": "En resumen, Platón realiza dos operaciones: por un lado, restringe el sentido que le asigna originariamente a la aísthesis reduciéndola a mera sensación, por otro lado, produce un deslizamiento, que considera legítimo y natural, desde lo que podríamos llamar un protagorismo reducido, que viene a dar cuenta de la teoría expuesta anteriormente por Teeteto y postula que el hombre es la medida en el ámbito de la percepción, a un protagorismo amplio, que considera que cualquier parecer u opinión es verdadero.",
+      "prefix": "icio se desligará así de la percepción.\n",
+      "suffix": " Es claro que es la phantasía la que ofi",
+      "created": "2026-09-12T19:08:24.341Z",
+      "updated": "2026-09-12T19:08:24.341Z",
+      "comment": "Acá la idea es que **Platón no usa siempre *aísthesis* en el mismo sentido**. En el *Teeteto*, al reconstruir la posición de Protágoras, parte de un sentido relativamente amplio de *aísthesis* y luego lo va estrechando.\n\nEn un sentido más amplio, ***aísthesis* es percepción**: la manera en que algo **se le presenta o aparece a un sujeto**. No es solamente una sensación corporal elemental —“siento frío”, “veo rojo”—, sino la captación perceptiva de algo **como siendo de determinada manera**.\n\nPor ejemplo:\n\n> “El viento me parece frío.”\n\nAhí la *aísthesis* incluye algo semejante a:\n\n**objeto → percepción del sujeto → aparición:**\nviento → lo percibo → **el viento es/parece frío para mí**\n\nPor eso Platón puede acercar inicialmente:\n\n**aísthesis ≈ phantasía**\n\nes decir, **percepción ≈ aparición / cómo la cosa se presenta al sujeto**.\n\nEl movimiento que señala tu texto consiste en que después Platón **restringe *aísthesis*** a algo más parecido a la **sensación inmediata producida por los sentidos**:\n\n* ver un color,\n* sentir calor o frío,\n* oír un sonido,\n* experimentar dulce o amargo.\n\nEntonces queda afuera buena parte de lo que podría incluir una *phantasía* o una *dóxa*: **creer, juzgar, considerar, opinar que algo es de cierta manera**.\n\nLa diferencia puede verse así:\n\n| Sentido amplio de *aísthesis*               | Sentido restringido                  |\n| ------------------------------------------- | ------------------------------------ |\n| percepción / aparición de algo al sujeto    | sensación sensible inmediata         |\n| “esto se me presenta como X”                | “veo X”, “siento frío”, “sabe dulce” |\n| cercana a *phantasía*                       | limitada a los sentidos              |\n| puede tener cierto contenido interpretativo | experiencia sensorial básica         |\n\nEsto importa muchísimo para Protágoras, porque si su tesis del **“hombre medida”** se aplica solamente a sensaciones, resulta bastante modesta:\n\n> “Si a mí el vino me sabe dulce y a vos amargo, es dulce para mí y amargo para vos.”\n\nPero si se aplica a ***phantasíai* y *dóxai*** en general, la tesis se vuelve mucho más fuerte:\n\n> “Si algo me parece justo, verdadero, bueno, conveniente, etc., entonces así es para mí.”\n\nY ahí aparece el problema filosófico serio: ya no estamos hablando solamente de **relativismo perceptivo**, sino potencialmente de **relativismo epistémico, moral o político**.\n\nAsí que cuando tu texto dice que Platón **“restringe el sentido originario de *aísthesis* reduciéndola a mera sensación”**, el contraste es aproximadamente:\n\n**aísthesis amplia = percepción / modo en que algo aparece al sujeto**\n→ **aísthesis restringida = sensación sensorial inmediata**.\n\nY probablemente la frase que sigue en tu texto va a decir que el segundo movimiento de Platón consiste en pasar de **“lo que aparece a alguien”** a **“lo que alguien cree u opina”**, es decir, de *aísthesis/phantasía* hacia *dóxa*.\n"
+    },
+    {
+      "id": "ade1cfad-4fa2-448c-9cf5-3a23ec7ef049",
+      "type": "highlight",
+      "quote": "En resumen, Platón realiza dos operaciones: por un lado, restringe el sentido que le asigna originariamente a la aísthesis reduciéndola a mera sensación, por otro lado, produce un deslizamiento, que considera legítimo y natural, desde lo que podríamos llamar un protagorismo reducido, que viene a dar cuenta de la teoría expuesta anteriormente por Teeteto y postula que el hombre es la medida en el ámbito de la percepción, a un protagorismo amplio, que considera que cualquier parecer u opinión es verdadero.",
+      "prefix": "icio se desligará así de la percepción.\n",
+      "suffix": " Es claro que es la phantasía la que ofi",
+      "created": "2026-09-12T19:10:20.593Z",
+      "updated": "2026-09-12T19:10:20.593Z"
+    },
+    {
+      "id": "fea2287f-7e6c-4773-86a0-6eed2eb7c0dc",
+      "type": "comment",
+      "quote": "Es importante, pues, advertir la asimetría entre la posición de Teeteto y la de Protágoras, dado que la primera implica la segunda, pero no a la inversa: si el conocimiento es percepción, el hombre (en tanto individuo esta vez) será necesariamente medida, pero sin que de esto se siga que el único conocimiento posible sea brindado por la aísthesis. Subrayemos, una vez más, que es Platón mismo quien nos da la pauta de que la relación entre ambas doctrinas no es de implicación mutua, lo que no ha impedido que la tradición, empezando por Sexto Empírico,6 se haga eco de tal asimilación entre phantasía y aísthesis. Por otro lado, el fragmento transmitido por Dídimo el Ciego pone en evidencia la primacía de la phantasía sobre la aísthesis, al afirmar que es incierto si estoy sentado o no, pues a uno le (a)parezco sentado, mientras que al otro no, aun cuando el primero se apoye en una aísthesis y el segundo no. Esto significa, de acuerdo con nuestra interpretación, que a los ojos de Protágoras, el testimonio que se apoya en los sentidos tiene el mismo estatus que el parecer que no se apoya en ninguna percepción, de lo contrario, Dídimo no afirmaría que \"es incierto\" o \"no es evidente\" si está o no sentado.",
+      "prefix": " aprehensión por medio de los sentidos. ",
+      "suffix": "\nUn análisis de los ejemplos ofrecidos p",
+      "created": "2026-09-12T19:15:36.179Z",
+      "updated": "2026-09-12T19:15:36.179Z",
+      "comment": "Este párrafo está haciendo una distinción **muy importante** que ayuda a corregir la lectura de Platón sobre Protágoras.\n\n### 1. Teeteto y Protágoras no están diciendo lo mismo\n\nLas dos tesis serían:\n\n**Teeteto:**\n\n> **Conocimiento = *aísthesis***\n> Todo conocimiento es percepción.\n\n**Protágoras:**\n\n> **El hombre es medida de todas las cosas.**\n> Aquello que **me parece** de determinada manera, es así para mí.\n\nEl autor dice que hay una **asimetría lógica**:\n\n**Teeteto → Protágoras**\npero\n**Protágoras ↛ Teeteto**\n\n¿Por qué?\n\nSi aceptamos a Teeteto y decimos que **todo conocimiento es percepción**, entonces necesariamente cada individuo conoce según su propia percepción:\n\n> A mí el viento me parece frío → para mí es frío.\n> A vos te parece caliente → para vos es caliente.\n\nEso encaja perfectamente con el “hombre medida” de Protágoras.\n\n**Pero al revés no funciona.**\n\nSi digo:\n\n> “Lo que a cada persona le parece verdadero es verdadero para ella”\n\nno estoy diciendo que **ese parecer tenga necesariamente origen sensorial**.\n\nPuedo tener una *phantasía*, un parecer, **sin que provenga de una *aísthesis***.\n\n---\n\n### 2. El ejemplo de Dídimo demuestra justamente esto\n\nEste es el punto más interesante del párrafo.\n\nSupongamos que Dídimo está sentado.\n\n**Persona A:** lo está mirando → tiene *aísthesis* → “Me parece que Dídimo está sentado.”\n\n**Persona B:** no lo está percibiendo → no tiene *aísthesis* → “Me parece que Dídimo no está sentado.”\n\nSegún la reconstrucción del autor, **Protágoras no privilegia automáticamente a A por tener evidencia sensorial**.\n\nLos dos tienen una ***phantasía***, un parecer:\n\n| Persona | *Aísthesis* | *Phantasía*              |\n| ------- | ----------: | ------------------------ |\n| A       |          Sí | “Dídimo está sentado”    |\n| B       |          No | “Dídimo no está sentado” |\n\nY para Protágoras, según esta interpretación, **lo fundamental es la *phantasía*, no la *aísthesis***.\n\nPor eso Dídimo puede decir que es **“incierto”** si está sentado.\n\n---\n\n### 3. Entonces aparece una jerarquía\n\nEsto conecta directamente con lo que veníamos hablando:\n\n***aísthesis* → *phantasía***\npero\n***phantasía* ↛ *aísthesis***\n\nEs decir:\n\n> **Toda percepción puede producir un parecer, pero no todo parecer tiene que provenir de una percepción.**\n\nPor eso el autor sostiene la **primacía de la *phantasía***.\n\nY esto hace que la doctrina de Protágoras sea **mucho más amplia** que una teoría sobre la percepción sensible.\n\nNo sería simplemente:\n\n> “Lo que percibo es verdadero para mí.”\n\nSería más bien:\n\n> **“Lo que me parece ser el caso es así para mí, independientemente de que ese parecer se apoye o no en una percepción sensible.”**\n\n### 4. ¿Y qué habría hecho Platón?\n\nPlatón habría realizado una **asimilación**:\n\n**Protágoras:** *phantasía* / parecer\n↓\nPlatón lo aproxima a\n***aísthesis* / percepción**\n↓\ny así puede vincularlo con\n**Teeteto:** conocimiento = percepción.\n\nEl autor del texto está diciendo: **ojo, esa identificación es platónica; no necesariamente era la posición original de Protágoras.**\n\nEn una frase para estudiar:\n\n> **Para esta interpretación de Protágoras, el criterio último no es la *aísthesis* sino la *phantasía*: la percepción sensible es sólo una posible fuente del parecer, pero el parecer puede existir sin ella.**\n"
+    },
+    {
+      "id": "98d8cd9c-4da9-4de0-9193-25a4938fb206",
+      "type": "highlight",
+      "quote": "Tal análisis pone en evidencia la contradicción que subyace a la interpretación platónica que identifica tal tesis con la de Teeteto, equivalencia que deriva finalmente en una asimilación entre aísthesis y phantasía.",
+      "prefix": "ersteiner 1967: 75-76.\n7\n\n\n\nProtágoras. ",
+      "suffix": " En 157e1-158a3, Sócrates expone una pos",
+      "created": "2026-09-12T19:16:23.766Z",
+      "updated": "2026-09-12T19:16:23.766Z"
+    },
+    {
+      "id": "32771bac-8985-4cf9-8a61-1c30523ffa74",
+      "type": "highlight",
+      "quote": "Sócrates defiende la doctrina protagórica frente a la objeción de las opiniones falsas y replica que es imposible esgrimir una prueba ante quien nos pregunte si estamos dormidos y soñamos todo lo que pensamos, o si estamos despiertos y dialogamos, pues \"el alma siempre se empeña en afirmar la verdad de sus opiniones presentes por encima de cualquier otra consideración\" (158d3-4).",
+      "prefix": " varios pasajes a lo largo del diálogo. ",
+      "suffix": " Este argumento será importantísimo para",
+      "created": "2026-09-12T19:18:35.154Z",
+      "updated": "2026-09-12T19:18:35.154Z"
+    },
+    {
+      "id": "f61383f4-af9a-414f-a098-53cd783e84ce",
+      "type": "comment",
+      "quote": "Tal análisis pone en evidencia la contradicción que subyace a la interpretación platónica que identifica tal tesis con la de Teeteto, equivalencia que deriva finalmente en una asimilación entre aísthesis y phantasía. En 157e1-158a3, Sócrates expone una posible objeción a la identificación protagórica entre ser y (a)parecer: los casos de percepciones falsas o ilusorias en que \"se dice que se oye mal o se ve mal o se percibe defectuosamente cualquier cosa de que se trate\", como por ejemplo, los sueños o las enfermedades. Estas situaciones permitirían afirmar que \"nada es lo que parece ser\" (158a3), disolviendo así la ecuación defendida por el Abderita. Frente a esta objeción, Teeteto asiente afirmando que él no podría poner en duda que \"en la locura y en el sueño se tienen opiniones falsas\" (158b1-2). Este es el primer pasaje del diálogo en que se opera el deslizamiento desde la aísthesis a la phantasía y desde la phantasía a la dóxa: el problema, planteado originariamente en términos de la posibilidad de percepciones falsas (aisthéseis, 158a1), en seguida es reformulado en términos de pareceres al afirmar que si existen percepciones falsas, \"nada es lo que parece ser\" (phaínetai, 158a3), para finalmente retomarlo Teeteto en términos de la posibilidad de opiniones falsas (pseudê doxázousin, 158b2). La identificación entre estos tres planos implicada en tales deslizamientos se hará manifiesta en varios pasajes a lo largo del diálogo. Sócrates defiende la doctrina protagórica frente a la objeción de las opiniones falsas y replica que es imposible esgrimir una prueba ante quien nos pregunte si estamos dormidos y soñamos todo lo que pensamos, o si estamos despiertos y dialogamos, pues \"el alma siempre se empeña en afirmar la verdad de sus opiniones presentes por encima de cualquier otra consideración\" (158d3-4). Este argumento será importantísimo para toda la tradición posterior: ¿qué garantía tenemos para afirmar que estamos despiertos? Lo que cuenta aquí es que para quien está despierto la realidad es aquello que se está viviendo, pero lo mismo sucede en el caso de quien está dormido, aunque desde cada uno de estos estados, el otro se presente como ilusorio. En suma**,** no contamos con un criterio ni garantía a partir de lo cual decretar una vivencia como verdadera y la otra como ilusoria. Con esto no se estaría negando la posibilidad de distinguir entre lo soñado y lo real estando despierto, sino una garantía última de realidad. Así, el sueño oficiaría de caso paradigmático para establecer la imposibilidad de determinar la falsedad de las opiniones.",
+      "prefix": "ersteiner 1967: 75-76.\n7\n\n\n\nProtágoras. ",
+      "suffix": "\nSócrates intenta presentar como casos a",
+      "created": "2026-09-12T19:20:17.488Z",
+      "updated": "2026-09-12T19:21:42.463Z",
+      "comment": "Este párrafo muestra **el mecanismo concreto por el cual Platón termina juntando tres cosas que, según el autor, deberían mantenerse diferenciadas**:\n\n**aísthesis → phantasía → dóxa**\n\n**percepción → parecer/apariencia → opinión**\n\n\n\n### El movimiento ocurre casi en tres frases\n\nSócrates empieza preguntando por las **percepciones falsas** (*aisthéseis*).\n\nPor ejemplo:\n\n> Estoy enfermo y el vino me sabe amargo, aunque normalmente me sabe dulce.\n> ¿Estoy percibiendo falsamente?\n\nHasta acá estamos estrictamente en el terreno de la **aísthesis**.\n\nPero inmediatamente Sócrates reformula:\n\n> Si existen esas percepciones falsas, entonces puede ocurrir que **“nada sea lo que parece ser”** (*phaínetai*).\n\nAhí cambió de plano:\n\n**“percibo X” → “me parece X”**\n\nPasó de ***aísthesis*** a ***phantasía***.\n\nY entonces Teeteto responde algo como:\n\n> Claro, cuando soñamos o estamos locos tenemos **opiniones falsas**.\n\nY ahí aparece un tercer salto:\n\n**“me parece X” → “opino/creo X”**\n\nEs decir, ***phantasía → dóxa***.\n\nPor eso el autor detecta:\n\n> **aísthesis → phantasía → dóxa**\n\ncomo si fueran intercambiables.\n\n---\n\n### ¿Por qué esto es problemático para interpretar a Protágoras?\n\nPorque, como vimos antes, **para el autor la *phantasía* protagórica es más amplia que la *aísthesis*.**\n\nUna cosa es decir:\n\n> **Todo lo que percibo es verdadero para mí.**\n\nOtra mucho más fuerte:\n\n> **Todo lo que me parece es verdadero para mí.**\n\nY todavía podemos expresarlo como:\n\n> **Toda opinión que tengo es verdadera para mí.**\n\nPlatón va desplazándose entre esas formulaciones, y eso le permite llevar la tesis de Protágoras mucho más allá de la percepción sensorial.\n\n---\n\n## El sueño introduce un problema mucho más profundo\n\nAhora viene la parte filosóficamente interesante.\n\nSupongamos:\n\n**Despierto:**\n“Estoy sentado en mi habitación hablando con alguien.”\n\n**Soñando:**\n“Estoy en Atenas hablando con Sócrates.”\n\nMientras estoy despierto, puedo decir:\n\n> “Lo de Atenas era falso porque era un sueño.”\n\nPero **mientras estaba soñando**, Atenas se me presentaba como realidad. No pensaba:\n\n> “Estoy teniendo una experiencia falsa.”\n\nPensaba:\n\n> “Esto está ocurriendo.”\n\nEntonces Sócrates plantea una pregunta de segundo orden:\n\n> **¿Qué criterio absolutamente seguro tengo ahora mismo para demostrar que estoy despierto y no soñando?**\n\nY la respuesta del pasaje es: **ninguno definitivo**.\n\n---\n\n### Ojo: no significa “no podemos distinguir sueño y realidad”\n\nEsta aclaración del texto es fundamental.\n\nNo está diciendo:\n\n> ❌ “Es imposible saber normalmente si soñamos o estamos despiertos.”\n\nObviamente solemos distinguirlos.\n\nEstá diciendo:\n\n> ✅ **No tenemos una garantía última e infalible que demuestre que nuestra experiencia presente corresponde a la realidad.**\n\nEs una diferencia entre **criterios prácticos** y **fundamentación última**.\n\nPuedo tener excelentes razones para creer que estoy despierto. El problema es encontrar una prueba que **no pueda ser cuestionada desde ningún punto de vista posible**.\n\n---\n\n### Y ahí el sueño favorece la defensa de Protágoras\n\nSi estoy soñando:\n\n> “Estoy hablando con Sócrates.”\n\nesa es mi realidad **desde el estado en el que me encuentro**.\n\nCuando despierto:\n\n> “No estaba hablando con Sócrates; estaba soñando.”\n\nAhora esa es mi realidad.\n\nNo aparece un punto de vista absolutamente externo desde el cual podamos comparar ambas experiencias con **“la realidad en sí”**.\n\nPor eso el texto dice que:\n\n> **“el alma siempre se empeña en afirmar la verdad de sus opiniones presentes”.**\n\nCada estado valida su propio contenido mientras estamos en él.\n\n### La secuencia completa\n\nPodés entender todo el argumento así:\n\n**1. Protágoras:**\nLo que aparece a cada sujeto es verdadero para ese sujeto.\n\n↓\n\n**2. Objeción de Sócrates:**\n¿Y las ilusiones, enfermedades, locura y sueños? Parecen producir percepciones/opiniones falsas.\n\n↓\n\n**3. Defensa protagórica:**\n¿Con qué criterio absoluto llamamos “falsa” a la experiencia del sueño?\n\n↓\n\n**4. Problema:**\nDesde dentro del sueño, **el sueño se presenta como realidad**; desde la vigilia, **la vigilia se presenta como realidad**.\n\n↓\n\n**5. Conclusión:**\nNo disponemos de una **garantía última e independiente de nuestras propias experiencias** que permita declarar una necesariamente verdadera y la otra necesariamente falsa.\n\nY esto es precisamente lo que hace del **sueño un caso paradigmático**: no demuestra que sueño y vigilia sean iguales, sino que pone en cuestión **el criterio último mediante el cual justificamos que una representación es falsa**.\n\nDe hecho, este problema va a tener una historia filosófica enorme: es esencialmente el tipo de problema que siglos después Descartes radicalizará con su **argumento del sueño** en las *Meditaciones*.\n"
+    },
+    {
+      "id": "4d76ab1b-0a6e-4e3f-a9b8-760e524cecb8",
+      "type": "highlight",
+      "quote": "Lo que cuenta aquí es que para quien está despierto la realidad es aquello que se está viviendo, pero lo mismo sucede en el caso de quien está dormido, aunque desde cada uno de estos estados, el otro se presente como ilusorio.",
+      "prefix": "os para afirmar que estamos despiertos? ",
+      "suffix": " En suma**,** no contamos con un criteri",
+      "created": "2026-09-12T19:25:55.861Z",
+      "updated": "2026-09-12T19:25:55.861Z"
+    },
+    {
+      "id": "65af9f72-48a4-4803-94fc-355c038b907d",
+      "type": "highlight",
+      "quote": "os, el otro se presente como ilusorio. En suma**,** no contamos con un criterio ni garantía a partir de lo cual decretar una vivencia como verdadera y la otra como ilusoria.",
+      "prefix": "do, aunque desde cada uno de estos estad",
+      "suffix": " Con esto no se estaría negando la posib",
+      "created": "2026-09-12T19:26:08.160Z",
+      "updated": "2026-09-12T19:26:08.160Z"
+    },
+    {
+      "id": "d83f264d-3e97-4c62-989a-39aa3f4379df",
+      "type": "highlight",
+      "quote": "Sócrates ofrece uno nuevo con el objetivo de probar que la apariencia siempre es verdadera, recurriendo ahora a la doctrina de la percepción expuesta en Teet. 156a-157c. Tal teoría establece una interacción entre dos movimientos que conformaban un polo objetivo y otro subjetivo, de cuyo contacto se originan dos ítems gemelos, un acto de percepción y un objeto percibido. Aplicando este esquema al caso de la enfermedad, Sócrates afirma que si el vino, dulce y agradable para el sano, le sabe amargo al enfermo, es porque él se ha convertido en un sujeto diferente, el cual al ingerir el vino origina un producto diferente**,**  a saber, la sensación de acidez en su lengua y la acidez en el vino.",
+      "prefix": "forme, sin embargo, con este argumento, ",
+      "suffix": " No entraremos aquí en detalle en la doc",
+      "created": "2026-09-12T19:27:39.531Z",
+      "updated": "2026-09-12T19:27:39.531Z"
+    },
+    {
+      "id": "10502bb5-1041-4b25-a10d-21a74e7c7043",
+      "type": "comment",
+      "quote": "Sócrates ofrece uno nuevo con el objetivo de probar que la apariencia siempre es verdadera, recurriendo ahora a la doctrina de la percepción expuesta en Teet. 156a-157c. Tal teoría establece una interacción entre dos movimientos que conformaban un polo objetivo y otro subjetivo, de cuyo contacto se originan dos ítems gemelos, un acto de percepción y un objeto percibido. Aplicando este esquema al caso de la enfermedad, Sócrates afirma que si el vino, dulce y agradable para el sano, le sabe amargo al enfermo, es porque él se ha convertido en un sujeto diferente, el cual al ingerir el vino origina un producto diferente**,**  a saber, la sensación de acidez en su lengua y la acidez en el vino.",
+      "prefix": "forme, sin embargo, con este argumento, ",
+      "suffix": " No entraremos aquí en detalle en la doc",
+      "created": "2026-09-12T19:30:32.888Z",
+      "updated": "2026-09-12T19:30:32.888Z",
+      "comment": "En este contexto del *Teeteto*, Sócrates explica la percepción con una teoría de **dos polos**:\n\n* **Polo objetivo:** la cosa percibida, por ejemplo el vino.\n* **Polo subjetivo:** el sujeto que percibe, por ejemplo vos.\n\nLa idea es que una cualidad como **“dulce”** no está simplemente en el objeto ni simplemente en el sujeto. Surge de la **relación entre ambos**.\n\nEjemplo:\n\n**vino + vos sano → dulce**\n**vino + vos enfermo → amargo**\n\nEntonces no habría un “vino dulce en sí” independientemente de todo perceptor. Lo dulce aparece en el encuentro entre:\n\n> **objeto que actúa + sujeto que percibe**\n\nPor eso se habla de dos polos: uno **objetivo** y otro **subjetivo**, y la percepción surge entre ambos.\n\nEsto le sirve a Sócrates para reconstruir a Protágoras: si cambia el sujeto o cambia el objeto, cambia también lo percibido. Por eso pueden ser verdaderas, para cada sujeto, percepciones distintas del mismo objeto.\n"
+    },
+    {
+      "id": "a51c8707-2c45-4d6b-9ac8-4708b9eebec0",
+      "type": "comment",
+      "quote": "Ahora bien, a partir de los ejemplos examinados se descubre con claridad que los casos no son análogos como lo pretende Sócrates, lo cual repercute en una brecha entre la phantasía y la aísthesis. La necesidad de un polo objetivo en la percepción, como el señalado por Sócrates en 160a-b, estaría ausente en el caso del sueño, lo que indica que el caso de la phantasía y de sus objetos no puede explicarse en función de una teoría causal. En el caso del sueño, no hay un objeto actual que interactúe con el organismo para producir las creencias que se generan. El análisis de estos ejemplos evidencia, a nuestro entender, que no es posible asimilar la aísthesis -por lo menos en los términos en que la explica Platón- a la phantasía. Si bien es posible que los dos ejemplos hayan sido tomados del mismo Protágoras e ilustren muy bien la imposibilidad de encontrar un criterio para invalidar un parecer, los términos del segundo argumento platónico, asociados a la doctrina causal de la percepción, no deberían atribuírsele a Protágoras.",
+      "prefix": "olos estarían enlazados el uno al otro.\n",
+      "suffix": "\nA partir de lo dicho hasta aquí es posi",
+      "created": "2026-09-12T19:31:47.930Z",
+      "updated": "2026-09-12T19:32:11.304Z",
+      "comment": "Este párrafo **critica a Platón por tratar *aísthesis* y *phantasía* como si fueran lo mismo**, usando justamente el ejemplo del sueño.\n\nLa diferencia básica es:\n\n* **Aísthesis (percepción):** necesita **sujeto + objeto real presente**.\n* **Phantasía (parecer/apariencia):** **no necesariamente necesita un objeto real presente**.\n\nPor ejemplo:\n\n**Percepción:**\nEstoy despierto y veo una mesa.\n\n> mesa real (polo objetivo) → interactúa conmigo (polo subjetivo) → veo la mesa.\n\nAcá funciona la **teoría causal**: hay algo externo que causa mi percepción.\n\n**Sueño:**\nSueño que veo una mesa.\n\n> ❌ no hay mesa real presente → pero igualmente me parece que veo una mesa.\n\nEntonces, ¿cuál es el problema?\n\nSócrates quiere usar tanto la percepción normal como el sueño para discutir a Protágoras. Pero **los casos no funcionan igual**:\n\n> **Aísthesis:** requiere un objeto que cause la percepción.\n> **Phantasía:** puede existir sin ese objeto.\n\nPor eso el autor dice que hay una **“brecha entre *phantasía* y *aísthesis*”**.\n\n### ¿Y qué tiene que ver Protágoras?\n\nEl autor dice: probablemente Protágoras sí utilizaba ejemplos como el sueño para mostrar que **es difícil determinar que un parecer es falso**.\n\nPero **la explicación causal de la percepción** —objeto + sujeto → percepción— probablemente sea una elaboración de **Platón**, no algo que debamos atribuir directamente a Protágoras.\n\nEn una frase:\n\n> **Platón no puede identificar completamente *aísthesis* con *phantasía*, porque puedo tener una *phantasía* sin que exista un objeto externo que esté causando una percepción, como sucede cuando sueño.**\n"
+    },
+    {
+      "id": "5b5135df-8f6c-45f1-ad8b-58ff4cfd55c6",
+      "type": "highlight",
+      "quote": "A partir de lo dicho hasta aquí es posible ofrecer algunas conclusiones relevantes para el estudio de la phantasía y la verdad en Protágoras. La primera de ellas, extraída con maestría por Platón a partir de la sentencia del homo-mensura y de la prioridad de la phantasía, es de carácter ontológico (o más bien anti-ontológico): no hay ninguna cosa que sea en sí, sino que todas las cosas son con relación al hombre.",
+      "prefix": " no deberían atribuírsele a Protágoras.\n",
+      "suffix": " El viento en sí mismo, había sostenido ",
+      "created": "2026-09-12T19:34:01.284Z",
+      "updated": "2026-09-12T19:34:01.284Z"
+    },
+    {
+      "id": "5e20e33c-c4e6-497f-8251-aad264ce05c0",
+      "type": "highlight",
+      "quote": "En segundo lugar, es importante advertir, una vez afirmada la ecuación entre dóxa y phantasía, la afrenta a la filosofía parmenídea implícita en el pensamiento de Protágoras: la oposición entre dóxa y alétheia constitutiva del pensamiento del eleata no sólo es anulada, sino que en su lugar se ofrece una unión necesaria entre ambas al afirmar que toda dóxa es verdadera.",
+      "prefix": " la posibilidad de prágmata kath'hautá.\n",
+      "suffix": "\nPor último, quisiéramos subrayar un ter",
+      "created": "2026-09-12T19:35:19.279Z",
+      "updated": "2026-09-12T19:35:19.279Z"
+    },
+    {
+      "id": "0aacb009-a0bd-4b96-9af3-6706476227d5",
+      "type": "highlight",
+      "quote": " quisiéramos subrayar un tercer punto, señalado también por Platón, que se sigue del anterior: la phantasía, al igual que la dóxa, deviene infalible, tal que su objeto no puede ser otro que lo que es. La posición de Protágoras, afirma Sócrates, conlleva que la aísthesis implica siempre un conocimiento de lo que es (tò ón) y es infalible (apseudés) (152c5-6).",
+      "prefix": " que toda dóxa es verdadera.\nPor último,",
+      "suffix": " A partir del cuestionamiento realizado ",
+      "created": "2026-09-12T19:35:51.716Z",
+      "updated": "2026-09-12T19:35:51.716Z"
+    },
+    {
+      "id": "9a40c330-a267-4968-a4f5-fe5f0ffbd8fd",
+      "type": "highlight",
+      "quote": "ble (apseudés) (152c5-6). A partir del cuestionamiento realizado a la identificación trazada por Platón entre aísthesis y phantasía, reformularemos aquí la conclusión platónica en otros términos: la phantasía es siempre de lo que es y es infalible. Esta posición se sigue directamente de lo que Platón ha presentado como doctrina protagórica: lo que le (a)parece a una persona (en tanto verdadero) es de hecho verdadero, lo que equivale a postular al ser como su correlato necesario. Es muy \n9\n\n\n\nprobable que este haya sido el polémico punto de llegada del trabajo de Protágoras, cuyo nombre, recordemos, era \"Alétheia\".",
+      "prefix": "imiento de lo que es (tò ón) y es infali",
+      "suffix": "\nContinuamos con el pensamiento del sofi",
+      "created": "2026-09-12T19:36:24.845Z",
+      "updated": "2026-09-12T19:36:24.845Z"
+    }
+  ]
+}

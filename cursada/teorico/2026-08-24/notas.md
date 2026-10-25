@@ -3,7 +3,7 @@
 Clase: teórico · Fierro / Soares · Parménides (vías, ser / doxa)  
 Apunte: [`teorico_parmenides.md`](teorico_parmenides.md) · [txt](teorico_parmenides.txt) · [audio](teorico_parmenides.m4a) ([p1](teorico_parmenides_parte1.m4a) · [p2](teorico_parmenides_parte2.m4a))  
 Lecture: TBD  
-Ficha de clase: [PDF](../../../bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+Ficha de clase: [PDF](../../../bibliografia/teorico-practico/FICHA_parmenides_2_24_08_26.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/FICHA_parmenides_2_24_08_26.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
 Suplemento corto: **no** reemplaza el apunte.
 
@@ -34,7 +34,7 @@ Lectura del poema: proemio (Sexto Empírico vs. no alegorizar), B2 y la laguna (
 | Apunte / desgrabado | [`teorico_parmenides.md`](teorico_parmenides.md) · [txt](teorico_parmenides.txt) |
 | TP 20/08 (racionalidad / mito) | [apunte](../../teorico-practico/2026-08-20/teorico-practico_razon_y_mito_presocraticos.md) |
 | Cordero, *Siendo, se es* | [PDF](../../../bibliografia/teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf) · [resumen](../../../resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md) |
-| Ficha de cátedra: Parménides II (24/08) | [PDF](../../../bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Ficha de cátedra: Parménides II (24/08) | [PDF](../../../bibliografia/teorico-practico/FICHA_parmenides_2_24_08_26.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/FICHA_parmenides_2_24_08_26.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 | Cassin, “El número de las vías” | [PDF](../../../bibliografia/teorico-practico/cassin_el_numero_de_las_vias.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/cassin_el_numero_de_las_vias.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 | Cordero, “Acerca de la inexistencia de una tercera vía…” | [PDF](../../../bibliografia/teorico-practico/cordero_acerca_de_la_inexistencia_de_una_tercera_via.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/cordero_acerca_de_la_inexistencia_de_una_tercera_via.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 | Selección preplatónicos | [PDF](../../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |

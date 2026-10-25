@@ -31,7 +31,7 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 - Ficha de clase: presentación de la materia (3/8/2026).
   - (admin) [PDF](administracion/ficha_presentacion_materia_2c2026.pdf) · [MD](administracion/ficha_presentacion_materia_2c2026.md)
 - Ficha de clase: periodización de la filosofía antigua (3/8/2026).
-  - (bibliografia) [PDF](bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (bibliografia) [PDF](bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (resumen) [periodizacion.md](resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/periodizacion.md)
 - Bibliografía sobre periodización (cronologías; Brisson; Vernant) — ver ítems abajo y [`bibliografia/README.md`](bibliografia/README.md).
   - (bibliografia)
@@ -91,7 +91,7 @@ Los PDFs en `bibliografia/` no agotan la bibliografía del programa.
 Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y Bibliografía obligatoria” — lectura obligatoria sobre temas del jue 6/08/2026.
 
 - Ficha de clase: Fuentes y transmisión de los textos antiguos (6/8).
-  - (bibliografia) [PDF](bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (bibliografia) [PDF](bibliografia/teorico-practico/FICHA_fuentes_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/FICHA_fuentes_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (apunte clase) [practico_transmision…](cursada/practico/2026-08-06/practico_transmision_traduccion_textos_antiguos.md)
 - Canto-Sperber, Monique y Brisson, Luc, “Qué es necesario saber antes de abordar el estudio del pensamiento antiguo”, en *Filosofía griega*, Buenos Aires, Docencia, 2000 (anexo; pack campus Fuentes). Segmentos de lectura **obligatoria secundaria**: pp. 787–805 y 819–826.
   - (bibliografia) [PDF](bibliografia/teorico-practico/canto_sperber_y_brisson.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/canto_sperber_y_brisson.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
@@ -109,14 +109,14 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y Bibliografía obligatoria” — lectura **obligatoria** sobre temas del lun 10/08 y del jue 13/08/2026. Pack de examen: 1º parcial (`secundaria`).
 
 - Ficha de clase: Heráclito I (lun 10/8, 14-18).
-  - (bibliografia) [PDF](bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (bibliografia) [PDF](bibliografia/teorico-practico/FICHA_heraclito_i_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/FICHA_heraclito_i_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (notas clase) [teórico 10/08](cursada/teorico/2026-08-10/notas.md)
 - Kahn, Charles H., “Acerca de la lectura de Heráclito”, *Lecturas sobre presocráticos I*, Buenos Aires, OPFyL, 2001. En el programa figura como complementaria U2(b); el Campus la dio como **obligatoria** de Heráclito I.
   - (bibliografia) [PDF](bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Kahn, Charles H., “Lo sabio en Heráclito”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002.
   - (bibliografia) [PDF](bibliografia/teorico-practico/kahn_lo_sabio_en_heraclito.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kahn_lo_sabio_en_heraclito.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Ficha de clase: Heráclito II (jue 13/8, 14-16).
-  - (bibliografia) [PDF](bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (bibliografia) [PDF](bibliografia/teorico-practico/FICHA_heraclito_ii.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/FICHA_heraclito_ii.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (notas clase) [teórico-práctico 13/08](cursada/teorico-practico/2026-08-13/notas.md)
 - Kahn, Charles H., “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002 (trad. Jazmín Ferreiro). Comentario de DK 22 B51 y B54.
   - (bibliografia) [PDF](bibliografia/teorico-practico/kahn_la_armonia_heraclitea.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
@@ -133,7 +133,7 @@ Publicado en Campus (Gabriela) bajo “Selecciones de textos, Fichas de clase y 
 Publicado en Campus bajo “Selecciones de textos, Fichas de clase y Bibliografía obligatoria” para la clase del jue 27/08/2026. Ambos textos integran el 1º parcial (`secundaria`); en KRS es obligatoria **únicamente la totalidad del capítulo XV**.
 
 - Ficha de clase: “Atomismo antiguo” (Pilar Spangenberg, 27/08/2026).
-  - (bibliografía) [PDF](bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (bibliografía) [PDF](bibliografia/teorico/unidad_2/FICHA_atomismo_27_08_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/FICHA_atomismo_27_08_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Kirk, G. S., Raven, J. E. y Schofield, M., *Los filósofos presocráticos*, Madrid, Gredos, 1987, cap. XV, “Los atomistas: Leucipo de Mileto y Demócrito de Abdera”. Extracto de 43 páginas preparado desde la Parte III suministrada por el Campus (páginas 68–110 del PDF fuente).
   - (bibliografía) [PDF](bibliografia/teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (notas de clase) [teórico-práctico 27/08](cursada/teorico-practico/2026-08-27/notas.md)
@@ -150,7 +150,7 @@ Publicado en Campus bajo “Selecciones de textos, Fichas de clase y Bibliograf�
 - Spangenberg, Pilar, “Selección de textos de atomismo”, cátedra Soares-Fierro, 2º cuatrimestre 2026. Fuentes primarias y testimonios sobre Leucipo y Demócrito (DK).
   - (bibliografia) [PDF](bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Ficha de clase: “Atomismo antiguo” (Pilar Spangenberg, 27/08/2026; obligatoria).
-  - (bibliografia) [PDF](bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (bibliografia) [PDF](bibliografia/teorico/unidad_2/FICHA_atomismo_27_08_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/FICHA_atomismo_27_08_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Kahn, Charles H., “La armonía heraclítea”, *Lecturas sobre presocráticos II*, Buenos Aires, OPFyL, 2002 (trad. Jazmín Ferreiro). Comentario de DK 22 B51 y B54 (arco/lira; armonía oculta). Lectura de teórico-práctico (13/08).
   - (bibliografia) [PDF](bibliografia/teorico-practico/kahn_la_armonia_heraclitea.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (transcripción previa) [MD](bibliografia/teorico-practico/la_armonia_heraclitea.md)
@@ -158,10 +158,10 @@ Publicado en Campus bajo “Selecciones de textos, Fichas de clase y Bibliograf�
   - (bibliografia) [PDF](bibliografia/teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf)
   - (resumen) [resumen.md](resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md)
 - Ficha de clase: “Los filósofos preplatónicos. Parménides” (María Elena Díaz, jue 20/08/2026).
-  - (bibliografia) [PDF](bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (bibliografia) [PDF](bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (notas clase) [teórico-práctico 20/08](cursada/teorico-practico/2026-08-20/notas.md)
 - Ficha de clase: “Parménides. Segunda parte: despliegue de la vía de la verdad y la/s vía/s de la opinión” (Elena Díaz, lun 24/08/2026).
-  - (bibliografia) [PDF](bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (bibliografia) [PDF](bibliografia/teorico-practico/FICHA_parmenides_2_24_08_26.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/FICHA_parmenides_2_24_08_26.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (notas clase) [teórico 24/08](cursada/teorico/2026-08-24/notas.md)
 
 </details>
@@ -257,8 +257,8 @@ Publicado en Campus bajo “Selecciones de textos, Fichas de clase y Bibliograf�
 
 **Gorgias, incorporado el 08/09 y ampliado el 09/09 desde Campus — primer parcial:**
 
-- Ficha de clase: Gorgias I (03/09/2026) — [PDF](bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.pdf) · [MD](bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.md).
-- Ficha de clase: Gorgias II (07/09/2026) — [PDF](bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_2_2026.pdf) · [MD](bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_2_2026.md).
+- Ficha de clase: Gorgias I (03/09/2026) — [PDF](bibliografia/teorico/unidad_3/FICHA_gorgias_1_2026.pdf) · [MD](bibliografia/teorico/unidad_3/FICHA_gorgias_1_2026.md).
+- Ficha de clase: Gorgias II (07/09/2026) — [PDF](bibliografia/teorico/unidad_3/FICHA_gorgias_2_2026.pdf) · [MD](bibliografia/teorico/unidad_3/FICHA_gorgias_2_2026.md).
 - Spangenberg, “Entre la poesía y la política: la retórica según Gorgias” (cap. VII, pp. impresas 157–178; PDF 2–23) — [PDF](bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.pdf) · [MD](bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.md).
 - Mársico, Argumentar por caminos extremos — [PDF](bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.pdf) · [MD](bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.md).
 - Breve esquema argumentativo del tratado Sobre el no ser de Gorgias — [PDF](bibliografia/teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.pdf) · [MD](bibliografia/teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.md).
@@ -269,9 +269,9 @@ El aviso de Pilar Spangenberg para las clases del 03/09 y 07/09 confirma la lect
 
 Material de teórico y teórico-práctico comunicado por Pilar Spangenberg para el **31/08/2026**: las tres fichas siguientes y Kerferd/Bostock son lectura obligatoria según el aviso del Campus. Brisson también es obligatorio según el programa 2026 (U3a). Originales PDF y digitalizaciones: [`bibliografia/teorico/unidad_3/README.md`](bibliografia/teorico/unidad_3/README.md).
 
-- Ficha de clase: Introducción a la sofística (31/8) — [PDF](bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.pdf) · [MD](bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md).
-- Ficha de clase: Protágoras I (31/8) — [PDF](bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_i_2026.pdf) · [MD](bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_i_2026.md).
-- Ficha de clase: Protágoras II (31/8) — [PDF](bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.pdf) · [MD](bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.md).
+- Ficha de clase: Introducción a la sofística (31/8) — [PDF](bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.pdf) · [MD](bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md).
+- Ficha de clase: Protágoras I (31/8) — [PDF](bibliografia/teorico/unidad_3/FICHA_protagoras_i_2026.pdf) · [MD](bibliografia/teorico/unidad_3/FICHA_protagoras_i_2026.md).
+- Ficha de clase: Protágoras II (31/8) — [PDF](bibliografia/teorico/unidad_3/FICHA_protagoras_ii_2026.pdf) · [MD](bibliografia/teorico/unidad_3/FICHA_protagoras_ii_2026.md).
 
 <details>
 <summary>U3 · Fuentes de lectura obligatoria</summary>
@@ -359,30 +359,43 @@ Material de teórico y teórico-práctico comunicado por Pilar Spangenberg para 
 
 Material de la clase del **24/09/2026**, **segundo parcial** según la bibliografía obligatoria indicada en la ficha:
 
-- Ficha de clase: «El símil de la caverna» (14–16 h) — [PDF](bibliografia/teorico/unidad_4/ficha_de_clase_el_simil_de_la_caverna_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_4/ficha_de_clase_el_simil_de_la_caverna_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+- Ficha de clase: «El símil de la caverna» (14–16 h) — [PDF](bibliografia/teorico/unidad_4/FICHA_el_simil_de_la_caverna_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_4/FICHA_el_simil_de_la_caverna_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
 - Guthrie, *Historia de la filosofía griega*, vol. IV, **pp. 492–506** — [PDF](bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
 
 La ficha prescribe además los textos **15 y 16** de la [selección de Platón](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md). [Registro de clase](cursada/teorico/2026-09-24/notas.md) · [Alcance](bibliografia/teorico/unidad_4/README.md#clase-del-24092026--segundo-parcial).
 
+
+
 Material de la clase del **21/09/2026**, **segundo parcial** según el aviso del docente y la bibliografía de la ficha:
 
-- Ficha de clase: «Los símiles del sol y la línea dividida» (14–18 h) — [PDF](bibliografia/teorico/unidad_4/ficha_de_clase_similes_del_sol_y_la_linea_dividida_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_4/ficha_de_clase_similes_del_sol_y_la_linea_dividida_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+- Ficha de clase: «Los símiles del sol y la línea dividida» (14–18 h) — [PDF](bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
 - Vallejo Campos, *Adonde nos lleve el logos. Para leer la República de Platón*, **pp. 182–202**, «La analogía del bien con el sol» y «La línea dividida y la dialéctica» — [PDF](bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
 
 La ficha indica como lectura primaria los textos **13, 14 y 16** de la [selección de Platón](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md), ya incorporada. [Clase sin audio](cursada/teorico/2026-09-21/notas.md) · [Procedencia y control](administracion/auditorias/2026-09-24-similes-sol-linea.md).
 
 Material de la clase del **14/09/2026**, **segundo parcial** según indicación del estudiante y las lecturas de las fichas:
 
-- Ficha de clase: Pregunta socrática y definición universal (14–16 h) — [PDF](bibliografia/teorico/unidad_4/ficha_de_clase_pregunta_socratica_y_definicion_universal_2c_2026.pdf) · [MD](bibliografia/teorico/unidad_4/ficha_de_clase_pregunta_socratica_y_definicion_universal_2c_2026.md).
-- Ficha de clase: Caracterización de las Ideas en los diálogos de madurez (16–18 h) — [PDF](bibliografia/teorico/unidad_4/ficha_de_clase_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.pdf) · [MD](bibliografia/teorico/unidad_4/ficha_de_clase_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.md).
+- Ficha de clase: Pregunta socrática y definición universal (14–16 h) — [PDF](bibliografia/teorico/unidad_4/FICHA_pregunta_socratica_y_definicion_universal_2c_2026.pdf) · [MD](bibliografia/teorico/unidad_4/FICHA_pregunta_socratica_y_definicion_universal_2c_2026.md).
+- Ficha de clase: Caracterización de las Ideas en los diálogos de madurez (16–18 h) — [PDF](bibliografia/teorico/unidad_4/FICHA_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.pdf) · [MD](bibliografia/teorico/unidad_4/FICHA_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.md).
 - Vlastos, «¿Qué podía entender Sócrates por la pregunta “¿Qué es F?”?» — [PDF](bibliografia/teorico/unidad_4/bibliografia_vlastos.pdf) · [MD](bibliografia/teorico/unidad_4/bibliografia_vlastos.md).
 - Grube, «La teoría de las Ideas», *El pensamiento de Platón*, **pp. 19–48**, extracto del capítulo I — [PDF](bibliografia/teorico/unidad_4/grube_el_pensamiento_de_platon_cap_1.pdf) · [MD](bibliografia/teorico/unidad_4/grube_el_pensamiento_de_platon_cap_1.md). Este recorte de clase no equivale al rango más amplio del programa ni al libro completo externo.
 
 Las fichas remiten respectivamente a los textos **2–7** y **11–12** de la selección de Platón ya incorporada. [Procedencia y control](administracion/auditorias/2026-09-18-platon.md).
 
+
+
+
+Material de las clases del **01/10 y 05/10/2026**, **segundo parcial**, según ficha de Lucas Soares:
+
+- Ficha de clase: «Críticas a las Ideas en el *Parménides* de Platón» — [PDF](bibliografia/teorico/unidad_4/FICHA_criticas_a_las_ideas_en_el_parmenides_de_platon_2c_2026.pdf) · [MD](bibliografia/teorico/unidad_4/FICHA_criticas_a_las_ideas_en_el_parmenides_de_platon_2c_2026.md).
+- Cordero, «La autocrítica del *Parménides*», **pp. 61–88** — [PDF del extracto](bibliografia/teorico/unidad_4/cordero_la_autocritica_del_parmenides_2016_pp_61_88.pdf) · [MD del extracto](bibliografia/teorico/unidad_4/cordero_la_autocritica_del_parmenides_2016_pp_61_88.md).
+- La ficha indica los textos **19–22** de la selección de Platón, ya incorporada.
+
+[Procedencia y control](administracion/auditorias/2026-10-07-parmenides.md).
+
 Material de la clase del 10/09/2026, **primer parcial** según indicación del estudiante:
 
-- Ficha de clase: Periodización y caracterización general de los diálogos de Platón. Influencias en su pensamiento — [PDF](bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.pdf) · [MD](bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md). La cabecera confirma 2º cuatrimestre y 10/09/2026; «1c» es el rótulo del archivo recibido.
+- Ficha de clase: Periodización y caracterización general de los diálogos de Platón. Influencias en su pensamiento — [PDF](bibliografia/teorico/unidad_4/FICHA_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.pdf) · [MD](bibliografia/teorico/unidad_4/FICHA_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md). La cabecera confirma 2º cuatrimestre y 10/09/2026; «1c» es el rótulo del archivo recibido.
 - Ross, capítulo X, «El testimonio de Aristóteles sobre la doctrina más temprana de Platón», pp. 183–195 — [PDF](bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.pdf) · [MD](bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md).
 - Canto-Sperber, «Platón», pp. 201–219 — [PDF del extracto](bibliografia/teorico/unidad_4/canto_sperber_platon.pdf) · [MD](bibliografia/teorico/unidad_4/canto_sperber_platon.md).
 
@@ -521,6 +534,8 @@ La ficha también prescribe el texto 1 de la [selección de Platón](bibliografi
 <details>
 <summary>U5 · Bibliografía secundaria de lectura obligatoria (teóricos / teórico-prácticos)</summary>
 
+- Di Camillo, Silvana Gabriela, *Aristóteles historiador. El examen crítico de la teoría platónica de las Ideas*, Buenos Aires, Editorial de la Facultad de Filosofía y Letras UBA, 2012, pp. 105–141 y 173–179.
+  - (bibliografia; **segundo parcial**) [PDF](bibliografia/teorico-practico/di_camillo_aristoteles_historiador_criticas_a_los_platonicos.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/di_camillo_aristoteles_historiador_criticas_a_los_platonicos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Aubenque, Pierre, *El problema del ser en Aristóteles*, Madrid, Escolar y Mayo, 2008, pp. 141-147.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/pierre_aubenque/el_problema_del_ser_en_aristoteles.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Calvo, Tomás, “Releyendo a Aristóteles…”, *Revista de Filosofía* VIII (1995) 13, pp. 75-84.
@@ -696,3 +711,38 @@ Según el programa: materiales en español (incluidas traducciones). Disponible 
 - Zeller, E., Fundamentos de la filosofía griega, Buenos Aires, Siglo XX, 1965.
 
 </details>
+
+## Material obligatorio del 08/10/2026 — Aristóteles
+
+Material de la clase teórico-práctica del 08/10/2026 para el segundo parcial: [ficha I — Introducción a Aristóteles y críticas a los platónicos en *Metafísica* I, 9](bibliografia/teorico-practico/FICHA_introduccion_a_aristoteles_08_10_2026.md) · [Vigo, *Aristóteles. Una introducción*, pp. 1–13](bibliografia/teorico-practico/vigo_aristoteles_una_introduccion_pp_1_13.md) · [ficha II — Críticas a los platónicos en *Sobre las Ideas*](bibliografia/teorico-practico/FICHA_criticas_a_los_platonicos_ii_08_10_2026.md) · [Di Camillo, *Aristóteles historiador*, pp. 105–141 y 173–179](bibliografia/teorico-practico/di_camillo_aristoteles_historiador_criticas_a_los_platonicos.md). [PDFs y alcance](bibliografia/teorico-practico/README.md#clase-del-08102026--aristoteles--segundo-parcial).
+
+## Material obligatorio del 28/09/2026 — Reminiscencia
+
+Aviso de María Angélica Fierro; incorporado desde Campus el 01/10/2026 para el segundo parcial.
+
+- **FICHA: 28/09/2026 - Reminiscencia**, 25 páginas PDF — [MD](bibliografia/teorico/unidad_4/FICHA_reminiscencia_2c_2026.md) · [PDF](bibliografia/teorico/unidad_4/FICHA_reminiscencia_2c_2026.pdf).
+- **Argumento a partir de la reminiscencia - Alejandro G. Vigo**, 6 páginas PDF — [MD](bibliografia/teorico/unidad_4/bibliografia_sobre_reminiscencia_vigo.md) · [PDF](bibliografia/teorico/unidad_4/bibliografia_sobre_reminiscencia_vigo.pdf).
+- **Selección de textos de Platón II - Apéndice: Reminiscencia en el Fedro**, 1 páginas PDF — [MD](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026_apendice.md) · [PDF](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026_apendice.pdf).
+
+Vigo: extracto pp. 54–63; apéndice: tres pasajes del *Fedro*. La ficha prescribe además los textos 8–10 de la selección general.
+
+## Material obligatorio del 01/10 y 05/10/2026 — Críticas a las Ideas en el *Parménides*
+
+Ficha de Lucas Soares y Cordero, «La autocrítica del *Parménides*», pp. 61–88, para el segundo parcial; la ficha indica los textos 19–22 de la selección de Platón. [PDFs y Markdown](bibliografia/teorico/unidad_4/README.md#clases-del-0110-y-05102026--cr%C3%ADticas-a-las-ideas-en-el-parm%C3%A9nides) · [Informe](administracion/auditorias/2026-10-07-parmenides.md).
+
+## Material obligatorio del 15/10/2026 — Sentidos de ser en Aristóteles
+
+Para el segundo parcial: [FICHA: 15/10/2026 - Sentidos de ser](bibliografia/teorico/unidad_5/FICHA_sentidos_de_ser_15_10_2026.md) y **Los significados del ser - Giovanni Reale**, extracto pp. 137–141 ([PDF](bibliografia/teorico/unidad_5/reale_guia_metafisica_significados_del_ser_pp_137_141.pdf) · [MD](bibliografia/teorico/unidad_5/reale_guia_metafisica_significados_del_ser_pp_137_141.md)). [PDFs, alcance y control](bibliografia/teorico/unidad_5/README.md).
+
+## Material obligatorio del 19/10/2026 — Ousía en Categorías
+
+- Ficha de clase: [FICHA: 19/10/2026 - Ousía en Categorías](bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_categorias_19_10_2026.pdf) · [MD](bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_categorias_19_10_2026.md).
+- Reale, Giovanni, *Guía de lectura de la «Metafísica» de Aristóteles*, pp. 146–170: [PDF](bibliografia/teorico/unidad_5/bibliografia_ousia_en_categorias.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/bibliografia_ousia_en_categorias.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. La ficha prescribe pp. 146–170; el escaneo recibido incluye también p. 171 en la misma página PDF que p. 170, y omite el marcador impreso 2/15.
+- Reale, *Guía de lectura de la «Metafísica» de Aristóteles*, pp. 137–141: [PDF](bibliografia/teorico/unidad_5/reale_guia_metafisica_significados_del_ser_pp_137_141.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/reale_guia_metafisica_significados_del_ser_pp_137_141.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. Esta copia ya estaba incorporada y es idéntica por SHA-256 a la enviada.
+- La ficha enumera como fuentes primarias obligatorias los textos 15 y 27–30 de una selección de Aristóteles; esa selección no vino en la carpeta ni se encontró en el repositorio. Queda pendiente obtener la copia, sin alterar el alcance.
+
+[PDFs, cotejo, paginación y límites](administracion/auditorias/2026-10-22-ousia-en-categorias.md).
+
+## Ejercitación del segundo parcial · Comisión 3
+
+Material de práctica docente: [PDF](bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. Seis consignas (1a–3b) sobre los símiles del sol, la línea dividida y la caverna, y la reminiscencia en el *Menón*, el *Fedón* y el *Fedro*. Basadas en las fichas del 21, 24 y 28/09/2026; el documento no indica modalidad ni fechas de entrega.

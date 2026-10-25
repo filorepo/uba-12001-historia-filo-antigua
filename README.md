@@ -2,7 +2,6 @@
 
 > Repositorio personal de cursada. Actualizar con programa oficial, bibliografía definitiva, links del campus, notas de clase y evaluaciones a medida que avance el cuatrimestre.
 
-Pendientes: [`TODO.md`](TODO.md) · cronograma: [`CRONOGRAMA.md`](CRONOGRAMA.md) · TPs: [`tps/README.md`](tps/README.md) · calificaciones: [`CALIFICACIONES.md`](CALIFICACIONES.md) · bibliografía: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
 
 Tema del programa (2º cuatrimestre 2026): **conocimiento y opinión en la filosofía griega**. El curso está organizado en seis unidades y sigue ese eje desde los presocráticos hasta el helenismo (Epicuro). En teórico y teórico-práctico se trabajan Heráclito, Parménides, Demócrito, Protágoras, Gorgias, Platón, Aristóteles y Epicuro; los prácticos se concentran en textos de Platón (*Menón*) y Aristóteles (selección de *Tópicos*, *Refutaciones sofísticas*, *Ética Nicomáquea* y *Metafísica*).
 
@@ -49,10 +48,10 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 
 | Comisión | Día / horario | Aula | Docentes | Inicio |
 | --- | --- | --- | --- | --- |
-| 1 | Lunes 12-14 | 344 | Martino – Gardella | 10/08/2026 |
-| 2 | Lunes 18-20 | 347 | Seggiaro | 10/08/2026 |
-| 3 | Jueves 10-12 | B-402 | Mg. Julián Macías ([jmacias@uba.ar](mailto:jmacias@uba.ar)) | 13/08/2026 |
-| 4 | Jueves 16-18 | 234 | Forciniti | 13/08/2026 |
+| 1 | Lunes 12-14 | 344 | Martino – Gardella | Lun 10/08/26 |
+| 2 | Lunes 18-20 | 347 | Seggiaro | Lun 10/08/26 |
+| 3 | Jueves 10-12 | B-402 | Mg. Julián Macías ([jmacias@uba.ar](mailto:jmacias@uba.ar)) | Jue 13/08/26 |
+| 4 | Jueves 16-18 | 234 | Forciniti | Jue 13/08/26 |
 
 - **Práctico elegido:** **Comisión 3**, jueves 10-12, aula B-402 — **Mg. Julián Macías** ([jmacias@uba.ar](mailto:jmacias@uba.ar)). Confirmado.
 - Alternativa (no cursada): Comisión 4, jueves 16-18, aula 234 (Forciniti).
@@ -64,6 +63,8 @@ Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/progr
 Horario semanal, fechas de clases/parciales y PDFs de cronograma: [`CRONOGRAMA.md`](CRONOGRAMA.md).
 
 ## Trabajos prácticos
+
+**Ejercitación – 2.º Parcial (comisión 3, Macías):** [PDF](bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. Seis consignas (1a–3b) sobre los símiles del sol, la línea dividida y la caverna, y la reminiscencia en el *Menón*, el *Fedón* y el *Fedro*. Basadas en las fichas del 21, 24 y 28/09/2026; el documento no indica modalidad ni fechas de entrega.
 
 Cuadernillo de *Menón* cotejado el 15/09/2026: ya estaba incorporado en PDF y MD. Se completó la [respuesta de la consigna 4](tps/01_bloque_i_platon/consigna_04.md) como borrador para revisar; respuestas 1–3 conservadas. Ver [índice de TPs](tps/README.md) para la discordancia entre fecha y día de entrega del original.
 
@@ -86,16 +87,16 @@ Cada página de parcial permite abrir los materiales y elegir **Por leer → Ini
 
 ## Bibliografía
 
-**Práctico Aristóteles, segundo parcial:** [*Tópicos* I](bibliografia/practica/primario/aristoteles_topicos_i.md) · [*Metafísica* IV](bibliografia/practica/primario/aristoteles_metafisica_iv.md). **Clases 7–8, material docente obligatorio:** [*Tópicos* I, 1–2](bibliografia/practica/complementario/clase_07_aristoteles_topicos_i_1_2.md) · [Método diaporemático](bibliografia/practica/complementario/clase_07_aristoteles_metodo_diaporematico.md) · [Eje conocimiento y opinión](bibliografia/practica/complementario/clase_07_eje_conocimiento_y_opinion.md) · [apunte *Tópicos* I, 3–9](bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md). Para el jueves **01/10**: llevar leídos *Tópicos* I, 10–12. [Detalle y originales](bibliografia/practica/README.md).
+**Práctico Aristóteles, segundo parcial:** [*Tópicos* I](bibliografia/practica/primario/aristoteles_topicos_i.md) · [*Metafísica* IV](bibliografia/practica/primario/aristoteles_metafisica_iv.md). **Clases 7–8, material docente obligatorio:** [*Tópicos* I, 1–2](bibliografia/practica/complementario/clase_07_aristoteles_topicos_i_1_2.md) · [Método diaporemático](bibliografia/practica/complementario/clase_07_aristoteles_metodo_diaporematico.md) · [Eje conocimiento y opinión](bibliografia/practica/complementario/clase_07_eje_conocimiento_y_opinion.md) · [apunte *Tópicos* I, 3–9](bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md). Clase del **01/10**: [apunte, desgrabado y audio](cursada/practico/2026-10-01/notas.md), sobre *Tópicos* I, 10–12. [Detalle y originales](bibliografia/practica/README.md).
 
 
-Material obligatorio de la clase teórica del **24/09/2026**, para el **segundo parcial**: [ficha sobre el símil de la caverna](bibliografia/teorico/unidad_4/ficha_de_clase_el_simil_de_la_caverna_2c_2026.md) y [Guthrie IV, pp. 492–506](bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.md). La ficha indica también los textos 15 y 16 de la selección de Platón. [PDFs y alcance](bibliografia/teorico/unidad_4/README.md#clase-del-24092026--segundo-parcial).
+Material obligatorio de la clase teórica del **24/09/2026**, para el **segundo parcial**: [ficha sobre el símil de la caverna](bibliografia/teorico/unidad_4/FICHA_el_simil_de_la_caverna_2c_2026.md) y [Guthrie IV, pp. 492–506](bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.md). La ficha indica también los textos 15 y 16 de la selección de Platón. [PDFs y alcance](bibliografia/teorico/unidad_4/README.md#clase-del-24092026--segundo-parcial).
 
-Material obligatorio de la clase teórica del **21/09/2026**, para el **segundo parcial**: [ficha de los símiles del sol y la línea dividida](bibliografia/teorico/unidad_4/ficha_de_clase_similes_del_sol_y_la_linea_dividida_2c_2026.md) y [Vallejo Campos, pp. 182–202](bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.md). [PDFs y controles](bibliografia/teorico/unidad_4/README.md#clase-del-21092026--segundo-parcial). No hay audio de esa clase.
+Material obligatorio de la clase teórica del **21/09/2026**, para el **segundo parcial**: [ficha de los símiles del sol y la línea dividida](bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.md) y [Vallejo Campos, pp. 182–202](bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.md). [PDFs y controles](bibliografia/teorico/unidad_4/README.md#clase-del-21092026--segundo-parcial). No hay audio de esa clase.
 
 Material obligatorio de la clase teórica del **14/09/2026**, para el **segundo parcial**: dos fichas (pregunta socrática y caracterización de las Ideas), Vlastos y Grube, pp. 19–48. [PDFs, Markdown y alcance](bibliografia/teorico/unidad_4/README.md#clase-del-14092026--segundo-parcial).
 
-Material del 10/09 para el **primer parcial**: [ficha de periodización e influencias de Platón](bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md), [Ross, capítulo X](bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md) y [Canto-Sperber, Platón](bibliografia/teorico/unidad_4/canto_sperber_platon.md). Originales y alcance en el [informe de incorporación](administracion/auditorias/2026-09-11-platon.md).
+Material del 10/09 para el **primer parcial**: [ficha de periodización e influencias de Platón](bibliografia/teorico/unidad_4/FICHA_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md), [Ross, capítulo X](bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md) y [Canto-Sperber, Platón](bibliografia/teorico/unidad_4/canto_sperber_platon.md). Originales y alcance en el [informe de incorporación](administracion/auditorias/2026-09-11-platon.md).
 
 Nueva fuente obligatoria para el **segundo parcial**, prioridad ★★★: Selección de textos de Platón (2c. 2026), 24 páginas — [Markdown](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md) · [PDF](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.pdf).
 
@@ -124,3 +125,23 @@ Clases del **10/09/2026**, incorporadas sin lectures por pedido expreso: [práct
 Los artefactos de una clase van en `cursada/<tipo>/<YYYY-MM-DD>/`: audio, `.txt` desgrabado, `.md` apunte, `notas.md` corto y, cuando corresponda, `.mp4` lecture con `.vtt` homónimo obligatorio y verificado. `assets/` es opcional. Las grabaciones cortadas de la misma clase se unen antes de transcribir: un audio y un apunte, no una clase por parte. Se conservan originales y procedencia. El viewer detecta el `.vtt` automáticamente. No hay carpeta `apuntes/` en la raíz.
 
 Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md). Cada apunte: objetivo de la clase, conceptos centrales, autores/textos, dudas, citas relevantes, tareas para la próxima clase y vínculo con parciales/final.
+
+Primer parcial personal, tema 2, 2c. 2026: [PDF original de seis hojas](examenes/primer_parcial/primer_parcial_2c_2026_tema_2_cancela.pdf) · [transcripción MD](examenes/primer_parcial/primer_parcial_2c_2026_tema_2_cancela.md), con rúbrica, respuestas y devolución docente (8/10). [Proceso para futuros exámenes](examenes/README.md).
+
+## Material obligatorio del 28/09/2026 — Reminiscencia
+
+Aviso de María Angélica Fierro; incorporado desde Campus el 01/10/2026 para el segundo parcial.
+
+- **FICHA: 28/09/2026 - Reminiscencia**, 25 páginas PDF — [MD](bibliografia/teorico/unidad_4/FICHA_reminiscencia_2c_2026.md) · [PDF](bibliografia/teorico/unidad_4/FICHA_reminiscencia_2c_2026.pdf).
+- **Argumento a partir de la reminiscencia - Alejandro G. Vigo**, 6 páginas PDF — [MD](bibliografia/teorico/unidad_4/bibliografia_sobre_reminiscencia_vigo.md) · [PDF](bibliografia/teorico/unidad_4/bibliografia_sobre_reminiscencia_vigo.pdf).
+- **Selección de textos de Platón II - Apéndice: Reminiscencia en el Fedro**, 1 páginas PDF — [MD](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026_apendice.md) · [PDF](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026_apendice.pdf).
+
+Vigo: extracto pp. 54–63; apéndice: tres pasajes del *Fedro*. La ficha prescribe además los textos 8–10 de la selección general.
+
+## Grabaciones del 01/10/2026
+
+[Práctico: proposición dialéctica, problema y tesis](cursada/practico/2026-10-01/notas.md) · [Teórico: Platón, Parménides, lo uno y lo múltiple](cursada/teorico/2026-10-01/notas.md). Audios originales, desgrabados y apuntes incorporados en CURSADA; sin lectures.
+
+## Material obligatorio del 01/10 y 05/10/2026 — Críticas a las Ideas en el Parménides
+
+Ficha de Lucas Soares y Cordero, *Platón contra Platón*, pp. 61–88, incorporados para el segundo parcial. La ficha indica además los textos 19–22 de la selección de Platón. [PDFs, Markdown y alcance](bibliografia/teorico/unidad_4/README.md#clases-del-0110-y-05102026--cr%C3%ADticas-a-las-ideas-en-el-parm%C3%A9nides) · [Informe de incorporación](administracion/auditorias/2026-10-07-parmenides.md).

@@ -1,0 +1,501 @@
+{
+  "version": 2,
+  "source": "bibliografia/teorico-practico/FICHA_introduccion_a_aristoteles_08_10_2026.md",
+  "annotations": [
+    {
+      "id": "dfcb1a5d-fae9-4224-8961-cf3c18c51c39",
+      "type": "highlight",
+      "quote": "Estudiar Aristóteles, entonces, implica también una reflexión filosófica profunda sobre los filósofos anteriores, pero en su obra esta aparece en gran medida condicionada por su propia mirada inquisitiva.",
+      "prefix": "se considera heredero de una tradición. ",
+      "suffix": "\nComo en el caso de Platón, es necesario",
+      "created": "2026-10-15T01:47:14.694Z",
+      "updated": "2026-10-15T01:47:14.694Z"
+    },
+    {
+      "id": "be25a35a-127c-4ad1-997b-1612ee5d04b7",
+      "type": "highlight",
+      "quote": "En la batalla de Queronea del 338 a.e.c., considerada como una de las batallas decisivas de la Antigüedad, Filipo de Macedonia derrotó una alianza de Atenas y Tebas, y esto signó el fin de la autarquía de la pólis ateniense. A cargo de una de las alas del ejército macedonio estaba el hijo de Filipo, Alejandro, quien luego sería apodado Magno, de solo dieciocho años. Las conquistas que este llevaría a cabo implicarían tanto una expansión de la cultura griega como el advenimiento de una nueva forma de esta: el helenismo. A pesar de que Alejandro era mucho más joven, fallece en el 323 a.e.c., un año antes que Aristóteles.",
+      "prefix": "nico a la muerte de Filipo (336 a.e.c.)\n",
+      "suffix": "\nBreves apuntes biográficos\nSintetizarem",
+      "created": "2026-10-15T01:57:05.462Z",
+      "updated": "2026-10-15T01:57:05.462Z"
+    },
+    {
+      "id": "feb981b2-84dc-41e6-9730-aa56f7bdd11f",
+      "type": "highlight",
+      "quote": "Los acontecimientos políticos en Grecia en los últimos siglos cinco antes de Cristo fueron realmente vertiginosos. Dos filósofos como Platón y Aristóteles, cuyos nacimientos distan sólo unos cuarenta años, se desempeñan en un contexto histórico bastante diferente.",
+      "prefix": "ra la próxima clase.\nContexto histórico\n",
+      "suffix": " Platón, como vieron, nace en el 427 y m",
+      "created": "2026-10-15T19:27:33.664Z",
+      "updated": "2026-10-15T19:27:33.664Z"
+    },
+    {
+      "id": "3f62cdd0-09bb-4f38-89a1-f1e52717b6de",
+      "type": "highlight",
+      "quote": "La ciudad había sido fundada por colonos jonios y se había aliado a Atenas en la Liga de Delos. A pesar de que posteriormente (y actualmente) pertenece a Macedonia, su cultura en la época de Aristóteles era griega. Es decir que Aristóteles era griego, si bien no era ateniense. Provenía de familia de médicos. Su padre, Nicómaco, había sido médico de la corte de Amintas de Macedonia, padre de Filipo de Macedonia, abuelo de Alejandro Magno, y Aristóteles conservó durante toda su vida relaciones estrechas con gobernantes de Macedonia.",
+      "prefix": "asta que fue conquistada por Macedonia. ",
+      "suffix": " Según algunas fuentes antiguas, fue pre",
+      "created": "2026-10-15T19:28:54.564Z",
+      "updated": "2026-10-15T19:28:54.564Z"
+    },
+    {
+      "id": "79f24bd2-8120-465f-a911-1368adebcf97",
+      "type": "highlight",
+      "quote": "Aristóteles regresó a Atenas en el 335 a.C. y fundó su propia escuela, el Liceo, un importante centro de estudios filosóficos y científicos, que sería conocido también como el Perípato.",
+      "prefix": "Alejandro Magno del que hablamos antes.\n",
+      "suffix": " Sus miembros fueron denominados “peripa",
+      "created": "2026-10-15T19:30:30.027Z",
+      "updated": "2026-10-15T19:30:30.027Z"
+    },
+    {
+      "id": "d36880a6-2c92-4be8-b9c7-784f6f29f61f",
+      "type": "highlight",
+      "quote": "El Liceo funcionó como un importante centro de investigaciones filosóficas y científicas. Allí se iniciaron importantes líneas de investigación, lo que en griego se llama historie, de diversos ámbitos del saber. Teofrasto, figura central y más tarde el sucesor de Aristóteles al frente del Liceo, se ocupó de recopilar las opiniones de los físicos; otro discípulo se ocupó de historiar la matemática; otro la medicina de la época. Es decir, era un centro de investigaciones científicas en sentido amplio.",
+      "prefix": "aminaba por los jardines de su escuela. ",
+      "suffix": " En esta institución Aristóteles enseñó ",
+      "created": "2026-10-15T19:30:48.481Z",
+      "updated": "2026-10-15T19:30:48.481Z"
+    },
+    {
+      "id": "ef8b51ee-c89e-4bf2-90aa-8cab6b7812a6",
+      "type": "highlight",
+      "quote": "Los dos acontecimientos, la muerte de Alejandro Magno y la de Aristóteles, se han tomado tradicionalmente como punto de partida de una nueva época y también un nuevo período filosófico, la filosofía helenística. Esta se extiende hasta el surgimiento del Imperio Romano, en el siglo I a.e.c., si bien su influencia alcanzó también al período imperial",
+      "prefix": "ió por una enfermedad al año siguiente. ",
+      "suffix": "\nLos escritos aristotélicos\n4\n\n\n\n\n▪ Cate",
+      "created": "2026-10-15T19:31:25.249Z",
+      "updated": "2026-10-15T19:31:25.249Z"
+    },
+    {
+      "id": "cd48e6ac-8125-4c56-93d3-05adf777eefc",
+      "type": "highlight",
+      "quote": "La numeración marginal de los textos aristotélicos remite a la edición realizada por August Immanuel Bekker en el siglo XIX. Esta numeración posee número de página, seguida por “a” o “b” que indica la columna y luego el número de línea.",
+      "prefix": "etatione o Acerca de la interpretación.\n",
+      "suffix": " Como en las demás ediciones de otros au",
+      "created": "2026-10-15T19:32:55.445Z",
+      "updated": "2026-10-15T19:32:55.445Z"
+    },
+    {
+      "id": "d8e674d6-5957-4dc5-b136-bf980a38d913",
+      "type": "highlight",
+      "quote": "Algunos autores han llegado a sostener que los textos esotéricos fueron apuntes de los estudiantes del Liceo, pero no tendríamos base para distinguir un texto de este tipo y de otros que Aristóteles tomara como referencia para sus clases, porque tampoco sabemos qué significaría hablar de apuntes de clase en la Grecia de esa época. ",
+      "prefix": ", para publicar, llamados ‘exotéricos.’ ",
+      "suffix": "Los textos que se han conservado hasta n",
+      "created": "2026-10-15T19:33:39.304Z",
+      "updated": "2026-10-15T19:33:39.304Z"
+    },
+    {
+      "id": "45306608-206c-45d9-88ae-1b9ae68e16af",
+      "type": "highlight",
+      "quote": "Al estudiar la periodización de la Filosofía Antigua, vimos que se fijó el 529 d.C. como su fin, en función de la prohibición del ejercicio de la filosofía pagana. Los textos aristotélicos ya habían tenido todo un periplo de 800 años hasta llegar a ese momento, y se habían producido algunas ediciones y también pérdidas. Pero, en ese momento, los sabios que se marchan a Medio Oriente se llevan consigo los textos y es así como, salvo Categorías y Acerca de la interpretación, dos textos del Organon, es decir del conjunto de tratados de lógica, se pierden para el Occidente europeo. Van a ser traducidos al siríaco primero, luego al árabe y reingresarán a Europa vía la conquista musulmana en España a\n6\n\n\n\npartir del siglo XII.",
+      "prefix": " El periplo de los textos aristotélicos\n",
+      "suffix": " Los que hayan leído el libro de Umberto",
+      "created": "2026-10-15T19:35:07.768Z",
+      "updated": "2026-10-15T19:35:07.768Z"
+    },
+    {
+      "id": "911775df-093c-4079-b956-009316c81f7b",
+      "type": "highlight",
+      "quote": "La Escolástica era un método sistemático y Tomás forjó un Aristóteles escolástico, más sencillo de entender pero menos desafiante.",
+      "prefix": "alizó Tomás de Aquino en el siglo XIII. ",
+      "suffix": "\nLas líneas de lectura actuales son depe",
+      "created": "2026-10-15T19:36:22.450Z",
+      "updated": "2026-10-15T19:36:22.450Z"
+    },
+    {
+      "id": "5fb16640-e9c1-40e1-8572-0d681892d6d8",
+      "type": "highlight",
+      "quote": "La premisa de Jaeger era que si hay dos opiniones divergentes en la obra de Aristóteles, tiene que tratarse de dos períodos diferentes de su vida, y a veces lo mismo puede explicarse en función de su exploración problemática. Insisto, de todos modos, en el enorme aporte que significó la interpretación de Jaeger, al traer al centro de la escena el problema de las divergencias entre los escritos aristotélicos y cuestionar profundamente la idea del Aristóteles sistemático.",
+      "prefix": " los textos en términos evolucionistas. ",
+      "suffix": "\nLa caverna aristotélica\nVamos a cerrar ",
+      "created": "2026-10-15T19:38:06.905Z",
+      "updated": "2026-10-15T19:38:06.905Z"
+    },
+    {
+      "id": "a29589b1-a134-427e-b492-d672b45002d4",
+      "type": "highlight",
+      "quote": "En la versión aristotélica, la situación inicial no es la de una caverna ni los que la habitan son prisioneros amarrados:\nAristóteles dice de forma preclara que si existieran quienes hubiesen habitado bajo la tierra en buenas y magnificas mansiones, adornadas con estatuas y pinturas y equipadas con todas aquellas cosas de las que disfrutan en abundancia quienes se consideran felices y, sin embargo, no hubieran salido nunca fuera de la superficie de la tierra...\nLo que domina el entorno de los habitantes de este ámbito imaginario es la abundancia de productos de la técnica, tanto los que apuntan a cuestiones necesarias como a los que implican lujo y disfrute artístico. Sus moradores, que no están atados como en el caso de la caverna platónica, no conocen, sin embargo, el mundo natural. El cambio de situación es, justamente, que puedan conocer la naturaleza:\nSi ocurriera todo esto y luego en un determinado momento se abrieran las fauces de la tierra y pudieran escapar dejando tras de sí aquellos aposentos ocultos y salir hacia estos lugares que nosotros habitamos, de repente, cuando vieran la tierra, los mares y el cielo, conocieran la magnitud de las nubes y la fuerza de los vientos, cuando observaran el sol y conocieran su magnitud y su belleza y, además, los efectos que produce, al originar el día con una luz que se difunde por la totalidad del cielo, cuando la noche oscureciera las tierras y pudieran discernir el cielo en su totalidad, engalanado y adornado con sus estrellas, y las variaciones luminosas de la luna en su cuarto creciente o menguante, en nacimiento y ocaso de todos estos cuerpos celestes y sus trayectorias continuas e inmutables en toda la eternidad; cuando vieran todo esto, creerían ciertamente que hay dioses y que cosas de esta magnitud son obras de los dioses.",
+      "prefix": "elección de textos figura como Texto 2.\n",
+      "suffix": "\n9\n\n\n\nEn el listado, además de la lista ",
+      "created": "2026-10-15T19:39:09.838Z",
+      "updated": "2026-10-15T19:39:09.838Z"
+    },
+    {
+      "id": "0fc37288-89e8-4939-92fb-0798bd5a1849",
+      "type": "highlight",
+      "quote": "Quizás uno de los términos metafísicos más esquivos y polisémicos es “dios”. Es un ejemplo patente de cómo a veces por tener un mismo término se forja la ilusión de que este se refiere a una misma realidad. Lo divino, en el pensamiento griego, es lo que está por encima de lo humano. Los dioses tradicionales no eran creadores, y los forjados por Aristóteles, tampoco.",
+      "prefix": "n que lo va a sostener el cristianismo. ",
+      "suffix": " En su cosmología el universo es eterno,",
+      "created": "2026-10-15T19:39:51.989Z",
+      "updated": "2026-10-15T19:39:51.989Z"
+    },
+    {
+      "id": "61ad6088-4fff-4c55-8d40-33a9720f6fe8",
+      "type": "highlight",
+      "quote": "La polémica de Aristóteles con su maestro acerca de qué es un universal y sobre qué bases se puede negar su prioridad ontológica se inscribe dentro de lo que se conoce en filosofía como el problema de los universales. Este en realidad no es un problema sino una familia de problemas que fueron abordados en diferentes épocas de la historia de la filosofía.",
+      "prefix": "tónicos. Primera parte: Metafísica I, 9\n",
+      "suffix": " Se suele denominar “querella de los uni",
+      "created": "2026-10-16T02:27:47.899Z",
+      "updated": "2026-10-16T02:27:47.899Z"
+    },
+    {
+      "id": "46178e43-0cf3-430f-a260-b611984c2622",
+      "type": "highlight",
+      "quote": "a. Se suele denominar “querella de los universales” a la polémica que se dio en la Baja Edad Media, pero los propios autores medievales reconocían los antecedentes antiguos de su posición, de modo que podemos considerar que uno de los primeros planteos sobre el universal lo encontramos en los diálogos socráticos, y que marcó gran parte de la polémica de Aristóteles con Platón.",
+      "prefix": "tes épocas de la historia de la filosofí",
+      "suffix": " La vigencia del problema de los univers",
+      "created": "2026-10-16T02:28:08.533Z",
+      "updated": "2026-10-16T02:28:08.533Z"
+    },
+    {
+      "id": "1df9d82c-4f5b-4add-9360-64265a4d6736",
+      "type": "highlight",
+      "quote": "ramos en los diálogos socráticos, y que marcó gran parte de la polémica de Aristóteles con Platón. La vigencia del problema de los universales en diferentes épocas se debe a que al tratar de dirimirla se ponen en juego presupuestos filosóficos básicos sobre la relación entre ser, pensamiento y lenguaje.",
+      "prefix": "os planteos sobre el universal lo encont",
+      "suffix": "\nAristóteles forja un término especializ",
+      "created": "2026-10-16T02:28:19.117Z",
+      "updated": "2026-10-16T02:28:19.117Z"
+    },
+    {
+      "id": "059a8bfd-4239-46d3-abd6-3e0a2fb87233",
+      "type": "highlight",
+      "quote": "Aristóteles forja un término especializado para referirse al universal: kathólou, una expresión formada a partir de la contracción de katá y hólou, lo cual significa “respecto del todo” o “conforme al todo”.",
+      "prefix": "ción entre ser, pensamiento y lenguaje.\n",
+      "suffix": " La expresión adverbial katà hólou apare",
+      "created": "2026-10-16T02:29:08.334Z",
+      "updated": "2026-10-16T02:29:08.334Z"
+    },
+    {
+      "id": "0dc183c5-0df1-4067-8a03-86eb6e57b1fd",
+      "type": "highlight",
+      "quote": " Sócrates, al ocuparse de lo moral y desentendiéndose de la naturaleza en su conjunto, buscó en ese campo lo universal, siendo el primero en prestar atención a las definiciones.",
+      "prefix": "ante mucho tiempo después. Por lo demás,",
+      "suffix": " Platón adoptó su modo de pensar, pero e",
+      "created": "2026-10-16T02:31:03.508Z",
+      "updated": "2026-10-16T02:31:03.508Z"
+    },
+    {
+      "id": "7cb3d7ad-0d62-4926-9bc2-9cf4ea1d4acb",
+      "type": "highlight",
+      "quote": " Platón aprendió de Heráclito y Crátilo que las cosas sensibles, como están en constante devenir, no pueden ser objeto de conocimiento. Ya vieron que esta es más bien una tesis de Crátilo que de Heráclito, en tanto representa el heraclitismo extremo del pánta rhêi, “todo fluye”. ",
+      "prefix": "ste texto es relativamente sencillo:\n\na)",
+      "suffix": "Algunos intérpretes contemporáneos de Pl",
+      "created": "2026-10-16T02:31:33.525Z",
+      "updated": "2026-10-16T02:31:33.525Z"
+    },
+    {
+      "id": "8c89c3cc-6037-48f2-92da-31e5b19cbbca",
+      "type": "highlight",
+      "quote": "Para sintetizar, podemos decir que Aristóteles, entonces, concibe a la forma o idea platónica como el universal socrático constituido arbitrariamente en una realidad separada, hipostasiada, en virtud de su consideración de la inestabilidad de lo sensible.",
+      "prefix": "ales llegaron a elaborar sus doctrinas.\n",
+      "suffix": " Como veremos, este va a ser el punto cr",
+      "created": "2026-10-16T02:32:14.451Z",
+      "updated": "2026-10-16T02:32:14.451Z"
+    },
+    {
+      "id": "53208659-30fa-4101-a895-9ea6cb8539c6",
+      "type": "highlight",
+      "quote": "Por ahora tomemos como “ousía”, término que se traduce tradicionalmente como “sustancia” o “entidad”, y que designa lo que tiene independencia ontológica.",
+      "prefix": "e independiente, ser en sentido pleno). ",
+      "suffix": " Más adelante, tendremos una semana comp",
+      "created": "2026-10-16T02:32:49.073Z",
+      "updated": "2026-10-16T02:32:49.073Z"
+    },
+    {
+      "id": "0773f9f4-169e-4986-b00c-b8e97975f1a5",
+      "type": "highlight",
+      "quote": "Precisamente porque el individuo sensible natural es para Aristóteles ousía, ser por propio derecho, explicarlo a través de la postulación de otra ousía separada de él, de naturaleza inteligible, equivale a una duplicación innecesaria de entidades.",
+      "prefix": "ompleta dedicada a tratar este tema.\n\n\n\n",
+      "suffix": " Para que haya una genuina explicación, ",
+      "created": "2026-10-16T02:33:14.322Z",
+      "updated": "2026-10-16T02:33:14.322Z"
+    },
+    {
+      "id": "d3365e67-891e-4395-84da-80025581f423",
+      "type": "highlight",
+      "quote": "En Metafísica Aristóteles está embarcado en la constitución de una ciencia primera, a la que aquí llama “sabiduría” y caracteriza como ciencia de los primeros principios y causas. En lo que hoy en día es el Libro I, luego de dos capítulos donde presenta la caracterización de la filosofía primera como ciencia de los primeros principios y primeras causas, se dedica a la crítica de los predecesores, tal como habíamos dicho que es propio de su método.",
+      "prefix": "s y los comentarios e interpretaciones.\n",
+      "suffix": " Trae a colación las tesis de sus predec",
+      "created": "2026-10-16T02:36:05.658Z",
+      "updated": "2026-10-16T02:36:05.658Z"
+    },
+    {
+      "id": "b0ec01a7-811c-4837-9401-cc37e07b0936",
+      "type": "comment",
+      "quote": "tesis de las cuatro causas",
+      "prefix": "trae como conclusión de su discusión la ",
+      "suffix": ", a las que había arribado anteriormente",
+      "group_id": "12654b28-dcd8-41ab-8a80-f072ff5a125a",
+      "title": "Respuesta del chat",
+      "tags": [
+        "chat"
+      ],
+      "order": 0,
+      "pinned": false,
+      "comment": "Claro, te explico las cuatro causas según Aristóteles, que son claves para entender su pensamiento:\n\n**Las cuatro causas** son los cuatro tipos de explicaciones o principios que Aristóteles identifica para entender por qué un objeto o un fenómeno es como es. Estas causas explican distintas dimensiones del ser y del cambio:\n\n1. **Causa material:** es la materia o el sustrato de lo que está hecho algo. Por ejemplo, la madera en una mesa.\n\n2. **Causa formal:** es la forma, la estructura o la esencia que define un objeto. En el ejemplo de la mesa, la causa formal es la configuración particular que hace que la madera sea mesa y no otra cosa.\n\n3. **Causa motriz (eficiente):** es el agente o causa que produce el cambio o movimiento. En el caso de la mesa, puede ser el carpintero que la fabrica.\n\n4. **Causa final:** el fin o propósito para el cual se hace algo, lo que explica su existencia. Para la mesa, el fin puede ser que sirva para apoyar objetos o para comer.\n\nEl pasaje que leíste dice que Aristóteles ya había formulado estas causas en su obra *Física* y que en *Metafísica* busca entender su origen en la historia del pensamiento, estudiando cómo sus predecesores, como Platón, trataron de explicar las causas. ¿Querés que hablemos más sobre cómo Platón ve estas cuestiones o cómo Aristóteles las critica?",
+      "created": "2026-10-16T02:37:06.026Z",
+      "updated": "2026-10-16T02:37:06.026Z",
+      "provenance": {
+        "kind": "ai",
+        "source": "chat"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "4f067c8e-51d9-46ab-909d-0a2bce44e57e",
+      "type": "highlight",
+      "quote": "En el capítulo 9, el que nos interesa, le toca el turno a la tesis de su maestro Platón. Examinada desde la perspectiva de la causalidad, Aristóteles le hace tres críticas fundamentales:\nA) las ideas son una duplicación innecesaria de la realidad.\nB) los argumentos que aducen a favor de las ideas:\n13\n\n\n\n(B1) no son conclusivos y/o tropiezan con la extensión que los mismos platónicos asignaron al ámbito inteligible.\n(B2) llevan a admitir ideas no solo de entidades sino también de accidentes.\nC) las ideas son inútiles como principios explicativos.",
+      "prefix": "ca en los escritos de sus predecesores.\n",
+      "suffix": "\nVamos a dividir el texto en secciones p",
+      "created": "2026-10-16T02:41:18.814Z",
+      "updated": "2026-10-16T02:41:18.814Z"
+    },
+    {
+      "id": "fbfd94c6-9437-4e94-9c84-639141578c69",
+      "type": "highlight",
+      "quote": "Aristóteles suele dividir a los pensadores anteriores, por lo general, en dos grandes grupos: los físicos y los que propusieron principios que no son de naturaleza física sino matemática o de un grado de abstracción mayor a la matemática, como los pitagóricos y Platón. Por lo tanto, es común que critique a los pitagóricos antes o junto con Platón.\n",
+      "prefix": " cuando lleguemos a Metafísica VII, que ",
+      "suffix": "(1) Met. I, 9, 990b1-8:\nLuego de la menc",
+      "created": "2026-10-16T02:42:14.898Z",
+      "updated": "2026-10-16T02:42:14.898Z"
+    },
+    {
+      "id": "616911a4-5716-499d-b854-0c5cc194411d",
+      "type": "highlight",
+      "quote": "Para cumplir su cometido explicativo, la teoría platónica debería ser económica, unificar lo múltiple, sin embargo el número de ideas, objeta Aristóteles, no es menor al de las cosas. ¿Por qué dice esto? Posiblemente tenga en mente la concepción de la idea como universal, como unidad de lo múltiple (“lo uno que abarca a muchos”), que tendría vigencia tanto cuando está en juego una multiplicidad sensible como una multiplicidad inteligible.",
+      "prefix": "arece como arbitraria e injustificable. ",
+      "suffix": " Es decir, si en el ámbito inteligible p",
+      "created": "2026-10-16T02:43:40.666Z",
+      "updated": "2026-10-16T02:43:40.666Z"
+    },
+    {
+      "id": "424c9860-9561-4fc6-98ad-71c196b587f3",
+      "type": "highlight",
+      "quote": "aquí se introduce también la cuestión del lenguaje, y es que Aristóteles indica que se usa el mismo nombre para las cosas sensibles y las ideas. Sin embargo, este nombre no podría significar lo mismo aplicado a la idea y aplicado a algo sensible.",
+      "prefix": "rrente de la crítica aristotélica. Pero ",
+      "suffix": " Necesitamos avanzar con la lectura del ",
+      "created": "2026-10-16T02:45:40.683Z",
+      "updated": "2026-10-16T02:45:40.683Z"
+    },
+    {
+      "id": "2a4297c1-985d-4b76-8672-fc6e9ba1f638",
+      "type": "highlight",
+      "quote": "Luego de la mención a los pitagóricos, Aristóteles abre fuego con una analogía que implica una posición extremadamente crítica de la postulación de ideas:\nAhora bien, los que ponen las Ideas como causas, en su intento por comprender primeramente las causas de estas cosas de acá, introdujeron otras tantas de distinta naturaleza que éstas, como si alguien, queriendo contar, pensara que no podría hacerlo por ser pocas las cosas y, sin embargo, las contara tras haber aumentado su número.",
+      "prefix": "nto con Platón.\n(1) Met. I, 9, 990b1-8:\n",
+      "suffix": "\nAl formular su primera crítica, Aristót",
+      "created": "2026-10-16T02:46:30.573Z",
+      "updated": "2026-10-16T02:46:30.573Z"
+    },
+    {
+      "id": "369435aa-c3cf-45d1-9913-d477cb62fcf3",
+      "type": "highlight",
+      "quote": "(a) La segunda crítica se dirige a la metodología de los platónicos, entre quienes Aristóteles se incluye, usando la primera persona del plural: “Además, ninguno de los argumentos con que pretendemos demostrar que las Formas existen, lo demuestra con evidencia.”",
+      "prefix": "der por qué.\n(2) Met. I, 9, 990b9-991a8\n",
+      "suffix": "\nLos argumentos aducidos para establecer",
+      "created": "2026-10-16T02:46:35.667Z",
+      "updated": "2026-10-16T02:46:35.667Z"
+    },
+    {
+      "id": "e2f2edc5-37a0-41ac-be2a-1988406d9730",
+      "type": "highlight",
+      "quote": "Volviendo a los argumentos mencionados aquí, según Aristóteles sacan a la luz, un conflicto entre la metodología de los platónicos y la extensión que ellos mismos asignan al ámbito inteligible, por conducir a ideas que ellos rechazaban. ",
+      "prefix": "en cambio, no aparecen en los diálogos. ",
+      "suffix": "Toda esta discusión amplia un poco más e",
+      "created": "2026-10-16T02:49:01.475Z",
+      "updated": "2026-10-16T02:49:01.475Z"
+    },
+    {
+      "id": "55a82278-076e-4ff6-bbcf-509b1d5e5868",
+      "type": "comment",
+      "quote": "Aristóteles distingue finalmente argumentos \"más precisos\", más exactos o rigurosos. No detalla cuáles son, pero aclara sus consecuencias, que desde su punto de vista son problemáticas: \"unos hacen que haya ideas de las relaciones, a pesar de que de éstas no admitimos que haya un género por sí, mientras que otros llevan a afirmar «el tercer Hombre»\".\nDe modo que hay al menos dos tipos de argumentos que no podemos identificar excepto por sus consecuencias:\n\n\nideas de relativos\n\n\n\n16\n\n\n\nA la hora de estudiar el Sobre las Ideas comentaremos algo más al respecto. Como sea, resultan problemáticos por conducir, según Aristóteles, a ideas de relativos o bien al “tercer hombre”. Veamos estas dos consecuencias.\nA los lectores de Platón nos sorprende la afirmación, a modo de crítica, de que algunos argumentos conduzcan a ideas de relaciones o relativos, porque son ideas cuya existencia nunca es puesta en tela de juicio por Platón, al contrario, las formas o ideas de relativos (grandor, igualdad, etc.) son de esas cuya existencia nunca es puesta en duda. Aristóteles lo plantea, sin embargo, como una consecuencia indeseable de los argumentos aducidos a favor de la existencia de las formas, y lo hace porque considera incongruente concebir un relativo que exista en y por sí (p.e. lo igual en sí, lo grande en sí o lo pequeño en sí), dado que algo relativo lo es siempre respecto de otra cosa. Entonces podemos ver que no todas las críticas están en el mismo nivel. En algunas Aristóteles pretende extraer inconsistencias internas del propio planteo platónico y en otras, como es este caso, se trata de una crítica externa, en tanto parte de su propia concepción de las propiedades relativas.\nOtros argumentos, objeta, llevan al “tercer hombre”, esto es, generan una regresión infinita de ideas, posibilidad que Platón mismo contemplaba en el Parménides. Más tarde volveremos sobre estos argumentos, en el escrito Sobre las ideas, de los que aquí Aristóteles no dice mucho más.\nVamos a adelantar una breve caracterización de la ousía, a la que como dijimos antes le vamos a dedicar una semana completa, solo a los efectos de que se entienda mejor el pasaje que viene a continuación.",
+      "prefix": "s cuando analicemos el Sobre las Ideas.\n",
+      "suffix": "\n\nPRESENTACIÓN PRELIMINAR DE LA OUSÍA AR",
+      "group_id": "cecd9f52-13e1-40be-aa37-9618e1ff41ad",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "La idea principal es esta: **Aristóteles está criticando algunos argumentos que Platón usa para demostrar que existen las Formas o Ideas**. No explica aquí cuáles son esos argumentos; solo dice que ciertos argumentos, aunque parezcan más rigurosos, terminan llevando a consecuencias problemáticas.\n\nSeñala dos consecuencias:\n\n### 1. Ideas de cosas relativas\n\nAlgo es **relativo** cuando solo se entiende en relación con otra cosa. Por ejemplo, algo es igual **a** otra cosa, o más grande **que** otra.\n\nPlatón acepta Ideas como **lo Igual en sí**. Pero Aristóteles ve un problema: si algo es igual, necesariamente es igual **respecto de algo**. Entonces, ¿cómo podría existir “lo Igual en sí”, separado y por sí solo?\n\nLa crítica sería:\n\n> Si una propiedad siempre depende de una relación con otra cosa, parece raro que exista por sí misma, separada de las cosas relacionadas.\n\nLa docente aclara que esta crítica viene de la propia teoría de Aristóteles sobre los relativos. Por eso es una **crítica externa**: no muestra necesariamente una contradicción dentro de Platón, sino que cuestiona la teoría platónica desde otro punto de vista.\n\n### 2. El “tercer Hombre”\n\nEste argumento produciría una **regresión infinita**.\n\nImaginemos que varias personas son humanas porque se parecen a la Forma de Hombre. Pero, si la Forma de Hombre también es “hombre”, entonces habría que explicar qué tienen en común las personas y esa Forma. Haría falta otra Forma que abarque a ambos: un “tercer Hombre”.\n\nPero esa tercera Forma también necesitaría otra para explicar lo que tienen en común con las demás, y así sucesivamente:\n\n**personas → Forma de Hombre → tercer Hombre → cuarto Hombre → …**\n\nEso es problemático porque nunca se termina de explicar qué hace que algo sea hombre.\n\nEn resumen: Aristóteles dice que algunos argumentos a favor de las Ideas llevan a aceptar Ideas de propiedades relativas; otros, a una serie infinita de Ideas. **No identifica los argumentos en este pasaje; solo señala los problemas a los que conducirían.**",
+      "created": "2026-10-16T02:52:03.162Z",
+      "updated": "2026-10-16T02:52:03.162Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "2a39eeea-1f2b-4662-a0a5-284d80172b86",
+      "type": "highlight",
+      "quote": "Venimos diciendo desde el comienzo que, para Aristóteles, las cosas sensibles son el punto de partida del conocimiento, y los universales no tienen una existencia ontológica independiente, es decir, no son ousía, no poseen un sentido prioritario de ser.",
+      "prefix": "ÓN PRELIMINAR DE LA OUSÍA ARISTOTÉLICA\n\n",
+      "suffix": " Para él, los que sí poseen independenci",
+      "created": "2026-10-16T02:55:29.732Z",
+      "updated": "2026-10-16T02:55:29.732Z"
+    },
+    {
+      "id": "f2cd29a3-3afb-4cd1-a626-7564a2b4ab8d",
+      "type": "highlight",
+      "quote": "Para él, los que sí poseen independencia ontológica son los seres vivos, que tienen un principio interno de movimiento que hace que crezcan, se reproduzcan y lleven a cabo las funciones propias de su especie.",
+      "prefix": "o poseen un sentido prioritario de ser. ",
+      "suffix": " Por lo tanto, entiende que los animales",
+      "created": "2026-10-16T02:55:36.332Z",
+      "updated": "2026-10-16T02:55:36.332Z"
+    },
+    {
+      "id": "40f85873-4c24-4419-895d-4276417f45e3",
+      "type": "highlight",
+      "quote": "Además, de acuerdo con el supuesto según el cual afirmamos que existen las Ideas, no sólo habrá Formas de las entidades, sino también de otras muchas cosas (pues la unidad del concepto se da no sólo respecto de las entidades, sino también respecto de los otros tipos de realidad, y ciencias las hay no sólo de la entidad, sino también de otras cosas, y ocurren otras mil implicaciones semejantes).\n",
+      "prefix": "as cosas que no lo son (de accidentes):\n",
+      "suffix": "Esto es problemático, desde su punto de ",
+      "created": "2026-10-16T02:57:22.941Z",
+      "updated": "2026-10-16T02:57:22.941Z"
+    },
+    {
+      "id": "81b60d9a-038e-4697-ad74-71029c4d4818",
+      "type": "highlight",
+      "quote": "Esto es problemático, desde su punto de vista, ya que la idea tiene rango de ousía, tiene independencia ontológica, existe por sí, de modo que aceptar una idea de accidente sería una contradicción, ya que propio del accidente es ser en otro, en una entidad de la cual depende. Un accidente, para Aristóteles, es una propiedad contingente, es decir que puede o no estar en la ousía. Si un caballo es una ousía, ejemplos de accidentes serían: “joven”, “marrón”, “delgado”. Ya tendremos ocasión de ahondar en esto.",
+      "prefix": "en otras mil implicaciones semejantes).\n",
+      "suffix": "\nEsta crítica aristotélica debería ser p",
+      "created": "2026-10-16T02:57:42.454Z",
+      "updated": "2026-10-16T02:57:42.454Z"
+    },
+    {
+      "id": "d972a205-1fbc-4941-9c34-1602b618b7b7",
+      "type": "highlight",
+      "quote": "En el Parménides el joven Sócrates duda que existan ideas de sustancias tales como hombre, agua, fuego, esto es, ideas de sustancias naturales y elementos, en cambio no duda de que haya ideas de lo justo o lo bello, de lo que Aristóteles denomina accidentes. Sin embargo, en este mismo diálogo, el personaje de Parménides le dice que, a causa de su juventud, y de que todavía no lo ha atrapado la filosofía rechaza estas cosas y deja la puerta abierta para que se piense en una extensión más amplia de las ideas, como si primara la característica de universal.",
+      "prefix": "e lo que Platón expone en sus diálogos. ",
+      "suffix": " Sin embargo, no hace falta tomar partid",
+      "created": "2026-10-16T02:59:02.054Z",
+      "updated": "2026-10-16T02:59:02.054Z"
+    },
+    {
+      "id": "d498646b-acd2-4919-9904-2050f099fc09",
+      "type": "highlight",
+      "quote": "Si nos atenemos a los diálogos medios o a la postura del joven Sócrates, es dudoso que los platónicos hayan aceptado ideas de sustancias. Aristóteles, empero, se expresa como si para ellos solo tuviera que haber ideas de sustancias, nunca de accidentes.",
+      "prefix": "otra postura sino entender el problema. ",
+      "suffix": " Si la forma o idea es ousía, ser por sí",
+      "created": "2026-10-16T02:59:33.338Z",
+      "updated": "2026-10-16T02:59:33.338Z"
+    },
+    {
+      "id": "9dba35a4-b419-4f0c-ab57-010dc755ea46",
+      "type": "comment",
+      "quote": "La otra cuestión planteada en esta sección del texto se refiere al tipo de relación entre las ideas y las cosas que participan de ellas. Aquí Aristóteles formula dos alternativas que son, ambas, problemáticas, y las plantea al modo de un dilema del que los platónicos no podrían escapar:\nPrimer cuerno del dilema: Si hay comunidad, es decir un tipo de relación común, entre ideas y cosas, por ejemplo entre la idea de hombre y los hombres particulares, deberá haber una forma que explique esa comunidad, pero esto lleva al ‘tercer hombre’:\nAhora bien, las mismas cosas significan entidad en aquel mundo y en éste, pues, en caso contrario, ¿qué sentido tendría afirmar que fuera de estas cosas existe algo, «lo uno que abarca a muchos»? Y, a su vez, si la Forma de las Ideas y de las cosas que participan de ellas es la misma, habrá alguna Forma común (a aquéllas y a éstas).",
+      "prefix": "sa en la cual se da, de la que depende.\n",
+      "suffix": "\nIntroducción a Aristóteles. Críticas a ",
+      "group_id": "d5494e43-e7d7-407f-9c2e-8f31d49f0c67",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "# Críticas a las Formas en el *Parménides* de Platón: resumen exhaustivo y didáctico\n\n## 1. El lugar del *Parménides* en la obra de Platón\n\nLa clase aborda el *Parménides* como el comienzo de la fase tardía de Platón y, en particular, como una revisión crítica de la teoría de las Ideas o Formas. En los diálogos de madurez —el *Fedón*, la *República*, el *Banquete* y el *Fedro*— las Formas aparecen caracterizadas como realidades inteligibles, separadas de las cosas sensibles, universales y modelos de perfección. En el *Parménides*, Platón expone dificultades que surgen de esa caracterización.\n\nLa crítica no apunta a eliminar la teoría, sino a examinarla para poder reformularla y defenderla mejor. Las objeciones muestran que todavía falta aclarar cuestiones fundamentales: de qué cosas hay Formas, cómo se relacionan las Formas con los particulares sensibles y cómo podemos conocer las Formas si son independientes del mundo sensible. Algunas soluciones aparecerán más adelante, sobre todo en el *Sofista* y el *Político*.\n\nLa clase sugiere que las dificultades podrían reflejar discusiones de la Academia. Aristóteles, que fue discípulo de Platón, retoma algunas de ellas: el argumento del «tercer hombre», por ejemplo, aparece en la *Metafísica* y en el tratado perdido *Sobre las Ideas*, cuya reconstrucción se vincula con el comentario de Alejandro de Afrodisia a la *Metafísica*.\n\nEl *Parménides* suele agruparse con el *Teeteto*, el *Sofista* y el *Político* en una «tetralogía» tardía. Se los relaciona por sus referencias cruzadas, por la presencia de la tradición eleática —en especial de Parménides— y por las discusiones sobre la combinación de las Formas. El *Parménides* y el *Teeteto* son aporéticos: plantean problemas sin resolverlos dentro del diálogo. El *Sofista* y el *Político* desarrollan respuestas.\n\n## 2. Estructura del diálogo y tema conductor\n\nEl problema que organiza el *Parménides* es el de la **unidad y la multiplicidad**, una cuestión central en la historia de la filosofía.\n\n| Sección | Pasajes | Tema |\n|---|---:|---|\n| Prólogo | 126a–127d | Circunstancias del encuentro entre Sócrates, Zenón y Parménides |\n| Primera parte | 127d–130a | El argumento de Zenón contra la multiplicidad y la respuesta de Sócrates |\n| Segunda parte | 130a–135d | Objeciones de Parménides a la teoría de las Formas |\n| Tercera parte | 135d–166c | Investigación de las hipótesis sobre lo uno |\n\nLa primera parte se concentra en la multiplicidad. La segunda relaciona esa multiplicidad —los particulares sensibles— con la unidad —las Formas— y pregunta cómo explicar el vínculo entre ambos. La tercera, que no es objeto principal de la clase, es la parte más extensa: Parménides dialoga con un personaje llamado Aristóteles sobre el método dialéctico y sobre las hipótesis «si lo uno es» y «si lo uno no es». La clase señala que allí puede compararse el método hipotético con el del *Fedón*.\n\n### La narración y la puesta en escena\n\nEl diálogo está narrado en estilo indirecto, como el *Banquete*. En este último, Apolodoro cuenta lo que Aristodemo le contó sobre un banquete al que Apolodoro no asistió. En el *Parménides* hay una cadena parecida: Céfalo relata a Adimanto y Glaucón lo que Antifonte aprendió de memoria de Pitodoro, quien sí habría presenciado la conversación entre Sócrates, Zenón, Parménides y Aristóteles.\n\nEl encuentro se presenta como histórico y se sitúa, según la reconstrucción mencionada en la clase, alrededor del año 450 a. C., durante las Grandes Panateneas. Sin embargo, para casi todos los intérpretes es una escena ficticia. El diálogo es citado en el *Teeteto* y el *Sofista*, algo que contribuye a relacionarlo con esos textos tardíos.\n\nLos personajes también forman parte de la puesta en escena filosófica:\n\n- **Sócrates** aparece muy joven, de unos veinte años, y todavía inexperto.\n- **Zenón**, discípulo de Parménides, tiene alrededor de cuarenta años y presenta sus argumentos contra la multiplicidad.\n- **Parménides** aparece como un anciano de unos sesenta y cinco años, venerable y temible.\n- **Aristóteles** es un personaje del diálogo y no debe confundirse con Aristóteles de Estagira.\n\nLa diferencia de edad prepara el final de la segunda parte: Parménides le dice a Sócrates que aún es joven y que debe ejercitarse en la dialéctica. La escena permite mostrar a un Sócrates que todavía no sabe responder a las críticas. Detrás de esa ficción, según la clase, Platón se somete a sí mismo a examen.\n\n## 3. Primera parte: Zenón defiende la unidad frente a la multiplicidad\n\n### 3.1. El propósito de Zenón\n\nSócrates interpreta que Zenón sostiene lo mismo que Parménides, aunque desde otra perspectiva: Parménides afirma que todo es uno; Zenón argumenta que no existe multiplicidad. Zenón confirma que su escrito busca defender a Parménides frente a quienes se burlan de las consecuencias aparentemente contradictorias de la tesis «si lo uno es».\n\nSu estrategia consiste en mostrar que la hipótesis rival —«hay multiplicidad»— produce consecuencias todavía más absurdas. Por eso no se trata simplemente de exponer una doctrina, sino de refutar la postura contraria usando sus propios supuestos.\n\n### 3.2. El argumento de Zenón\n\nLa clase formaliza el argumento que se lee en el diálogo de este modo:\n\n1. **Premisa mayor:** si hay multiplicidad, las mismas cosas deben ser semejantes y desemejantes.\n2. **Premisa menor:** es imposible que lo semejante sea desemejante y que lo desemejante sea semejante.\n3. **Conclusión:** no hay multiplicidad.\n\nLa forma es la de un *modus tollens*: si aceptar una hipótesis conduce a una consecuencia imposible, hay que rechazar esa hipótesis. También puede llamarse una demostración dialéctica —un procedimiento de refutación que parte de la posición discutida—, aunque en ocasiones se la describa como una demostración por el absurdo.\n\nLa premisa menor presupone el principio de no contradicción: lo semejante y lo desemejante no pueden ser lo mismo en el mismo sentido. Pero el argumento no explica por qué una cosa no podría tener propiedades contrarias de distintas maneras o en diferentes relaciones.\n\n### 3.3. El supuesto que Sócrates cuestiona\n\nEl supuesto central de Zenón es la **indistinción entre la cosa y sus propiedades**. Si no se distingue entre una cosa y aquello que se predica de ella, parece contradictorio que las mismas cosas sean semejantes y desemejantes.\n\nPero una persona, por ejemplo, puede ser grande en comparación con una persona más pequeña y pequeña en comparación con una más grande. La cosa es una, pero las propiedades que se le atribuyen varían según la relación considerada. El argumento de Zenón no toma en cuenta esa distinción.\n\nLa clase recuerda también una precisión sobre Parménides: en el contexto del diálogo platónico, la tradición eleática aparece centrada en la unidad. Sin embargo, al leer el poema de Parménides, la tesis central no es simplemente que «todo es uno»: el punto principal es el ser o lo que es, y la unidad es uno de sus signos, junto con otros atributos.\n\n### 3.4. La respuesta de Sócrates: distinguir cosas, propiedades y Formas\n\nSócrates responde introduciendo la teoría de las Formas. Distingue:\n\n1. **Las cosas sensibles**, como las personas, las piedras o los leños.\n2. **Las propiedades o cualidades** que las cosas sensibles poseen.\n3. **Las Formas**, separadas de las cosas sensibles, «en sí y por sí», de las cuales las cosas participan o toman parte.\n\nPor ejemplo, habría una Forma de semejanza y otra de desemejanza. Una cosa sensible puede participar de ambas y por eso ser semejante respecto de algo y desemejante respecto de otra cosa. De manera análoga, una cosa puede ser grande respecto de una y pequeña respecto de otra.\n\nLos términos «participar» (*metéchein*) y «tomar parte» (*metalambánein*) se usan aquí como equivalentes. Participar de Formas contrarias no vuelve contrarias a las Formas mismas: explica que los particulares sensibles reciban propiedades diferentes.\n\nTambién podemos considerar una cosa como una y múltiple: Sócrates es un hombre, pero tiene muchas partes corporales; un conjunto de personas está compuesto por muchas personas, pero también puede considerarse como un conjunto único. No hay una contradicción entre la Forma de lo uno y la Forma de lo múltiple si son los particulares quienes participan de ambas.\n\nEn cambio, sí sería sorprendente que la Forma de la semejanza fuera desemejante o que lo uno en sí fuera múltiple en el mismo sentido. Sócrates propone que lo especialmente problemático sería demostrar que las Formas mismas —semejanza, desemejanza, uno, múltiple, reposo, movimiento— se mezclan o se separan.\n\nEsta observación anticipa la **combinación de las Formas** (*symploké*) que se examina en el *Sofista*. La clase presenta el diálogo tardío como un lugar donde Platón empieza a responder a objeciones que habían quedado abiertas en el *Parménides*.\n\n### 3.5. Qué resuelve y qué problema abre la respuesta\n\nLa distinción entre cosas, propiedades y Formas responde al argumento de Zenón porque permite explicar cómo una misma cosa sensible recibe propiedades opuestas sin que una Forma se convierta en su contraria.\n\nPero la respuesta abre una pregunta nueva: si las Formas son unidades separadas y los sensibles son múltiples, ¿cómo se relacionan? La segunda parte del diálogo explora precisamente las dificultades de esa relación.\n\n## 4. Segunda parte: ¿de qué cosas hay Formas?\n\nParménides pregunta a Sócrates si distingue las Formas de las cosas que participan de ellas. Sócrates acepta Formas separadas de semejanza, unidad y multiplicidad, y también Formas de lo justo, lo bello y lo bueno. Después debe responder una pregunta más general: ¿hay Formas de toda clase de cosas o solo de algunas?\n\n### 4.1. Las respuestas de Sócrates\n\nSócrates:\n\n- **Acepta con seguridad** Formas de propiedades relacionales, como semejanza, desemejanza, uno, múltiple, grande y pequeño.\n- **Acepta** Formas de propiedades éticas, como lo justo y lo bueno.\n- **Acepta** Formas de propiedades estéticas, como lo bello.\n- **Duda** sobre Formas de sustancias o cosas naturales, como el hombre, el fuego y el agua.\n- **Rechaza** Formas de cosas que considera ridículas, despreciables o insignificantes, como el pelo, el barro y la basura.\n\nDice que ya se ha atormentado pensando si, si hay Formas en algunos casos, también debería haberlas en todos. Abandona rápidamente esa cuestión por temor a perderse en una dificultad sin fondo y vuelve a las Formas que habitualmente estudia. Parménides interpreta esta cautela como señal de que Sócrates aún presta demasiada atención a la opinión de los demás.\n\n### 4.2. Extensión restringida e irrestricta\n\nLa pregunta por la extensión eidética es la pregunta por **qué cosas tienen una Forma**. Hay dos maneras de entender la Forma, y cada una conduce a una respuesta distinta:\n\n- **La Forma como universal:** si es la unidad común a una clase de cosas que comparten un nombre, debería haber Formas de cualquier clase. Habría una Forma de hombre, una de pelo, una de barro y una de basura. La extensión sería **irrestricta**.\n- **La Forma como paradigma de perfección:** si es un modelo perfecto, habría Formas solo de aquello que puede funcionar como perfección o modelo. Esto favorece una extensión **restringida** y hace difícil admitir Formas de cosas imperfectas, corruptibles o insignificantes.\n\nLa dificultad nace de que la teoría de madurez parece caracterizar las Formas de ambas maneras: como universales y como paradigmas. Si se prioriza la universalidad, cualquier clase parece requerir una Forma; si se prioriza la perfección, algunas clases quedarían excluidas. Según la clase, esta tensión ayuda a entender por qué la extensión de las Formas no había quedado resuelta en los diálogos de madurez y por qué el tema se discute también en relación con los académicos y con Aristóteles.\n\n### 4.3. Por qué Sócrates duda sobre las Formas de sustancias\n\nLa clase ofrece dos conjeturas:\n\n1. Si una Forma es un paradigma de perfección, resulta difícil pensar que el hombre —que cambia y es corruptible— tenga una Forma en ese sentido.\n2. Las sustancias naturales no tienen contrarios del mismo modo que las propiedades. No hay un contrario del hombre, del fuego o del agua; en cambio, una cosa sensible puede ser bella o fea, justa o injusta, grande o pequeña, semejante o desemejante.\n\nUna cosa no es a la vez hombre y no hombre en el mismo sentido, pero puede recibir propiedades accidentales opuestas. Esto puede ayudar a explicar por qué el joven Sócrates está más seguro al postular Formas de propiedades que al postular Formas de sustancias.\n\nLa clase advierte que la cuestión no queda cerrada: otros diálogos tardíos sí parecen admitir Formas de sustancias. En el *Filebo* se mencionan Formas de hombre y de bovino; en el *Timeo*, una Forma de fuego; y en la *Carta VII*, Formas de fuego y de agua. Por eso la vacilación del *Parménides* no debe tomarse como una solución definitiva.\n\n## 5. La relación entre Formas y particulares\n\nDespués de preguntar de qué hay Formas, Parménides examina cómo se relacionan con los particulares sensibles. Las cosas reciben sus nombres, según la propuesta de Sócrates, porque participan de la Forma correspondiente: son semejantes por participar de la semejanza, grandes por participar de la grandeza, bellas por participar de la belleza y justas por participar de la justicia.\n\nLa clase presenta tres objeciones principales: el dilema de la participación y dos versiones del argumento del «tercer hombre». Entre las dos versiones hay otro argumento, sobre la Forma entendida como pensamiento, que la clase deja de lado.\n\n### 5.1. Primera objeción: el dilema de la participación\n\nLa participación (*méthexis*) también se explica a veces mediante la noción de presencia (*parousía*): la Forma está presente en las cosas que participan de ella. Parménides pregunta si cada particular recibe la Forma entera o solo una parte.\n\n#### Primer cuerno: la Forma entera en cada cosa\n\nSi la Forma entera está presente en cada particular, parece estar simultáneamente en muchas cosas separadas. Parménides pregunta cómo puede una sola Forma estar en distintos lugares y conservar su unidad.\n\nSócrates propone el ejemplo del día: un mismo día puede estar en muchos lugares sin dividirse. Parménides responde con la imagen de un velo que cubre a muchas personas. Pero el velo vuelve a plantear el dilema: ¿está entero sobre cada uno o hay una parte sobre cada persona?\n\n#### Segundo cuerno: una parte de la Forma en cada cosa\n\nSi cada particular recibe solo una parte de la Forma, entonces la Forma se divide. Una parte de la grandeza sería menor que la grandeza en sí; una cosa grande sería grande por una porción de grandeza inferior a la grandeza misma. Si algo recibe una parte pequeña de la igualdad, esa parte sería menor que la igualdad en sí y no explicaría que algo sea igual.\n\nEn resumen:\n\n| Alternativa | Consecuencia problemática |\n|---|---|\n| La Forma entera está en cada particular | Parece multiplicarse o quedar separada de sí misma |\n| Una parte de la Forma está en cada particular | La Forma parece dividirse y perder su unidad |\n\nAmbas consecuencias chocan con la idea de que la Forma es una. La clase subraya que la objeción presupone una lectura **física o casi material** de participar, estar presente, ser un todo y tener partes. Las imágenes del día y del velo ayudan a hacer visible ese supuesto espacial. El diálogo no ofrece aquí una solución; deja planteado que la participación debe entenderse de otro modo si se quiere preservar la unidad de la Forma.\n\n### 5.2. Segunda objeción: primera versión del «tercer hombre»\n\nEn el dilema de la participación, la Forma se piensa como una unidad presente **en** muchos particulares. La primera versión del «tercer hombre» cambia el enfoque: la Forma es una unidad **sobre** la multiplicidad, aquello común a muchas cosas.\n\nParménides pregunta por qué muchas cosas parecen grandes. La respuesta platónica es que hay un carácter común, único y presente en todas: la Forma de grandeza. Esta Forma explica que las cosas sensibles sean grandes.\n\nLa regresión comienza cuando consideramos también grande a la Forma de grandeza. El texto dice: «si con tu alma las miras a todas del mismo modo». Si miramos del mismo modo a las cosas grandes y a la Forma de grandeza, formamos un conjunto homogéneo de cosas grandes. Entonces hace falta una segunda Forma de grandeza que explique qué tienen en común las cosas grandes y la primera Forma. Pero esa segunda Forma también es grande, así que se requiere una tercera, después una cuarta y así sucesivamente.\n\nEl resultado es una regresión al infinito: en vez de una Forma única, aparece una pluralidad ilimitada de Formas de grandeza. La unidad que debía explicar el rasgo común termina necesitando otra unidad que la explique.\n\n#### Los dos supuestos del argumento\n\nVlastos identificó dos supuestos que hacen funcionar el argumento:\n\n- **Autopredicación:** la Forma tiene la propiedad de la que es Forma. La Forma de grandeza es grande; la Forma de belleza es bella; la Forma de igualdad es igual.\n- **No identidad:** toda cosa que tiene una propiedad la tiene por participar en algo distinto de sí misma. Una cosa es grande porque participa en la grandeza; si la Forma de grandeza también es grande, según este supuesto, tendría que participar en otra entidad que explique su grandeza.\n\nLa regresión surge cuando los dos supuestos se aplican conjuntamente a la Forma. Parménides aplica la no identidad tanto a los particulares sensibles como a las Formas. Una posible respuesta platónica es aceptar la autopredicación, pero limitar la no identidad a las cosas sensibles. Estas tienen propiedades por participar en Formas diferentes de ellas; las Formas, en cambio, son realidades autónomas, «en sí y por sí», y no necesitan recibir su propiedad de otra Forma.\n\nEsta respuesta no aparece como conclusión explícita del diálogo: es una posible defensa platónica de la teoría frente a la objeción. La clase remarca que Aristóteles usó el ejemplo del hombre, de ahí el nombre histórico «tercer hombre», aunque en este pasaje Platón emplea la grandeza. Podría llamarse, en este caso, el «tercer grande».\n\n### 5.3. Argumento intermedio omitido: la Forma como pensamiento\n\nLa clase indica que pasa por alto el argumento de 132b–d. Allí se considera la Forma como un pensamiento que unifica a los particulares. Parménides objeta que, si las cosas participan de pensamientos, o bien todas las cosas estarían hechas de pensamientos y pensarían, o bien habría pensamientos que no piensan.\n\nEl problema depende de qué significa «pensamiento»:\n\n- Sócrates entiende la Forma como **lo pensado**, el contenido de un pensamiento.\n- La objeción de Parménides interpreta «pensamiento» como **el acto de pensar**, que requiere un objeto exterior.\n\nLa confusión entre el acto de pensar y aquello que se piensa genera la dificultad. Aunque no es parte central del recorrido de la clase, el argumento pertenece a la secuencia de críticas sobre la relación entre Formas y particulares.\n\n### 5.4. Tercera objeción: segunda versión del «tercer hombre»\n\nSócrates propone otra explicación: las Formas son modelos o paradigmas y las cosas sensibles son semejanzas o copias hechas a su imagen. Participar no sería recibir literalmente una porción de la Forma, sino estar hecho a semejanza de ella.\n\nParménides pregunta si, cuando una cosa se parece a una Forma, la Forma también tiene que parecerse a esa cosa. Sócrates concede que lo semejante es semejante a su semejante. Si la Forma y el particular son semejantes, ambos deberían participar de una misma Forma de semejanza. Pero entonces esa nueva Forma también estaría relacionada por semejanza con los primeros términos y se requeriría otra Forma que explique el rasgo común. La regresión vuelve a empezar.\n\nLa objeción depende de supuestos discutibles:\n\n1. **La semejanza se entiende como una relación recíproca.** Si la copia se parece al modelo, se concluye que el modelo también se parece a la copia.\n2. **No se respeta la diferencia ontológica entre modelo y copia.** Según la presentación platónica de madurez, la cosa sensible imita la Forma o aspira a parecerse a ella; la Forma no imita a la cosa.\n3. **La semejanza se entiende literalmente.** Una cosa sensible no tiene por qué parecerse a una realidad inteligible del mismo modo en que dos objetos sensibles se parecen. Puede decirse que una cosa «se asemeja» a la Forma porque está caracterizada por ella.\n\nAsí, la semejanza no resuelve la participación mientras se entienda como una relación bidireccional entre entidades del mismo nivel. Hace falta buscar otra explicación.\n\n## 6. Si no hay relación: las Formas se vuelven incognoscibles\n\nTras mostrar las dificultades de varias explicaciones de la relación entre Formas y particulares, Parménides examina la hipótesis opuesta: ¿qué ocurre si no existe ninguna relación entre los dos ámbitos?\n\nSi las Formas son «en sí y por sí», no están en nosotros. Si, además, no hay vínculo entre lo inteligible y lo sensible, las cosas de cada ámbito solo pueden relacionarse con otras cosas de su propio ámbito. La clase desarrolla el argumento mediante tres ejemplos.\n\n### 6.1. Señorío y servidumbre\n\nEl Señor en sí se relaciona con el Siervo en sí; el señor humano se relaciona con el siervo humano. Si los dos ámbitos están completamente separados, un ser humano no es siervo del Señor en sí y el Señor en sí no gobierna al ser humano. Las relaciones quedan encerradas en sus respectivos ámbitos.\n\n### 6.2. Ciencia y verdad\n\nLa Ciencia en sí es ciencia de la Verdad en sí. Nuestra ciencia es ciencia de las verdades que están entre nosotros. Si no poseemos la Ciencia en sí ni participamos de ella, no podemos conocer las Formas. Se sigue que lo bello en sí, lo bueno en sí y las demás realidades que admitimos como Formas serían incognoscibles para nosotros.\n\n### 6.3. Los dioses\n\nParménides añade una consecuencia todavía más sorprendente. Si los dioses poseen la Ciencia en sí y el Señorío en sí, pero los ámbitos inteligible y sensible no tienen ninguna relación, los dioses no conocerían nuestros asuntos ni serían nuestros señores. Nosotros tampoco podríamos conocer lo divino mediante nuestra ciencia.\n\nLa separación absoluta priva así a los dioses del conocimiento de las cosas humanas. La objeción no solo amenaza el conocimiento humano de las Formas; también vuelve imposible que el ámbito divino conozca o gobierne el nuestro.\n\nLa conclusión de Parménides es que negar toda relación entre Formas y particulares genera consecuencias extremadamente problemáticas. Las dificultades anteriores no se eliminan: se sustituyen por otras más graves.\n\n## 7. Cierre: las Formas son necesarias, pero requieren dialéctica\n\nDespués de exponer estas objeciones, Parménides no concluye que las Formas deban abandonarse. Advierte que, si alguien se negara a admitir una Forma para cada cosa y no distinguiera una realidad estable de cada tipo, no tendría un punto fijo al cual dirigir el pensamiento. Si no hay algo que permanezca igual —la característica de cada cosa— se destruye la posibilidad de hacer dialéctica.\n\nEl diálogo plantea, por lo tanto, una doble dificultad:\n\n- **Si afirmamos una relación entre Formas y particulares**, aparecen problemas sobre la participación, la unidad de la Forma y las regresiones al infinito.\n- **Si negamos toda relación**, las Formas se vuelven incognoscibles, la ciencia queda confinada a su propio ámbito y ni siquiera los dioses podrían conocer los asuntos humanos.\n\nPese a esas aporías, las Formas siguen siendo necesarias para pensar y conocer. Parménides atribuye el problema de Sócrates a que intenta definir demasiado pronto lo bello, lo justo, lo bueno y las demás Formas, sin haberse ejercitado lo suficiente. Le recomienda la práctica de la dialéctica, aunque a otros les parezca una actividad inútil o una «vana charlatanería». La verdad, dice, se le escapará si no se ejercita.\n\nLa clase presenta así el *Parménides* como una autocrítica, no como una retractación. Según la interpretación de Néstor Cordero, puede hablarse de un «Platón I», asociado a la formulación canónica de la teoría, y un «Platón II», que examina sus dificultades y prepara reformas. «Platón II no es masoquista»: autocriticarse no significa abandonar la teoría ni dejar de filosofar. Las soluciones que empiezan a prepararse aparecerán en el *Sofista* y el *Político*.\n\n## 8. Síntesis de todos los problemas estudiados\n\n| Problema | Pregunta | Dificultad que plantea el diálogo |\n|---|---|---|\n| Multiplicidad | ¿Cómo puede haber muchas cosas? | Zenón sostiene que la multiplicidad obliga a atribuir contrarios a las mismas cosas |\n| Respuesta de Sócrates | ¿Cómo puede una cosa tener propiedades contrarias? | La teoría de las Formas distingue cosas, propiedades y Formas; los sensibles pueden participar de contrarios |\n| Extensión eidética | ¿De qué hay Formas? | Universalidad parece exigir Formas de todo; la idea de paradigma de perfección parece restringirlas |\n| Participación | ¿La Forma está entera o en partes en cada particular? | Entera: parece multiplicarse; en partes: parece fragmentarse |\n| Primer «tercer hombre» | ¿Qué explica que muchos particulares compartan una propiedad? | Si la Forma también tiene esa propiedad, se requiere otra Forma y se produce una regresión |\n| Pensamiento como Forma | ¿Las cosas participan de pensamientos? | Se confunde el acto de pensar con el contenido pensado |\n| Segundo «tercer hombre» | ¿La participación consiste en semejanza? | La semejanza recíproca entre modelo y copia vuelve a generar una regresión |\n| Incognoscibilidad | ¿Qué pasa si no hay relación entre ámbitos? | No conocemos las Formas y los dioses tampoco conocen ni gobiernan los asuntos humanos |\n| Conclusión | ¿Hay que abandonar las Formas? | No: sin realidades estables, se pierde la posibilidad del pensamiento y la dialéctica |\n\n**Idea general de la clase:** el *Parménides* no ofrece respuestas definitivas a las objeciones contra las Formas. Enseña por qué la teoría necesita un análisis más cuidadoso: su alcance, su relación con los particulares y su posibilidad de ser conocida no pueden darse por supuestos. Sin embargo, el diálogo también sostiene que no es posible prescindir de las Formas sin perder las condiciones del conocimiento y de la dialéctica.\n\n### Bibliografía consignada en la ficha\n\n- **Lectura primaria:** *Selección de textos de Platón*, textos 19, 20, 21 y 22.\n- **Lectura secundaria:** Néstor L. Cordero, «La autocrítica del *Parménides*», en *Platón contra Platón. La autocrítica del Parménides y la ontología del Sofista*, Buenos Aires, Biblos, 2016, pp. 61–88.\n",
+      "created": "2026-10-16T03:03:11.346Z",
+      "updated": "2026-10-16T03:03:11.346Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "713e1fe4-0c71-4340-ac59-394d4f0062f9",
+      "type": "highlight",
+      "quote": "Segundo cuerno del dilema: Si para eludir esta consecuencia se insiste en la separación y en la no identidad entre las ideas y sus participantes, unas y otros son mutuamente trascendentes y la conexión entre una y otros se torna puramente verbal.",
+      "prefix": "ra seguir postulando ideas al infinito.\n",
+      "suffix": " E incluso esta conexión verbal carecerí",
+      "created": "2026-10-16T03:03:58.018Z",
+      "updated": "2026-10-16T03:03:58.018Z"
+    },
+    {
+      "id": "e7b439cf-00d6-47dd-99c5-c1a0c2aba602",
+      "type": "highlight",
+      "quote": "Desde la perspectiva aristotélica no parece haber escapatoria a este dilema. O hay una regresión infinita de formas, o los ámbitos sensible e inteligible subsisten separados mutuamente (ambos planteos estaban presentes, recordemos nuevamente, en el Parménides). Cierto es que un platónico podría defenderse y escapar de este dilema, pero Aristóteles asume el chorismós, la separación entre formas y cosas como si fueran realidades mutuamente trascendentes (“dos mundos”), y esto genera todas estas dificultades.",
+      "prefix": "n haber captado nada común entre ellos.\n",
+      "suffix": "\n(5) Met. I, 9, 991a9-b9\nAquí se desarro",
+      "created": "2026-10-16T03:04:41.610Z",
+      "updated": "2026-10-16T03:04:41.610Z"
+    },
+    {
+      "id": "f13632af-5f64-4ece-83b6-61098471b2c4",
+      "type": "highlight",
+      "quote": "Aquí se desarrolla la tercera crítica. Aristóteles apunta ahora contra la inutilidad de la teoría platónica y expone lo que para él es la mayor dificultad de la teoría platónica, la aporía más importante:\n¿de qué sirven las Formas para las cosas sensibles, tanto para las eternas como para las que se generan y corrompen?",
+      "prefix": "s dificultades.\n(5) Met. I, 9, 991a9-b9\n",
+      "suffix": " Desde luego, no son causas ni de su mov",
+      "created": "2026-10-16T03:05:28.419Z",
+      "updated": "2026-10-16T03:05:28.419Z"
+    },
+    {
+      "id": "437a9337-3a08-4975-a97d-eef20a5c1640",
+      "type": "highlight",
+      "quote": "Las formas platónicas son a su entender inútiles como principios explicativos de las cosas sensibles, sean corruptibles o eternas -estas son las dos categorías de entidades sensibles que distingue Aristóteles, las del mundo sublunar, corruptibles, y los astros, los cuerpos celestes, que son sensibles, visibles, pero eternos.",
+      "prefix": "s en las cosas que de ellas participan.\n",
+      "suffix": " Estos dos tipos de ousía cumplen, en el",
+      "created": "2026-10-16T03:05:43.102Z",
+      "updated": "2026-10-16T03:05:43.102Z"
+    },
+    {
+      "id": "e6479b5a-b4f2-4145-b1fe-c124ad6de19f",
+      "type": "highlight",
+      "quote": "En el pasaje que acabamos de citar Aristóteles señala que tampoco las formas son relevantes para el conocimiento o \"ciencia\" de las cosas, porque existen separadas, es decir, \"no son inmanentes\". La separación condena a las formas a la inutilidad.",
+      "prefix": "elve inútil como principio explicativo.\n",
+      "suffix": " Aparte de no poder oficiar de causa del",
+      "created": "2026-10-16T03:14:35.085Z",
+      "updated": "2026-10-16T03:14:35.085Z"
+    },
+    {
+      "id": "7bfb3e0d-17f1-40a7-bec0-f64498db3eed",
+      "type": "highlight",
+      "quote": "Aclaremos que Platón no dice que las cosas provengan o procedan de las formas; en Fedón las postula como causas no de su existencia sino de las propiedades que les atribuimos, pero Aristóteles presupone aquí que la forma está llamada a explicar la generación y reprocha a los platónicos que no consiguen explicarla.",
+      "prefix": "istencia de las cosas de nuestro mundo. ",
+      "suffix": " Desde su punto de vista, incluso, supon",
+      "created": "2026-10-16T03:15:16.989Z",
+      "updated": "2026-10-16T03:15:16.989Z"
+    },
+    {
+      "id": "33fa8f7e-4192-409e-9d87-3888835090db",
+      "type": "highlight",
+      "quote": ". Desde su punto de vista, incluso, suponer que la teoría de las formas se limita a explicar las propiedades y no pretende explicar la generación sería incluso peor que decir que pretende explicarla, pero no lo consigue. Es como si Platón se centrara en los detalles, que Aristóteles considera accidentales, y dejara de lado lo más importante.",
+      "prefix": "s platónicos que no consiguen explicarla",
+      "suffix": "\nPlatón caracteriza a las formas como un",
+      "created": "2026-10-16T03:15:31.927Z",
+      "updated": "2026-10-16T03:15:31.927Z"
+    },
+    {
+      "id": "5fe4111f-e7ba-49c1-9b11-7b9126794324",
+      "type": "highlight",
+      "quote": "Al preguntarse: ¿cuál es el agente que actúa poniendo su mirada en las Ideas? Aristóteles puede estar haciendo una referencia indirecta al diálogo platónico Timeo. En ese diálogo aparece una divinidad productora, un demiurgo, cuya figura podría estar simbolizando el poder agente de lo inteligible: el demiurgo contempla el modelo eterno y plasma el universo sensible acorde a él. Pero esto para Aristóteles no es más que una metáfora que elude la explicación. ",
+      "prefix": "demás de serlo también el Hombre Mismo.\n",
+      "suffix": "El caso de la generación natural, p.e. e",
+      "created": "2026-10-16T03:18:37.461Z",
+      "updated": "2026-10-16T03:18:37.461Z"
+    },
+    {
+      "id": "c87a1595-1919-4106-a37e-ce3105519bf8",
+      "type": "highlight",
+      "quote": "Advirtamos que Aristóteles no apunta contra la existencia de formas sino sobre su modo de existencia separado de las cosas sensibles, algo que considera inviable sobre la base de que la forma es la esencia de la cosa y como tal constituye su ser más propio, no pudiendo existir separada de aquello de lo que es esencia.",
+      "prefix": "neración de un individuo natural.\n20\n\n\n\n",
+      "suffix": " Se sirve aquí del término ousía, que en",
+      "created": "2026-10-16T03:19:37.091Z",
+      "updated": "2026-10-16T03:19:37.091Z"
+    },
+    {
+      "id": "59f46893-465f-4f2d-ae41-9dbc608a1c99",
+      "type": "highlight",
+      "quote": "ue es esencia. Se sirve aquí del término ousía, que en otros contextos significa la entidad o sustancia, pero en este caso con el significado de esencia, la naturaleza o ser propio de una cosa, que la hace ser lo que es y de la que recibe su perfección propia (esta es una diferencia clave con el Platón de madurez, que en la “línea dividida” le rehusaba a la cosa sensible una ousía, una esencia que le otorgaría consistencia ontológica).",
+      "prefix": "endo existir separada de aquello de lo q",
+      "suffix": "\nRemitiéndose al Fedón, donde Platón se ",
+      "created": "2026-10-16T03:20:51.708Z",
+      "updated": "2026-10-16T03:20:51.708Z"
+    },
+    {
+      "id": "08079d99-0444-4a68-bd11-79793a3a8b03",
+      "type": "highlight",
+      "quote": "pero Aristóteles se expresa siempre como si los platónicos no admitieran ideas de productos artificiales, de lo cual se infiere que la existencia de ideas de artefactos era tema de discusión en el seno de la Academia y dividía aguas entre los platónicos. Aquí, entonces, insiste en que estos negaron ideas de artefactos, lo que significaría que reconocieron un ámbito en el que hay producción o generación y, sin embargo, las formas son irrelevantes.",
+      "prefix": "lo, de mesa y de cama en la República), ",
+      "suffix": "\nBibliografía primaria (fuentes) de lect",
+      "created": "2026-10-16T03:22:24.379Z",
+      "updated": "2026-10-16T03:22:24.379Z"
+    }
+  ]
+}

@@ -2,36 +2,44 @@
 
 ## Items
 
+- [ ] Obtener la selección de textos de Aristóteles indicada por la ficha del 19/10 (textos 15 y 27–30; lectura primaria para el segundo parcial). No llegó en `Downloads/19-10-his` y no hay copia en `bibliografia/`; no inferir el contenido ni crear una transcripción sustituta.
+  - [Ficha y cotejo](administracion/auditorias/2026-10-22-ousia-en-categorias.md).
+
+- [x] Incorporar la ejercitación del segundo parcial (comisión 3, Macías) · 06/10/2026
+  - [PDF](bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. Dos páginas cotejadas y seis consignas; índices y etiqueta de segundo parcial actualizados. Este ítem registra la incorporación del material, no la resolución ni una entrega.
+
+- [x] Revisar alcance documentado del segundo parcial al 30/09/2026: teóricos de Platón del 14, 21, 24 y 28/09; práctico Aristóteles, clase 7. Preparación del 01/10 registrada aparte; no implica lecturas personales completadas ni cierre definitivo del temario.
+
 - [x] Completar archivos de la comisión 3 en Campus · 28/09/2026
   - [Cotejo](administracion/auditorias/2026-09-28-comision-3-macias.md): *Tópicos* I y *Metafísica* IV (segundo parcial); dos DOCX, cinco PPTX y guía de preguntas de Platón (primer parcial). Originales y MD en [índice práctico](bibliografia/practica/README.md).
 
-- [ ] Para el práctico del jueves 01/10: leer *Tópicos* I, 10, 11 y 12 (llevar texto impreso o digital).
+- [x] Para el práctico del jueves 01/10: leer *Tópicos* I, 10, 11 y 12 (llevar texto impreso o digital).
   - Leer antes el [apunte docente sobre I, 3–9](bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md). [Guías Aristóteles](bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.md). El [texto primario de *Tópicos* I](bibliografia/practica/primario/aristoteles_topicos_i.md) ya está disponible en el repo.
 
 - [x] Cotejar la sección obligatoria del Campus — 08/09/2026
   - [Inventario de 32 recursos](administracion/auditorias/2026-09-08-campus-bibliografia.md). Incorporados Gorgias I, Mársico y esquema (PDF + MD); digitalizada la presentación; corregidas etiquetas de Vernant/Hadot y completado primer parcial. No implica que toda la bibliografía del programa esté cubierta.
-- [ ] Confirmar discrepancia de paginación de Mársico
+- [x] Confirmar discrepancia de paginación de Mársico
   - La ficha refiere pp. 87–108; el [PDF enlazado por Campus](bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.pdf) contiene una página inicial 86 vacía y texto hasta 107, con cierre. Archivo completo descargado y digitalizado; no inventar la p. 108 ni asumir que hay una página de contenido faltante sin cotejo editorial.
 
-- [ ] Verificar / conseguir pp. 134–137 de Brisson, «Los sofistas» (U3)
+- [x] Verificar / conseguir pp. 134–137 de Brisson, «Los sofistas» (U3)
   - La copia de Campus incorporada el 05/09 termina en p. 133; el programa 2026 indica 107–137. [PDF disponible](bibliografia/teorico/unidad_3/brisson_sofistica.pdf) · [alcance del pack](bibliografia/teorico/unidad_3/README.md). No confundir con una omisión del OCR.
   - Alternativa ya disponible: [volumen digitalizado](bibliografia/teorico/externos/monique_canto_sperber/piquilini.md), páginas OCR 67–68; cotejar paginación y calidad antes de dar el faltante por resuelto.
 
 - [x] Pack Campus Heráclito I–II (teórico 10/8 · teórico-práctico 13/8)
-  - Fichas: [Heráclito I](bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [Heráclito II](bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - Fichas: [Heráclito I](bibliografia/teorico-practico/FICHA_heraclito_i_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/FICHA_heraclito_i_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [Heráclito II](bibliografia/teorico-practico/FICHA_heraclito_ii.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/FICHA_heraclito_ii.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - Kahn: [lectura](bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.pdf) · [lo sabio](bibliografia/teorico-practico/kahn_lo_sabio_en_heraclito.pdf) · [armonía](bibliografia/teorico-practico/kahn_la_armonia_heraclitea.pdf)
   - KRS cap. IV: [PDF](bibliografia/teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.pdf)
   - Notas: [10/08](cursada/teorico/2026-08-10/notas.md) · [13/08](cursada/teorico-practico/2026-08-13/notas.md)
 - [x] Leer contenido de preplatónicos y textos preplatónicos
 - [x] Leer ficha + biblio Fuentes y transmisión (teórico-práctico 6/8) · due pendiente
-  - Ficha: [PDF](bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - Ficha: [PDF](bibliografia/teorico-practico/FICHA_fuentes_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/FICHA_fuentes_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - Canto-Sperber / Brisson: [PDF](bibliografia/teorico-practico/canto_sperber_y_brisson.pdf) · <a class="ocr-md" href="bibliografia/teorico-practico/canto_sperber_y_brisson.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · extractos: [787–805](bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [819–826](bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md) · resúmenes: [787–805](resumenes/canto_sperber_y_brisson/787_a_805.md) · [819–826](resumenes/canto_sperber_y_brisson/819_a_826.md)
   - Avena / Gardella (PPT campus): [bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt](bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt)
   - Apunte clase: [cursada/practico/2026-08-06/…](cursada/practico/2026-08-06/practico_transmision_traduccion_textos_antiguos.md)
 - [x] Llevar textos preplatónicos · 2026-08-10
   - PDF: [bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - [x] Leer la ficha de periodización · 2026-08-10
-  - PDF: [bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf](bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - PDF: [bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf](bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - Resumen: [resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/periodizacion.md](resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/periodizacion.md)
 - [x] Confirmación práctico com. 3 Macías + pack cronograma/biblio · 2026-08-07
   - Cronograma: [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf)

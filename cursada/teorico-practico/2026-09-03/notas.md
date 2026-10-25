@@ -6,7 +6,7 @@ Lecture: [MP4](teorico-practico_gorgias_tratado_sobre_el_no_ser.mp4)
 
 Suplemento corto: **no** reemplaza el apunte.
 
-**Ficha de la clase:** [Gorgias I: Sobre el no ser — MD](../../../bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.md) · [PDF](../../../bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.pdf). La cabecera fecha el 03/09; el rótulo de Campus dice 3/8 por error.
+**Ficha de la clase:** [Gorgias I: Sobre el no ser — MD](../../../bibliografia/teorico/unidad_3/FICHA_gorgias_1_2026.md) · [PDF](../../../bibliografia/teorico/unidad_3/FICHA_gorgias_1_2026.pdf). La cabecera fecha el 03/09; el rótulo de Campus dice 3/8 por error.
 
 **Lectura secundaria obligatoria:** [Mársico — MD](../../../bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.md) · [PDF](../../../bibliografia/teorico/unidad_3/marsico_argumentar_por_caminos_extremos.pdf).
 
@@ -39,7 +39,7 @@ La clase situó a Gorgias dentro del movimiento sofístico y reconstruyó su des
 | Apunte | [MD](teorico-practico_gorgias_tratado_sobre_el_no_ser.md) |
 | Lecture | [MP4](teorico-practico_gorgias_tratado_sobre_el_no_ser.mp4) |
 | Selección de textos preplatónicos | [PDF](../../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · [MD](../../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md) |
-| Parménides II | [ficha PDF](../../../bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.pdf) · [MD](../../../bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md) |
+| Parménides II | [ficha PDF](../../../bibliografia/teorico-practico/FICHA_parmenides_2_24_08_26.pdf) · [MD](../../../bibliografia/teorico-practico/FICHA_parmenides_2_24_08_26.md) |
 
 ---
 

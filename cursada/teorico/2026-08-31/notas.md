@@ -3,7 +3,7 @@
 Clase: teórico · Fierro / Soares · Protágoras: *homo mensura*, relativismo y verdad  
 Apunte: [`teorico_protagoras_relativismo_y_verdad.md`](teorico_protagoras_relativismo_y_verdad.md) · [txt](teorico_protagoras_relativismo_y_verdad.txt) · audio [p1](teorico_protagoras_relativismo_y_verdad_parte1.m4a) · [p2](teorico_protagoras_relativismo_y_verdad_parte2.m4a)  
 Lecture: [`teorico_protagoras_relativismo_y_verdad.mp4`](teorico_protagoras_relativismo_y_verdad.mp4)  
-Fichas de clase: [Introducción a la sofística](../../../bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md) · [Protágoras I](../../../bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_i_2026.md) · [Protágoras II](../../../bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.md)
+Fichas de clase: [Introducción a la sofística](../../../bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md) · [Protágoras I](../../../bibliografia/teorico/unidad_3/FICHA_protagoras_i_2026.md) · [Protágoras II](../../../bibliografia/teorico/unidad_3/FICHA_protagoras_ii_2026.md)
 
 Suplemento corto: **no** reemplaza el apunte.
 

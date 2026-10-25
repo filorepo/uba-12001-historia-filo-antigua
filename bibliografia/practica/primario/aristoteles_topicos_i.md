@@ -1,573 +1,324 @@
+# Tópicos
 
+## Libro I
 
+### Generalidades sobre los métodos de la dialéctica
 
+#### 1. Objeto del tratado
 
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">1</strong></p>
+El propósito de este estudio es encontrar un método a partir del cual podamos razonar sobre todo problema que se nos proponga, a partir de cosas plausibles, y gracias al cual, si nosotros mismos sostenemos un enunciado, no digamos nada que le sea contrario. Así, pues, hay que decir primero qué es un razonamiento y cuáles sus diferencias, para que pueda comprenderse el razonamiento dialéctico: en efecto, esto es lo que buscamos dentro del estudio presente.
 
+Un razonamiento es un discurso, lógos, en el que, sentadas ciertas cosas, necesariamente se da a la vez, a través de lo establecido, algo distinto de lo establecido. Hay demostración cuando el razonamiento parte de cosas verdaderas y primordiales, o de cosas cuyo conocimiento se origina a través de cosas primordiales y verdaderas; en cambio, es dialéctico el razonamiento construido a partir de cosas plausibles. Ahora bien, son verdaderas y primordiales las cosas que tienen credibilidad, no por otras, sino por sí mismas; en efecto, en los principios cognoscitivos no hay que inquirir el porqué, sino que cada principio ha de ser digno de crédito en sí mismo. En cambio, son cosas plausibles las que parecen bien a todos, o a la mayoría, o a los sabios, y, entre estos últimos, a todos, o a la mayoría, o a los más conocidos y reputados.
 
+Un razonamiento erístico es el que parte de cosas que parecen plausibles pero no lo son, y también el que, pareciendo un razonamiento y no siéndolo, parte de cosas plausibles o de cosas que lo parecen. En efecto, no todo lo que parece plausible lo es realmente. Pues ninguna de las cosas que se dicen plausibles se manifiesta plenamente a primera vista, como, por ejemplo, viene a suceder en lo tocante a los principios de los enunciados erísticos: en efecto, la naturaleza de lo falso que hay en ellos se hace evidente al instante y casi siempre para los que son capaces de captar también los pequeños detalles.
 
-## TOPICOS<sup>1</sup>
+Así, pues, al primero de los razonamientos erísticos mencionados, llamémosle también razonamiento, sin más; al otro, en cambio, razonamiento erístico, pero no razonamiento, puesto que parece funcionar como razonamiento, pero no lo hace en realidad.
 
-### LIBRO I
-
-#### GENERALIDADES SOBRE LOS MÉTODOS DE LA DIALÉCTICA
-
-##### 1. *Objeto del tratado*
-
-El propósito de este estudio<sup>2</sup> es encontrar un método a partir del cual podamos razonar sobre todo problema que se nos proponga, a partir de cosas plausibles<sup>3</sup>, y gracias al cual, si nosotros mismos sostenemos 20
-
----
-
-<sup>1</sup> Título de edición a partir de Andrónico. En las antiguas listas de obras de Aristóteles aparecen títulos que, con toda probabilidad, corresponden a parte o a la totalidad de los actuales *Tópicos*, a saber: *Hóroi prò tôn topikôn, Syllogistikôn kai hóroi, Topikôn pròs toùs hórous, Perì eidôn kai genôn, Perì idtôn, Perì toù hairetoù kai toù symbebēkótos*, etc. Pero también el propio Aristóteles hace referencia explícita, con el término «tópicos», a determinados textos incluidos en esta obra. Las referencias más frecuentes se encuentran en la *Retórica* (v.g.: I 1, 1335a28; II 22, 1396b34; III 18, 1419a24).
-
-<sup>2</sup> Preferimos, en lugar de «tratado», una traducción más acorde con el carácter escolar de la obra.
-
-<sup>3</sup> Como señala acertadamente BRUNSCHWIG (*Aristote, Topiques* [I-IV], París, 1967, págs. 113-114), la familia de términos en torno al lexema *dok-/dox-* (*dokein, dóxa, éndoxos*) denota, más que una veracidad —probable— inherente al objeto considerado, una aceptación subjetiva de dicha veracidad por parte de individuos o —sobre todo— colectividades. Ahora bien, eso no implica la exclusión de traducciones, por ejemplo de *éndoxos*, como «plau-
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">2</strong></p>
-
-
-
-un enunciado, no digamos nada que le sea contrario. Así, pues, hay que decir primero qué es un razonamiento y cuáles sus diferencias, para que pueda comprenderse el razonamiento dialéctico: en efecto, esto es lo que buscamos dentro del estudio presente.
-
-25 Un *razonamiento* es un discurso (*lógos*) en el que, sentadas ciertas cosas, necesariamente se da a la vez<sup>4</sup>, a través de lo establecido, algo distinto de lo establecido. Hay *demostración* cuando el razonamiento parte de cosas verdaderas y primordiales, o de cosas cuyo conocimiento se origina a través de cosas primordiales
-
-30 y verdaderas; en cambio, es *dialéctico* el razonamiento
-
-100 b construido a partir de cosas plausibles. Ahora bien, son *verdaderas* y *primordiales* las cosas que tienen credi-
-
-20 bilidad, no por otras, sino por sí mismas (en efecto, en los principios cognoscitivos no hay que inquirir el por-qué, sino que cada principio ha de ser digno de crédito en sí mismo); en cambio, son cosas *plausibles* las que parecen bien a todos, o a la mayoría, o a los sabios, y, entre estos últimos, a todos, o a la mayoría, o a los más conocidos y reputados. Y un razonamiento *erístico*<sup>5</sup> es
-
----
-
-sible», que denota una fuerte componente subjetiva en la veracidad del objeto considerado, sin perder de vista —exceso cometido por Brunschwig— el mínimo de respaldo objetivo necesario para que la aceptación del objeto no sea un acto de ciega e irracional adhesión.
-
-<sup>4</sup> *Symbainei*: este verbo tiene el sentido general de «coincidir». De ahí su doble uso en Aristóteles, como significante de la ilación lógica de un razonamiento (en cuyo caso Aristóteles suele precisar que la «coincidencia» es *necesaria*) y como significante de la «coincidencia» casual (¡la coincidencia sin más!), es decir, de lo *accidental*. Entre ambos extremos, coincidencia necesaria y coincidencia casual, se da una amplia gama de usos intermedios, posibilitados por la ausencia de una fijación terminológica decidida en el vocabulario aristotélico, y que han inducido a numerosos errores en la tradición hermenéutica del *Corpus*.
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">3</strong></p>
-
-
-
-el que parte de cosas que parecen plausibles pero no lo son, y también el que, pareciendo un razonamiento 25 (y no siéndolo), parte de cosas plausibles o de cosas que lo parecen; en efecto, no todo lo que parece plausible lo es realmente. Pues ninguna de las cosas que se dicen plausibles se manifiesta plenamente a primera vista, como, por ejemplo, viene a suceder en lo tocante a los principios de los enunciados erísticos: en efecto, la naturaleza de lo falso que hay en ellos se hace eviso dente al instante y casi siempre para los que son capaces de captar también los pequeños detalles 6. Así, pues, 101 a al primero de los razonamientos erísticos mencionados, llamémosle también *razonamiento* (sin más), al otro, en cambio, *razonamiento erístico*, pero no *razonamiento*, puesto que parece funcionar como razonamiento, pero no lo hace en realidad.
-
-Además de todos los razonamientos mencionados, 5 están los razonamientos *desviados* 7, que surgen a partir de las cuestiones concernientes exclusivamente a algunos conocimientos, por ejemplo en el caso de la geometría y otros conocimientos emparentados con ésta. En efecto, este tipo parece diferir de los razonamientos mencionados: pues el que hace figuras falsas no razona 10 a partir de cosas verdaderas y primordiales, ni de cosas plausibles (en efecto, no cae bajo la definición de éstas: pues ni toma lo que parece bien a todos, ni a la mayoría, ni a los más reputados), sino que construye el razonamiento a partir de supuestos que, aunque ca- 15
-
----
-
-como «hecho para discutir por discutir», lo que, sin embargo, haría dicha traducción difícilmente manejable.
-
-6 *Mikrá*. Este pasaje ha dado lugar a interpretaciones encontradas, según se entienda *mikrà* como «*poca cosa*» o como «cosas pequeñas» (= «detalles»). Nosotros preferimos, con Brunschwig, esta última interpretación.
-
-7 *Paralogismot*, frecuentemente transcrito sin más por «paralogismos».
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">4</strong></p>
-
-
-
-racterísticos del conocimiento en cuestión, no son verdaderos. En efecto, construye el razonamiento desviado, bien sea trazando de forma indebida los semicírculos o bien no tirando ciertas líneas como debieran ser tiradas.
+Además de todos los razonamientos mencionados, están los razonamientos desviados, que surgen a partir de las cuestiones concernientes exclusivamente a algunos conocimientos, por ejemplo en el caso de la geometría y otros conocimientos emparentados con ésta. En efecto, este tipo parece diferir de los razonamientos mencionados: pues el que hace figuras falsas no razona a partir de cosas verdaderas y primordiales, ni de cosas plausibles —en efecto, no cae bajo la definición de éstas, pues ni toma lo que parece bien a todos, ni a la mayoría, ni a los más reputados—, sino que construye el razonamiento a partir de supuestos que, aunque característicos del conocimiento en cuestión, no son verdaderos. En efecto, construye el razonamiento desviado, bien sea trazando de forma indebida los semicírculos o bien no tirando ciertas líneas como debieran ser tiradas.
 
 Estas son, pues, en resumidas cuentas, las especies de razonamientos. Hablando en general, éstas son todas las distinciones que podemos hacer acerca de todas las cosas mencionadas y las que se mencionarán, pues no nos proponemos dar una explicación exhaustiva de ninguna de ellas, por cuanto, al contrario, queremos discurrir en torno a ellas sumariamente, al estimar que es más que suficiente, de acuerdo con el método preestablecido, poder reconocer, de alguna manera, cada una de ellas.
 
-## 2. *Utilidad de la dialéctica*
+#### 2. Utilidad de la dialéctica
 
-25 A continuación, se podría decir para cuántas y cuáles cosas es útil este estudio. Y lo es para tres cosas: para ejercitarse, para las conversaciones y para los conocimientos en filosofía. Pues bien, que es útil para ejercitarse resulta claro por sí mismo: en efecto, teniendo un método, podremos habérnoslas más fácilmente con lo que nos sea propuesto; para las conversaciones, porque, habiendo inventariado las opiniones de la mayoría, discutiremos con ellos, no a partir de pareceres ajenos, sino de los suyos propios, forzándoles a modificar aquello que nos parezca que no enuncian bien; para los conocimientos en filosofía, porque, pudiendo desarrollar una dificultad en ambos sentidos, discerniremos más fácilmente lo verdadero y lo falso en cada cosa. Pero es que además es útil para las cuestiones primordiales propias de cada conocimiento. En efecto, a partir de lo exclusivo de los principios internos al conocimiento en cuestión, es imposible decir nada
+A continuación, se podría decir para cuántas y cuáles cosas es útil este estudio. Y lo es para tres cosas: para ejercitarse, para las conversaciones y para los conocimientos en filosofía.
 
+Pues bien, que es útil para ejercitarse resulta claro por sí mismo: en efecto, teniendo un método, podremos habérnoslas más fácilmente con lo que nos sea propuesto. Para las conversaciones, porque, habiendo inventariado las opiniones de la mayoría, discutiremos con ellos, no a partir de pareceres ajenos, sino de los suyos propios, forzándoles a modificar aquello que nos parezca que no enuncian bien. Para los conocimientos en filosofía, porque, pudiendo desarrollar una dificultad en ambos sentidos, discerniremos más fácilmente lo verdadero y lo falso en cada cosa.
 
+Pero es que además es útil para las cuestiones primordiales propias de cada conocimiento. En efecto, a partir de lo exclusivo de los principios internos al conocimiento en cuestión, es imposible decir nada sobre ellos mismos, puesto que los principios son primeros con respecto a todas las cosas, y por ello es necesario discurrir en torno a ellos a través de las cosas plausibles concernientes a cada uno de ellos. Ahora bien, esto es propio o exclusivo de la dialéctica: en efecto, al ser adecuada para examinar cualquier cosa, abre camino a los principios de todos los métodos.
 
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">5</strong></p>
+#### 3. Objetivo a alcanzar
 
+Poseeremos perfectamente el método cuando lo dominemos de forma semejante a como en la retórica, la medicina y las capacidades de este tipo: esto es lo que nos proponemos hacer en la medida de lo posible; pues ni el retórico convencerá ni el médico curará de cualquier modo, sino que, sólo en caso de que no descuiden ninguna de sus posibilidades, diremos que poseen adecuadamente su ciencia.
 
-
-sobre ellos mismos, puesto que los principios son primeros con respecto a todas las cosas, y por ello es necesario discurrir en torno a ellos a través de las cosas plausibles concernientes a cada uno de ellos. Ahora bien, esto es propio o exclusivo de la dialéctica: en efecto, al ser adecuada para examinar (cualquier cosa), abre camino a los principios de todos los métodos<sup>8</sup>.
-
-### 3. *Objetivo a alcanzar*
-
-Poseeremos perfectamente el método cuando lo do 5 minemos de forma semejante a como en la retórica, la medicina y las capacidades de este tipo: esto es lo que nos proponemos hacer en la medida de lo posible; pues ni el retórico convencerá ni el médico curará de cualquier modo, sino que, sólo en caso de que no descuiden ninguna de sus posibilidades, diremos que po 10 seen adecuadamente su ciencia.
-
-### 4. *Elementos fundamentales del método dialéctico*
+#### 4. Elementos fundamentales del método dialéctico
 
 Primeramente, pues, hay que considerar en qué cosas consiste el método. Si pudiéramos hacernos cargo de a cuántas y cuáles cosas se refieren y de qué constan los enunciados, así como el modo de disponer sin restricción de ellas, cumpliríamos adecuadamente el programa establecido.
 
-Son iguales en número e idénticas las cosas de las que constan los argumentos y aquéllas sobre las que versan los razonamientos<sup>9</sup>. En efecto, los argumentos 15
+Son iguales en número e idénticas las cosas de las que constan los argumentos y aquéllas sobre las que versan los razonamientos. En efecto, los argumentos surgen de las proposiciones; y aquello sobre lo que versan los razonamientos son los problemas; ahora bien, toda proposición y todo problema indican, bien un género, bien un propio, bien un accidente —pues también la diferencia, al ser genérica, ha de ser colocada en el mismo lugar que el género—; y, ya que entre lo propio lo hay que significa el qué es ser y lo hay que no, se ha de dividir lo propio en las dos partes antedichas, y a una se la llamará definición, que significa el qué es ser, y a la otra, de acuerdo con la designación dada en común a ambas, se la llamará propio.
 
-<sup>8</sup> Todo este parágrafo ha sido, con razón, considerado clave para la comprensión, no ya de la dialéctica aristotélica, sino de toda su epistemología.
+Así, pues, es evidente, a partir de lo dicho, por qué, de acuerdo con la presente división, todo viene a reducirse a cuatro cosas: propio, definición, género o accidente. Pero nadie suponga que nosotros decimos que cada una de estas cosas, enunciada por sí misma, es una proposición o un problema, sino que, a partir de ellas, surgen las proposiciones y los problemas.
 
-<sup>9</sup> *Lógoi:* «argumentos»; *syllogismoi:* «razonamientos». El término griego *lógos* suele designar menos un encadenamiento de juicios con fines conclusivos (como *syllogismós*), que un mero enunciado (aunque no por ello necesariamente exento de complejidad sintáctica y valor argumentativo). Aquí, no obstante,
+Ahora bien, el problema y la definición difieren en el modo. Así, en efecto, al decir: «¿Acaso “animal pedestre bípedo” es la definición de hombre?» y «¿Acaso “animal” es el género del hombre?», se forma una proposición; en cambio, si se dice: «El animal pedestre bípedo, ¿es la definición de hombre o no?», se forma un problema; y de manera semejante en los demás casos. De modo que, con toda verosimilitud, los problemas y las proposiciones son iguales en número e idénticos: pues de toda proposición podrás hacer un problema cambiándola de modo.
 
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">6</strong></p>
-
-
-
-surgen de las proposiciones<sup>10</sup>; y aquello sobre lo que versan los razonamientos son los problemas<sup>11</sup>; ahora bien, toda proposición y todo problema indican, bien un *género*, bien un *propio*, bien un *accidente* (pues también la diferencia, al ser genérica, ha de ser colocada <sup>20</sup> en el mismo lugar que el *género*); y, ya que entre lo propio lo hay que significa el *qué es ser*<sup>12</sup> y lo hay que
-
-Aristóteles establece entre ellos una simple oposición genérico/específico: razonamiento en general (*lógos*) / razonamiento por concatenación de juicios (*sillogismós*); sólo que nuestra traducción habitual de *syllogismós* por «razonamiento» nos obliga a verter *lógos* por «argumento».
-
-<sup>10</sup> *Protáseis*: también «premisas», por influencia de una frecuente versión latina del término (no la de Boecio, que traduce también *propositiones*).
-
-<sup>11</sup> *Problemata*: no hay traducción alternativa posible cuya mayor transparencia compense la complejidad de la perifrasis requerida.
-
-<sup>12</sup> *Tò ti ên eînai*: he aquí una de las más audaces y controvertidas expresiones aristotélicas. La tradición aristotélica latina suele traducir, bien cuasi literalmente: *quod quid est esse* (Boecio), bien con una expresión sustantiva: *quidditas*. Esta última, por su mayor manejabilidad en las modernas lenguas románicas y germánicas, es la que ha hecho más fortuna, convertida en «quiddité», «quiddità», «quiddity», «Quiddität». La tradicional mojigatería del castellano ante el cultismo abstracto, máxime si su fonética resulta poco «llana», hace que el equivalente hispánico, «quididad», no esté aceptado por la Academia de la Lengua. No por compartir esta actitud, sino por reflejar mejor la etimología locucional, no sustantiva, de la expresión aristotélica, preferimos la traducción literal de la cuasi literal boeciana (que altera simplemente el imperfecto «era» por el presente «es»). Esta traducción permite comprender mejor que el sentido de la expresión es el de indicar «qué es, en qué consiste el ser (para tal cosa o tal otra)»: en efecto, el uso normal de *tò ti ên eînai* se da en frases en las que sigue o se intercala un nombre en dativo, a cuya definición alude, de forma, por así decir, generativa, la compleja expresión comentada (ver, por ejemplo: ARIST., *Part. anim.* II 3, 649b22: *ti ên autôi tò haîmati eînai*: «qué es para ella el ser sangre»). Para una excelente y completa discusión de este término, cf.: P. AUBENQUE, *Le problème de l'être chez Aristote*,
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">7</strong></p>
-
-
-
-no, se ha de dividir lo propio en las dos partes antedichas, y a una se la llamará *definición*, que significa el *qué es ser*, y a la otra, de acuerdo con la designación dada en común a ambas, se la llamará *propio*. Así, pues, es evidente, a partir de lo dicho, por qué, de acuerdo con la presente división, todo viene a reducirse a cuatro cosas: *propio*, *definición*, *género* o *accidente*. Pero nadie 25 suponga que nosotros decimos que cada una de estas cosas, enunciada por sí misma, es una proposición o un problema, sino que, a partir de ellas, surgen las proposiciones y los problemas. Ahora bien, el problema y la definición difieren en el modo. Así, en efecto, al 30 decir: *¿Acaso «animal pedestre bipedo» es la definición de hombre?* y *¿Acaso «animal» es el género del hombre?*, se forma una proposición; en cambio, si se dice: *El animal pedestre bipedo ¿es la definición de hombre o no?*, se forma un problema; y de manera semejante en los demás casos. De modo que, con toda verosimilitud, los problemas y las proposiciones son iguales en número e idénticos: pues de toda proposición podrás 35 hacer un problema cambiándola de modo.
-
-### 5. *Definición de los cuatro «predicables»*
+#### 5. Definición de los cuatro predicables
 
 Ahora hay que decir qué es la definición, qué es lo propio, qué es el género y qué el accidente.
 
-*Definición* es un enunciado que significa el *qué es 102 ser*. O bien se da como explicación un enunciado en lugar de un nombre, o bien un enunciado en lugar de
+Definición es un enunciado que significa el qué es ser. O bien se da como explicación un enunciado en lugar de un nombre, o bien un enunciado en lugar de otro: en efecto, es posible definir algunas de las cosas ya expresadas por un enunciado. En cambio, todos cuantos dan simplemente como explicación un nombre, sea el que sea, es evidente que no dan como explicación la definición del objeto, puesto que toda definición es un cierto enunciado.
 
----
+Sin embargo, hay que tener por definitoria también una expresión del tipo: «Es bello lo que tiene prestancia». De manera semejante también la de «si la sensación y el conocimiento son la misma cosa o cosas distintas»: pues también en torno a las definiciones la mayoría de las discusiones surge sobre si algo es idéntico o distinto. Se ha de llamar definitorio, sin más, todo lo que se da siguiendo el mismo método que las definiciones.
 
-París, 1966 (2.ª), págs. 460-472. Ver, asimismo, la nota de J. BRUNSCHWIG, *ad locum* (*Aristote. Topiques...*, págs. 119-120), donde se propone una traducción conceptualmente muy exacta («lo esencial de la esencia»), a la que, empero, preferimos la cuasi literal, por las razones de fondo ampliamente expuestas ya sobre el carácter de la lógica aristotélica y lo aterminológico de su vocabulario.
+Que todas las cosas que aquí se han dicho son de este tipo es evidente a partir de ellas mismas. En efecto, siendo capaces de probar si algo es idéntico o distinto, tendremos, del mismo modo, abundancia de recursos para abordar las definiciones: pues, habiendo mostrado que algo no es idéntico a tal cosa, habremos eliminado la definición. Con todo, lo que acabamos de decir no es reversible: pues, para establecer la definición no es suficiente haber mostrado que algo es idéntico a tal cosa. Mientras que, para refutar, basta haber mostrado que no es idéntico.
 
+Propio es lo que no indica el qué es ser, pero se da sólo en tal objeto y puede intercambiarse con él en la predicación. Por ejemplo, es propio del hombre el ser capaz de leer y escribir: pues, si es hombre, es capaz de leer y escribir, y, si es capaz de leer y escribir, es hombre.
 
+En efecto, nadie llama propio a lo que puede darse en otra cosa, por ejemplo, el dormir referido al hombre, aunque durante un cierto tiempo se diera, por azar, sólo en él. Si, después de todo, alguna de las cosas de este tipo se llamara propio, no se habría de llamar así sin más, sino propio en algunas ocasiones o propio respecto a algo. En efecto, el estar al lado derecho se viene a llamar propio en algunas ocasiones, y lo bípedo, propio respecto a algo, por ejemplo, en el caso del hombre, respecto al caballo y el perro.
 
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">8</strong></p>
+Que ninguna de las cosas que pueden darse también en otra distinta es intercambiable en la predicación, resulta evidente: en efecto, si algo duerme, no es necesario que sea un hombre.
 
+Género es lo que se predica, dentro del qué es, acerca de varias cosas que difieren en especie. Se dirá que se predican dentro del qué es todas las cosas que corresponde dar como explicación cuando alguien ha preguntado qué es la cosa en cuestión; como, por ejemplo, en el caso del hombre, cuando alguien ha preguntado qué es la cosa en cuestión, corresponde decir que animal.
 
+También es genérica la cuestión de si una cosa está en el mismo o en distinto género que otra. En efecto, una cuestión de este tipo cae bajo el mismo método de investigación que el género. Pues, si hemos probado que el animal es el género del hombre y también, igualmente, del buey, habremos probado asimismo que estas cosas están en el mismo género; en cambio, si hemos mostrado que es el género de uno, pero no del otro, habremos probado que estas cosas no están en el mismo género.
 
-otro: en efecto, es posible definir algunas de las cosas ya expresadas por un enunciado. En cambio, todos cuantos dan simplemente como explicación un nombre, sea el que sea, es evidente que no dan como explicación 5 la definición del objeto, puesto que toda definición es un cierto enunciado. Sin embargo, hay que tener por definitoria también una expresión del tipo: *Es bello lo que tiene prestancia.* De manera semejante también la de *si la sensación y el conocimiento son la misma cosa o cosas distintas*: pues también en torno a las definiciones la mayoría de las discusiones surge sobre si algo 10 es idéntico o distinto. Se ha de llamar *definitorio*, sin más, todo lo que se da siguiendo el mismo método que las definiciones. Que todas las cosas que aquí se han dicho son de este tipo<sup>13</sup>, es evidente a partir de ellas mismas. En efecto, siendo capaces de probar si algo es idéntico o distinto, tendremos, del mismo modo, abundancia de recursos para abordar las definiciones: pues, habiendo mostrado que algo no es idéntico (a tal cosa), 15 habremos eliminado la definición. Con todo, lo que acabamos de decir no es reversible: pues, para establecer la definición no es suficiente haber mostrado que (algo) es idéntico (a tal cosa). Mientras que, para refutar, basta haber mostrado que no es idéntico.
+Accidente es lo que no es ninguna de esas cosas: ni definición, ni propio, ni género, pero se da en un objeto; y también lo que puede darse y no darse en una misma cosa. Por ejemplo, el estar sentado puede darse y no darse en una misma cosa; de manera semejante también lo blanco: pues nada impide que la misma cosa sea unas veces blanca y otras veces no.
 
-*Propio* es lo que no indica el *qué es ser*, pero se da sólo en tal objeto y puede intercambiarse con él en la 20 predicación. V.g.: es propio del hombre el ser capaz de leer y escribir: pues, si es hombre, es capaz de leer y escribir, y, si es capaz de leer y escribir, es hombre. En efecto, nadie llama *propio* a lo que puede darse en otra cosa, v.g.: el dormir referido al hombre, aunque durante un cierto tiempo se diera, por azar, sólo en él. Si, después de todo, alguna de las cosas de este tipo 25 se llamara *propio*, no se habría de llamar así sin más,
+La segunda de las definiciones del accidente es mejor: pues en la enunciada en primer lugar es necesario, si uno quiere entenderla, saber previamente qué es definición, género y propio; la segunda, en cambio, se basta a sí misma para dar a conocer qué es en cualquier caso, y por sí mismo, lo que se dice.
 
----
+Súmense también al accidente las comparaciones recíprocas que se enuncian de alguna manera a partir del accidente, por ejemplo: si es más deseable lo bello o lo conveniente, y si es más agradable la vida de acuerdo con la virtud o de acuerdo con el placer, y cualquiera otra cosa que pueda venir a decirse de un modo semejante a éstas. En efecto, en todas las cosas de este tipo lo que se trata de averiguar es con cuál de ellas coincide más, como accidente, lo que se predica.
 
-<sup>13</sup> Es decir, definitorias o propias de la definición.
+Ahora bien, es evidente a partir de todo ello que nada impide que el accidente llegue a ser un propio en algunas ocasiones y un propio respecto a algo. Por ejemplo, el estar sentado, que es un accidente, cuando un solo individuo esté sentado, será un propio en esa ocasión, y, si no hay uno solo sentado, será propio respecto a los que no estén sentados. De modo que nada impide que el accidente se convierta en propio respecto a algo y en algunas ocasiones. Pero no será propio sin más.
 
+#### 6. Relaciones entre los predicables
 
+No se nos ha de ocultar que todo lo referente a lo propio, al género y al accidente también corresponde decirlo respecto a las definiciones. En efecto, habiendo mostrado que lo contenido en la definición no se da en una sola cosa, como es el caso de lo propio, o que no es género lo que se da como explicación en la definición, o que no se cumple algo de lo que se dice en el enunciado, lo cual podría decirse precisamente en el caso del accidente, habremos eliminado la definición; de modo que también, según la explicación antes dada, todas las cosas recién enumeradas serían de algún modo definitorias.
 
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">9</strong></p>
+Pero no por eso hay que buscar un método único y universal para todas ellas en conjunto: en efecto, eso no es fácil de encontrar y, si se encontrara, sería completamente oscuro e inutilizable para los fines asignados a este estudio. Habiendo asignado, en cambio, un método propio a cada uno de los géneros señalados como distintos, puede resultar más fácil, a partir de lo peculiar de cada uno, la realización de lo previamente establecido.
 
+De modo que se ha de proceder a una división sumaria, tal como se ha dicho anteriormente, y, de lo que resulte, se ha de incorporar a cada grupo lo que le sea más próximo, llamándolo definitorio y genérico. Por otra parte, las cosas últimamente mencionadas quedan incorporadas a sus correspondientes grupos.
 
+#### 7. Diversos significados de lo idéntico
 
-sino *propio en algunas ocasiones o propio respecto a algo*<sup>14</sup>: en efecto, el *estar al lado derecho* se viene a llamar *propio en algunas ocasiones*, y lo bípedo, *propio respecto a algo*, v.g.: en el caso del hombre, respecto al caballo y el perro. Que ninguna de las cosas que pueden darse también en otra distinta es intercambiable en la predicación, resulta evidente: en efecto, si algo duerme, 30 no es necesario que sea un hombre.
+Antes que nada hay que precisar, acerca de lo idéntico, de cuántas maneras se dice. Se podría admitir, resumiendo, que lo idéntico se divide en tres partes. En efecto, solemos dar la designación de idéntico, bien por el número, bien por la especie, bien por el género.
 
-*Género* es lo que se predica, dentro del *qué es*<sup>15</sup>, acerca de varias cosas que difieren en especie. Se dirá que se predican dentro del *qué es* todas las cosas que corresponde dar como explicación cuando alguien ha preguntado qué es la cosa en cuestión; como, por ejemplo, en el caso del hombre, cuando alguien ha preguntado qué es la cosa en cuestión, corresponde decir que *animal*. También es genérica la cuestión de si una cosa está en el mismo o en distinto género que otra. En efecto, una cuestión de este tipo cae bajo el mismo método (de investigación) que el género. Pues, si hemos probado que el animal es el género del hombre y también, igualmente, del buey, habremos probado asimismo que estas cosas están en el mismo género; en cambio, 102 b si hemos mostrado que es el género de uno, pero no del otro, habremos probado que estas cosas no están en el mismo género.
+Son idénticas en número las cosas en que los nombres son múltiples, el objeto, en cambio, único, por ejemplo: sobretodo y manto. Son idénticas en especie todas las cosas que, siendo múltiples, resultan indiferenciadas en especie, como, por ejemplo, un hombre respecto a otro hombre y un caballo respecto a otro caballo: en efecto, todas las cosas de un tipo tal que se hallan bajo la misma especie se llaman idénticas en especie. De manera semejante, son idénticas en género todas las cosas que están bajo el mismo género, por ejemplo: caballo respecto a hombre.
 
-*Accidente* es lo que no es ninguna de esas cosas: ni definición, ni propio, ni género, pero se da en un objeto; y también lo que puede darse y no darse en una 5 misma cosa, v.g.: el estar sentado puede darse y no
+Podría parecer, sin embargo, que el agua de la misma fuente, aun llamándose idéntica, tiene alguna diferencia al margen de los tipos mencionados. A pesar de ello, tal caso ha de colocarse en el mismo lugar que las cosas que se llaman, de un modo u otro, idénticas en especie: pues todas las cosas de este tipo parecen ser homogéneas y muy próximas unas a otras. En efecto, toda masa de agua se llama idéntica en especie a toda otra masa de agua, por tener cierta semejanza: ahora bien, el agua de la misma fuente no se diferencia en ninguna otra cosa, sino en que la semejanza es más acusada; por ello no distinguimos ésta de cualquiera de las cosas que se dicen de acuerdo con una única especie.
 
-<sup>14</sup> En efecto, con estas precisiones serán también admitidos este tipo de *propios* en el libro V.
+Ahora bien, lo que, entre todas las cosas, parece llamarse idéntico con más unanimidad es lo numéricamente uno. Con todo, también esto se suele aplicar de varias maneras: primera y principalmente cuando se da lo idéntico mediante un nombre o una definición, como, por ejemplo, el manto respecto al sobretodo y el animal pedestre bípedo respecto al hombre; en segundo lugar, mediante lo propio, como, por ejemplo, el ser capaz de conocimiento respecto al hombre, y lo que es arrastrado hacia arriba por naturaleza respecto al fuego; en tercer lugar, a partir del accidente, por ejemplo: sentado o músico con respecto a Sócrates.
 
-<sup>15</sup> *Tò tí estin*. Expresión análoga a *tò tí ên eînai*, pero de carácter más general. Así como esta última hace referencia a lo específico del ser de una cosa, aquélla engloba todos los atributos esenciales, y ante todo el género. Sustantivamente podría traducirse por «esencia».
+En efecto, todas estas cosas quieren significar lo numéricamente uno. Y que lo aquí dicho es verdad lo puede entender uno, sobre todo, a partir de los que cambian las denominaciones: pues muchas veces, al mandar llamar por su nombre a alguien, cambiamos la denominación cuando no llega a entendernos aquel a quien hacemos el mandato, considerando que ha de entender mejor a partir del accidente, y ordenamos llamar a nuestro lado al que está sentado o conversando, al ser evidente que nos referimos a lo mismo, tanto al indicarlo con arreglo al nombre como con arreglo al accidente.
 
+#### 8. Fundamento de la división de los predicables
 
+Así, pues, lo idéntico, tal como se ha dicho, se ha de dividir en tres partes.
 
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">10</strong></p>
+Ahora bien, una primera garantía de que los argumentos se construyen a partir de, mediante y en relación a las cosas antes mencionadas, se da a través de la comprobación: en efecto, si uno examinara atentamente cada una de las proposiciones y problemas, quedaría de manifiesto que se han formado a partir de la definición, o de lo propio, o del género, o del accidente.
 
+Otra garantía se da a través del razonamiento. En efecto, es necesario que todo lo que se predica de algo, o sea intercambiable en la predicación, o no. Y, si lo es, será una definición o un propio; pues, si significa el qué es ser, es definición; si no, propio: pues propio era esto, lo intercambiable en la predicación pero que no significa el qué es ser.
 
+Y, si no es intercambiable en la predicación acerca del objeto, o bien es de lo que se dice en la definición del sujeto, o bien no. Y, si es de lo que se dice en la definición, será género o diferencia, puesto que la definición consta de género y diferencias, y, si no es de lo que se dice en la definición, es evidente que será accidente: pues se llamaba accidente a lo que no se llama ni definición, ni género, ni propio, y que, con todo, se da en el objeto.
 
-darse en una misma cosa; de manera semejante también lo blanco: pues nada impide que la misma cosa sea unas veces blanca y otras veces no. La segunda de 10 las definiciones del accidente es mejor: pues en la enunciada en primer lugar es necesario, si uno quiere entenderla, saber previamente qué es definición, género y propio; la segunda, en cambio, se basta a sí misma para dar a conocer qué es en cualquier caso, y por sí 15 mismo, lo que se dice. Súmense también, por otro lado, al accidente las comparaciones recíprocas que se enuncian de alguna manera a partir del accidente, v.g.: si es más deseable lo bello o lo conveniente, y si es más agradable la vida de acuerdo con la virtud o de acuerdo con el placer, y cualquiera otra cosa que pueda venir a decirse de un modo semejante a éstas; en efecto, en todas 20 las cosas de este tipo lo que se trata de averiguar es con cuál de ellas coincide<sup>16</sup> más, como accidente, lo que se predica. Ahora bien, es evidente a partir de todo ello que nada impide que el accidente llegue a ser un *propio en algunas ocasiones* y un *propio respecto a algo*, v.g.: el estar sentado, que es un accidente, cuando un solo individuo esté sentado, será un *propio en esa ocasión*, y, si no hay uno solo sentado, será *propio respecto a los 25 que no estén sentados*. De modo que nada impide que el accidente se convierta en *propio respecto a algo* y en algunas ocasiones<sup>17</sup>. Pero no será *propio* sin más.
+#### 9. Categorías y predicables
 
----
+Después de esto, es preciso determinar las clases de predicaciones en las que se dan las cuatro cosas mencionadas. Estas son en número de diez, a saber: qué es, cuanto, cual, respecto a algo, dónde, en algún momento, hallarse situado, estar, hacer, padecer.
 
-<sup>16</sup> Cf., *supra*, n. 4.
+Siempre, en efecto, se hallará el accidente, el género, lo propio y la definición en una de estas predicaciones: pues todas las proposiciones formadas mediante aquellos significan, bien qué es, bien cual, bien cuanto, bien alguna de las otras predicaciones.
 
-<sup>17</sup> Aquí aparece claramente la ventaja de no sustantivar morfológicamente los términos funcionales, por cuanto ello permite seguir perfectamente su génesis a partir de expresiones como éstas, en que los términos aparecen *usados* con toda normalidad, lo que será la base para su posterior *mención* como términos separados.
+Y es evidente, a partir de esto, que el que indica el qué es, en algunas ocasiones significa una entidad, otras veces un cuanto, otras un cual, y otras, alguna de las demás predicaciones. En efecto, cuando dice de un hombre tomado como ejemplo que lo tomado como ejemplo es hombre o animal, dice qué es y significa una entidad; y cuando de un color blanco tomado como ejemplo dice que lo tomado como ejemplo es blanco o color, dice qué es y significa un cual.
 
+De manera semejante, si de un tamaño de dos codos tomado como ejemplo dice que lo tomado como ejemplo es de dos codos o un tamaño, dice qué es y significa un cuanto. De manera semejante también en los demás casos: pues cada una de las cosas de este tipo, tanto si se dice ella acerca de sí misma como si se dice el género acerca de ella, significa qué es; en cambio, cuando se dice acerca de otra, no significa qué es, sino cuanto, cual o alguna de las otras predicaciones.
 
+De modo que éstas son todas las cosas por referencia a y a partir de las cuales se forman los enunciados: tras esto hay que decir cómo adoptaremos las proposiciones y a través de qué medios evitaremos las dificultades.
 
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">11</strong></p>
+#### 10. La proposición dialéctica
 
+Primero, no obstante, se ha de precisar qué es una proposición dialéctica y qué un problema dialéctico. En efecto, no toda proposición ni todo problema se ha de considerar dialéctico: pues nadie en su sano juicio propondría lo que para nadie resulta plausible, ni pondría en cuestión lo que es manifiesto para todos o para la mayoría: esto, en efecto, no ofrece dificultad; aquello, en cambio, nadie lo haría suyo.
 
+Una proposición dialéctica es una pregunta plausible, bien para todos, bien para la mayoría, bien para los sabios, y, de entre éstos, bien para todos, bien para la mayoría, bien para los más conocidos, y que no sea paradójica: pues cualquiera haría suyo lo que es plausible para los sabios, siempre que no sea contrario a las opiniones de la mayoría.
 
-6. *Relaciones entre los «predicables»*No se nos ha de ocultar que todo lo referente a lo propio, al género y al accidente también corresponde decirlo respecto a las definiciones. En efecto, habiendo mostrado que lo contenido en la definición no se da en una sola cosa, como es el caso de lo propio, o que 30 no es género lo que se da como explicación en la definición, o que no se cumple algo de lo que se dice en el enunciado, lo cual podría decirse precisamente en el caso del accidente, habremos eliminado la definición; de modo que también, según la explicación antes dada, todas las cosas recién enumeradas serían de algún modo definitorias. Pero no por eso hay que buscar un método 35 único y universal para todas ellas en conjunto: en efecto, eso no es fácil de encontrar y, si se encontrara, sería completamente oscuro e inutilizable para los fines asignados a este estudio. Habiendo asignado, en cambio, un método propio a cada uno de los géneros señalados como distintos, puede resultar más fácil, a partir de lo peculiar de cada uno, la realización de lo previamente establecido. De modo que se ha de proceder a una división sumaria, tal como se ha dicho anteriormente, y, de lo que resulte, se ha de incorporar a cada grupo lo que le sea más próximo, llamándolo *definitorio* y *genérico*. Por otra parte, las cosas últimamente mencionadas quedan incorporadas a sus correspondientes grupos.
+Son también proposiciones dialécticas las semejantes a las plausibles, y las contrarias a las que parecen plausibles, propuestas en forma contradictoria, y todas las opiniones que están de acuerdo con las técnicas conocidas. Pues, si es plausible que el conocimiento de los contrarios sea el mismo, también parecerá plausible que la sensación de los contrarios sea la misma; y que, si existe un único arte de leer y escribir, también existirá un solo arte de tocar la flauta, mientras que, si existen varios artes de leer y escribir, también existirán varios artes de tocar la flauta: pues todas estas cosas parecen ser semejantes y homogéneas.
 
-7. *Diversos significados de lo «idéntico»*Antes que nada hay que precisar, acerca de lo *idéntico*, de cuántas maneras se dice. Se podría admitir, resumiendo, que lo idéntico se divide en tres partes. En efecto, solemos dar la designación de *idéntico*, bien por el número, bien por la especie, bien por el género:
+De manera semejante también, las cosas contrarias a las plausibles, propuestas en forma de contradicción, parecen plausibles: pues, si es plausible que hay que hacer bien a los amigos, también lo es que no hay que hacerles mal. Lo contrario de lo primero es que hay que hacer mal a los amigos, y la contradicción de esto último es que no hay que hacerles mal.
 
+De manera semejante también, si hay que hacer bien a los amigos, no hay que hacerlo a los enemigos: ahora bien, también ésta es una de las cuestiones contrarias en forma de contradicción: en efecto, lo contrario es que hay que hacer bien a los enemigos. De la misma manera también en los otros casos.
 
+También parecerá plausible, por comparación, lo contrario acerca de lo contrario, por ejemplo: si es preciso hacer bien a los amigos, también lo es hacer mal a los enemigos. Podría parecer, incluso, que hacer bien a los amigos es lo contrario de hacer mal a los enemigos: pero, si en verdad es así o no, se dirá en los textos acerca de los contrarios.
 
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">12</strong></p>
+Es evidente, por otra parte, que todas las opiniones que estén de acuerdo con las técnicas son proposiciones dialécticas: pues cualquiera haría suyo lo que es plausible para los que han estudiado sobre estas cosas, por ejemplo: el médico acerca de las cuestiones de medicina, el geómetra acerca de las cuestiones de geometría; de manera semejante en los demás casos.
 
+#### 11. El problema y la tesis dialéctica
 
+Un problema dialéctico es la consideración de una cuestión tendente, bien al deseo y al rechazo, bien a la verdad y el conocimiento, ya sea por sí misma, ya como instrumento para alguna otra cuestión de este tipo, acerca de la cual, o no se opina ni de una manera ni de otra, o la mayoría opina de manera contraria a los sabios, o los sabios de manera contraria a la mayoría, o bien cada uno de estos grupos tiene discrepancias en su seno.
 
-son *idénticas en número* las cosas en que los nombres son múltiples, el objeto, en cambio, único, v.g.: *sobre-*  
-10 *todo y manto*; son *idénticas en especie* todas las cosas que, siendo múltiples, resultan indiferenciadas en especie, como, por ejemplo, un hombre respecto a otro hombre y un caballo respecto a otro caballo: en efecto, todas las cosas de un tipo tal que se hallan bajo la misma especie se llaman *idénticas en especie*; de manera semejante, son *idénticas en género* todas las cosas que están bajo el mismo género, v.g.: caballo respecto 15 a hombre. Podría parecer, sin embargo, que el agua de la misma fuente, aun llamándose *idéntica*, tiene alguna diferencia al margen de los tipos mencionados. A pesar de ello, tal caso ha de colocarse en el mismo lugar que las cosas que se llaman, de un modo u otro, *idénticas en especie*: pues todas las cosas de este tipo 20 parecen ser homogéneas y muy próximas unas a otras. En efecto, toda masa de agua<sup>18</sup> se llama *idéntica en especie* a toda otra masa de agua, por tener cierta semejanza: ahora bien, el agua de la misma fuente no se diferencia en ninguna otra cosa, sino en que la semejanza es más acusada, por ello no distinguimos ésta de cualquiera de las cosas que se dicen de acuerdo con una única especie. Ahora bien, lo que, entre todas las cosas, parece llamarse *idéntico* con más unanimidad es 25 lo numéricamente uno. Con todo, también esto se suele aplicar de varias maneras: primera y principalmente cuando se da lo idéntico mediante un nombre o una definición, como, por ejemplo, el manto respecto al sobre-todo y el animal pedestre bípedo respecto al hombre; en segundo lugar, mediante lo propio, como, por ejem-
+En efecto, algunos de los problemas es útil entenderlos para desear o rechazar, por ejemplo: el de si el placer es deseable o no; algunos otros sólo son útiles para entenderlos, por ejemplo: el de si el mundo es eterno o no. Algunos otros, por sí mismos, no son útiles para ninguna de estas dos cosas, pero son instrumentos para algunas de las cosas de este tipo: en efecto, muchas cosas no queremos conocerlas por sí mismas, sino por mor de otras, para conocer alguna cosa distinta a través de ellas.
 
----
+Son también problemas aquellas cuestiones de las que hay argumentaciones contrarias —pues hay dificultad en saber si es así o no es así, al haber argumentos convincentes acerca de lo uno y de lo otro—, y aquellas cuestiones acerca de las cuales, por ser muy amplias, no tenemos argumentos, juzgando que es difícil dar el porqué de ellas. Por ejemplo: la de si el mundo es eterno o no, pues uno podría también investigar las cosas de este tipo.
 
-<sup>18</sup> En castellano, «agua» es un nombre-masa, refractario a la adjunción de modificadores de individualización o cuantificación discreta, como «toda» (si no va seguido de «la»), «cada», «alguna», etc., pese a que el original griego dice textualmente: *pân mèn gàr hýdōr... ktl.*
+Así, pues, se han de distinguir los problemas y las proposiciones tal como se ha dicho.
 
+Por otra parte, una tesis es un juicio paradójico de alguien conocido en el terreno de la filosofía. Por ejemplo: que no es posible contradecir, tal como dijo Antístenes; o que todo se mueve, según Heráclito; o que lo que es es uno, tal como dice Meliso. En efecto, el prestar atención a un individuo cualquiera que profiriera opiniones contrarias a las habituales sería una simpleza.
 
+También son tesis aquellas cuestiones acerca de las cuales tenemos algún argumento contrario a las opiniones habituales. Por ejemplo: que no todo lo que es es generado o eterno, tal como dicen los sofistas: en efecto, un músico que sea letrado lo es sin haber sido engendrado y sin ser eterno. Pues esto, aunque a alguno no le resulte plausible, podría serlo por tener argumentos a su favor.
 
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">13</strong></p>
+Así, pues, la tesis es también un problema; pero no todo problema es una tesis, puesto que algunos de los problemas son tales que no tenemos ni una opinión ni otra acerca de ellos. En cambio, el que una tesis sea un problema es evidente: en efecto, a partir de lo dicho es necesario que, o bien la mayoría discrepe de los sabios en torno a la tesis, o bien que unos u otros discrepen entre ellos, puesto que la tesis es un juicio paradójico.
 
+De todos modos, actualmente todos los problemas dialécticos vienen a llamarse tesis. Se les llame como se les llame, no se diferenciarán en nada; pues no los hemos dividido así porque quisiéramos crear nombres, sino para que no se nos escapara cuáles vienen a ser sus diferencias.
 
+No es preciso examinar todo problema ni toda tesis, sino aquella en la que encuentre dificultad alguien que precise de un argumento y no de una corrección o una sensación. En efecto, los que dudan sobre si es preciso honrar a los dioses y amar a los padres o no, precisan de una corrección; y los que dudan de si la nieve es blanca o no, precisan de una sensación.
 
-plo, el ser capaz de conocimiento respecto al hombre, y lo que es arrastrado hacia arriba por naturaleza respecto al fuego; en tercer lugar, a partir del accidente, 30 v.g.: *sentado o músico* con respecto a Sócrates; en efecto, todas estas cosas quieren significar lo numéricamente uno. Y que lo aquí dicho es verdad lo puede entender uno, sobre todo, a partir de los que cambian las denominaciones: pues muchas veces, al mandar llamar por su nombre a alguien, cambiamos (la denominación) 35 cuando no llega a entendernos aquel a quien hacemos el mandato, (considerando) que ha de entender mejor a partir del accidente, y ordenamos llamar a nuestro lado al que está sentado o conversando, al ser evidente que nos referimos<sup>19</sup> a lo mismo, tanto al indicarlo con arreglo al nombre como con arreglo al accidente.
+Tampoco hay que examinar aquellos cuya demostración es inmediata o demasiado larga: pues los unos no tienen dificultad y los otros tienen más de la que conviene a una ejercitación.
 
-### 8. Fundamento de la división de los «predicables»
+#### 12. Comprobación y razonamiento
 
-Así, pues, lo idéntico, tal como se ha dicho, se ha 103 b de dividir en tres partes.
+Hechas estas distinciones, es necesario establecer en cuántas especies se dividen los argumentos dialécticos. Una es la comprobación, otra el razonamiento. Y qué es un razonamiento ya se ha dicho anteriormente. Una comprobación, en cambio, es el camino desde las cosas singulares hasta lo universal. Por ejemplo: si el más eficaz piloto es el versado en su oficio, así como el cochero, también en general el versado es el mejor en cada cosa.
 
-Ahora bien, una primera garantía de que los argumentos (se construyen) a partir de, mediante y en relación a las cosas antes mencionadas<sup>20</sup>, se da a través de la comprobación<sup>21</sup>: en efecto, si uno examinara aten-
+La comprobación es un argumento más convincente y claro, más accesible a la sensación y común a la mayoría, mientras que el razonamiento es más fuerte y más efectivo frente a los contradictores.
 
-<sup>19</sup> *Hypolambánontes*, lit.: «dando por supuesto». Este uso del verbo *hypolambánō* por Aristóteles está en el origen del uso de los vocablos latinos *supponere*, *suppositio* (aunque literalmente corresponden al también verbo griego *hypotithēmi*), con el sentido de «referirse a», «referencia» (ver, sobre todo, la *Logica Maior* de OCKHAM).
+#### 13. Los instrumentos de la dialéctica
 
-<sup>20</sup> Es decir, los cuatro predicables: definición, propio, género y accidente.
+Así, pues, los géneros en torno a los cuales y a partir de los cuales se dan los argumentos se han de distinguir tal como se ha dicho anteriormente. Ahora bien, los instrumentos a través de los cuales llevaremos a buen término los razonamientos son cuatro: primero, tomar las proposiciones; segundo, poder distinguir de cuántas maneras se dice cada cosa; tercero, encontrar las diferencias; cuarto, la observación de lo semejante.
 
-<sup>21</sup> Esta traducción del término griego *epagōgē* (tradicional y habitualmente vertido por «inducción») puede, sin duda, resultar controvertible. Para justificarla, no tenemos más remedio que hacer referencia a la teoría de la noción universal (*kathólou*) y su relación con lo singular (*kath'hékaston*), tal como aparece en otros textos aristotélicos (especialmente, *Analytica Posteriora*
+En cierto modo, también los tres últimos son proposiciones: pues, de acuerdo con cada uno de ellos, es posible construir una proposición. Por ejemplo: que es deseable lo bello o lo agradable o lo conveniente; y que la sensación difiere del conocimiento en que, para el que pierde este último, es posible recuperarlo, en cambio la primera es imposible de recuperar; y que se comportan de manera semejante lo saludable respecto a la salud y lo vigoroso respecto al vigor.
 
+La primera proposición deriva de lo que se dice de muchas maneras, la segunda deriva de las diferencias, y la tercera, de lo semejante.
 
+#### 14. La elección de las proposiciones
 
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">14</strong></p>
+Así, pues, las proposiciones se han de escoger de tantas cuantas maneras se ha precisado al tratar acerca de la proposición, asumiendo, bien las opiniones de todo el mundo, bien las de la mayoría, bien las de los sabios, y, de éstos, bien las de todos, bien las de la mayoría, bien las de los más conocidos, con tal que no sean contrarias a las apariencias, y todas las opiniones que corresponden a una técnica.
 
+Es preciso proponer también, en forma de contradicción, las contrarias a las que parecen plausibles, tal como se ha dicho antes. También es útil el construirlas, escogiendo no sólo las que son plausibles, sino también las semejantes a ellas. Por ejemplo: que la sensación de los contrarios es la misma, pues también lo es el conocimiento; y que vemos al recibir algo, no al emitirlo; en efecto, también en las otras sensaciones es así: pues oímos al recibir algo, no al emitirlo, y saboreamos de idéntica manera; de modo semejante también en los otros casos.
 
+Además, todo lo que parece darse en todos los casos, o en la mayoría de ellos, se ha de tomar como principio y tesis admitida: pues la establecen los que no perciben que en algún caso no sea así.
 
-5 tamente cada una de las proposiciones y problemas, quedaría de manifiesto que se han formado a partir de la definición, o de lo propio, o del género, o del accidente. Otra garantía se da a través del razonamiento. En efecto, es necesario que, todo lo que se predica de algo, o sea intercambiable en la predicación, o no. Y, 10 si lo es, será una definición o un *propio*; pues, si significa el *qué es ser*, es definición; si no, propio: pues propio era esto, lo intercambiable en la predicación pero que no significa el *qué es ser*. Y, si no es intercambiable en la predicación acerca del objeto, o bien es de lo que se dice en la definición del sujeto, o bien no. Y, si es de lo que se dice en la definición, será género o diferencia, puesto que la definición consta de género y diferencias, y, si no es de lo que se dice en la definición, es evidente que será accidente: pues se llamaba *accidente* a lo que no se llama ni *definición*, ni *género*, ni *propio*, y que, con todo, se da en el objeto.
+Por otra parte, es útil también escoger de entre los argumentos escritos, y confeccionar listas de cada clase, separándolas debajo de epígrafes, por ejemplo: «Acerca del bien» o «Acerca del ser vivo»; y, en el caso del bien, acerca de todo él, empezando por el qué es.
 
----
+También, consignar al margen las opiniones de cada uno, por ejemplo: que Empédocles dijo que los elementos de los cuerpos eran cuatro; pues cualquiera haría suyo lo dicho por alguien reputado.
 
-y el cap. 1 del libro I de la *Física*). Del conjunto de ellos se desprende, creemos, una concepción análoga, no unívoca, tanto de lo universal como de lo singular, según la cual lo universal se da ya, de forma *confusa*, en la percepción inicial de lo singular (¡que, inicialmente, tampoco se percibe como tal singular!), perfilándose a partir de ahí con la experiencia o, dicho de otra manera, la *epagōgē*, hasta llegar a la noción universal clara y explícita (junto a la simultánea y correlativa distinción plena de lo singular como tal). En esta concepción es claro que la famosa «inducción» no es tanto un proceso cognoscitivo que nos remonta de lo singular a lo universal, sino un proceso de fijación y depuración, por el que lo universal, inicialmente confuso (pero ya presente) se verifica en los singulares para constituir lo universal en cuanto tal, claro y distinto. Es, en otras palabras, la *comprobación* de lo universal en lo singular, necesaria para la constitución de ambos en toda su puridad conceptual.
+Hay, para decirlo sumariamente, tres clases de proposiciones y problemas. En efecto, unas son proposiciones éticas, otras físicas y otras lógicas. Éticas, pues, las del tipo de «si hay que obedecer más a los padres o a las leyes, caso de estar en desacuerdo»; lógicas, del tipo de «si el conocimiento de los contrarios es el mismo o no»; y físicas: «si el mundo es eterno o no». De manera semejante también los problemas.
 
+Ahora bien, cómo son cada una de las mencionadas no es fácil explicarlo con una definición sobre ellas; y se ha de intentar conocer cada una de ellas merced a la costumbre adquirida por medio de la comprobación, examinándolas de acuerdo con los ejemplos antedichos.
 
+Así, pues, con relación a la filosofía, hay que tratar acerca de estas cosas conforme a la verdad, mientras que, en relación con la opinión, se han de tratar dialécticamente.
 
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">15</strong></p>
+Hay que tomar todas las proposiciones lo más universalmente posible, y de una hacer muchas. Por ejemplo: la de que el conocimiento de los opuestos es el mismo y, a continuación, la de que también lo es de los contrarios, así como de lo relativo. Del mismo modo hay que dividir nuevamente éstas mientras sea posible hacer divisiones, por ejemplo: que es el mismo el conocimiento de lo bueno y lo malo, el de lo blanco y lo negro y el de lo frío y lo caliente. De manera semejante también en los otros casos.
 
+#### 15. La distinción de los diversos sentidos
 
+Así, pues, acerca de las proposiciones, basta con lo anteriormente dicho. En cuanto a la cuestión de en cuántas maneras se dicen las cosas, hay que estudiar no sólo todas las cosas que se dicen de manera distinta, sino que también hay que intentar dar sus enunciados explicativos. Por ejemplo, no sólo que «bueno» se dice de una manera como justicia y valentía, y de otra manera como vigoroso y sano, sino que aquellas cosas se llaman buenas por ser ellas mismas tales o cuales; éstas, en cambio, por ser capaces de actuar sobre algo y no por ser ellas mismas tales o cuales. De igual manera también en los demás casos.
 
-## 9. Categorías y predicables
+Si una cosa se dice de muchas maneras o de una sola es algo que se ha de ver por los medios siguientes.
 
-Después de esto, es preciso determinar<sup>22</sup> las clases 20 de predicaciones en las que se dan las cuatro cosas mencionadas<sup>23</sup>. Estas son en número de diez, a saber: *qué es*<sup>24</sup>, *cuanto, cual, respecto a algo, dónde, en algún momento*<sup>25</sup>, *hallarse situado, estar, hacer, padecer*. Siempre, en efecto, se hallará el accidente, el género, lo propio y la definición en una de estas predicaciones: pues 25 todas las proposiciones formadas mediante aquellos significan, bien *qué es*, bien *cual*, bien *cuanto*, bien alguna de las otras predicaciones. Y es evidente, a partir de
+Primero, mirar, en el caso del contrario, si se dice de muchas maneras, tanto si hay discordancia en la especie como si la hay en el nombre. En efecto, algunas cosas son distintas ya directamente por los nombres. Por ejemplo, en la voz, lo contrario de lo agudo es lo grave; en el cuerpo sólido, en cambio, lo obtuso. Así, pues, es evidente que lo contrario de lo agudo se dice de muchas maneras. Y, por ende, también lo agudo: pues en cada una de aquellas cosas lo contrario será distinto. En efecto, no será el mismo agudo el contrario de obtuso y el contrario de grave, por más que lo agudo sea lo contrario de ambos. Más aún, lo contrario de lo grave en la voz es lo agudo; en cambio, en el cuerpo, lo leve. De modo que lo grave se dice de muchas maneras, puesto que también su contrario se dice así.
 
-<sup>22</sup> Seguimos aquí la lectura de Brunschwig, *horisasthai*, contra la de los principales editores, *diorisasthai* (ver variante 2), pero a favor de los principales manuscritos y de la versión boeciana. La razón de los editores para la corrección *diorisasthai* con tan escaso apoyo paleográfico es, sin duda, la aparente incorrección en el uso de *horisasthai* («definir») dentro de un contexto que, lejos de definir, enumera simplemente la lista de los «predicamentos» y sus conexiones con los «predicables». Pero nada impide, dada la laxitud terminológica de la obra, tomar *horisasthai* en una acepción menos fuerte, como, por ejemplo, «determinar».
+De manera semejante, lo contrario de lo bello, en el caso del ser vivo, es lo feo; en cambio, en el de la casa, es lo de mala calidad; de modo que lo bello es homónimo.
 
-<sup>23</sup> *Hai rhētheisai téttares*. El femenino sugiere una concordancia con *katēgorión*, pero, como la más elemental coherencia obliga a referir la expresión a los cuatro «predicables», podría decirse que Aristóteles se decide aquí, por una vez, a nombrar tímidamente los mencionados predicables con el mismo término que a las predicaciones o «categorías»; pasaje excepcional, pues en el resto de la obra la definición, lo propio, el género y el accidente no reciben designación común ninguna.
+En algunos casos, no hay ninguna discordancia en los nombres, en cambio es evidente en ellos, de forma inmediata, la diferencia en especie. Por ejemplo, en el caso de lo claro y lo oscuro. En efecto, la voz se llama clara u oscura, y de manera semejante también el color. Así, pues, en cuanto a los nombres no son en absoluto discordantes; en cambio, la diferencia es inmediatamente evidente en la especie: pues no se llama claro de igual manera el color y la voz.
 
-<sup>24</sup> *Ti esti*, a diferencia del término empleado en *Categorías*, que es *ousía* («entidad»).
+Y esto es evidente incluso a través de la sensación: pues de aquellas cosas que son idénticas en especie, también la sensación es la misma; ahora bien, lo claro aplicado a la voz y al color no lo discernimos a través de la misma sensación, sino lo segundo por la vista y lo primero por el oído. De manera semejante, tampoco lo áspero y lo suave en los sabores y en los cuerpos, sino que en el segundo caso lo discernimos por el tacto y, en el primero, por el gusto. Y tampoco estas cosas son discordantes en los nombres, ni en ellas mismas ni en sus contrarias: pues suave es lo contrario de ambas.
 
-<sup>25</sup> Aparece aquí una asimetría morfosintáctica muy frecuente en las diversas listas de categorías: la forma interrogativa de la categoría «lugar», junto a la forma indefinida de la categoría «tiempo». En castellano sería posible traducir *poté* por «cuando» en uso indefinido (presente en locuciones como «de cuando en cuando»), pero preferimos resaltar la asimetría con una traducción indefinida más explícita.
+Además, si una cosa tiene un contrario y otra no tiene ninguno. Por ejemplo, del placer de la bebida es contrario el sufrimiento de la sed; en cambio, del placer de ver que la diagonal del cuadrado es inconmensurable con el lado, no hay ningún contrario. De modo que el placer se dice de varias maneras.
 
+Y de amar con el pensamiento es contrario el odiar, mientras que de amar con el acto corporal no hay ningún contrario. Así, pues, es evidente que el amar es homónimo.
 
+Además, en el caso de los intermedios, si una cosa tiene un intermedio y otra no tiene ninguno, o si ambos lo tienen, pero no el mismo. Por ejemplo: es intermedio de lo claro y lo oscuro en los colores lo gris; en la voz, en cambio, ninguno, a no ser lo sordo, tal como dicen algunos que la voz sorda es intermedia. De modo que lo claro es homónimo, y de manera semejante lo oscuro.
 
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">16</strong></p>
+Además, si los intermedios de unas cosas son varios y de otras uno solo, como, por ejemplo, en el caso de lo claro y lo oscuro: pues en el caso de los colores hay muchos intermedios, en el caso de la voz sólo uno: lo sordo.
 
+Y aún, en el caso de lo opuesto en forma de contradicción, mirar si se dice de varias maneras; en efecto, si esto se dice de varias maneras, también lo opuesto a ello se dirá de varias maneras. Por ejemplo: el no mirar se dice de varias maneras, una por no tener vista y otra por no hacer actuar la vista. Ahora bien, si esto se dice de varias maneras, también el mirar se dirá necesariamente de varias maneras: pues a cada uno de los dos «no mirar» se le opondrá algo. Por ejemplo: a no tener vista, el tenerla; a no hacer actuar la vista, hacerla actuar.
 
+Además, examinar las cosas que se dicen según la privación y la posesión: pues, si una de ellas se dice de varias maneras, también se dirá la otra. Por ejemplo: si el sentir se dice de varias maneras, según el alma y según el cuerpo, también el ser insensible se dirá de varias maneras, según el alma y según el cuerpo. Que las cosas que acabamos de decir se oponen según la privación y la posesión, es evidente, puesto que los animales son aptos por naturaleza para tener cada uno de los sentidos, tanto según el alma como según el cuerpo.
 
-esto, que el que indica el *qué es*, en algunas ocasiones significa una entidad, otras veces un *cuanto*, otras un 30 *cual*, y otras, alguna de las demás predicaciones. En efecto, cuando dice de un hombre tomado como ejemplo<sup>26</sup> que lo tomado como ejemplo es hombre o animal, dice *qué es* y significa una entidad; y cuando de un color blanco tomado como ejemplo dice que lo tomado como ejemplo es blanco o color, dice *qué es* y significa un *cual*. De manera semejante, si de un tamaño de dos codos tomado como ejemplo dice que lo tomado como ejemplo es de dos codos &lt;o&gt;<sup>27</sup> un tamaño, dice *qué es* 35 y significa un *cuanto*. De manera semejante también en los demás casos: pues cada una de las cosas de este tipo, tanto si se dice ella acerca de sí misma, como si se dice el género acerca de ella, significa *qué es*; en cambio, cuando se dice acerca de otra, no significa *qué es*, sino *cuanto*, *cual* o alguna de las otras predicaciones.
+Además, hay que examinar las inflexiones. En efecto, si justamente se dice de varias maneras, también justo se dirá de varias maneras: pues, de acuerdo con cada uno de los justamente, hay un justo. Por ejemplo: si se llama juzgar justamente el juzgar de acuerdo con la propia conciencia y también el juzgar como es debido, de manera semejante se dirá lo justo.
 
-De modo que éstas son todas las cosas por referencia
+De igual modo, si saludable se dice de varias maneras, también saludablemente se dirá de varias maneras. Por ejemplo: si lo saludable es, por un lado, lo productor, por otro lo protector y por otro lo indicador de salud, también saludablemente se dirá, bien productivamente, bien protectoramente, bien indicativamente. De manera semejante en los otros casos, siempre que la cosa se diga de varias maneras, también la inflexión a partir de ella se dirá de varias maneras, y, si la inflexión, también la cosa.
 
-104a a y a partir de las cuales &lt;se forman&gt; los enunciados: tras esto hay que decir cómo adoptaremos &lt;las proposiciones&gt;<sup>28</sup> y a través de qué medios evitaremos las dificultades.
+Mirar también los géneros de las predicaciones según el nombre, si son las mismas en todos los casos: en efecto, si no son las mismas, es evidente que lo dicho será homónimo. Por ejemplo: lo bueno, en la comida, es lo productor de placer; en la medicina, lo productor de salud; en el caso del alma, el ser de una determinada cualidad, por ejemplo: temperante, valiente o justa; de manera semejante también en el caso del hombre. A veces lo bueno es el cuándo, por ejemplo: lo que se da en el momento oportuno: pues se llama bueno lo que se da en el momento oportuno. Muchas veces es lo cuanto, por ejemplo: en el caso de lo ajustado a medida: pues también se llama bueno lo ajustado a medida. De modo que lo bueno es homónimo.
 
-### 10. La proposición dialéctica
+De igual manera también lo claro en el cuerpo es un color, en la voz, en cambio, lo que se oye bien. De forma muy parecida también lo agudo: pues la misma cosa no se dice de la misma manera en todos los casos. En efecto, la voz aguda es la voz rápida, tal como dicen los entendidos en armonía según números; en cambio, un ángulo agudo es el menor que un recto, y una espada aguda, la tallada en ángulo agudo.
 
-Primero, no obstante, se ha de precisar qué es una proposición dialéctica y qué un problema dialéctico. En efecto, no toda proposición ni todo problema se ha de 5 considerar dialéctico: pues nadie en su sano juicio
+Mirar también los géneros situados bajo el mismo nombre, si son distintos y no están subordinados el uno al otro. Por ejemplo: caballo, el animal y el utensilio; en efecto, son distintos los enunciados correspondientes al nombre en uno y otro: pues aquello se llamará animal de un cierto tipo, y esto, utensilio de un cierto tipo.
 
-<sup>26</sup> Ekkeimenon.
+En cambio, si los géneros están subordinados entre sí, no es necesario que los enunciados explicativos sean distintos. Por ejemplo: son géneros del cuervo el animal y el ave; así, pues, cuando decimos que el cuervo es un ave, también decimos un animal de cierto tipo, de modo que ambos géneros se predican acerca de la misma cosa. De manera semejante también, cuando llamamos al cuervo animal alado bípedo, decimos que es un ave: así, pues, ambos géneros se predican del cuervo, como también el enunciado de ellos.
 
-<sup>27</sup> Aceptamos aquí, con Brunschwig, y por elemental necesidad de coherencia en el texto, la corrección & introducida por Prantl entre *pēchyaton einai y mégethos*.
+En cambio, en los géneros no subordinados el uno al otro no ocurre esto: pues ni cuando decimos utensilio decimos animal, ni cuando animal, utensilio.
 
-<sup>28</sup> El verbo *lambánō* en contextos dialécticos suele indicar elípticamente la asunción, por el que responde, de las proposiciones formuladas interrogativamente por el otro.
+Mirar si los géneros son distintos y no subordinados el uno al otro, no sólo con respecto a lo propuesto sino también con respecto a lo contrario: pues, si lo contrario se dice de muchas maneras, es evidente que también lo propuesto.
 
+Es útil también observar la definición que surge a partir de lo compuesto, por ejemplo: de cuerpo claro y voz clara. Pues, una vez suprimido lo propio de cada una, es preciso que quede el mismo enunciado. Esto no ocurre en los homónimos, como es el caso de las cosas recién mencionadas: pues lo uno será un cuerpo que tiene tal color; lo otro, una voz que se oye bien. Así, pues, suprimido el cuerpo y la voz, no es lo mismo lo que queda en cada cosa: y sería preciso que lo fuera si lo claro que se dice en cada caso fuera sinónimo.
 
+Pero muchas veces, incluso en los mismos enunciados, se oculta la presencia de lo homónimo; por ello hay que examinar también los enunciados. Por ejemplo: si alguien dice que lo indicativo y lo productivo de salud es lo que se comporta de manera equilibrada respecto a la salud, no hay que dejarlo ya, sino examinar qué es lo que ha llamado de manera equilibrada en cada caso. Por ejemplo: si lo segundo es aquello cuya magnitud es tal que produce salud, y lo primero aquello cuya cualidad es tal que indica cuál es el estado de salud.
 
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">17</strong></p>
+Además, si no son comparables según el más y el igual, por ejemplo: voz clara y manto claro, sabor áspero y voz áspera. Pues estas cosas ni se dicen igualmente claras o ásperas, ni tampoco la una más que la otra. De modo que lo claro y lo áspero son homónimos. En efecto, todo lo sinónimo es comparable: pues, o bien se dirá igual o bien lo uno más que lo otro.
 
+Puesto que también las diferencias de los géneros distintos y no subordinados entre sí son distintas en especie, por ejemplo: las de animal y de conocimiento, pues las diferencias de estas cosas son distintas, mirar si las cosas bajo el mismo nombre son diferencias de géneros distintos y no subordinados entre sí. Por ejemplo: lo agudo en la voz y el cuerpo: pues una voz difiere de otra por ser aguda, y de manera semejante también un cuerpo de otro. De modo que lo agudo es homónimo: pues las diferencias son de géneros distintos y no subordinados entre sí.
 
+Y aún, si de las mismas cosas bajo el mismo nombre las diferencias son distintas, por ejemplo: del color en los cuerpos y en las melodías. En efecto, del color en los cuerpos las diferencias son disociador y asociador de la vista; del color en las melodías, en cambio, las diferencias son distintas.
 
-propondría lo que para nadie resulta plausible, ni pondría en cuestión lo que es manifiesto para todos o para la mayoría: esto, en efecto, no ofrece dificultad, aquello, en cambio, nadie lo haría suyo<sup>29</sup>.
+Además, puesto que la especie no es diferencia de nada, mirar si, de las cosas bajo el mismo nombre, la una es especie y la otra es diferencia. Por ejemplo: lo claro en asociador es una especie de color; en cambio, en la voz es una diferencia: pues una voz difiere de otra por ser clara.
 
-Una proposición dialéctica es una pregunta plausible, bien para todos, bien para la mayoría, bien para los sabios, y, de entre éstos, bien para todos, bien para la mayoría, bien para los más conocidos, y que no sea paradójica: pues cualquiera haría suyo lo que es plausible para los sabios, siempre que no sea contrario a las opiniones de la mayoría. Son también proposiciones dialécticas las semejantes a las plausibles, y las contrarias a las que parecen plausibles, propuestas en forma contradictoria, y todas las opiniones que están de acuerdo con las técnicas conocidas. Pues, si es plausible que el conocimiento de los contrarios sea el mismo, también parecerá plausible que la sensación de los contrarios sea la misma; y que, si existe un único arte de leer y escribir, también existirá un solo arte de tocar la flauta, mientras que, si existen varios artes de leer y escribir, también existirán varios artes de tocar la flauta: pues todas estas cosas parecen ser semejantes y homogéneas. De manera semejante también, las cosas contrarias a las plausibles, propuestas en forma de contradicción, parecen plausibles: pues, si es plausible que hay que hacer bien a los amigos, también lo es que no hay que hacerles mal. Lo contrario (de lo primero) es 25 que hay que hacer mal a los amigos, y la contradicción (de esto último) es que no hay que hacerles mal. De manera semejante también, si hay que hacer bien a los amigos, no hay que hacerselo a los enemigos: ahora bien, también ésta es una de las cuestiones contrarias
+#### 16. El análisis de las diferencias
 
----
+Así, pues, acerca del decirse de muchas maneras hay que investigar con estos y tales medios.
 
-<sup>29</sup> *Theiē*, lit.: «poner»; pero en este contexto se refiere a la asunción de la propuesta del que pregunta por parte del que responde.
+De otro lado, hay que considerar por mutua comparación las diferencias dentro de los mismos géneros. Por ejemplo: en qué difiere la justicia de la valentía y la prudencia de la templanza, pues todas estas cosas son del mismo género. Y de un género a otro que no estén demasiado alejados. Por ejemplo: en qué difiere la sensación del conocimiento; pues en los géneros demasiado distantes las diferencias son perfectamente evidentes.
 
+#### 17. La captación de las semejanzas
 
+Hay que mirar la semejanza en cosas de géneros distintos: como lo uno es a una cosa, así lo otro es a otra cosa. Por ejemplo: como el conocimiento es a lo cognoscible, así la sensación es a lo sensible. Y como lo uno está en una cosa, así lo otro está en otra. Por ejemplo: como la vista está en el ojo, el entendimiento está en el alma; y como la bonanza en el mar, la calma en el aire. Ahora bien, es preciso ejercitarse en las cosas más alejadas, pues así podremos más fácilmente captar lo semejante en las demás cosas.
 
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">18</strong></p>
+Pero también hay que mirar las cosas que están en el mismo género, y ver si se da en todas ellas lo mismo. Por ejemplo: en el hombre, el caballo y el perro; pues, en cuanto se da en ellas lo mismo, en la misma medida son semejantes.
 
+#### 18. Utilidad de los tres últimos instrumentos dialécticos
 
+El examinar de cuántas maneras se dice algo es útil para la claridad —en efecto, uno sabrá mejor qué propone otro, una vez se ha puesto en claro de cuántas maneras se dice— y también para que los razonamientos se formen de acuerdo con el objeto y no en relación al nombre: pues, de no ser evidente de cuántas maneras se dice, cabe que el que responde y el que pregunta no dirijan su pensamiento hacia la misma cosa.
 
-en forma de contradicción: en efecto, lo contrario es que hay que hacer bien a los enemigos. De la misma manera también en los otros casos. También parecerá plausible, por comparación, lo contrario acerca de lo contrario, v.g.: si es preciso hacer bien a los amigos, 30 también lo es hacer mal a los enemigos. Podría parecer, incluso, que hacer bien a los amigos es lo contrario de hacer mal a los enemigos: pero, si en verdad es así o no, se dirá en los textos acerca de los contrarios<sup>30</sup>. Es evidente, por otra parte, que todas las opiniones que estén de acuerdo con las técnicas son proposiciones dialécticas: pues cualquiera haría suyo lo que es plausible para los que han estudiado sobre estas cosas, v.g.: el médico acerca de las cuestiones de medicina, el geómetra acerca de las cuestiones de geometría; de manera semejante en los demás casos.
+En cambio, una vez puesto en claro de cuántas maneras se dice algo y con referencia a qué se propone, sería digno de risa el que pregunta si no construyera el argumento con relación a esto. Es útil también para no caer en razonamientos desviados y para saber construirlos. En efecto, sabiendo de cuántas maneras se dice algo, no caeremos en razonamientos desviados, sino que sabremos si el que pregunta no construye el argumento en relación a la misma cosa; y, si somos nosotros mismos los que preguntamos, podremos construir razonamientos desviados, a no ser que el que responde sepa de cuántas maneras se dice.
 
-### 11. El problema y la tesis dialéctica
+Pero esto no es posible en todos los casos, sino cuando, entre las cosas que se dicen de muchas maneras, unas son verdaderas y otras falsas. Este modo no es peculiar de la dialéctica: por ello los dialécticos han de guardarse bien de algo como discutir en relación al nombre, a no ser que uno no pueda en absoluto discutir de ninguna otra manera acerca de lo propuesto.
 
-104b Un problema dialéctico es la consideración de una cuestión<sup>31</sup>, tendente, bien al deseo y al rechazo, bien a la verdad y el conocimiento, ya sea por sí misma, ya como instrumento para alguna otra cuestión de este tipo, acerca de la cual, o no se opina ni de una manera ni de otra, o la mayoría opina de manera contraria a los 5 sabios, o los sabios de manera contraria a la mayoría, o bien cada uno de estos grupos tiene discrepancias en su seno. En efecto, algunos de los problemas es útil entenderlos para desear o rechazar, v.g.: el de si el placer es deseable o no; algunos otros sólo son útiles para entenderlos, v.g.: el de si el mundo es eterno o no. Algunos otros, por sí mismos, no son útiles para ninguna de estas dos cosas, pero son instrumentos para algunas
+Encontrar las diferencias es útil para los razonamientos acerca de lo idéntico y lo distinto, y para distinguir qué es cada cosa. Que es útil para los razonamientos acerca de lo idéntico y lo distinto es evidente: pues, una vez hayamos encontrado una diferencia cualquiera de las cosas previamente establecidas, habremos mostrado que no es la misma cosa; y para distinguir qué es, porque solemos distinguir el enunciado explicativo propio de la entidad de cada cosa por las diferencias peculiares correspondientes a cada una.
 
-<sup>30</sup> Referencia a *Tópicos* II 7, 112b27-113a19.
+La consideración de lo semejante es útil para los argumentos por comprobación, para los razonamientos a partir de una hipótesis y para dar las definiciones.
 
-<sup>31</sup> *Theórema*, etim.: «espectáculo», es decir, lo que es objeto de contemplación o consideración.
+Para los argumentos por comprobación, porque juzgamos oportuno comprobar lo universal mediante la comprobación por casos singulares sobre la base de las semejanzas: pues no es fácil comprobar sin percibir las semejanzas.
 
+Para los razonamientos a partir de una hipótesis, porque es cosa admitida que, tal como ocurre con una de las semejanzas, así también ocurre con las restantes. De modo que, respecto a cualquiera de esas cosas en que dispongamos de buenas bazas para la discusión, acordaremos previamente que, tal como ocurre en esos casos, así también ocurre en lo previamente establecido, y, una vez hayamos mostrado aquello, también habremos mostrado, a partir de la hipótesis, lo previamente establecido. Pues, habiendo dado por supuesto que, tal como ocurre en esos casos, así también ocurre en lo previamente establecido, hemos construido la demostración.
 
+Para dar las definiciones, la consideración de lo semejante es útil porque, si somos capaces de percibir qué es idéntico en cada caso, no tropezaremos con la dificultad de en qué género es preciso que pongamos lo previamente establecido al definirlo: pues, de las cosas comunes, lo que en mayor medida se predica dentro del qué es será el género.
 
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">19</strong></p>
+De manera semejante, también en los géneros muy distantes es útil para las definiciones la consideración de lo semejante. Por ejemplo: que son lo mismo la bonanza en el mar y la calma en el aire —pues ambas son un reposo—, y que son lo mismo un punto en una línea y una unidad en un número —pues ambos son un principio—.
 
+De modo que, al dar como género lo común en todos los casos, ofrecemos la impresión de no definir de manera ajena al objeto. En definitiva, también los que definen suelen dar así sus definiciones: pues dicen que la unidad es el principio del número, y el punto, el principio de la línea. Así, pues, es evidente que ponen como género lo común a ambos.
 
+Los instrumentos, pues, con los que se hacen los razonamientos son éstos; y los lugares para los que son útiles las cosas que se han dicho son los siguientes.
 
-de las cosas de este tipo: en efecto, muchas cosas no 10 queremos conocerlas por sí mismas, sino por mor de otras, para conocer alguna cosa distinta a través de ellas. Son también problemas aquellas cuestiones de las que hay argumentaciones contrarias (pues hay dificultad en saber si es así o no es así, al haber argumentos convincentes acerca de lo uno y de lo otro), y aquellas cuestiones acerca de las cuales, por ser muy amplias, no tenemos argumentos, juzgando que es difícil dar el porqué de ellas, v.g.: la de si el mundo es eterno o no: pues uno podría también investigar las cosas de este tipo. Así, pues, se han de distinguir los problemas y las proposiciones tal como se ha dicho.
+## Notas al pie extraídas
 
-Por otra parte, una tesis es un juicio paradójico de alguien conocido en el terreno de la filosofía, v.g.: que 20 no es posible contradecir, tal como dijo Antístenes, o que todo se mueve, según Heráclito, o que lo *que es*<sup>32</sup> es uno, tal como dice Meliso (en efecto, el prestar atención a un individuo cualquiera que profiriera opiniones contrarias a las habituales sería una simpleza); o aquellas cuestiones acerca de las cuales tenemos algún argumento contrario a las opiniones habituales, v.g.: que no 25 todo lo que es es generado o eterno, tal como dicen los sofistas: en efecto, un músico que sea letrado lo es sin haber sido engendrado y sin ser eterno: pues esto, aunque a alguno no le resulte plausible, podría serlo por tener argumentos a su favor.
+1. Título de edición a partir de Andrónico. En las antiguas listas de obras de Aristóteles aparecen títulos que, con toda probabilidad, corresponden a parte o a la totalidad de los actuales Tópicos, a saber: Hóroi prò tôn topikôn, Syllogistikôn kai hóroi, Topikôn pròs toùs hórous, Perì eidôn kai genôn, Perì idtôn, Perì toù hairetoù kai toù symbebēkótos, etc. Pero también el propio Aristóteles hace referencia explícita, con el término «tópicos», a determinados textos incluidos en esta obra. Las referencias más frecuentes se encuentran en la Retórica, por ejemplo: I 1, 1335a28; II 22, 1396b34; III 18, 1419a24.
+2. Preferimos, en lugar de «tratado», una traducción más acorde con el carácter escolar de la obra.
+3. Como señala acertadamente Brunschwig, la familia de términos en torno al lexema dok-/dox- —dokein, dóxa, éndoxos— denota, más que una veracidad probable inherente al objeto considerado, una aceptación subjetiva de dicha veracidad por parte de individuos o, sobre todo, colectividades. Ahora bien, eso no implica la exclusión de traducciones, por ejemplo de éndoxos, como «plausible», que denota una fuerte componente subjetiva en la veracidad del objeto considerado, sin perder de vista —exceso cometido por Brunschwig— el mínimo de respaldo objetivo necesario para que la aceptación del objeto no sea un acto de ciega e irracional adhesión.
+4. Symbainei: este verbo tiene el sentido general de «coincidir». De ahí su doble uso en Aristóteles, como significante de la ilación lógica de un razonamiento —en cuyo caso Aristóteles suele precisar que la «coincidencia» es necesaria— y como significante de la «coincidencia» casual —la coincidencia sin más—, es decir, de lo accidental. Entre ambos extremos, coincidencia necesaria y coincidencia casual, se da una amplia gama de usos intermedios, posibilitados por la ausencia de una fijación terminológica decidida en el vocabulario aristotélico, y que han inducido a numerosos errores en la tradición hermenéutica del Corpus.
+5. Traducimos aquí erístico por «hecho para discutir por discutir», lo que, sin embargo, haría dicha traducción difícilmente manejable.
+6. Mikrá. Este pasaje ha dado lugar a interpretaciones encontradas, según se entienda mikrà como «poca cosa» o como «cosas pequeñas», es decir, «detalles». Nosotros preferimos, con Brunschwig, esta última interpretación.
+7. Paralogismot, frecuentemente transcrito sin más por «paralogismos».
+8. Todo este parágrafo ha sido, con razón, considerado clave para la comprensión, no ya de la dialéctica aristotélica, sino de toda su epistemología.
+9. Lógoi: «argumentos»; syllogismoi: «razonamientos». El término griego lógos suele designar menos un encadenamiento de juicios con fines conclusivos —como syllogismós— que un mero enunciado, aunque no por ello necesariamente exento de complejidad sintáctica y valor argumentativo. Aquí, no obstante, Aristóteles establece entre ellos una simple oposición genérico/específico: razonamiento en general —lógos— y razonamiento por concatenación de juicios —syllogismós—; sólo que nuestra traducción habitual de syllogismós por «razonamiento» nos obliga a verter lógos por «argumento».
+10. Protáseis: también «premisas», por influencia de una frecuente versión latina del término; no la de Boecio, que traduce también propositiones.
+11. Problemata: no hay traducción alternativa posible cuya mayor transparencia compense la complejidad de la perífrasis requerida.
+12. Tò ti ên eînai: he aquí una de las más audaces y controvertidas expresiones aristotélicas. La tradición aristotélica latina suele traducir, bien cuasi literalmente, quod quid est esse —Boecio—, bien con una expresión sustantiva: quidditas. Esta última, por su mayor manejabilidad en las modernas lenguas románicas y germánicas, es la que ha hecho más fortuna, convertida en quiddité, quiddità, quiddity, Quiddität. La tradicional mojigatería del castellano ante el cultismo abstracto, máxime si su fonética resulta poco «llana», hace que el equivalente hispánico, «quididad», no esté aceptado por la Academia de la Lengua. No por compartir esta actitud, sino por reflejar mejor la etimología locucional, no sustantiva, de la expresión aristotélica, preferimos la traducción literal de la cuasi literal boeciana, que altera simplemente el imperfecto «era» por el presente «es». Esta traducción permite comprender mejor que el sentido de la expresión es el de indicar «qué es, en qué consiste el ser —para tal cosa o tal otra—»: en efecto, el uso normal de tò ti ên eînai se da en frases en las que sigue o se intercala un nombre en dativo, a cuya definición alude, de forma, por así decir, generativa, la compleja expresión comentada. Ver, por ejemplo, Aristóteles, Part. anim. II 3, 649b22: ti ên autôi tò haîmati eînai, «qué es para ella el ser sangre». Para una excelente y completa discusión de este término, véase P. Aubenque, Le problème de l'être chez Aristote, París, 1966, 2.ª ed., págs. 460-472. Véase asimismo la nota de J. Brunschwig, ad locum, en Aristote. Topiques, págs. 119-120, donde se propone una traducción conceptualmente muy exacta —«lo esencial de la esencia»—, a la que, empero, preferimos la cuasi literal, por las razones de fondo ampliamente expuestas ya sobre el carácter de la lógica aristotélica y lo aterminológico de su vocabulario.
+13. Es decir, definitorias o propias de la definición.
+14. En efecto, con estas precisiones serán también admitidos este tipo de propios en el libro V.
+15. Tò tí estin. Expresión análoga a tò ti ên eînai, pero de carácter más general. Así como esta última hace referencia a lo específico del ser de una cosa, aquélla engloba todos los atributos esenciales, y ante todo el género. Sustantivamente podría traducirse por «esencia».
+16. Cf., supra, nota 4.
+17. Aquí aparece claramente la ventaja de no sustantivar morfológicamente los términos funcionales, por cuanto ello permite seguir perfectamente su génesis a partir de expresiones como éstas, en que los términos aparecen usados con toda normalidad, lo que será la base para su posterior mención como términos separados.
+18. En castellano, «agua» es un nombre-masa, refractario a la adjunción de modificadores de individualización o cuantificación discreta, como «toda» —si no va seguido de «la»—, «cada», «alguna», etc., pese a que el original griego dice textualmente: pân mèn gàr hýdōr... ktl.
+19. Hypolambánontes, literalmente: «dando por supuesto». Este uso del verbo hypolambánō por Aristóteles está en el origen del uso de los vocablos latinos supponere, suppositio —aunque literalmente corresponden al también verbo griego hypotithēmi—, con el sentido de «referirse a», «referencia». Véase, sobre todo, la Logica Maior de Ockham.
+20. Es decir, los cuatro predicables: definición, propio, género y accidente.
+21. Esta traducción del término griego epagōgē —tradicional y habitualmente vertido por «inducción»— puede, sin duda, resultar controvertible. Para justificarla, hay que hacer referencia a la teoría de la noción universal, kathólou, y su relación con lo singular, kath’hékaston, tal como aparece en otros textos aristotélicos, especialmente Analytica Posteriora y el capítulo 1 del libro I de la Física. Del conjunto de ellos se desprende, creemos, una concepción análoga, no unívoca, tanto de lo universal como de lo singular, según la cual lo universal se da ya, de forma confusa, en la percepción inicial de lo singular —que, inicialmente, tampoco se percibe como tal singular—, perfilándose a partir de ahí con la experiencia o, dicho de otra manera, la epagōgē, hasta llegar a la noción universal clara y explícita, junto a la simultánea y correlativa distinción plena de lo singular como tal. En esta concepción es claro que la famosa «inducción» no es tanto un proceso cognoscitivo que nos remonta de lo singular a lo universal, sino un proceso de fijación y depuración, por el que lo universal, inicialmente confuso pero ya presente, se verifica en los singulares para constituir lo universal en cuanto tal, claro y distinto. Es, en otras palabras, la comprobación de lo universal en lo singular, necesaria para la constitución de ambos en toda su puridad conceptual.
+22. Seguimos aquí la lectura de Brunschwig, horisasthai, contra la de los principales editores, diorisasthai, pero a favor de los principales manuscritos y de la versión boeciana. La razón de los editores para la corrección diorisasthai con tan escaso apoyo paleográfico es, sin duda, la aparente incorrección en el uso de horisasthai, «definir», dentro de un contexto que, lejos de definir, enumera simplemente la lista de los predicamentos y sus conexiones con los predicables. Pero nada impide, dada la laxitud terminológica de la obra, tomar horisasthai en una acepción menos fuerte, como, por ejemplo, «determinar».
+23. Hai rhētheisai téttares. El femenino sugiere una concordancia con katēgorión, pero, como la más elemental coherencia obliga a referir la expresión a los cuatro predicables, podría decirse que Aristóteles se decide aquí, por una vez, a nombrar tímidamente los mencionados predicables con el mismo término que a las predicaciones o «categorías»; pasaje excepcional, pues en el resto de la obra la definición, lo propio, el género y el accidente no reciben designación común ninguna.
+24. Ti esti, a diferencia del término empleado en Categorías, que es ousía, «entidad».
+25. Aparece aquí una asimetría morfosintáctica muy frecuente en las diversas listas de categorías: la forma interrogativa de la categoría «lugar», junto a la forma indefinida de la categoría «tiempo». En castellano sería posible traducir poté por «cuando» en uso indefinido, presente en locuciones como «de cuando en cuando», pero preferimos resaltar la asimetría con una traducción indefinida más explícita.
+26. Ekkeimenon.
+27. Aceptamos aquí, con Brunschwig, y por elemental necesidad de coherencia en el texto, la corrección e introducida por Prantl entre pēchyaton einai y mégethos.
+28. El verbo lambánō en contextos dialécticos suele indicar elípticamente la asunción, por el que responde, de las proposiciones formuladas interrogativamente por el otro.
+29. Theiē, literalmente: «poner»; pero en este contexto se refiere a la asunción de la propuesta del que pregunta por parte del que responde.
+30. Referencia a Tópicos II 7, 112b27-113a19.
+31. Theórema, etimológicamente: «espectáculo», es decir, lo que es objeto de contemplación o consideración.
+32. On: «lo que es». Preferimos la traducción directa del participio, en lugar del más usual infinitivo, «ser», a fin de reservar éste para el infinitivo griego einai.
+33. Es decir, cuando el que se plantea el problema no está completamente equivocado —en cuyo caso se le ha de hacer ver su error de planteamiento, eliminando el problema como falso— ni puede resolverlo a través de la experiencia sensible. En el caso del falso problema, Aristóteles pone un ejemplo de índole moral en el que la palabra griega kólasis adquiere el sentido de «correctivo», más que de «corrección».
+34. Ver, supra, nota 21.
+35. Leukoâ kai mélanos. En griego, estos términos no designan exclusivamente lo blanco y lo negro, sino también los grados de luminosidad o claridad.
+36. Oxý kai amblý. En otros contextos se traduce como «agudo» y «obtuso».
+37. Es decir, «armonía matemática».
+38. En griego: ónos, que puede significar «asno» y, también, diversos utensilios, entre ellos un recipiente para vino.
+39. Homoiōs, literalmente: «de manera semejante» —«igual» sería, más bien, hōsauitōs—, pero el uso del comparativo en castellano nos obliga a traducir por «igual».
+40. Oxý: aquí, para mantener la homonimia con «sabor», hemos tenido que traducir «voz áspera» en lugar de «aguda».
+41. El chróma («color»), en la música griega, corresponde a la modalidad, es decir, la secuencia de intervalos diatónicos y cromáticos —semitonos— propia de cada escala.
+42. Referencia a una teoría corpuscular de la imagen óptica, desarrollada por Platón en el Timeo.
 
-Así, pues, la tesis es también un problema; pero no todo problema es una tesis, puesto que algunos de los 30 problemas son tales que no tenemos ni una opinión ni otra acerca de ellos. En cambio, el que una tesis sea un problema es evidente: en efecto, a partir de lo dicho
+42 bis. Epaktikol lógoi.
 
----
-
-<sup>32</sup> *On*: «lo que es». Preferimos la traducción directa del participio, en lugar del más usual infinitivo, «ser», a fin de reservar éste para el infinitivo griego *einai*.
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">20</strong></p>
-
-
-
-es necesario que, o bien la mayoría discrepe de los sabios en torno a la tesis, o bien que unos u otros discrepen entre ellos, puesto que la tesis es un juicio paradójico. De todos modos, actualmente todos los problemas dialécticos vienen a llamarse tesis. Se les llame
-
-105 a 35 como se les llame, no se diferenciarán en nada; pues no los hemos dividido así porque quisiéramos crear nombres, sino para que no se nos escapara cuáles vienen a ser sus diferencias.
-
-No es preciso examinar todo problema ni toda tesis, sino aquella en la que encuentre dificultad alguien que precise de un argumento y no de una corrección o una sensación<sup>33</sup>; en efecto, los que dudan sobre si es preciso honrar a los dioses y amar a los padres o no, precisan de una corrección<sup>33</sup>, y los que dudan de si la nieve es blanca o no, precisan de una sensación. Tampoco hay que examinar aquellos cuya demostración es inmediata o demasiado larga: pues los unos no tienen dificultad y los otros tienen más de la que conviene a una ejercitación.
-
-## 12. Comprobación y razonamiento
-
-10 Hechas estas distinciones, es necesario establecer en cuántas especies se dividen los argumentos dialécticos. Una es la comprobación, otra el razonamiento. Y qué es un razonamiento ya se ha dicho anteriormente. Una comprobación, en cambio, es el camino desde las cosas singulares hasta lo universal<sup>34</sup>; v.g.: si el más eficaz
-
-<sup>33</sup> Es decir, cuando el que se plantea el problema no está completamente equivocado (en cuyo caso se le ha de hacer ver su error de planteamiento, eliminando el problema como falso) ni puede resolverlo a través de la experiencia sensible. En el caso del falso problema, Aristóteles pone un ejemplo de índole moral en el que la palabra griega *kólasis* adquiere el sentido de «correctivo», más que el de «corrección».
-
-<sup>34</sup> Ver, *supra*, n. 21.
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">21</strong></p>
-
-
-
-piloto es el versado en su oficio, así como el cochero, 15 también en general el versado es el mejor en cada cosa. La comprobación es un argumento más convincente y claro, más accesible a la sensación y común a la mayoría, mientras que el razonamiento es más fuerte y más efectivo frente a los contradictores.
-
-### 13. *Los instrumentos de la dialéctica*
-
-Así, pues, los géneros en torno a los cuales y a partir 20 de los cuales se dan los argumentos se han de distinguir tal como se ha dicho anteriormente. Ahora bien, los instrumentos a través de los cuales llevaremos a buen término los razonamientos son cuatro: primero, tomar las proposiciones; segundo, poder distinguir de cuántas maneras se dice cada cosa; tercero, encontrar las diferencias; cuarto, la observación de lo semejante. En cierto 25 modo, también los tres &lt;últimos&gt; son proposiciones: pues, de acuerdo con cada uno de ellos, es posible construir una proposición, v.g.: que es deseable lo bello o lo agradable o lo conveniente; y que la sensación difiere del conocimiento en que, para el que pierde este último, es posible recuperarlo, en cambio la primera es imposible de recuperar; y que se comportan de manera 30 semejante lo saludable respecto a la salud y lo vigoroso respecto al vigor. La primera proposición deriva de lo que se dice de muchas maneras, la segunda deriva de las diferencias, y la tercera, de lo semejante.
-
-### 14. *La elección de las proposiciones*
-
-Así, pues, las proposiciones se han de escoger de 35 tantas cuantas maneras se ha precisado &lt;al tratar&gt; acerca de la proposición, asumiendo, bien las opiniones de todo el mundo, bien las de la mayoría, bien las de los sabios, y, de éstos, bien las de todos, bien las de la mayoría, bien las de los más conocidos, &lt;con tal que&gt;
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">22</strong></p>
-
-
-
-no sean contrarias a las apariencias, y todas las opiniones que corresponden a una técnica. Es preciso proponer también, en forma de contradicción, las contrarias a las que parecen plausibles, tal como se ha dicho antes. También es útil el construirlas, escogiendo no sólo las que son plausibles, sino también las semejantes a ellas, v.g.: que la sensación de los contrarios es la misma (pues también lo es el conocimiento), y que vemos al recibir algo, no al emitirlo; en efecto, también en las otras sensaciones es así: pues oímos al recibir algo, no al emitirlo, y saboreamos de idéntica manera;
-
-10 de modo semejante también en los otros casos. Además, todo lo que parece darse en todos los casos, o en la mayoría de ellos, se ha de tomar como principio y tesis admitida: pues la establecen los que no perciben que en algún caso no sea así. Por otra parte, es útil también escoger de entre los argumentos escritos, y confeccionar listas de cada clase, separándolas debajo (de epígrafes),
-
-15 v.g.: *Acerca del bien*, o *Acerca del ser vivo*; y, en el caso del bien, acerca de todo él, empezando por el *qué es*. También, consignar al margen las opiniones de cada uno, v.g.: que Empédocles dijo que los elementos de los cuerpos eran cuatro; pues cualquiera haría suyo lo dicho por alguien reputado.
-
-Hay, para decirlo sumariamente, tres clases de proposiciones y problemas. En efecto, unas son proposiciones éticas, otras físicas y otras lógicas. Éticas, pues, las del tipo de *si hay que obedecer más a los padres o a las leyes, caso de estar en desacuerdo*; lógicas, del tipo de *si el conocimiento de los contrarios es el mismo o no*; y físicas: *si el mundo es eterno o no*. De manera semejante también los problemas. Ahora bien, cómo son cada una de las mencionadas no es fácil explicarlo con una definición sobre ellas; y se ha de intentar conocer cada una de ellas merced a la costumbre adqui-
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">23</strong></p>
-
-
-
-rida por medio de la comprobación, examinándolas de acuerdo con los ejemplos antedichos.
-
-Así, pues, con relación a la filosofía, hay que tratar 30 acerca de estas cosas conforme a la verdad, mientras que, en relación con la opinión, se han de tratar dialécticamente.
-
-Hay que tomar todas las proposiciones lo más universalmente posible, y de una hacer muchas, v.g.: la de *que el conocimiento de los opuestos es el mismo*, y, a continuación, la de que también lo es de los contrarios, así como de lo *respecto a algo*. Del mismo modo hay 35 que dividir nuevamente éstas mientras sea posible hacer divisiones, v.g.: que (es el mismo el conocimiento) de lo bueno y lo malo, el de lo blanco y lo negro y el de lo frío y lo caliente. De manera semejante también en los otros casos.
-
-### 15. *La distinción de los diversos sentidos*
-
-Así, pues, acerca de las proposiciones, basta con lo 106 a anteriormente dicho. En cuanto a la cuestión de en cuántas maneras (se dicen), hay que estudiar no sólo todas las cosas que se dicen de manera distinta, sino que también hay que intentar dar sus enunciados (explicativos), v.g.: no sólo que *bueno* se dice de una manera como *justicia y valentía*, y de otra manera como 5 *vigoroso y sano*, sino que aquellas cosas (se llaman *buenas*) por ser ellas mismas tales o cuales, éstas, en cambio, por ser capaces de actuar sobre algo y no por ser ellas mismas tales o cuales. De igual manera también en los demás casos.
-
-Si una cosa se dice de muchas maneras o de una sola es algo que se ha de ver por los medios siguientes. Pri- 10 mero, mirar, en el caso del contrario, si se dice de muchas maneras, tanto si hay discordancia en la especie como si la hay en el nombre. En efecto, algunas cosas
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">24</strong></p>
-
-
-
-son distintas ya directamente por los nombres, v.g.: en la voz, lo contrario de lo agudo es lo grave, en el cuerpo sólido, en cambio, lo obtuso. Así, pues, es evidente que lo contrario de lo agudo se dice de muchas maneras. Y, 15 por ende, también lo agudo: pues en cada una de aquellas cosas lo contrario será distinto. En efecto, no será el mismo agudo el contrario de obtuso y el contrario de grave, por más que lo agudo sea lo contrario de ambos. Más aún, lo contrario de lo grave en la voz es lo agudo; en cambio, en el cuerpo, lo leve; de modo que lo grave se dice de muchas maneras, puesto que también su contrario se dice así. De manera semejante 20 también lo contrario de lo bello, en el caso del ser vivo, es lo feo; en cambio, en el de la casa, es lo de mala calidad; de modo que lo bello es homónimo.
-
-En algunos casos, no hay ninguna discordancia en los nombres, en cambio es evidente en ellos, de forma inmediata, la diferencia en especie, v.g.: en el caso de 25 lo claro y lo oscuro<sup>35</sup>. En efecto, la voz se llama clara u oscura, y de manera semejante también el color. Así, pues, en cuanto a los nombres no son en absoluto discordantes; en cambio, la diferencia es inmediatamente evidente en la especie: pues no se llama *claro* de igual manera el color y la voz. Y esto es evidente incluso a 30 través de la sensación: pues de aquellas cosas que son idénticas en especie, también la sensación es la misma; ahora bien, lo claro aplicado a la voz y al color no lo discernimos a través de la misma sensación, sino lo segundo por la vista y lo primero por el oído. De manera semejante, tampoco lo áspero y lo suave<sup>36</sup> en los sabores y en los cuerpos, sino que en el segundo caso lo dis-
-
-<sup>35</sup> *Leukoâ kai mélanos*. En griego, estos términos no designan exclusivamente lo blanco y lo negro, sino también los grados de luminosidad o claridad.
-
-<sup>36</sup> *Oxý kai amblý*. En otros contextos se traduce como «agudo» y «obtuso».
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">25</strong></p>
-
-
-
-cernimos por el tacto y, en el primero, por el gusto. Y tampoco estas cosas son discordantes en los nombres, ni en ellas mismas ni en sus contrarias: pues *suave* 35 es lo contrario de ambas.
-
-Además, si una cosa tiene un contrario y otra no tiene ninguno; v.g.: del placer de la bebida es contrario el sufrimiento de la sed, en cambio, del &lt;placer&gt; de ver 106 b que la diagonal del cuadrado es inconmensurable con el lado, no hay ningún contrario, de modo que el placer se dice de varias maneras. Y de amar con el pensamiento es contrario el odiar, mientras que de amar con el acto corporal no hay ningún contrario; así, pues, es evidente que el amar es homónimo.
-
-Además, en el caso de los intermedios, si una cosa 5 tiene un intermedio y otra no tiene ninguno, o si ambos lo tienen, pero no el mismo; v.g.: es intermedio de lo claro y lo oscuro en los colores lo gris, en la voz, en cambio, ninguno, a no ser lo sordo, tal como dicen algunos que la voz sorda es intermedia; de modo que lo claro es homónimo, y de manera semejante lo oscuro.
-
-Además, si los intermedios de unas cosas son varios 10 y de otras uno solo, como, por ejemplo, en el caso de lo claro y lo oscuro: pues en el caso de los colores hay muchos intermedios, en el caso de la voz sólo uno: lo sordo.
-
-Y aún, en el caso de lo opuesto en forma de contradicción, mirar si se dice de varias maneras; en efecto, si esto se dice de varias maneras, también lo opuesto a ello se dirá de varias maneras. V.g.: el no mirar se 15 dice de varias maneras, una por no tener vista y otra por no hacer actuar la vista; ahora bien, si esto se dice de varias maneras, también el mirar se dirá necesariamente de varias maneras: pues a cada uno de los dos *no mirar* se le opondrá algo, v.g.: a no tener vista, 20 el tenerla, a no hacer actuar la vista, hacerla actuar.
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">26</strong></p>
-
-
-
-Además, examinar las cosas que se dicen según la privación y la posesión: pues, si una de ellas se dice de varias maneras, también se dirá la otra. V.g.: si el sentir se dice de varias maneras, según el alma y según el cuerpo, también el ser insensible se dirá de varias maneras, según el alma y según el cuerpo. Que las cosas que acabamos de decir se oponen según la privación y la posesión, es evidente, puesto que los animales son aptos por naturaleza para tener cada uno de los sentidos, tanto según el alma como según el cuerpo.
-
-30 Además, hay que examinar las inflexiones. En efecto, si *justamente* se dice de varias maneras, también *justo* se dirá de varias maneras: pues, de acuerdo con cada uno de los *justamente*, hay un *justo*; v.g.: si se llama *juzgar justamente* el juzgar de acuerdo con la propia conciencia y también el juzgar como es debido, de manera semejante (se dirá) lo justo. De igual modo, si *saludable* se dice de varias maneras, también *saludablemente* se dirá de varias maneras; v.g.: si lo saludable es, por un lado, lo productor, por otro lo protector y por otro lo indicador de salud, también *saludablemente* se dirá, bien *productivamente*, bien *protectoramente*, bien *indicativamente*.
-
-107 a manera semejante en los otros casos, siempre que la cosa se diga de varias maneras, también la inflexión a partir de ella se dirá de varias maneras, y, si la inflexión, también la cosa.
-
-Mirar también los géneros de las predicaciones según el nombre, si son las mismas en todos los casos; en efecto, si no son las mismas, es evidente que lo dicho
-
-5 será homónimo. V.g.: lo bueno, en la comida, es lo productor de placer, en la medicina lo productor de salud, en el caso del alma el ser de una determinada cualidad, v.g.: temperante, valiente o justa; de manera semejante también en el caso del hombre. A veces (lo bueno) es el *cuando*, v.g.: lo que se da en el momento oportuno: pues se llama *bueno* lo que se da en el mo-
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">27</strong></p>
-
-
-
-mento oportuno. Muchas veces es lo cuanto, v.g.: en 10 el caso de lo ajustado a medida: pues también se llama *bueno* lo ajustado a medida. De modo que lo bueno es homónimo. De igual manera también lo claro en el cuerpo es un color, en la voz, en cambio, lo que se oye bien. De forma muy parecida también lo agudo: pues la misma cosa no se dice de la misma manera en todos los casos; en efecto, la voz aguda es la voz rápida, tal 15 como dicen los entendidos en armonía según números<sup>37</sup>, en cambio un ángulo agudo es el menor que un recto, y una espada aguda la tallada en ángulo agudo.
-
-Mirar también los géneros situados bajo el mismo nombre, si son distintos y no están subordinados el uno al otro. V.g.: caballo<sup>38</sup>, el animal y el utensilio; en efecto, son distintos los enunciados correspondientes al nombre en uno y otro: pues aquello se llamará *animal de un cierto tipo*, y esto, *utensilio de un cierto tipo*. En cambio, si los géneros están subordinados entre sí, no es necesario que los enunciados (explicativos) sean distintos. V.g.: son géneros del cuervo el animal y el ave; así, pues, cuando decimos que el cuervo es un ave, también decimos un *animal de cierto tipo*, de modo que ambos géneros se predican acerca de la misma cosa. De manera semejante también, cuando llamamos al cuervo *animal alado bípedo*, decimos que es un ave: así, pues, ambos géneros se predican del cuervo, como también el enunciado de ellos. En cambio, en los géneros no subordinados el uno al otro no ocurre esto: pues 30 ni cuando decimos *utensilio* decimos *animal*, ni cuando *animal*, *utensilio*.
-
-Mirar si los géneros son distintos y no subordinados el uno al otro, no sólo con respecto a lo propuesto sino
-
-<sup>37</sup> Es decir, «armonía matemática».
-
-<sup>38</sup> En griego: *ónos*, que puede significar «asno» y, también, diversos utensilios, entre ellos un recipiente para vino.
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">28</strong></p>
-
-
-
-también con respecto a lo contrario: pues, si lo con-  
-35 trario se dice de muchas maneras, es evidente que  
-también lo propuesto.
-
-Es útil también observar la definición que surge a  
-partir de lo compuesto, v.g.: de cuerpo claro y voz  
-clara: pues, una vez suprimido lo propio de cada una,  
-107 b es preciso que quede el mismo enunciado. Esto no ocu-  
-rre en los homónimos, como es el caso de las cosas  
-recién mencionadas: pues lo uno será un cuerpo que  
-tiene tal color, lo otro, una voz que se oye bien. Así,  
-pues, suprimido el cuerpo y la voz, no es lo mismo lo  
-5 que queda en cada cosa: y sería preciso que lo fuera  
-si lo claro que se dice en cada caso fuera sinónimo.
-
-Pero muchas veces, incluso en los mismos enuncia-  
-dos, se oculta la presencia de lo homónimo, por ello hay  
-que examinar también los enunciados. V.g.: si alguien  
-dice que lo indicativo y lo productivo de salud es lo que  
-10 se comporta de manera equilibrada respecto a la salud,  
-no hay que dejarlo ya, sino examinar qué es lo que ha  
-llamado *de manera equilibrada* en cada caso, v.g.: si lo  
-segundo es aquello cuya magnitud es tal que produce  
-salud, y lo primero aquello cuya cualidad es tal que  
-indica cuál es el estado &lt;de salud&gt;.
-
-Además, si no son comparables según el *más* y el  
-*igual*<sup>39</sup>, v.g.: voz clara y manto claro, sabor áspero y  
-15 voz áspera<sup>40</sup>: pues estas cosas, ni se dicen igualmente  
-*claras* o *ásperas*, ni tampoco la una más que la otra. De  
-modo que lo claro y lo áspero son homónimos. En efec-  
-to, todo lo sinónimo es comparable: pues, o bien se dirá  
-igual o bien lo uno más que lo otro.
-
-<sup>39</sup> *Homoiōs*, lit.: «de manera semejante» («igual» sería, más  
-bien, *hōsauitōs*), pero el uso del comparativo en castellano nos  
-obliga a traducir por «igual».
-
-<sup>40</sup> *Oxý*: aquí, para mantener la homonimia con «sabor», he-  
-mos tenido que traducir «voz áspera» en lugar de «aguda».
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">29</strong></p>
-
-
-
-Puesto que también las diferencias de los géneros distintos y no subordinados entre sí son distintas en especie, v.g.: de *animal* y de *conocimiento* (pues las diferencias de estas cosas son distintas); mirar si las cosas bajo el mismo nombre son diferencias de géneros distintos y no subordinados entre sí, v. g.: lo agudo en la voz y el cuerpo: pues una voz difiere de otra por ser aguda, y de manera semejante también un cuerpo de otro. De modo que lo agudo es homónimo: pues las diferencias son de géneros distintos y no subordinados entre sí.
-
-Y aún, si de las mismas cosas bajo el mismo nombre las diferencias son distintas, v.g.: del color en los cuerpos y en las melodías<sup>41</sup>: en efecto, del color en los cuerpos (las diferencias son) *disociador* y *asociador* de la vista<sup>42</sup>; del color en las melodías, en cambio, las asociadores homónimo: pues, de las mismas cosas, las diferencias son las mismas.
-
-Además, puesto que la especie no es diferencia de nada, mirar si, de las cosas bajo el mismo nombre, la una es especie y la otra es diferencia; v.g.: lo claro en asociador es una especie de color, en cambio, en la voz es una diferencia: pues una voz difiere de otra por ser clara.
-
-## 16. *El análisis de las diferencias*
-
-Así, pues, acerca del (decirse) de muchas maneras hay que investigar con estos y tales medios.
-
-<sup>41</sup> El *chróma* («color»), en la música griega, corresponde a la modalidad, es decir, la secuencia de intervalos diatónicos y *cromáticos* (semitonos) propia de cada escala.
-
-<sup>42</sup> Referencia a una teoría corpuscular de la imagen óptica, desarrollada por Platón en el *Timeo*.
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">30</strong></p>
-
-
-
-**108 a** De otro lado, hay que considerar por mutua comparación las diferencias dentro de los mismos géneros, v.g.: en qué difiere la justicia de la valentía y la prudencia de la templanza (pues todas estas cosas son del mismo género); y de un género a otro que no estén demasiado alejados, v.g.: en qué difiere la sensación del conocimiento; pues en los géneros demasiado distantes las diferencias son perfectamente evidentes.
-
-17. *La captación de las semejanzas*
-
-Hay que mirar la semejanza en cosas de géneros distintos: como lo uno es a una cosa, así lo otro es a otra cosa (v.g.: como el conocimiento es a lo cognoscible, así la sensación es a lo sensible), y como lo uno está en una cosa, así lo otro está en otra (v.g.: como la vista está en el ojo, el entendimiento está en el alma, y, como la bonanza en el mar, la calma en el aire); ahora bien, es preciso ejercitarse en las cosas más alejadas, pues así podremos más fácilmente captar lo semejante en las demás cosas. Pero también hay que mirar las cosas que están en el mismo género, y ver si se da en todas ellas lo mismo, v.g.: en el hombre, el caballo y el perro: pues, en cuanto se da en ellas lo mismo, en la misma medida son semejantes.
-
-18. *Utilidad de los tres últimos instrumentos dialécticos*
-
-El examinar de cuántas maneras se dice algo, es útil para la claridad (en efecto, uno sabrá mejor qué propone otro, una vez se ha puesto en claro de cuántas maneras se dice) y, también, para que los razonamientos se formen de acuerdo con el objeto y no en relación al nombre: pues, de no ser evidente de cuántas maneras se dice, cabe que el que responde y el que pregunta no dirijan su pensamiento hacia la misma cosa; en cam-
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">31</strong></p>
-
-
-
-bio, una vez puesto en claro de cuántas maneras se dice algo y con referencia a qué se propone, sería digno de 25 risa el que pregunta si no construyera el argumento con relación a esto. Es útil también para no caer en razonamientos desviados y para saber construirlos. En efecto, sabiendo de cuántas maneras se dice algo, no caeremos en razonamientos desviados, sino que sabremos si el que pregunta no construye el argumento en relación a la misma cosa; y, si somos nosotros mismos los que 30 preguntamos, podremos construir razonamientos desviados, a no ser que el que responde sepa de cuántas maneras se dice. Pero esto no es posible en todos los casos, sino cuando, entre las cosas que se dicen de muchas maneras, unas son verdaderas y otras falsas. Este modo no es peculiar de la dialéctica: por ello los dia- 35 lécticos han de guardarse bien de algo como discutir en relación al nombre, a no ser que uno no pueda en absoluto discutir de ninguna otra manera acerca de lo propuesto.
-
-Encontrar las diferencias es útil para los razonamientos acerca de lo idéntico y lo distinto, y para distinguir qué es cada cosa. Que es útil, pues, para los razonamientos acerca de lo idéntico y lo distinto, es evidente: pues, una vez hayamos encontrado una diferencia cualquiera de las cosas previamente establecidas, habremos mostrado que no es la misma cosa; y para distinguir qué es, porque solemos distinguir el enunciado (explicativo) propio de la entidad de cada cosa por las diferencias peculiares correspondientes a cada una.
-
-La consideración de lo semejante es útil para los argumentos por comprobación<sup>42 bis</sup>, para los razonamientos a partir de una hipótesis y para dar las definiciones. Para los argumentos por comprobación porque 10 juzgamos oportuno comprobar lo universal mediante
-
-<sup>42 bis</sup> *Epaktikol lógoi.*
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">32</strong></p>
-
-
-
-la comprobación por casos singulares sobre la base de las semejanzas: pues no es fácil comprobar sin percibir las semejanzas. Para los razonamientos a partir de una hipótesis, porque es cosa admitida que, tal como ocurre con una de las semejanzas, así también ocurre con las 15 restantes. De modo que, respecto a cualquiera de esas cosas en que dispongamos de buenas bazas para la discusión, acordaremos previamente que, tal como ocurre en esos casos, así también ocurre en lo previamente establecido, y, una vez hayamos mostrado aquello, también habremos mostrado, a partir de la hipótesis, lo previamente establecido <sup>43</sup>; pues, habiendo dado por supuesto que, tal como ocurre en esos casos, así también ocurre en lo previamente establecido, hemos construido <sup>20</sup> la demostración. Para dar las definiciones (es útil) porque, si somos capaces de percibir qué es idéntico en cada caso, no tropezaremos con la dificultad de en qué género es preciso que pongamos lo previamente establecido al definirlo: pues, de las cosas comunes, lo que en mayor medida se predica dentro del *qué es* <sup>44</sup> será el género. De manera semejante, también en los (géneros) muy distantes es útil para las definiciones la consideración de lo semejante, v.g.: que son lo mismo la bonanza en el mar y la calma en el aire (pues ambas son un reposo), y que (son lo mismo) un punto en una línea y una unidad en un número (pues ambos son un principio). De modo que, al dar como género lo común en todos los casos, ofrecemos la impresión de no definir de manera ajena al objeto <sup>45</sup>. En definitiva, también los <sup>30</sup> que definen suelen dar así (sus definiciones): pues dicen que la unidad es el principio del número, y el punto, el
-
----
-
-<sup>43</sup> Léase: «el enunciado propuesto como objeto de discusión».
-
-<sup>44</sup> Ver, *supra*, n. 15.
-
-<sup>45</sup> *Allotriós*.
-
-
-
-<p class="ocr-page" style="text-align:right"><strong style="color:#0072bb">33</strong></p>
-
-
-
-principio de la línea. Así, pues, es evidente que ponen como género lo común a ambos.
-
-Los instrumentos, pues, con los que &lt;se hacen&gt; los razonamientos son éstos; y los lugares para los que son útiles las cosas que se han dicho son los siguientes.
+43. Léase: «el enunciado propuesto como objeto de discusión».
+44. Ver, supra, nota 15.
+45. Allotriós.

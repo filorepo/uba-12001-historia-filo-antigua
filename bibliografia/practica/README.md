@@ -43,6 +43,7 @@ Guías, apuntes y presentaciones docentes del práctico. Abrirlos para ver el li
 
 | Archivo | Uso |
 | --- | --- |
+| [PDF](complementario/ejercitacion_2do_parcial_hfa_2026.pdf) · <a class="ocr-md" href="complementario/ejercitacion_2do_parcial_hfa_2026.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> | **Ejercitación – 2.º Parcial (comisión 3, Macías).** Seis consignas (1a–3b) sobre los símiles del sol, la línea dividida y la caverna, y la reminiscencia en el *Menón*, el *Fedón* y el *Fedro*. Basadas en las fichas del 21, 24 y 28/09/2026; el documento no indica modalidad ni fechas de entrega. |
 | [DOCX](complementario/clase_01_apunte_de_clase_1_temas_centrales.docx) · [MD](complementario/clase_01_apunte_de_clase_1_temas_centrales.md) | Clase 1: temas centrales (*Menón* 70a–79e); primer parcial. |
 | [DOCX](complementario/clase_01_apunte_de_clase_2_anexo_bravo_2004.docx) · [MD](complementario/clase_01_apunte_de_clase_2_anexo_bravo_2004.md) | Clase 1: anexo Bravo (2004); primer parcial. |
 | [PPTX](complementario/clase_01_ppt_1_introduccion_a_platon.pptx) · [MD](complementario/clase_01_ppt_1_introduccion_a_platon.md) | Clase 1: introducción a Platón; primer parcial. |

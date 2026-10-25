@@ -3,7 +3,7 @@
 Clase: teórico-práctico · Heráclito · *lógos* y lo común  
 Apunte: TBD (hay [desgrabado crudo](teorico-practico_heraclito_logos_y_lo_comun.txt))  
 Lecture: [mp4](teorico-practico_heraclito_logos_y_lo_comun.mp4)  
-Ficha de clase: [Heráclito II](../../../bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>  
+Ficha de clase: [Heráclito II](../../../bibliografia/teorico-practico/FICHA_heraclito_ii.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/FICHA_heraclito_ii.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>  
 Fuentes: [selección preplatónicos](../../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md) · Kahn, [“La armonía heraclítea”](../../../bibliografia/teorico-practico/kahn_la_armonia_heraclitea.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
 Suplemento corto: **no** reemplaza el apunte ni un resumen-bib.
@@ -34,11 +34,11 @@ Continuación de Heráclito: *lógos* no se traduce de una sola manera (discurso
 | --- | --- |
 | Lecture | [mp4](teorico-practico_heraclito_logos_y_lo_comun.mp4) |
 | Audio | [m4a](teorico-practico_heraclito_logos_y_lo_comun.m4a) |
-| Ficha Heráclito II | [PDF](../../../bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Ficha Heráclito II | [PDF](../../../bibliografia/teorico-practico/FICHA_heraclito_ii.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/FICHA_heraclito_ii.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 | Kahn, “La armonía heraclítea” | [PDF](../../../bibliografia/teorico-practico/kahn_la_armonia_heraclitea.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> (B51 / B54) · [transcripción](../../../bibliografia/teorico-practico/la_armonia_heraclitea.md) |
 | Kirk–Raven–Schofield, cap. IV (Campus) | [PDF](../../../bibliografia/teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 | Selección preplatónicos | [PDF](../../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · [MD](../../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md) (B1, B2, B8, B50, B51, B54) |
-| Teórico 10/08 | [notas Heráclito](../../teorico/2026-08-10/notas.md) (B1, B50, *polymathíē*, armonía-como-tensión) · [ficha I](../../../bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md) |
+| Teórico 10/08 | [notas Heráclito](../../teorico/2026-08-10/notas.md) (B1, B50, *polymathíē*, armonía-como-tensión) · [ficha I](../../../bibliografia/teorico-practico/FICHA_heraclito_i_2c_2026.md) |
 | Eggers Lan / Juliá, *Presocráticos* I | [MD](../../../bibliografia/teorico/externos/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.md) (pp. 309-397) |
 | Kirk–Raven–Schofield (libro) | [MD](../../../bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md) (pp. 265-310) |
 | Guthrie I | [MD](../../../bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_i.md) (pp. 380-433) |

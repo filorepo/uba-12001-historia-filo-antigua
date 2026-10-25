@@ -1,0 +1,396 @@
+{
+  "version": 2,
+  "source": "bibliografia/teorico/unidad_4/cordero_la_autocritica_del_parmenides_2016_pp_61_88.md",
+  "annotations": [
+    {
+      "id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "type": "comment",
+      "quote": "La autocrítica del Parménides — Néstor Luis Cordero",
+      "prefix": "",
+      "suffix": "\nExtracto obligatorio de Platón contra P",
+      "group_id": "0a6c74bd-c0f1-4720-9da0-c6a32b11f45e",
+      "title": "Resumen",
+      "tags": [],
+      "order": 0,
+      "pinned": true,
+      "comment": "# Resumen exhaustivo y didáctico de «La autocrítica del *Parménides*», de Néstor Luis Cordero\n\nEl texto interpreta el diálogo *Parménides* de Platón como una revisión crítica de la teoría de las Formas. Su tesis general es que Platón pone en escena una conversación entre un Sócrates joven —que representa las posiciones defendidas por el Platón de sus diálogos anteriores— y un Parménides anciano —que representa la mirada crítica del Platón que escribe el diálogo—. El propósito no sería abandonar la teoría de las Formas, sino exponer sus problemas para preparar una transformación posterior, especialmente la que Cordero encuentra en el *Sofista*.\n\nLa autocrítica se concentra en cuatro dificultades: **de qué cosas hay Formas**, **cómo se relacionan las Formas con las cosas particulares**, **qué significa que algo participe de una Forma** y **cómo podrían conocerse unas Formas que existen separadamente de nosotros**. Al final, el diálogo presenta también una propuesta de trabajo: para filosofar, no alcanza con afirmar una hipótesis y extraer sus consecuencias; hay que ejercitarse examinando también la hipótesis contraria y explorando las relaciones entre las Formas.\n\n## 1. La interpretación general: Platón examina su propia teoría\n\nCordero sitúa la composición del *Parménides* después del segundo viaje de Platón a Sicilia, cuyo regreso suele fecharse alrededor de 365 a. C. Platón había viajado para asesorar a Dionisio II, el joven tirano de Siracusa, por iniciativa de su amigo Dión. La experiencia terminó mal: Dión fue exiliado y Platón quedó bajo sospecha. En la *Carta VII* 329c9, Platón recuerda que llegó a circular el rumor de que Dionisio quería condenarlo a muerte; finalmente, el tirano lo retuvo como rehén y luego lo dejó marchar.\n\nCordero menciona esta fecha porque algunos intérpretes han atribuido a Aristóteles cambios posteriores en la filosofía de Platón: Aristóteles habría ingresado en la Academia durante la ausencia de Platón y habría influido en la evolución de su maestro. Cordero rechaza esa explicación como innecesaria. No hace falta suponer una influencia decisiva de Aristóteles para explicar que Platón, un filósofo que eligió el diálogo como forma de investigar, haya vuelto sobre sus propias ideas y haya detectado dificultades en ellas.\n\nSegún esta lectura, el *Parménides* es el diálogo donde Platón expone esas dificultades de manera explícita. El *Sofista* será el diálogo en el que las reformula o intenta resolverlas. La relación entre ambos textos resulta central: el *Parménides* no sería una renuncia definitiva a las Formas, sino el momento en que se muestran las insuficiencias de una formulación anterior y se prepara una versión más compleja.\n\n### Platón I y Platón II\n\nCordero propone una distinción interpretativa:\n\n- **Platón I** representa al Platón de los diálogos anteriores al *Parménides*, en especial al que sostuvo una teoría de Formas separadas como garantía de la realidad y del conocimiento.\n- **Platón II** representa al Platón que escribe el *Parménides* y examina críticamente esa teoría.\n\nLos personajes del diálogo encarnan esas posiciones:\n\n- El **Sócrates joven** representa a Platón I.\n- El **Parménides anciano** representa a Platón II.\n\nNo significa que cada intervención de Parménides deba leerse como una tesis literal y definitiva del Platón histórico. La propuesta de Cordero es más bien que Platón construye una escena dramática para poner a prueba sus propias ideas. El diálogo funciona como una conversación entre dos momentos de su pensamiento.\n\n## 2. La puesta en escena del diálogo\n\nEl *Parménides* no presenta un encuentro directo y sencillo entre sus personajes. Está construido como una cadena de relatos: Céfalo y sus compañeros quieren conocer lo ocurrido; recurren a Glaucón y Adimanto; estos le piden a Antifón que repita la narración que había escuchado de Pitodoro; Pitodoro había sido testigo de la visita de Parménides y Zenón a Atenas. La conversación entre Sócrates, Parménides y Zenón llega al lector, entonces, a través de varios intermediarios.\n\nCordero llama la atención sobre este marco narrativo porque vuelve dudosa la pretensión de que estemos ante una transcripción histórica fiel. La estructura se parece a un relato dentro de otro relato, como una serie de cajas o muñecas encajadas. El paso del tiempo entre la visita narrada y el momento en que Antifón cuenta lo que oyó añade otra distancia.\n\nLa caracterización de las edades también es importante. Parménides tiene unos sesenta y cinco años; Zenón, cerca de cuarenta; Sócrates es muy joven. La cronología que la tradición atribuye a Parménides vuelve problemática la posibilidad de un encuentro histórico tal como Platón lo presenta. Cordero no trata el diálogo como un informe biográfico, sino como una composición filosófica y dramática.\n\nLa juventud de Sócrates cumple una función: permite mostrar a alguien inteligente, pero todavía inexperto, que afirma la teoría de las Formas con entusiasmo sin estar preparado para defenderla frente a objeciones difíciles. En cambio, Parménides es un filósofo anciano y respetado, capaz de guiar ese examen.\n\n## 3. El punto de partida: la defensa de Sócrates\n\nAntes de que Parménides lo interrogue, Sócrates responde a la argumentación de Zenón. Zenón había sostenido que, si existiera la multiplicidad, las cosas podrían resultar semejantes y desemejantes, lo que parecería paradójico. Sócrates responde que no hay contradicción en que una misma cosa participe de Formas contrarias: las cosas particulares pueden ser semejantes en un aspecto y desemejantes en otro, o una y múltiples bajo distintas relaciones.\n\nPor ejemplo, Sócrates puede ser una sola persona y, al mismo tiempo, tener lado derecho e izquierdo. Eso no significa que la Unidad en sí sea múltiple ni que la Multiplicidad en sí sea una. La contradicción solo aparece si atribuimos predicados opuestos a la Forma misma, no si reconocemos que un particular participa de más de una Forma.\n\nEn *Parménides* 128e6–130a2, Sócrates formula con claridad su concepción:\n\n> “¿No piensas acaso que existe algo así como una Forma en sí y por sí de la semejanza, a la que se le opone, como contraria, lo que es desemejante? ¿Y que las cosas que llamamos múltiples participan de ambas? […] Si todo participa de ambas, siendo contrarias, y por el hecho de participar de ambas son ellas mismas semejantes y desemejantes, ¿por qué asombrarse?”\n\nLa idea es que las Formas contrarias no se contradicen por el hecho de que un particular participe de ambas. Las cosas pueden ser semejantes y desemejantes, una y múltiples, porque reciben distintas determinaciones. La dificultad surgiría si la Forma misma de la Semejanza se volviera desemejante, o la Forma de la Unidad se volviera múltiple.\n\nCordero señala que la palabra **participación** aparece de forma muy insistente en este pasaje. Esa insistencia anticipa el tema central de la crítica: la teoría de Sócrates depende de que podamos explicar cómo las cosas participan de las Formas, pero no está claro qué significa exactamente esa relación.\n\n## 4. ¿De qué cosas hay Formas?\n\nLa primera gran pregunta que Parménides plantea es: **¿de qué cosas hay Formas?** Es decir, ¿qué entidades pertenecen al universo de las Formas?\n\nSócrates parece aceptar con seguridad que hay Formas de la Semejanza, la Desemejanza, la Unidad, la Multiplicidad, el Reposo y el Movimiento. También admite Formas de lo Justo, lo Bello y lo Bueno. Estos ejemplos corresponden a propiedades, cualidades, relaciones o valores.\n\nLa dificultad comienza cuando Parménides pregunta por cosas que parecen ser **sustancias individuales**: el ser humano, el fuego y el agua. Luego lleva la cuestión a ejemplos de objetos aparentemente insignificantes: el pelo, el barro y la basura. Sócrates ya no puede responder con seguridad. Respecto del ser humano, el fuego y el agua, admite que a menudo se encuentra en una *aporía*, es decir, en una dificultad para decidir. Respecto del pelo, el barro y la basura, rechaza que tenga sentido postular una Forma para cada uno.\n\n### 4.1. La distinción entre propiedades y sustancias\n\nCordero conecta esta dificultad con un pasaje de la *República* VI, 523b–524b. Allí Platón distingue entre cosas que la sensación puede juzgar suficientemente y cosas que llevan al alma a pensar porque parecen admitir determinaciones contrarias.\n\nEl ejemplo es un dedo. Para reconocer que algo es un dedo, basta con verlo: la vista no nos muestra un dedo como si fuera, a la vez y en el mismo sentido, un no-dedo. En cambio, para decidir si un dedo es grande o pequeño, el alma debe investigar qué significa “grande” y qué significa “pequeño”. Un dedo puede parecer grande al lado de uno más pequeño y pequeño al lado de uno más grande. La percepción presenta una tensión que obliga al pensamiento a distinguir las determinaciones implicadas.\n\nLa lectura de Cordero es que las Formas aparecen de manera especialmente clara cuando se trata de **propiedades, cualidades, atributos o estados que admiten contrarios**. Lo Grande puede oponerse a lo Pequeño; lo Bello a lo Feo; lo Justo a lo Injusto. En cambio, una sustancia como un dedo, una abeja o una cama no parece tener un contrario del mismo tipo: no hay una Forma de “no-dedo” que sea el opuesto correspondiente al dedo.\n\nPero aquí aparece una dificultad para la teoría platónica. En otros diálogos, Platón habla de Formas de entidades sustanciales o de objetos concretos:\n\n- En el *Menón* 72c aparece el ejemplo de la abeja y de qué es una abeja.\n- En el *Crátilo* 389b se habla de “lo que es la lanzadera”.\n- En la *República* X, 595b3, aparece la Forma o Idea de la cama.\n\nLa cama y la lanzadera son objetos fabricados, pero siguen siendo objetos concretos; la abeja es un ser natural. Si Platón admite Formas de algunas sustancias, ¿por qué no habría una Forma del dedo? Y si no hay Formas de las sustancias, ¿cómo se explican esos pasajes?\n\nCordero concluye que el *Parménides* dramatiza un problema que la teoría anterior no había resuelto. La distinción entre Formas de cualidades y Formas de sustancias no está clara ni se aplica de manera coherente a todos los ejemplos.\n\n### 4.2. El problema de la universalidad de la teoría\n\nLa teoría de las Formas pretende explicar de manera general la realidad y el conocimiento: las cosas particulares son lo que son porque mantienen una relación con una Forma. Si esa explicación solo sirve para algunas cualidades, pero no para las sustancias, entonces su alcance queda limitado.\n\nSócrates confiesa haber considerado la posibilidad de que hubiera Formas de todo, pero que luego retrocedió por temor a caer en el absurdo. En *Parménides* 130d3 dice:\n\n> “Primero me afirmé en este punto, pero luego me escapé, huyendo, ante el temor de caer en el abismo de la estupidez. Es así como regresé a mi refugio, en el cual admito que hay Formas de lo que ya dijimos, y es sobre ellas que concentro mis esfuerzos.”\n\nLa imagen del “refugio” representa una retirada hacia los casos menos problemáticos: las Formas de lo Bello, lo Justo, lo Bueno y otras cualidades o valores. Sócrates no niega la teoría; evita extenderla a todas las entidades porque no sabe cómo defender esa extensión.\n\nParménides interpreta esa cautela como resultado de la juventud y la inexperiencia. En 130e1 le dice:\n\n> “Eres joven, Sócrates, y todavía la filosofía no se ha apoderado de ti como lo hará más adelante, cuando no despreciarás ninguna de esas cosas. Por el momento, a causa de tu edad, estás aún fascinado por las opiniones humanas.”\n\nLa observación tiene una doble función. Dentro de la escena, Parménides diagnostica que Sócrates se guía por lo que parece razonable o ridículo para la opinión común. En el plano de la lectura de Cordero, Platón muestra que una teoría filosófica no puede limitarse a conservar los casos que parecen intuitivamente aceptables: debe atreverse a examinar también los casos incómodos.\n\n## 5. Antístenes: una crítica contemporánea a las Formas\n\nCordero introduce a Antístenes como un testigo relevante para entender cómo pudo interpretarse la teoría platónica en vida de Platón. Antístenes fue seguidor de Sócrates, pero también un crítico de Platón. A diferencia de Aristóteles, que fue posterior y estuvo asociado inicialmente con la Academia, Antístenes era contemporáneo de Platón y se oponía a su filosofía.\n\nSus obras se perdieron casi por completo, pero se conservan testimonios y anécdotas. Diógenes Laercio, *Vidas* VI 1 y 15, lo relaciona con Sócrates y menciona que escribió numerosas obras. Cordero destaca que Antístenes se interesó especialmente por el *lógos*, el discurso, el nombre y la relación entre el lenguaje y las cosas.\n\n### 5.1. Lo individual como algo ya cualificado\n\nSegún la reconstrucción de Cordero, Antístenes no aceptaba conceptos generales ni esencias separadas. Lo que existe son individuos concretos, cada uno ya dotado de determinadas propiedades. A ese individuo “ya cualificado” lo llama *tò poión*, “lo calificado”.\n\nPor ejemplo, no existiría primero una cualidad universal llamada “blancura” y luego caballos que la reciben. Existiría un caballo concreto que ya es blanco. La cualidad abstracta se obtiene a partir del individuo; no es una entidad independiente que exista antes o aparte de él.\n\nEn este marco, el nombre bien aplicado a una cosa describe cómo es esa cosa. El nombre y el *lógos* quedan estrechamente relacionados: conocer el nombre correctamente sería conocer el carácter del individuo. Diógenes Laercio VI 3 atribuye a Antístenes una definición del *lógos* como aquello que muestra lo que algo era o es.\n\n### 5.2. Las Formas como “cualidades hipostasiadas”\n\nDesde esta perspectiva, Antístenes interpreta las Formas como **cualidades hipostasiadas**. “Hipostasiar” significa tratar una cualidad abstracta como si fuera una cosa independiente. Para Antístenes, la Justicia o la Belleza no existen como entidades separadas; son generalizaciones que abstraemos de individuos y acciones concretos.\n\nUn testimonio conservado por Amonio atribuye a Antístenes la idea de que los géneros y las Formas son “nociones desnudas”, sin existencia propia. Si todo conocimiento comienza y termina en la percepción de individuos concretos, no habría un acceso racional a entidades universales separadas.\n\nEsta crítica ayuda a formular el problema platónico: si la Forma está completamente separada de las cosas, ¿cómo puede estar presente en ellas y hacerlas lo que son? Antístenes niega que haya tal entidad aparte; Platón debe explicar de qué manera una realidad universal puede relacionarse con múltiples individuos sin dejar de ser una.\n\n### 5.3. La hipótesis de las “cualidades en sí”\n\nCordero encuentra un giro interesante en la crítica antisténica. Si las Formas son universales y se expresan mediante adjetivos —lo Justo, lo Bello, lo Blanco—, puede entenderse que funcionan como cualidades. La forma de la Justicia sería, por así decirlo, la “Justicialidad”; la de lo Bello, la “Belleza” o “Bellecidad”; la del caballo, la “Equinidad”.\n\nCordero relaciona esta idea con el término griego *poiótes*, “cualidad”, que aparece en el *Teeteto* 182a. Allí Sócrates comenta que el término resulta extraño porque se usa para hablar de la cualidad en general, mientras se venían tratando casos concretos de cosas cualificadas. Cordero interpreta que la noción permite distinguir entre el individuo cualificado y la cualidad misma.\n\nLa solución sería útil para explicar la participación: un caballo es caballo porque participa de la Equinidad; una acción es piadosa porque participa de la Piedad; un objeto es blanco porque participa de la Blancura. En este esquema, la Forma puede transmitir o fundamentar una propiedad común a muchos individuos.\n\nPero la extensión del modelo a las sustancias genera expresiones extrañas. Si hay una Forma que explica qué es una cama, debería haber algo así como la “Camidad”; si explica qué es un ser humano, habría una “Humanidad” o “Hominidad”. Esos neologismos no aparecen en los diálogos de Platón, aunque sí en testimonios antiguos sobre sus discusiones o conversaciones.\n\n### 5.4. “Veo el caballo, pero no la Equinidad”\n\nVarios comentaristas antiguos transmiten una anécdota en la que Antístenes dice que ve el caballo, pero no ve la Equinidad. La respuesta atribuida a Platón es que Antístenes carece de los ojos necesarios para contemplarla: no los ojos sensibles, sino la capacidad intelectual para captar la Forma.\n\nLa anécdota aparece, con variantes, en Simplicio, Amonio, Elías y David. Diógenes Laercio VI 53 también relata una escena parecida sobre la “mesidad” y la “tazidad”: Diógenes el Cínico habría dicho que veía la mesa y la taza, pero no la “mesidad” ni la “tazidad”. Platón habría contestado que no tenía los ojos adecuados para verlas.\n\nCordero considera que estas historias pueden contener un núcleo de verdad, aunque seguramente fueron elaboradas o transmitidas en forma anecdótica. Revelan, en todo caso, cómo la teoría platónica podía ser criticada por introducir entidades universales invisibles que el adversario juzgaba innecesarias o absurdas.\n\nLa propuesta de Cordero es que Platón pudo haber explorado oralmente este tipo de lenguaje para sostener la universalidad de las Formas, pero que en el *Sofista* habría encontrado una explicación más adecuada y menos dependiente de esos neologismos.\n\n## 6. La participación: el núcleo del problema\n\nLa sección siguiente del texto sitúa el problema de la participación en el centro del diálogo. Platón postula las Formas para explicar dos cosas:\n\n1. **La realidad de los particulares sensibles.** Aunque las cosas sensibles cambian, nacen y desaparecen, tienen cierta realidad porque participan de Formas estables.\n2. **La posibilidad de un conocimiento firme.** Si todo fuera cambiante, no habría objetos estables para el conocimiento ni criterios objetivos para la conducta.\n\nLa teoría supone una relación entre dos ámbitos:\n\n- El **ámbito sensible**, donde están las cosas particulares.\n- El **ámbito inteligible**, donde están las Formas.\n\nPero precisamente ahí aparece el problema: si los dos ámbitos están separados, ¿cómo puede una Forma explicar algo sensible? La separación parece necesaria para preservar la estabilidad de las Formas, pero la participación parece necesaria para que las Formas cumplan su función explicativa.\n\nCordero resume la tensión así: la separación es clara; la comunicación entre ambos planos, en cambio, parece una exigencia que la teoría necesita, pero que todavía no ha explicado satisfactoriamente.\n\nEn el *Fedón* 100d4, Sócrates dice que las cosas bellas son bellas por la presencia de lo Bello, por la comunicación o por otra relación semejante. La formulación deja abierta la naturaleza exacta del vínculo. En el *Parménides*, Platón examina de manera mucho más insistente qué podría significar esa participación.\n\nCordero observa que la palabra y las nociones de participación aparecen extraordinariamente a menudo en el diálogo: unas 121 veces, frente a un promedio aproximado de veinte alusiones por diálogo. Esta frecuencia respalda su interpretación de que la participación no es un tema secundario, sino uno de los asuntos principales del *Parménides*.\n\n## 7. Dos maneras de entender la participación y sus dificultades\n\nParménides pregunta a Sócrates si las cosas bellas participan de lo Bello, las grandes de la Grandeza y las justas de la Justicia. Sócrates acepta. Parménides entonces explota el sentido concreto del verbo griego *metalambáno*, “tomar parte” o “participar”, y propone dos posibles interpretaciones.\n\n### 7.1. Participar como recibir la Forma entera\n\nLa primera posibilidad es que cada cosa participante reciba la Forma completa. Si muchas cosas son grandes y cada una participa de la Grandeza entera, la misma Forma única estaría presente completa en muchos individuos. Esto parece hacer que una entidad separada esté repetida en varios lugares a la vez.\n\nEl joven Sócrates propone como analogía la luz del día: una luz única puede iluminar muchos objetos sin dividirse. Parménides no rechaza inmediatamente la comparación; la transforma en la imagen de un velo extendido sobre varias personas. Pero si el velo cubre a muchos individuos, una parte del velo estaría sobre cada uno. La Forma volvería a quedar repartida en partes.\n\n### 7.2. Participar como recibir una parte de la Forma\n\nLa segunda posibilidad es que cada cosa reciba una parte de la Forma. Pero entonces la Forma, que debía ser una e indivisible, quedaría dividida. Si varios individuos son grandes gracias a partes de la Grandeza, la Grandeza ya no sería una realidad única y separada.\n\nParménides lleva la objeción a una consecuencia paradójica: si una cosa es grande porque recibe una parte pequeña de la Forma de la Grandeza, parecería ser grande gracias a algo pequeño. Algo similar ocurre con la Forma de lo Pequeño: cada parte sería menor que el todo, de manera que el todo resultaría mayor que sus propias partes. El razonamiento muestra que las analogías espaciales no explican adecuadamente una relación que debería ser ontológica y no física.\n\n### 7.3. Lo que revela la imagen del velo\n\nCordero subraya que las imágenes de la luz y del velo introducen subrepticiamente una dificultad. Aunque Sócrates sigue sosteniendo que las Formas son separadas, comienza a describirlas como si fueran entidades situadas en un espacio parecido al de las cosas sensibles: algo que ilumina desde arriba o que se extiende sobre los individuos.\n\nLa Forma empieza a parecer un **“superente”**: una cosa extremadamente estable, sólida y separada, pero todavía tratada como si fuera una entidad concreta, comparable a una especie de objeto. Esa descripción conduce a dificultades: si la Forma tiene partes, deja de ser indivisible; si está entera en cada particular, parece multiplicarse; si está en otro lugar, no se entiende cómo influye en las cosas.\n\n## 8. La Forma como pensamiento\n\nPara escapar a las objeciones, Sócrates propone que cada Forma sea un pensamiento (*nóēma*) y que exista solamente en las almas. Así, no sería un objeto extendido sobre muchos individuos ni una cosa que tuviera partes.\n\nPero la solución genera nuevos problemas. Si la Forma es el contenido del pensamiento, entonces parece ser el **objeto pensado**, no el acto mismo de pensar. El concepto de Justicia, por ejemplo, es aquello que pensamos cuando pensamos la Justicia; no es el hecho psicológico de pensar.\n\nSi, en cambio, la Forma es literalmente un pensamiento, habría que explicar cómo las cosas particulares participan de pensamientos. ¿Participan de un acto mental? ¿Son pensamientos que no piensan? La propuesta no soluciona la dificultad, sino que la traslada a otra relación inexplicada.\n\nPor eso Sócrates acaba reconociendo que la solución no parece razonable. La dificultad fundamental persiste: hay que explicar cómo una Forma única puede estar relacionada con muchos particulares sin convertirse ella misma en una cosa dividida, multiplicada o mental.\n\n## 9. Las Formas como modelos y el argumento del “tercer hombre”\n\nSócrates intenta luego una alternativa más conocida: las Formas son modelos o paradigmas presentes en la naturaleza, y las cosas sensibles se les parecen. La participación sería entonces una relación de semejanza o representación.\n\nLa objeción de Parménides conduce a lo que suele llamarse el **argumento del tercer hombre**, aunque Cordero también lo presenta como un problema de proliferación de intermediarios. Si un individuo es semejante a la Forma, entonces la Forma y el individuo comparten alguna semejanza. Pero para explicar esa semejanza habría que postular una nueva Forma que explique lo común entre ambos. Después habría que explicar la semejanza entre esa nueva Forma y los casos anteriores mediante otra Forma, y así sucesivamente.\n\nLa secuencia no termina:\n\n- El individuo se parece a la Forma inicial.\n- La Forma y el individuo se parecen entre sí.\n- Se postula una segunda Forma que explique esa semejanza.\n- La nueva Forma requiere otra más que explique la semejanza entre todos los casos.\n- El proceso continúa indefinidamente.\n\nAsí, una explicación que debía fundar la semejanza termina exigiendo siempre una nueva explicación. La Forma no detiene la regresión.\n\n## 10. El diagnóstico de Parménides: el problema está en la separación\n\nDespués de examinar las propuestas, Parménides formula el diagnóstico: la dificultad surge cuando se define cada Forma como algo que existe **en sí y por sí**, separado de las cosas particulares.\n\nEn *Parménides* 133a8 pregunta:\n\n> “¿Ahora ves, Sócrates, qué tipo de dificultad encuentra quien define a las Formas como siendo en sí y por sí?”\n\nSegún Cordero, esta frase es la expresión más clara de la autocrítica platónica. La dificultad no consiste simplemente en admitir que hay Formas; consiste en sostener que existen como entidades separadas de los individuos y, al mismo tiempo, deben explicar la naturaleza de esos individuos.\n\nLa tensión puede resumirse así:\n\n- Si la Forma no se distingue de los particulares, pierde la estabilidad y universalidad que debía explicar.\n- Si la Forma queda absolutamente separada, resulta difícil comprender cómo se relaciona con ellos.\n- Si se la presenta como algo que está entero en cada cosa, parece multiplicarse.\n- Si se la divide entre las cosas, deja de ser una.\n- Si se la convierte en pensamiento, se confunde el acto de pensar con el objeto pensado.\n- Si se la entiende como modelo semejante, surge una regresión infinita.\n\nLa cuestión no es solo qué tipo de entidad es una Forma, sino cómo una misma estructura puede ser a la vez independiente y explicativa.\n\n## 11. La dificultad epistemológica: si las Formas están separadas, ¿podemos conocerlas?\n\nA la dificultad ontológica se suma una epistemológica. Si las Formas existen en un ámbito separado del nuestro, ¿cómo podemos conocerlas?\n\nParménides conduce a Sócrates a una conclusión preocupante: si hay un conocimiento riguroso de las Formas que se da entre las Formas mismas, los seres humanos no lo poseemos necesariamente. En *Parménides* 133c8–134b14 se plantea que las Formas son lo que son en relación unas con otras, no en función de lo que ocurre en nuestro ámbito sensible. Del mismo modo, las cosas sensibles se relacionan unas con otras.\n\nParménides ilustra la diferencia con la relación entre amo y esclavo. Un hombre es esclavo de otro hombre, no de la Forma del Amo en sí. En el nivel de las Formas, en cambio, el Amo en sí se relaciona con el Esclavo en sí. Se trata de dos órdenes de relaciones que no se reducen automáticamente uno al otro.\n\nSi el saber que conoce a las Formas es un saber propio de ese ámbito, y nosotros no participamos de él, entonces las Formas serían incognoscibles para nosotros. Sócrates acepta con temor esta consecuencia. En *Parménides* 134b11–14 se afirma que no conocemos las Formas y que, por tanto, lo Bello en sí, lo Bueno en sí y las demás Formas serían incognoscibles para los seres humanos.\n\nLa consecuencia amenaza el proyecto entero de Platón. Las Formas se habían postulado para fundamentar el conocimiento; pero si están demasiado separadas, no pueden ser conocidas por quienes necesitan conocerlas.\n\nCordero vincula esta crítica con un problema ya sugerido por la *República*: la Forma del Bien tiene una función fundamental en el orden inteligible, pero las relaciones entre las Formas no parecen depender de nuestro mundo sensible. La dificultad es que un mundo inteligible completamente autónomo puede terminar siendo inaccesible para nosotros.\n\n## 12. La conclusión provisional de la primera parte\n\nParménides resume las objeciones en *Parménides* 135b5. La idea general del pasaje es que, si se afirma que hay Formas de cada cosa y que cada Forma existe en sí y por sí, aparecen muchas dificultades. Quien escuche esas dificultades puede concluir que las Formas no existen; y, si existen, que son incognoscibles para los seres humanos.\n\nNo obstante, Parménides no dice que la teoría sea sencillamente falsa. Dice que haría falta alguien muy preparado para comprender que existe una Forma o realidad en sí de cada cosa y, más aún, alguien excepcionalmente capacitado para enseñarla después de haber examinado las dificultades con suficiente cuidado.\n\nCordero interpreta esta conclusión como un anticipo del *Sofista*. El Extranjero de Elea, protagonista de ese diálogo, cumpliría la función de ese pensador preparado: examinaría las dificultades de la teoría y permitiría reformularla. Según Cordero, cuando Platón escribe el *Parménides*, ya tendría en preparación, al menos en esquema, la respuesta que desarrollará en el *Sofista*.\n\n## 13. La autocrítica no implica abandonar las Formas\n\nLa crítica no termina con una renuncia a la teoría. Parménides señala que, sin admitir alguna Forma estable para cada cosa, se destruye la posibilidad de razonar. Si todo fuera absolutamente particular, cambiante e inconmensurable, no habría un objeto común sobre el cual pensar, definir o argumentar.\n\nEn *Parménides* 135b7–c1 aparece esta idea: si no se reconoce una Forma que sea siempre la misma para cada cosa, no se sabrá hacia dónde dirigir el pensamiento y se perderá la posibilidad de la dialéctica.\n\nLa posición que queda es doble:\n\n- Las Formas son necesarias para que haya pensamiento y conocimiento.\n- La formulación de las Formas como realidades separadas genera dificultades graves.\n\nLa filosofía debe conservar la función de las Formas, pero revisar cómo se entiende su existencia y su relación con los particulares. Esta es la razón por la que la autocrítica resulta productiva: no destruye el proyecto, sino que obliga a profundizarlo.\n\n## 14. El consejo de Parménides: ejercitarse dialécticamente\n\nParménides atribuye el fracaso de Sócrates a su apresuramiento. El joven Sócrates se lanzó a definir lo Bello, lo Justo, lo Bueno y otras Formas sin haberse entrenado suficientemente para defender sus afirmaciones.\n\nEn *Parménides* 135c6, Parménides le aconseja:\n\n> “Antes de ejercitarte te pusiste a definir lo Bello, lo Justo, lo Bueno y cada una de las Formas. […] Es bello y divino el impulso que te lleva a razonar, pero, mientras eres joven, ejercítate mediante eso que se dice que no tiene valor y que la mayoría llama charlatanería. Si no lo haces, la verdad se te escapará.”\n\nLa “charlatanería” alude a ejercicios argumentativos que pueden parecer juegos verbales o discusiones improductivas. Pero, para Parménides, son una preparación necesaria: entrenan a quien filosofa para no aferrarse demasiado rápido a una respuesta.\n\nCordero considera que la segunda mitad del *Parménides* representa ese ejercicio en acción. Es mucho más extensa que la primera, lo que subraya su importancia. Parménides toma una hipótesis —por ejemplo, la de que lo Uno existe— y explora sus consecuencias desde distintos ángulos.\n\n## 15. El ejercicio de hipótesis contrarias\n\nLa recomendación metodológica consiste en no estudiar una hipótesis aislada, como si bastara con derivar de ella consecuencias coherentes. Hay que examinar también su contraria y ver qué se sigue de cada una.\n\nEl procedimiento incluye:\n\n1. Adoptar una hipótesis.\n2. Explorar sus consecuencias.\n3. Considerar qué ocurre si la hipótesis se niega.\n4. Examinar las relaciones que aparecen entre los términos implicados.\n5. Comparar los resultados para reconocer la estructura del problema.\n\nSócrates, según la lectura de Cordero, había defendido la teoría que le parecía más sólida, pero no había recorrido con igual rigor el camino contrario. La gimnasia dialéctica consiste en suspender provisionalmente la adhesión a una hipótesis y probar distintas posibilidades.\n\nEsto no significa que todas las hipótesis sean verdaderas ni que el diálogo termine adoptando una de ellas como doctrina definitiva. El objetivo es aprender a pensar las relaciones y consecuencias con amplitud.\n\n## 16. El papel de Aristóteles en la segunda parte del diálogo\n\nEn la segunda mitad, Parménides se ejercita con un interlocutor llamado Aristóteles. Cordero aclara que no se trata necesariamente del Aristóteles histórico que llegó a ser uno de los filósofos más importantes de la tradición, sino de un personaje dramático con ese nombre.\n\nA través de ese interlocutor se examinan las consecuencias de hipótesis sobre lo Uno, lo múltiple y sus relaciones. La unidad puede analizarse respecto de sí misma, de su contrario y de las demás cosas. El objetivo es practicar el tipo de razonamiento que permite considerar cómo se relacionan los conceptos y las Formas.\n\nCordero conecta esta segunda parte con el problema de la primera. En la primera, la dificultad era cómo se relacionan las Formas con las cosas sensibles. En la segunda, el análisis se concentra en cómo las Formas se relacionan entre sí. Esta transición es decisiva: quizá las Formas no deban pensarse como entidades aisladas, sino como realidades capaces de entrar en relaciones de combinación y diferenciación.\n\nLa cuestión anticipa la investigación del *Sofista*, donde Platón estudia qué géneros pueden combinarse con cuáles y cómo es posible afirmar que una cosa es y no es en distintos sentidos. La idea de que las Formas pueden comunicarse entre sí permite evitar que cada una quede aislada en sí misma.\n\n## 17. Las hipótesis no son conclusiones doctrinales\n\nLos intérpretes no siempre coinciden en si la segunda parte contiene ocho o nueve hipótesis. Pero Cordero recalca un punto más importante que el recuento: ninguna de esas hipótesis debe convertirse automáticamente en una tesis definitiva de Platón.\n\nSon etapas de un ejercicio dialéctico. Se exploran posibilidades para descubrir qué consecuencias tiene cada una y cómo se relacionan los conceptos. La frase final del diálogo —*Parménides* 166c2— resume el movimiento complejo del análisis:\n\n> “Si lo uno existe o no, él mismo y todas las otras cosas existen y no existen respecto de sí mismas o respecto de todas las otras, parecen y no parecen.”\n\nLa conclusión no ofrece una respuesta simple a la pregunta “¿existe lo Uno?”. En cambio, muestra que las respuestas dependen de las relaciones consideradas: lo Uno respecto de sí mismo, respecto de las otras cosas y estas cosas respecto de lo Uno. La dialéctica obliga a pensar las conexiones, no a aislar una palabra o una hipótesis.\n\n## 18. El vínculo con el *Sofista*\n\nLa lectura de Cordero presenta el *Parménides* y el *Sofista* como momentos de una misma investigación:\n\n| *Parménides* | *Sofista* |\n|---|---|\n| Expone dificultades de la teoría de las Formas separadas | Reformula cómo pueden relacionarse las Formas |\n| Interroga la participación entre Formas y particulares | Investiga la combinación o comunicación entre géneros |\n| Plantea que la separación puede volver incognoscibles las Formas | Permite pensar relaciones inteligibles y diferencias |\n| Muestra el riesgo de tratar cada Forma como una entidad aislada | Presenta una ontología más dinámica de relaciones |\n\nEl *Sofista* no debe leerse, según Cordero, como un abandono de las Formas, sino como el intento de responder a los problemas que el *Parménides* expuso. El texto menciona, por ejemplo, la afirmación del *Sofista* 256e6:\n\n> “Hay mucho ser en lo que concierne a cada Forma, pero hay también una cantidad infinita de no-ser.”\n\nEsta fórmula anticipa una concepción en la que una Forma puede ser lo que es y, a la vez, no ser otras cosas. El no-ser no tiene que significar inexistencia absoluta; puede significar diferencia. Esa distinción permitirá explicar cómo las Formas se relacionan sin confundirse y cómo una cosa puede participar de distintas determinaciones.\n\n## 19. Conceptos fundamentales del texto\n\n| Concepto | Explicación |\n|---|---|\n| **Forma o Idea** | Realidad inteligible estable que, en la teoría platónica temprana, sirve de fundamento para reconocer qué son las cosas y para conocerlas. |\n| **Forma “en sí y por sí”** | Forma concebida como existente independientemente de los particulares sensibles. Esta separación es el centro de las objeciones de Parménides. |\n| **Participación (*méthexis*, *metalambáno*)** | Relación por la cual un particular es bello, grande o justo gracias a su vínculo con la Forma correspondiente. El diálogo cuestiona cómo debe entenderse esa relación. |\n| **Presencia (*parousía*)** | Una de las maneras propuestas para explicar que una Forma esté presente en las cosas particulares. La formulación no aclara completamente cómo sucede. |\n| **Aporía** | Dificultad filosófica en la que no se sabe cómo avanzar o cuál respuesta sostener. En el diálogo, Sócrates reconoce varias. |\n| **Sustancia** | En este contexto, una entidad como un ser humano, un dedo, una abeja o una cama, a diferencia de una propiedad como la Grandeza o la Belleza. La diferencia plantea el problema de si hay Formas de ambas clases. |\n| **Cualidad hipostasiada** | Una cualidad abstracta tratada como si fuera una entidad independiente. Es la interpretación crítica que Antístenes atribuye a las Formas. |\n| **Tercer hombre** | Regresión que aparece cuando se postula una nueva Forma para explicar la semejanza entre una Forma y los particulares que se le parecen. |\n| **Dialéctica** | Ejercicio de examinar hipótesis, sus contrarias y las relaciones entre conceptos, para comprender el problema en vez de aceptar una respuesta prematura. |\n| **Platón I / Platón II** | Nombres interpretativos de Cordero: el primer Platón sostiene la versión anterior de la teoría; el segundo la somete a examen y prepara su reformulación. |\n\n## 20. Síntesis final\n\nLa lectura de Cordero entiende el *Parménides* como una obra de autocrítica filosófica. Platón no presenta simplemente un ataque externo contra la teoría de las Formas; dramatiza las objeciones más difíciles que esa teoría debe afrontar. La escena del joven Sócrates y del anciano Parménides permite representar el paso de una confianza inicial a una revisión más madura.\n\nLas dificultades principales son interdependientes. Si las Formas existen separadas, hay que explicar cómo participan de ellas las cosas sensibles; si participan de ellas, hay que explicar si reciben la Forma entera o una parte; si se las entiende como modelos semejantes, surge una regresión; si se las convierte en pensamientos, se confunden el pensamiento y su objeto; y si permanecen completamente en otro ámbito, parecen quedar fuera de nuestro conocimiento.\n\nSin embargo, Platón no concluye que deban eliminarse las Formas. Sin alguna estabilidad común no habría pensamiento, definición ni conocimiento. La tarea consiste en conservar esa función y desarrollar una concepción más adecuada de las relaciones entre Formas y particulares, y entre las Formas mismas.\n\nPor eso el diálogo termina proponiendo un método: **ejercitarse dialécticamente**. El filósofo no debe quedarse con la primera hipótesis que parece coherente, sino explorar también su contraria, seguir las consecuencias y analizar las relaciones implicadas. En la interpretación de Cordero, esa gimnasia prepara el terreno para el *Sofista*, donde Platón reformulará el problema de la unidad, la diferencia y la comunicación entre las Formas.",
+      "created": "2026-10-13T02:52:52.805Z",
+      "updated": "2026-10-13T02:52:52.805Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "821dc66c-8bb0-45d7-b8f1-0e467d51e73d",
+      "type": "highlight",
+      "quote": "Cordero llama la atención sobre este marco narrativo porque vuelve dudosa la pretensión de que estemos ante una transcripción histórica fiel.",
+      "prefix": "ces, a través de varios intermediarios.\n",
+      "suffix": " La estructura se parece a un relato den",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:17:36.536Z",
+      "updated": "2026-10-14T01:17:36.536Z"
+    },
+    {
+      "id": "1b5b6f38-c796-4d01-92a9-7725844ed1d4",
+      "type": "highlight",
+      "quote": "Platón I y Platón II\nCordero propone una distinción interpretativa:\n\nPlatón I representa al Platón de los diálogos anteriores al Parménides, en especial al que sostuvo una teoría de Formas separadas como garantía de la realidad y del conocimiento.\nPlatón II representa al Platón que escribe el Parménides y examina críticamente esa teoría.",
+      "prefix": " y se prepara una versión más compleja.\n",
+      "suffix": "\n\nLos personajes del diálogo encarnan es",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:17:42.723Z",
+      "updated": "2026-10-14T01:17:42.723Z"
+    },
+    {
+      "id": "beeeda2c-2e0a-43d4-b723-1858c4d5cb5c",
+      "type": "highlight",
+      "quote": "Antes de que Parménides lo interrogue, Sócrates responde a la argumentación de Zenón. Zenón había sostenido que, si existiera la multiplicidad, las cosas podrían resultar semejantes y desemejantes, lo que parecería paradójico. Sócrates responde que no hay contradicción en que una misma cosa participe de Formas contrarias: las cosas particulares pueden ser semejantes en un aspecto y desemejantes en otro, o una y múltiples bajo distintas relaciones.",
+      "prefix": "unto de partida: la defensa de Sócrates\n",
+      "suffix": "\nPor ejemplo, Sócrates puede ser una sol",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:21:13.320Z",
+      "updated": "2026-10-14T01:21:13.320Z"
+    },
+    {
+      "id": "10ee161b-4fa6-44ed-84a9-a1ebf801a320",
+      "type": "highlight",
+      "quote": "Cordero señala que la palabra participación aparece de forma muy insistente en este pasaje. Esa insistencia anticipa el tema central de la crítica: la teoría de Sócrates depende de que podamos explicar cómo las cosas participan de las Formas, pero no está claro qué significa exactamente esa relación.",
+      "prefix": "orma de la Unidad se volviera múltiple.\n",
+      "suffix": "\n4. ¿De qué cosas hay Formas?\nLa primera",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:22:08.228Z",
+      "updated": "2026-10-14T01:22:08.228Z"
+    },
+    {
+      "id": "3498b338-0f5b-4f37-926e-8d07c348ca49",
+      "type": "highlight",
+      "quote": "Respecto del ser humano, el fuego y el agua, admite que a menudo se encuentra en una aporía, es decir, en una dificultad para decidir. Respecto del pelo, el barro y la basura, rechaza que tenga sentido postular una Forma para cada uno.",
+      "prefix": "es ya no puede responder con seguridad. ",
+      "suffix": "\n4.1. La distinción entre propiedades y ",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:23:12.214Z",
+      "updated": "2026-10-14T01:23:12.214Z"
+    },
+    {
+      "id": "51e68e83-156f-4dad-8f65-c6f1ee56a693",
+      "type": "highlight",
+      "quote": "El ejemplo es un dedo. Para reconocer que algo es un dedo, basta con verlo: la vista no nos muestra un dedo como si fuera, a la vez y en el mismo sentido, un no-dedo. En cambio, para decidir si un dedo es grande o pequeño, el alma debe investigar qué significa “grande” y qué significa “pequeño”. Un dedo puede parecer grande al lado de uno más pequeño y pequeño al lado de uno más grande. La percepción presenta una tensión que obliga al pensamiento a distinguir las determinaciones implicadas.",
+      "prefix": "cen admitir determinaciones contrarias.\n",
+      "suffix": "\nLa lectura de Cordero es que las Formas",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:24:12.312Z",
+      "updated": "2026-10-14T01:24:12.312Z"
+    },
+    {
+      "id": "47e12208-81b1-49d0-bbdb-87c90933d27f",
+      "type": "highlight",
+      "quote": "La lectura de Cordero es que las Formas aparecen de manera especialmente clara cuando se trata de propiedades, cualidades, atributos o estados que admiten contrarios. Lo Grande puede oponerse a lo Pequeño; lo Bello a lo Feo; lo Justo a lo Injusto. En cambio, una sustancia como un dedo, una abeja o una cama no parece tener un contrario del mismo tipo: no hay una Forma de “no-dedo” que sea el opuesto correspondiente al dedo.",
+      "prefix": "tinguir las determinaciones implicadas.\n",
+      "suffix": "\nPero aquí aparece una dificultad para l",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:24:28.201Z",
+      "updated": "2026-10-14T01:24:28.201Z"
+    },
+    {
+      "id": "967b02ef-e745-4045-ad12-ecc36562ee42",
+      "type": "highlight",
+      "quote": "Cordero concluye que el Parménides dramatiza un problema que la teoría anterior no había resuelto. La distinción entre Formas de cualidades y Formas de sustancias no está clara ni se aplica de manera coherente a todos los ejemplos.",
+      "prefix": "ancias, ¿cómo se explican esos pasajes?\n",
+      "suffix": "\n4.2. El problema de la universalidad de",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:25:31.725Z",
+      "updated": "2026-10-14T01:25:31.725Z"
+    },
+    {
+      "id": "66f4505a-cca6-44a2-866b-de0935d030cc",
+      "type": "highlight",
+      "quote": "Sócrates confiesa haber considerado la posibilidad de que hubiera Formas de todo, pero que luego retrocedió por temor a caer en el absurdo.",
+      "prefix": "as, entonces su alcance queda limitado.\n",
+      "suffix": " En Parménides 130d3 dice:\n\n“Primero me ",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:26:15.649Z",
+      "updated": "2026-10-14T01:26:15.649Z"
+    },
+    {
+      "id": "4df1d9bc-0d1e-4563-bfde-a1f8b41b74ea",
+      "type": "highlight",
+      "quote": "La imagen del “refugio” representa una retirada hacia los casos menos problemáticos: las Formas de lo Bello, lo Justo, lo Bueno y otras cualidades o valores. Sócrates no niega la teoría; evita extenderla a todas las entidades porque no sabe cómo defender esa extensión.",
+      "prefix": "re ellas que concentro mis esfuerzos.”\n\n",
+      "suffix": "\nParménides interpreta esa cautela como ",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:26:42.224Z",
+      "updated": "2026-10-14T01:26:42.224Z"
+    },
+    {
+      "id": "7561d8f4-a077-4726-8cf5-aacee88f9f65",
+      "type": "highlight",
+      "quote": " En el plano de la lectura de Cordero, Platón muestra que una teoría filosófica no puede limitarse a conservar los casos que parecen intuitivamente aceptables: debe atreverse a examinar también los casos incómodos.",
+      "prefix": "onable o ridículo para la opinión común.",
+      "suffix": "\n5. Antístenes: una crítica contemporáne",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:27:39.046Z",
+      "updated": "2026-10-14T01:27:39.046Z"
+    },
+    {
+      "id": "471aa98a-db73-4371-b0f2-ee82e9f730db",
+      "type": "highlight",
+      "quote": "Según la reconstrucción de Cordero, Antístenes no aceptaba conceptos generales ni esencias separadas. Lo que existe son individuos concretos, cada uno ya dotado de determinadas propiedades. A ese individuo “ya cualificado” lo llama tò poión, “lo calificado”.",
+      "prefix": " Lo individual como algo ya cualificado\n",
+      "suffix": "\nPor ejemplo, no existiría primero una c",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:28:51.239Z",
+      "updated": "2026-10-14T01:28:51.239Z"
+    },
+    {
+      "id": "1cf950a8-fe23-44d3-9af9-dcc4b24ef531",
+      "type": "highlight",
+      "quote": "Desde esta perspectiva, Antístenes interpreta las Formas como cualidades hipostasiadas. “Hipostasiar” significa tratar una cualidad abstracta como si fuera una cosa independiente. Para Antístenes, la Justicia o la Belleza no existen como entidades separadas; son generalizaciones que abstraemos de individuos y acciones concretos.",
+      "prefix": " Formas como “cualidades hipostasiadas”\n",
+      "suffix": "\nUn testimonio conservado por Amonio atr",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:31:53.949Z",
+      "updated": "2026-10-14T01:31:53.949Z"
+    },
+    {
+      "id": "ed685bc3-45c4-4977-a38a-8bfa1b975594",
+      "type": "highlight",
+      "quote": "Un testimonio conservado por Amonio atribuye a Antístenes la idea de que los géneros y las Formas son “nociones desnudas”, sin existencia propia.",
+      "prefix": "mos de individuos y acciones concretos.\n",
+      "suffix": " Si todo conocimiento comienza y termina",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:32:06.291Z",
+      "updated": "2026-10-14T01:32:06.291Z"
+    },
+    {
+      "id": "9f937156-4ffe-400f-80df-f11ce4fda76c",
+      "type": "highlight",
+      "quote": "Esta crítica ayuda a formular el problema platónico: si la Forma está completamente separada de las cosas, ¿cómo puede estar presente en ellas y hacerlas lo que son? Antístenes niega que haya tal entidad aparte; Platón debe explicar de qué manera una realidad universal puede relacionarse con múltiples individuos sin dejar de ser una.",
+      "prefix": "onal a entidades universales separadas.\n",
+      "suffix": "\n5.3. La hipótesis de las “cualidades en",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:32:29.078Z",
+      "updated": "2026-10-14T01:32:29.078Z"
+    },
+    {
+      "id": "33d27310-d7cb-485c-99ef-5ede4fb3a280",
+      "type": "highlight",
+      "quote": "Cordero relaciona esta idea con el término griego poiótes, “cualidad”, que aparece en el Teeteto 182a. Allí Sócrates comenta que el término resulta extraño porque se usa para hablar de la cualidad en general, mientras se venían tratando casos concretos de cosas cualificadas. Cordero interpreta que la noción permite distinguir entre el individuo cualificado y la cualidad misma.",
+      "prefix": "cidad”; la del caballo, la “Equinidad”.\n",
+      "suffix": "\nLa solución sería útil para explicar la",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:40:18.626Z",
+      "updated": "2026-10-14T01:40:18.626Z"
+    },
+    {
+      "id": "3a95c10b-dd4a-4dea-84e1-cebce3928dd7",
+      "type": "highlight",
+      "quote": "Varios comentaristas antiguos transmiten una anécdota en la que Antístenes dice que ve el caballo, pero no ve la Equinidad. La respuesta atribuida a Platón es que Antístenes carece de los ojos necesarios para contemplarla: no los ojos sensibles, sino la capacidad intelectual para captar la Forma.",
+      "prefix": " “Veo el caballo, pero no la Equinidad”\n",
+      "suffix": "\nLa anécdota aparece, con variantes, en ",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:41:18.999Z",
+      "updated": "2026-10-14T01:41:18.999Z"
+    },
+    {
+      "id": "beac1a76-5d57-4a92-8502-7cc114ff370d",
+      "type": "highlight",
+      "quote": "La propuesta de Cordero es que Platón pudo haber explorado oralmente este tipo de lenguaje para sostener la universalidad de las Formas, pero que en el Sofista habría encontrado una explicación más adecuada y menos dependiente de esos neologismos.",
+      "prefix": "rsario juzgaba innecesarias o absurdas.\n",
+      "suffix": "\n6. La participación: el núcleo del prob",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:42:16.157Z",
+      "updated": "2026-10-14T01:42:16.157Z"
+    },
+    {
+      "id": "7f059bb5-64cf-4a4c-996e-d9579cb09578",
+      "type": "highlight",
+      "quote": "La realidad de los particulares sensibles. Aunque las cosas sensibles cambian, nacen y desaparecen, tienen cierta realidad porque participan de Formas estables.\nLa posibilidad de un conocimiento firme. Si todo fuera cambiante, no habría objetos estables para el conocimiento ni criterios objetivos para la conducta.",
+      "prefix": "la las Formas para explicar dos cosas:\n\n",
+      "suffix": "\n\nLa teoría supone una relación entre do",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:42:32.829Z",
+      "updated": "2026-10-14T01:42:32.829Z"
+    },
+    {
+      "id": "8893231b-1a85-4c23-a57e-4ec3f3dccf03",
+      "type": "highlight",
+      "quote": "Pero precisamente ahí aparece el problema: si los dos ámbitos están separados, ¿cómo puede una Forma explicar algo sensible? La separación parece necesaria para preservar la estabilidad de las Formas, pero la participación parece necesaria para que las Formas cumplan su función explicativa.",
+      "prefix": "o inteligible, donde están las Formas.\n\n",
+      "suffix": "\nCordero resume la tensión así: la separ",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:42:59.133Z",
+      "updated": "2026-10-14T01:42:59.133Z"
+    },
+    {
+      "id": "32a431c0-5a02-4447-ab61-44c9e5a4b2df",
+      "type": "highlight",
+      "quote": "Parménides lleva la objeción a una consecuencia paradójica: si una cosa es grande porque recibe una parte pequeña de la Forma de la Grandeza, parecería ser grande gracias a algo pequeño. Algo similar ocurre con la Forma de lo Pequeño: cada parte sería menor que el todo, de manera que el todo resultaría mayor que sus propias partes. El razonamiento muestra que las analogías espaciales no explican adecuadamente una relación que debería ser ontológica y no física.",
+      "prefix": "no sería una realidad única y separada.\n",
+      "suffix": "\n7.3. Lo que revela la imagen del velo\nC",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:45:09.998Z",
+      "updated": "2026-10-14T01:45:09.998Z"
+    },
+    {
+      "id": "2b762903-12f3-4fa4-a050-6b7a1f3dd70c",
+      "type": "highlight",
+      "quote": "La Forma empieza a parecer un “superente”: una cosa extremadamente estable, sólida y separada, pero todavía tratada como si fuera una entidad concreta, comparable a una especie de objeto. Esa descripción conduce a dificultades: si la Forma tiene partes, deja de ser indivisible; si está entera en cada particular, parece multiplicarse; si está en otro lugar, no se entiende cómo influye en las cosas.",
+      "prefix": "o que se extiende sobre los individuos.\n",
+      "suffix": "\n8. La Forma como pensamiento\nPara escap",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:46:16.663Z",
+      "updated": "2026-10-14T01:46:16.663Z"
+    },
+    {
+      "id": "2cbc72a2-24d0-4a8b-b2c5-9241c8d57ca8",
+      "type": "highlight",
+      "quote": "Por eso Sócrates acaba reconociendo que la solución no parece razonable. La dificultad fundamental persiste: hay que explicar cómo una Forma única puede estar relacionada con muchos particulares sin convertirse ella misma en una cosa dividida, multiplicada o mental.",
+      "prefix": "a traslada a otra relación inexplicada.\n",
+      "suffix": "\n9. Las Formas como modelos y el argumen",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:46:57.321Z",
+      "updated": "2026-10-14T01:46:57.321Z"
+    },
+    {
+      "id": "e1d9ea3d-4cd8-49c6-ae67-0df8bb01b78c",
+      "type": "highlight",
+      "quote": "Después de examinar las propuestas, Parménides formula el diagnóstico: la dificultad surge cuando se define cada Forma como algo que existe en sí y por sí, separado de las cosas particulares.\nEn Parménides 133a8 pregunta:\n\n“¿Ahora ves, Sócrates, qué tipo de dificultad encuentra quien define a las Formas como siendo en sí y por sí?”",
+      "prefix": "ides: el problema está en la separación\n",
+      "suffix": "\n\nSegún Cordero, esta frase es la expres",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:48:08.745Z",
+      "updated": "2026-10-14T01:48:08.745Z"
+    },
+    {
+      "id": "32f8ba74-d12c-4f06-aa97-5334a7953638",
+      "type": "highlight",
+      "quote": "La tensión puede resumirse así:\n\nSi la Forma no se distingue de los particulares, pierde la estabilidad y universalidad que debía explicar.\nSi la Forma queda absolutamente separada, resulta difícil comprender cómo se relaciona con ellos.\nSi se la presenta como algo que está entero en cada cosa, parece multiplicarse.\nSi se la divide entre las cosas, deja de ser una.\nSi se la convierte en pensamiento, se confunde el acto de pensar con el objeto pensado.\nSi se la entiende como modelo semejante, surge una regresión infinita.",
+      "prefix": "licar la naturaleza de esos individuos.\n",
+      "suffix": "\n\nLa cuestión no es solo qué tipo de ent",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:48:53.678Z",
+      "updated": "2026-10-14T01:48:53.678Z"
+    },
+    {
+      "id": "eacb21b6-7692-4800-8a32-e0ea28d00d77",
+      "type": "highlight",
+      "quote": "Según Cordero, esta frase es la expresión más clara de la autocrítica platónica. La dificultad no consiste simplemente en admitir que hay Formas; consiste en sostener que existen como entidades separadas de los individuos y, al mismo tiempo, deben explicar la naturaleza de esos individuos.\n",
+      "prefix": "as Formas como siendo en sí y por sí?”\n\n",
+      "suffix": "La tensión puede resumirse así:\n\nSi la F",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:49:16.628Z",
+      "updated": "2026-10-14T01:49:16.628Z"
+    },
+    {
+      "id": "19c58b8e-70e1-4df0-9a01-9eac38300afb",
+      "type": "highlight",
+      "quote": "En Parménides 134b11–14 se afirma que no conocemos las Formas y que, por tanto, lo Bello en sí, lo Bueno en sí y las demás Formas serían incognoscibles para los seres humanos.",
+      "prefix": "tes acepta con temor esta consecuencia. ",
+      "suffix": "\nLa consecuencia amenaza el proyecto ent",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:50:54.985Z",
+      "updated": "2026-10-14T01:50:54.985Z"
+    },
+    {
+      "id": "ae1a52ca-311a-4faf-a8d2-c2306d06277a",
+      "type": "highlight",
+      "quote": "La consecuencia amenaza el proyecto entero de Platón. Las Formas se habían postulado para fundamentar el conocimiento; pero si están demasiado separadas, no pueden ser conocidas por quienes necesitan conocerlas.",
+      "prefix": " incognoscibles para los seres humanos.\n",
+      "suffix": "\nCordero vincula esta crítica con un pro",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:50:58.160Z",
+      "updated": "2026-10-14T01:50:58.160Z"
+    },
+    {
+      "id": "38327821-32f6-40f4-a52b-a617af1e8047",
+      "type": "highlight",
+      "quote": "Cordero vincula esta crítica con un problema ya sugerido por la República: la Forma del Bien tiene una función fundamental en el orden inteligible, pero las relaciones entre las Formas no parecen depender de nuestro mundo sensible. La dificultad es que un mundo inteligible completamente autónomo puede terminar siendo inaccesible para nosotros.",
+      "prefix": "cidas por quienes necesitan conocerlas.\n",
+      "suffix": "\n12. La conclusión provisional de la pri",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:51:13.468Z",
+      "updated": "2026-10-14T01:51:13.468Z"
+    },
+    {
+      "id": "0656c43b-2e60-491c-9c27-7132dd369d1b",
+      "type": "highlight",
+      "quote": "Cordero interpreta esta conclusión como un anticipo del Sofista. El Extranjero de Elea, protagonista de ese diálogo, cumpliría la función de ese pensador preparado: examinaría las dificultades de la teoría y permitiría reformularla. Según Cordero, cuando Platón escribe el Parménides, ya tendría en preparación, al menos en esquema, la respuesta que desarrollará en el Sofista.",
+      "prefix": "as dificultades con suficiente cuidado.\n",
+      "suffix": "\n13. La autocrítica no implica abandonar",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:51:58.367Z",
+      "updated": "2026-10-14T01:51:58.367Z"
+    },
+    {
+      "id": "ae105347-3ec0-4689-8431-79626f1f6851",
+      "type": "highlight",
+      "quote": "En Parménides 135b7–c1 aparece esta idea: si no se reconoce una Forma que sea siempre la misma para cada cosa, no se sabrá hacia dónde dirigir el pensamiento y se perderá la posibilidad de la dialéctica.",
+      "prefix": "e el cual pensar, definir o argumentar.\n",
+      "suffix": "\nLa posición que queda es doble:\n\nLas Fo",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:52:28.184Z",
+      "updated": "2026-10-14T01:52:28.184Z"
+    },
+    {
+      "id": "28ec5ced-be91-4eea-927f-2c94718ca327",
+      "type": "highlight",
+      "quote": "En Parménides 135c6, Parménides le aconseja:\n\n“Antes de ejercitarte te pusiste a definir lo Bello, lo Justo, lo Bueno y cada una de las Formas. […] Es bello y divino el impulso que te lleva a razonar, pero, mientras eres joven, ejercítate mediante eso que se dice que no tiene valor y que la mayoría llama charlatanería. Si no lo haces, la verdad se te escapará.”",
+      "prefix": "temente para defender sus afirmaciones.\n",
+      "suffix": "\n\nLa “charlatanería” alude a ejercicios ",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:53:07.721Z",
+      "updated": "2026-10-14T01:53:07.721Z"
+    },
+    {
+      "id": "5f361877-2401-418c-b833-f458e3fb066f",
+      "type": "highlight",
+      "quote": "La gimnasia dialéctica consiste en suspender provisionalmente la adhesión a una hipótesis y probar distintas posibilidades.",
+      "prefix": "do con igual rigor el camino contrario. ",
+      "suffix": "\nEsto no significa que todas las hipótes",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:54:16.674Z",
+      "updated": "2026-10-14T01:54:16.674Z"
+    },
+    {
+      "id": "92ea8249-6f0f-4a9c-adde-2af36a6d5597",
+      "type": "highlight",
+      "quote": "Cordero conecta esta segunda parte con el problema de la primera. En la primera, la dificultad era cómo se relacionan las Formas con las cosas sensibles. En la segunda, el análisis se concentra en cómo las Formas se relacionan entre sí. Esta transición es decisiva: quizá las Formas no deban pensarse como entidades aisladas, sino como realidades capaces de entrar en relaciones de combinación y diferenciación.",
+      "prefix": " relacionan los conceptos y las Formas.\n",
+      "suffix": "\nLa cuestión anticipa la investigación d",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:55:06.115Z",
+      "updated": "2026-10-14T01:55:06.115Z"
+    },
+    {
+      "id": "59f8a49b-1ea8-411c-8ee6-4e4057c1954a",
+      "type": "highlight",
+      "quote": "La cuestión anticipa la investigación del Sofista, donde Platón estudia qué géneros pueden combinarse con cuáles y cómo es posible afirmar que una cosa es y no es en distintos sentidos. La idea de que las Formas pueden comunicarse entre sí permite evitar que cada una quede aislada en sí misma.",
+      "prefix": "ciones de combinación y diferenciación.\n",
+      "suffix": "\n17. Las hipótesis no son conclusiones d",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:55:27.327Z",
+      "updated": "2026-10-14T01:55:27.327Z"
+    },
+    {
+      "id": "930497f0-d160-4b66-8b6e-e572c45985e4",
+      "type": "highlight",
+      "quote": "“Si lo uno existe o no, él mismo y todas las otras cosas existen y no existen respecto de sí mismas o respecto de todas las otras, parecen y no parecen.”",
+      "prefix": "e el movimiento complejo del análisis:\n\n",
+      "suffix": "\n\nLa conclusión no ofrece una respuesta ",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:55:51.988Z",
+      "updated": "2026-10-14T01:55:51.988Z"
+    },
+    {
+      "id": "b2faed22-7669-4f11-8706-fda17626bc49",
+      "type": "highlight",
+      "quote": "El Sofista no debe leerse, según Cordero, como un abandono de las Formas, sino como el intento de responder a los problemas que el Parménides expuso. El texto menciona, por ejemplo, la afirmación del Sofista 256e6:\n\n“Hay mucho ser en lo que concierne a cada Forma, pero hay también una cantidad infinita de no-ser.”",
+      "prefix": " ontología más dinámica de relaciones\n\n\n",
+      "suffix": "\n\nEsta fórmula anticipa una concepción e",
+      "parent_id": "c6f86d22-c823-421a-b895-dea17541fb3c",
+      "created": "2026-10-14T01:57:03.668Z",
+      "updated": "2026-10-14T01:57:03.668Z"
+    }
+  ]
+}

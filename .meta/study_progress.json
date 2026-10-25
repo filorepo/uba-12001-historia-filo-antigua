@@ -277,7 +277,7 @@
       ],
       "focus": "Super Guía · 1 — Presentación del curso y del tema especial: conocimiento y opinión en la filosofía griega",
       "topic": "Presentación del curso y del tema especial: conocimiento y opinión en la filosofía griega",
-      "source_basis": "resumenes/los_maestros_de_la_verdad_en_la_grecia_arcaica/18_35_y_142_146.md · bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md · bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md",
+      "source_basis": "resumenes/los_maestros_de_la_verdad_en_la_grecia_arcaica/18_35_y_142_146.md · bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md · bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md",
       "question": "Reconstruya el argumento central por el que Platón, en textos tempranos y en diálogos de madurez, critica la autoridad poética de Homero y Hesíodo como “maestros de verdad”. Indique al menos dos consecuencias prácticas de esa crítica para la education de la polis.",
       "expected_points": [
         "Cubrir el alcance indicado: Poetas tradicionales como maestros de verdad; crítica platónica; consecuencias educativas",
@@ -429,7 +429,7 @@
       ],
       "focus": "Super Guía · a — El problema de las fuentes para el estudio de la filosofía presocrática",
       "topic": "El problema de las fuentes para el estudio de la filosofía presocrática",
-      "source_basis": "bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md · bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md · cursada/teorico/2026-08-10/teorico_fuentes_y_heraclito_completo.txt",
+      "source_basis": "bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md · bibliografia/teorico-practico/FICHA_fuentes_2c_2026.md · cursada/teorico/2026-08-10/teorico_fuentes_y_heraclito_completo.txt",
       "question": "Examine críticamente el sistema de numeración y agrupamiento de fragmentos introducido por Diels-Kranz (DK). ¿Qué ventajas ofrece para el trabajo histórico y qué riesgos interpretativos genera (p. ej. anacronismo, sobreorganización)? Fundamente su análisis con ejemplos hipotéticos de consecuencias erróneas.",
       "expected_points": [
         "Cubrir el alcance indicado: Edición Diels-Kranz; sistemática de numeración",
@@ -477,7 +477,7 @@
       ],
       "focus": "Super Guía · a — El problema de las fuentes para el estudio de la filosofía presocrática",
       "topic": "El problema de las fuentes para el estudio de la filosofía presocrática",
-      "source_basis": "bibliografia/teorico/externos/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.md · bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md · resumenes/canto_sperber_y_brisson/787_a_805.md",
+      "source_basis": "bibliografia/teorico/externos/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.md · bibliografia/teorico-practico/FICHA_fuentes_2c_2026.md · resumenes/canto_sperber_y_brisson/787_a_805.md",
       "question": "Delinee las principales dificultades para atribuir autenticidad a un fragmento presocrático —por ejemplo, interpolaciones, atribuciones erróneas o confusión de autores— y proponga una metodología filológica-pragmática para evaluar la probabilidad de autenticidad de un fragmento dado.",
       "expected_points": [
         "Cubrir el alcance indicado: Autenticidad de fragmentos; metodología filológica",
@@ -578,7 +578,7 @@
       ],
       "focus": "Super Guía · 1 — Presentación del curso y del tema especial: conocimiento y opinión en la filosofía griega",
       "topic": "Presentación del curso y del tema especial: conocimiento y opinión en la filosofía griega",
-      "source_basis": "resumenes/los_maestros_de_la_verdad_en_la_grecia_arcaica/18_35_y_142_146.md · bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md · bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md",
+      "source_basis": "resumenes/los_maestros_de_la_verdad_en_la_grecia_arcaica/18_35_y_142_146.md · bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md · bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md",
       "question": "Reconstruya el argumento central por el que Platón, en textos tempranos y en diálogos de madurez, critica la autoridad poética de Homero y Hesíodo como “maestros de verdad”. Indique al menos dos consecuencias prácticas de esa crítica para la education de la polis.",
       "expected_points": [
         "Cubrir el alcance indicado: Poetas tradicionales como maestros de verdad; crítica platónica; consecuencias educativas",
@@ -731,7 +731,7 @@
       "evidence": [
         {
           "id": "AUDIO",
-          "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "path": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
           "line": 1,
           "role": "fragmento del audio cacheado",
           "sha256": "1ad0c9f1c35a9467e78436b22c4937c80d278052cdd4d3af2afd42fb18ef1a7b",
@@ -739,15 +739,15 @@
         },
         {
           "id": "S1",
-          "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "path": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
           "line": 71,
-          "excerpt": " tal como se puede ver también en la obra de Platón. Como veremos, la apelación a elementos míticos puede obedecer a diferentes razones. Cordero (2005) entiende que se trata de un propósito didáctico, en tanto se ancla en mitos conocidos para los lectores u oyentes, si bien Parménides les agrega cuestiones novedosas y hace que personajes míticos desempeñen funciones que, como decíamos, no son narrativas sino argumentativas. Puede tratarse también, como tendremos ocasión de ver\n\n---\n\n<sup>1</sup> Ya han visto qué significan estas abreviaturas: DK, así como el significado de las letras A, B y C. Es una convención importante que tienen que conocer y usar.\n\n\n\n<p class=\"ocr-page\" style=\"text-align:right\"><strong style=\"color:#0072bb\">5</strong></p>\n\n\n\nun poco más adelante, de una estrategia de legitimación de su discurso, o incluso de un recurso metatéórico para emitir juicio sobre el conocimiento humano. Necesitamos adentrarnos un poco en la lectura del Poema antes de poder decir algo más sobre estas cuestiones.\n\n![](.assets/ficha_de_clase_parmenides_1_20_08_26/_page_4_Picture_11.jpeg)\n\natendemos a la unanimidad de los testimonios que ubican a esa ciudad como su lugar de nacimiento.\n\nExiste una cuestión que complica la datación de nuestro filósofo eleata. Parménides es el protagonista de un diálogo platónico que lleva su nombre, en el cual discute con un joven Sócrates sobre algunas dificultades de la teoría de las ideas. De acuerdo con algunos cálculos estimados, esa cronología ubicaría el nacimiento de Parménides unos treinta años después que la que acabamos de mencionar. Sin embargo, en tanto Parménides en ese diálogo sostiene la teoría de las ideas de Platón con rasgos propios de la versión tardía de esta teoría, no se suele tomar como histórica esta cronología y la mayoría de los intérpretes se inclina por la de Diógenes Laercio. Aceptada la cronología de Diógenes Laercio, sería contemporáneo de Heráclito.\n\nComo dijimos, era oriundo de la ciudad de Elea, una colonia focense (es decir, de origen jónico) establecida en la costa occidental de la Magna Grecia, en el actual territorio de Italia. Según Heródoto, los focenses se apoderaron de una ciudad llamada Hyele, sobre la cual fundaron Elea. Los latinos la conocieron como Velia, y actualmente, Ascea, donde se puede visitar un sitio arqueológico con ruinas antiguas y medievales.\n\n### Estructura del poema\n\nNo está de más recordar que el orden que tenemos de los fragmentos de los presocráticos obedece a las decisiones de Diels y Kranz en base a estudios anteriores y a conclusiones propias. Por lo tanto, cuan",
+          "excerpt": " tal como se puede ver también en la obra de Platón. Como veremos, la apelación a elementos míticos puede obedecer a diferentes razones. Cordero (2005) entiende que se trata de un propósito didáctico, en tanto se ancla en mitos conocidos para los lectores u oyentes, si bien Parménides les agrega cuestiones novedosas y hace que personajes míticos desempeñen funciones que, como decíamos, no son narrativas sino argumentativas. Puede tratarse también, como tendremos ocasión de ver\n\n---\n\n<sup>1</sup> Ya han visto qué significan estas abreviaturas: DK, así como el significado de las letras A, B y C. Es una convención importante que tienen que conocer y usar.\n\n\n\n<p class=\"ocr-page\" style=\"text-align:right\"><strong style=\"color:#0072bb\">5</strong></p>\n\n\n\nun poco más adelante, de una estrategia de legitimación de su discurso, o incluso de un recurso metatéórico para emitir juicio sobre el conocimiento humano. Necesitamos adentrarnos un poco en la lectura del Poema antes de poder decir algo más sobre estas cuestiones.\n\n![](.assets/FICHA_parmenides_1_20_08_26/_page_4_Picture_11.jpeg)\n\natendemos a la unanimidad de los testimonios que ubican a esa ciudad como su lugar de nacimiento.\n\nExiste una cuestión que complica la datación de nuestro filósofo eleata. Parménides es el protagonista de un diálogo platónico que lleva su nombre, en el cual discute con un joven Sócrates sobre algunas dificultades de la teoría de las ideas. De acuerdo con algunos cálculos estimados, esa cronología ubicaría el nacimiento de Parménides unos treinta años después que la que acabamos de mencionar. Sin embargo, en tanto Parménides en ese diálogo sostiene la teoría de las ideas de Platón con rasgos propios de la versión tardía de esta teoría, no se suele tomar como histórica esta cronología y la mayoría de los intérpretes se inclina por la de Diógenes Laercio. Aceptada la cronología de Diógenes Laercio, sería contemporáneo de Heráclito.\n\nComo dijimos, era oriundo de la ciudad de Elea, una colonia focense (es decir, de origen jónico) establecida en la costa occidental de la Magna Grecia, en el actual territorio de Italia. Según Heródoto, los focenses se apoderaron de una ciudad llamada Hyele, sobre la cual fundaron Elea. Los latinos la conocieron como Velia, y actualmente, Ascea, donde se puede visitar un sitio arqueológico con ruinas antiguas y medievales.\n\n### Estructura del poema\n\nNo está de más recordar que el orden que tenemos de los fragmentos de los presocráticos obedece a las decisiones de Diels y Kranz en base a estudios anteriores y a conclusiones propias. Por lo tanto, cuan",
           "sha256": "d9f78ee94017c3be741bf88df9ad128a7f53c5d7c3238a7b4e3dfe1c42e76637",
           "role": "bibliografia"
         },
         {
           "id": "S2",
-          "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "path": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
           "line": 45,
           "excerpt": "pregunta histórica que estamos tratando de responder.\n\n## **Introducción a la figura de Parménides**\n\nCuando Barnes, en el libro que mencionamos antes, aborda el tratamiento de Parménides de Elea compara su posición entre los físicos con la serpiente en el jardín del Edén, marcando, igual que Detienne, una ruptura con el resto de los físicos. Nietzsche da cuenta también de esto cuando afirma:\n\nHubo un día en que Parménides tuvo una idea singular que parece haber dejado sin valor a todas sus anteriores combinaciones. (*La filosofía trágica de los griegos*)\n\nVamos a retomar algunas cuestiones que vieron en la Clase de periodización y ampliar algunos puntos que nos interesan para la comprensión de la figura de Parménides.\n\nParménides formó parte de lo que hoy en día se conoce como grupo de los itálicos, y que en su momento estaba formado por una serie de filósofos que se sitúan geográficamente en la Magna Grecia, colonias griegas ubicadas en el actual territorio italiano. El otro grupo, el de los milesios, estaba ubicado en Jonia, en Asia Menor. Más allá de esta diferencia geográfica, milesios e itálicos se diferenciaron por tener intereses distintos. Tenían, por cierto, un suelo común: todos ellos pertenecen a una etapa que podríamos denominar de transición entre el mito y el *lógos*, es decir entre las estructuras explicativas narrativas y aquellas que ofrecen argumentos, es decir un encadenamiento entre premisas y conclusión, que sigue un cierto orden que podríamos denominar “lógico”, si tomamos el término en sentido amplio y no técnico, porque ni la lógica se había inventado todavía ni los argumentos que ofrecen son, en general, deductivos.\n\nEl interés de los milesios parece haber estado centrado en la búsqueda de un principio (*arché*) de la naturaleza (*phýsis*) que funcione como un fundamento último de todo el cosmos, y que permita, precisamente, que el todo conforme un cosmos, es decir, un universo ordenado. La elección que Tales realiza por el agua, Anaxímenes por el aire y Anaximandro por una suerte de principio indeterminado, el *ápeiron*, que no es ninguno de los cuatro elementos de la física antigua (aire, agua, fuego y tierra), fue interpretado, en *Metafísica* I, por Aristóteles, en términos de una causalidad material. La noción de materia es aristotélica y tiene una historia fascinante que llega hasta nuestros días. Sin embargo, esa terminología aristotélica no parece cuadrar bien del todo con lo que encontramos en los textos, ya que el fundamento de la elección de los milesios parece haber estado en el carácter dinámico de los principios el",
           "sha256": "d9f78ee94017c3be741bf88df9ad128a7f53c5d7c3238a7b4e3dfe1c42e76637",
@@ -763,7 +763,7 @@
         },
         {
           "id": "S4",
-          "path": "bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md",
+          "path": "bibliografia/teorico-practico/FICHA_heraclito_ii.md",
           "line": 221,
           "excerpt": "eaparece en el fragmento 94, asociada a la idea de medida (*métron*):\n\n## DK 22B94\n\nEl sol no transgredirá sus medidas (*métra*), si no, las Erinias, ayudantes de Díke, lo pondrán en descubierto.\n\nAquí Heráclito describe las consecuencias de una hipotética transgresión del orden, una extralimitación por parte del sol, que destruiría el ordenamiento natural y sería sancionado por Dike, la Justicia, en este caso a través de sus auxiliares, las Erinias, que representan la venganza contra la transgresión moral. La mención de Díke indica que no se trata de una venganza ciega. Díke es una personificación de la justicia cósmica que en este caso asegura la regularidad del ciclo de los días y las noches. En este punto Heráclito es fiel al pensamiento presocrático, que introduce el concepto de Dike cósmica, ampliando el alcance de la diosa Justicia, que Hesíodo limitaba al mundo humano. Esta ampliación es parte de la tendencia presocrática a dar cuenta del mundo natural mediante conceptos tomados del mundo humano. La función de medida está ligada, entonces, a la función punitiva propia de Dike, solo que Heráclito, si nos fijamos bien, no estaría aludiendo a infracciones que se produzcan realmente. Más bien excluye la posibilidad de tales excesos señalando que ello acarrearía la consiguiente represión y punición de las Erinias. O sea, cualquier tentativa de violación de las leyes de la naturaleza sería anulada por la necesidad inquebrantable del orden natural. Acortar la vida del opuesto constituiría una afrenta, siendo que deben equilibrarse y, en el caso de los opuestos día-noche, alternarse regularmente, siguiendo estas \"medidas\" custodiadas por Dike y sus ministras, que personificarían la necesidad inviolable de la ley natural.\n\nEn consonancia con esta importancia de la medida, el fragmento 43 invita a combatir la desmesura (*hýbris*):\n\n#### DK 22B43\n\nLa desmesura debe ser apagada más que un incendio.\n\n\n\n<p class=\"ocr-page\" style=\"text-align:right\"><strong style=\"color:#0072bb\">10</strong></p>\n\n\n\nEsta mención del incendio como imagen de esta desmesura que hay que combatir, nos lleva a la imagen del fuego.\n\n## **Los fragmentos sobre el fuego**\n\nCuando vieron la periodización de la filosofía antigua se mencionó la búsqueda del principio, la *arkhé*, de los filósofos milesios: Tales de Mileto lo había identificado con el agua, Anaxímenes con el aire, Anaximandro con lo ilimitado. Como dijimos al inicio de la clase pasada, Aristóteles sostiene que Heráclito habría hecho lo propio con el fuego, pero no todos están de acuerdo con esta interpretación.\n\nSiguiendo a Ari",
           "sha256": "e9f29bdd582b39289642c04e88589b90dd1d0beb00bd53c78849ad95cd0c6e52",
@@ -808,14 +808,14 @@
       "complexity": 3,
       "complexity_label": "Nivel parcial",
       "program_path": "administracion/programa/programa_2026.pdf",
-      "source_path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+      "source_path": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
       "example_exam_paths": [
         "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
         "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
       ],
       "focus": "Recuperación del fragmento escuchado",
       "topic": "Naturaleza y periodización de los escritos platónicos",
-      "source_basis": "AUDIO: bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md (fragmento audio línea 1 y pasajes sobre la distinción entre discurso verdadero y verosímil)",
+      "source_basis": "AUDIO: bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md (fragmento audio línea 1 y pasajes sobre la distinción entre discurso verdadero y verosímil)",
       "question": "Escuchado el fragmento provisto, reconstruya con sus propias palabras la distinción central que, según el texto, Parménides establece entre los dos discursos que ofrece en su Poema (indique sus caracteres y estatus epistemológico). Luego, decida brevemente si el fragmento presenta a Parménides como una continuación o como una innovación radical respecto de los filósofos milesios; fundamente su decisión con una razón tomada del audio.",
       "expected_points": [
         "Definición clara de las dos modalidades discursivas: (i) lógos acerca del ser calificado de “verdadero” y “persuasivo” y (ii) discurso físico acerca de la naturaleza calificado de “verosímil” o “probable”.",
@@ -840,7 +840,7 @@
       "evidence": [
         {
           "id": "AUDIO",
-          "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "path": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
           "line": 1,
           "role": "fragmento del audio cacheado",
           "sha256": "4f8b37eb87eaed376cd8bd583cc4abe34e43eefef3b90b09d489aa4dbf82516d",
@@ -867,7 +867,7 @@
         "id": "9df0ff19-06de-45c7-bf5d-dcf546a1144d",
         "start": 35,
         "end": 37,
-        "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+        "path": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
         "sha256": "4f8b37eb87eaed376cd8bd583cc4abe34e43eefef3b90b09d489aa4dbf82516d",
         "version": 2,
         "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
@@ -881,7 +881,7 @@
       "complexity": 3,
       "complexity_label": "Nivel parcial",
       "program_path": "administracion/programa/programa_2026.pdf",
-      "source_path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+      "source_path": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
       "example_exam_paths": [
         "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
         "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
@@ -905,14 +905,14 @@
         {
           "kind": "scope",
           "message": "No nombra ni explica los tres recursos didácticos que Cordero enumera.",
-          "evidence_id": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "evidence_id": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
           "evidence_quote": "Parménides echa mano de todos los recursos didácticos que tiene a su alcance: imágenes alegóricas, persuasión, demostración por el absurdo.",
           "citation_verified": false
         },
         {
           "kind": "uncertain",
           "message": "No señala la observación central sobre la figura divina: que, pese a su superioridad intelectual, el poema no apela al criterio de autoridad ni a una revelación.",
-          "evidence_id": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "evidence_id": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
           "evidence_quote": "Es sumamente sugestivo el hecho de que, a pesar de la superioridad intelectual del maestro (es decir, la diosa), el criterio de autoridad, así como toda pretendida “revelación”, estén ausentes del Poema.",
           "citation_verified": false
         }
@@ -949,7 +949,7 @@
       "evidence": [
         {
           "id": "AUDIO",
-          "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "path": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
           "line": 1,
           "role": "fragmento del audio cacheado",
           "sha256": "4f8b37eb87eaed376cd8bd583cc4abe34e43eefef3b90b09d489aa4dbf82516d",
@@ -976,7 +976,7 @@
         "id": "9df0ff19-06de-45c7-bf5d-dcf546a1144d",
         "start": 35,
         "end": 37,
-        "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+        "path": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
         "sha256": "4f8b37eb87eaed376cd8bd583cc4abe34e43eefef3b90b09d489aa4dbf82516d",
         "version": 2,
         "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
@@ -990,7 +990,7 @@
       "complexity": 3,
       "complexity_label": "Nivel parcial",
       "program_path": "administracion/programa/programa_2026.pdf",
-      "source_path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+      "source_path": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
       "example_exam_paths": [
         "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
         "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
@@ -1014,21 +1014,21 @@
         {
           "kind": "uncertain",
           "message": "El estudiante no propone ninguna afirmación sobre la imagen ni su función didáctica; no responde la consigna.",
-          "evidence_id": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "evidence_id": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
           "evidence_quote": "En el relato el carro es conducido por las doncellas Helíades, es decir, hijas del Sol, lo cual ha dado lugar, como todos los elementos de este relato mítico, a diferentes interpretaciones.",
           "citation_verified": false
         },
         {
           "kind": "uncertain",
           "message": "No se menciona la función didáctica señalada en el fragmento (recursos didácticos: imágenes alegóricas, persuasión, demostración por el absurdo).",
-          "evidence_id": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "evidence_id": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
           "evidence_quote": "Parménides echa mano de todos los recursos didácticos que tiene a su alcance: imágenes alegóricas, persuasión, demostración por el absurdo.",
           "citation_verified": false
         },
         {
           "kind": "scope",
           "message": "No se indica la consecuencia interpretativa mencionada en el audio (diversidad de interpretaciones y la lectura extendida sobre la dirección/recorrido del viaje).",
-          "evidence_id": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "evidence_id": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
           "evidence_quote": "Está bastante extendida la lectura según la cual el viaje se realiza desde",
           "citation_verified": false
         }
@@ -1065,7 +1065,7 @@
       "evidence": [
         {
           "id": "AUDIO",
-          "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+          "path": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
           "line": 1,
           "role": "fragmento del audio cacheado",
           "sha256": "4f8b37eb87eaed376cd8bd583cc4abe34e43eefef3b90b09d489aa4dbf82516d",
@@ -1090,7 +1090,7 @@
         "id": "9df0ff19-06de-45c7-bf5d-dcf546a1144d",
         "start": 35,
         "end": 37,
-        "path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+        "path": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
         "sha256": "4f8b37eb87eaed376cd8bd583cc4abe34e43eefef3b90b09d489aa4dbf82516d",
         "version": 2,
         "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
@@ -1104,7 +1104,7 @@
       "complexity": 3,
       "complexity_label": "Nivel parcial",
       "program_path": "administracion/programa/programa_2026.pdf",
-      "source_path": "bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md",
+      "source_path": "bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md",
       "example_exam_paths": [
         "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
         "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
@@ -1136,7 +1136,7 @@
       "evidence": [
         {
           "id": "AUDIO",
-          "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
           "line": 1,
           "role": "fragmento del audio cacheado",
           "sha256": "5d57f79e7e579571b53eeca7e8ff5c9ca9f9d7693d8e48fb9e660272a9a50503",
@@ -1163,7 +1163,7 @@
         "id": "ed07cf5d-8c68-4a08-9552-87cf17a31a2b",
         "start": 13,
         "end": 15,
-        "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+        "path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
         "sha256": "5d57f79e7e579571b53eeca7e8ff5c9ca9f9d7693d8e48fb9e660272a9a50503",
         "version": 2,
         "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
@@ -1177,7 +1177,7 @@
       "complexity": 3,
       "complexity_label": "Nivel parcial",
       "program_path": "administracion/programa/programa_2026.pdf",
-      "source_path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+      "source_path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
       "example_exam_paths": [
         "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
         "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
@@ -1233,7 +1233,7 @@
       "evidence": [
         {
           "id": "AUDIO",
-          "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
           "line": 1,
           "role": "fragmento del audio cacheado",
           "sha256": "5d57f79e7e579571b53eeca7e8ff5c9ca9f9d7693d8e48fb9e660272a9a50503",
@@ -1260,7 +1260,7 @@
         "id": "ed07cf5d-8c68-4a08-9552-87cf17a31a2b",
         "start": 13,
         "end": 15,
-        "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+        "path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
         "sha256": "5d57f79e7e579571b53eeca7e8ff5c9ca9f9d7693d8e48fb9e660272a9a50503",
         "version": 2,
         "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
@@ -1274,7 +1274,7 @@
       "complexity": 3,
       "complexity_label": "Nivel parcial",
       "program_path": "administracion/programa/programa_2026.pdf",
-      "source_path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+      "source_path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
       "example_exam_paths": [
         "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
         "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
@@ -1298,21 +1298,21 @@
         {
           "kind": "uncertain",
           "message": "Reconstrucción correcta del núcleo: la democracia radical elevó la importancia del discurso y generó demanda por la retórica/sofística.",
-          "evidence_id": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "evidence_id": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
           "evidence_quote": "la democracia radical ateniense, contexto en el cual el discurso asumió particular importancia.",
           "citation_verified": false
         },
         {
           "kind": "scope",
           "message": "Se reconoce la convergencia en Atenas de filósofos, oradores y sofistas, pero falta desarrollar los rasgos institucionales concretos que explican la conexión causal.",
-          "evidence_id": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "evidence_id": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
           "evidence_quote": "Atenas constituyó el foco intelectual donde convergieron filósofos, oradores y sofistas en los siglos V y IV a.C..",
           "citation_verified": false
         },
         {
           "kind": "scope",
           "message": "El pasaje alude al carácter relativamente reciente y conflictivo de la democracia; el estudiante menciona esto de forma vaga pero no lo desarrolla como factor causal que intensifica la demanda de discurso.",
-          "evidence_id": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "evidence_id": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
           "evidence_quote": "la forma de gobierno democrática que se impondría en Atenas no constituía el a priori de la vida política ... se trataba de un fenómeno relativamente reciente que se erigía sobre un trasfondo de patente oposición y de constante tensión.",
           "citation_verified": false
         }
@@ -1353,7 +1353,7 @@
       "evidence": [
         {
           "id": "AUDIO",
-          "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
           "line": 1,
           "role": "fragmento del audio cacheado",
           "sha256": "5d57f79e7e579571b53eeca7e8ff5c9ca9f9d7693d8e48fb9e660272a9a50503",
@@ -1381,7 +1381,7 @@
         "id": "ed07cf5d-8c68-4a08-9552-87cf17a31a2b",
         "start": 13,
         "end": 15,
-        "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+        "path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
         "sha256": "5d57f79e7e579571b53eeca7e8ff5c9ca9f9d7693d8e48fb9e660272a9a50503",
         "version": 2,
         "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
@@ -1395,7 +1395,7 @@
       "complexity": 3,
       "complexity_label": "Nivel parcial",
       "program_path": "administracion/programa/programa_2026.pdf",
-      "source_path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+      "source_path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
       "example_exam_paths": [
         "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
         "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
@@ -1460,7 +1460,7 @@
       "evidence": [
         {
           "id": "AUDIO",
-          "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
           "line": 1,
           "role": "fragmento del audio cacheado",
           "sha256": "4448b522d2a84c7e9637b634ffbd0a84c51267d04206a2807f1f0c35a17a45e4",
@@ -1487,7 +1487,7 @@
         "id": "ac32c967-f1a6-411c-91c5-6b1d7bad2e3c",
         "start": 16,
         "end": 18,
-        "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+        "path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
         "sha256": "4448b522d2a84c7e9637b634ffbd0a84c51267d04206a2807f1f0c35a17a45e4",
         "version": 2,
         "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
@@ -1501,7 +1501,7 @@
       "complexity": 3,
       "complexity_label": "Nivel parcial",
       "program_path": "administracion/programa/programa_2026.pdf",
-      "source_path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+      "source_path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
       "example_exam_paths": [
         "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
         "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
@@ -1580,7 +1580,7 @@
       "evidence": [
         {
           "id": "AUDIO",
-          "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
           "line": 1,
           "role": "fragmento del audio cacheado",
           "sha256": "4448b522d2a84c7e9637b634ffbd0a84c51267d04206a2807f1f0c35a17a45e4",
@@ -1607,7 +1607,7 @@
         "id": "ac32c967-f1a6-411c-91c5-6b1d7bad2e3c",
         "start": 16,
         "end": 18,
-        "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+        "path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
         "sha256": "4448b522d2a84c7e9637b634ffbd0a84c51267d04206a2807f1f0c35a17a45e4",
         "version": 2,
         "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
@@ -1621,7 +1621,7 @@
       "complexity": 3,
       "complexity_label": "Nivel parcial",
       "program_path": "administracion/programa/programa_2026.pdf",
-      "source_path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+      "source_path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
       "example_exam_paths": [
         "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
         "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"
@@ -1646,14 +1646,14 @@
         {
           "kind": "scope",
           "message": "El estudiante no menciona ninguna de las medidas concretas que el enunciado exige (Dracón, reformas de Pericles, limitación del Areópago, etc.).",
-          "evidence_id": "AUDIO/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "evidence_id": "AUDIO/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
           "evidence_quote": "Pericles radicalizó este proceso a través de dos medidas: la primera de ellas fue extender la práctica del sorteo directo entre los ciudadanos... la segunda fue la extensión de la paga diaria a todos los magistrados y cargos elegidos por sorteo",
           "citation_verified": false
         },
         {
           "kind": "uncertain",
           "message": "No reconstruye la cadena causal ofrecida en el audio (cómo la ampliación del démos transforma la forma de decidir y por qué eso incrementa el valor práctico del discurso persuasivo).",
-          "evidence_id": "AUDIO/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "evidence_id": "AUDIO/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
           "evidence_quote": "Así, en la democracia ateniense se produjo una diferenciación entre las actividades para las que se requería una tékhne... y la actividad política como tal, desempeñada colectivamente por el démos en la Asamblea",
           "citation_verified": false
         }
@@ -1693,7 +1693,7 @@
       "evidence": [
         {
           "id": "AUDIO",
-          "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+          "path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
           "line": 1,
           "role": "fragmento del audio cacheado",
           "sha256": "4448b522d2a84c7e9637b634ffbd0a84c51267d04206a2807f1f0c35a17a45e4",
@@ -1718,7 +1718,7 @@
         "id": "ac32c967-f1a6-411c-91c5-6b1d7bad2e3c",
         "start": 16,
         "end": 18,
-        "path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+        "path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
         "sha256": "4448b522d2a84c7e9637b634ffbd0a84c51267d04206a2807f1f0c35a17a45e4",
         "version": 2,
         "prompt_hash": "0a8588c60623f3fe6f1462c94e7af7a7e32134d03268e1fc0af557ec9b97c728",
@@ -1732,7 +1732,7 @@
       "complexity": 3,
       "complexity_label": "Nivel parcial",
       "program_path": "administracion/programa/programa_2026.pdf",
-      "source_path": "bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md",
+      "source_path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
       "example_exam_paths": [
         "examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md",
         "examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md"

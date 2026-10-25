@@ -886,18 +886,18 @@ Estas ramas son parte del estudio del práctico, no lecturas intercambiables. Se
 
 ### Índice de fuentes locales
 
-- FICHA: Periodización de la filosofía antigua: [MD](../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md) · [PDF](../../bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf).
-- FICHA: El problema de las fuentes y la transmisión de los textos antiguos: [MD](../../bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md) · [PDF](../../bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf).
-- FICHA: Heráclito(I): [MD](../../bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md) · [PDF](../../bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.pdf).
-- FICHA: Heráclito(II): [MD](../../bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md) · [PDF](../../bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.pdf).
-- FICHA: Parménides(I): [MD](../../bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md) · [PDF](../../bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.pdf).
-- FICHA: Parménides (II): [MD](../../bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md) · [PDF](../../bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.pdf).
-- FICHA: Atomismo: [MD](../../bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md) · [PDF](../../bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.pdf).
-- FICHA: Introducción a la sofistica: [MD](../../bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md) · [PDF](../../bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.pdf).
-- FICHA: Protágoras(I): [MD](../../bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_i_2026.md) · [PDF](../../bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_i_2026.pdf).
-- FICHA: Protágoras(II): [MD](../../bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.md) · [PDF](../../bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.pdf).
-- FICHA: Gorgias I: [MD](../../bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.md) · [PDF](../../bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_1_2026.pdf).
-- FICHA: Gorgias II: [MD](../../bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_2_2026.md) · [PDF](../../bibliografia/teorico/unidad_3/ficha_de_clase_gorgias_2_2026.pdf).
+- FICHA: Periodización de la filosofía antigua: [MD](../../bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md) · [PDF](../../bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf).
+- FICHA: El problema de las fuentes y la transmisión de los textos antiguos: [MD](../../bibliografia/teorico-practico/FICHA_fuentes_2c_2026.md) · [PDF](../../bibliografia/teorico-practico/FICHA_fuentes_2c_2026.pdf).
+- FICHA: Heráclito(I): [MD](../../bibliografia/teorico-practico/FICHA_heraclito_i_2c_2026.md) · [PDF](../../bibliografia/teorico-practico/FICHA_heraclito_i_2c_2026.pdf).
+- FICHA: Heráclito(II): [MD](../../bibliografia/teorico-practico/FICHA_heraclito_ii.md) · [PDF](../../bibliografia/teorico-practico/FICHA_heraclito_ii.pdf).
+- FICHA: Parménides(I): [MD](../../bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md) · [PDF](../../bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.pdf).
+- FICHA: Parménides (II): [MD](../../bibliografia/teorico-practico/FICHA_parmenides_2_24_08_26.md) · [PDF](../../bibliografia/teorico-practico/FICHA_parmenides_2_24_08_26.pdf).
+- FICHA: Atomismo: [MD](../../bibliografia/teorico/unidad_2/FICHA_atomismo_27_08_2026.md) · [PDF](../../bibliografia/teorico/unidad_2/FICHA_atomismo_27_08_2026.pdf).
+- FICHA: Introducción a la sofistica: [MD](../../bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md) · [PDF](../../bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.pdf).
+- FICHA: Protágoras(I): [MD](../../bibliografia/teorico/unidad_3/FICHA_protagoras_i_2026.md) · [PDF](../../bibliografia/teorico/unidad_3/FICHA_protagoras_i_2026.pdf).
+- FICHA: Protágoras(II): [MD](../../bibliografia/teorico/unidad_3/FICHA_protagoras_ii_2026.md) · [PDF](../../bibliografia/teorico/unidad_3/FICHA_protagoras_ii_2026.pdf).
+- FICHA: Gorgias I: [MD](../../bibliografia/teorico/unidad_3/FICHA_gorgias_1_2026.md) · [PDF](../../bibliografia/teorico/unidad_3/FICHA_gorgias_1_2026.pdf).
+- FICHA: Gorgias II: [MD](../../bibliografia/teorico/unidad_3/FICHA_gorgias_2_2026.md) · [PDF](../../bibliografia/teorico/unidad_3/FICHA_gorgias_2_2026.pdf).
 - FUENTE: Seleccion de textos preplatonicos: [MD](../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md) · [PDF](../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf).
 - FUENTE: Seleccion de textos de atomismo: [MD](../../bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md) · [PDF](../../bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.pdf).
 - FUENTE: Breve esquema argumentativo del tratado sobre el no ser de Gorgias (Sexto Empirico): [MD](../../bibliografia/teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.md) · [PDF](../../bibliografia/teorico/unidad_3/breve_esquema_argumentativo_del_tratado_sobre_el_no_ser_de_gorgias.pdf).
@@ -920,7 +920,7 @@ Estas ramas son parte del estudio del práctico, no lecturas intercambiables. Se
 - SECUNDARIA: Recordar lo eterno: una propuesta interpretativa de la anámnesis platónica (Correa Rosell): [MD](../../bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.md) · [PDF](../../bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.pdf).
 - SECUNDARIA: Naturaleza y enseñanza en el Menón de Platón (Deveraux): [MD](../../bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.md) · [PDF](../../bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf).
 - SECUNDARIA: La distinción entre doxa y epistêmê. Del Menón a la República (Bravo): [MD](../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.md) · [PDF](../../bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf).
-- FICHA: Periodización e influencias en el pensamiento platónico (10/09/2026): [MD](../../bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md) · [PDF](../../bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.pdf).
+- FICHA: Periodización e influencias en el pensamiento platónico (10/09/2026): [MD](../../bibliografia/teorico/unidad_4/FICHA_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md) · [PDF](../../bibliografia/teorico/unidad_4/FICHA_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.pdf).
 - SECUNDARIA: Ross — El testimonio de Aristóteles sobre la doctrina más temprana de Platón (cap. X, pp. 183–195): [MD](../../bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md) · [PDF](../../bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.pdf).
 - SECUNDARIA: Canto-Sperber — Platón (pp. 201–219): [MD](../../bibliografia/teorico/unidad_4/canto_sperber_platon.md) · [PDF](../../bibliografia/teorico/unidad_4/canto_sperber_platon.pdf).
 - [Programa oficial 2026](../../administracion/programa/programa_2026.pdf).

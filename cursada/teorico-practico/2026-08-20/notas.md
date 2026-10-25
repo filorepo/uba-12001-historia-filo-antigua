@@ -3,7 +3,7 @@
 Clase: teórico-práctico · «Racionalidad y mito; Parménides (verdad / opinión)»  
 Apunte: [`teorico-practico_razon_y_mito_presocraticos.md`](teorico-practico_razon_y_mito_presocraticos.md)  
 Lecture: TBD  
-Ficha: [PDF](../../../bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+Ficha: [PDF](../../../bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
 Suplemento corto: **no** reemplaza el apunte.
 
@@ -33,12 +33,12 @@ Cómo los presocráticos (foco en **Parménides**) usan formas poético-míticas
 | --- | --- |
 | Apunte | [`teorico-practico_razon_y_mito_presocraticos.md`](teorico-practico_razon_y_mito_presocraticos.md) |
 | Cordero, *Siendo, se es* (2005) | [PDF](../../../bibliografia/teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf) · [resumen](../../../resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md) |
-| Ficha de cátedra: Parménides I (20/08) | [PDF](../../../bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
+| Ficha de cátedra: Parménides I (20/08) | [PDF](../../../bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.pdf) · <a class="ocr-md" href="../../../bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> |
 | Selección preplatónicos | [PDF](../../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · [MD](../../../bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md) |
 | Eggers Lan / Juliá, *Presocráticos* I | [MD](../../../bibliografia/teorico/externos/gredos/los_filosofos_presocraticos_i_biblioteca_clasica_gredos.md) |
 | Kirk–Raven–Schofield | [MD](../../../bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md) |
 | Guthrie I | [MD](../../../bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_i.md) |
-| Ficha Fuentes | [PDF](../../../bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf) |
+| Ficha Fuentes | [PDF](../../../bibliografia/teorico-practico/FICHA_fuentes_2c_2026.pdf) |
 
 ---
 

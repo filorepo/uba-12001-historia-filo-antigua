@@ -3,7 +3,7 @@
 Clase: teórico-práctico · «Fuentes / transmisión»  
 Apunte: [registrado bajo práctico](../../practico/2026-08-06/practico_transmision_traduccion_textos_antiguos.md)  
 Lecture: [mp4](../../practico/2026-08-06/practico_transmision_traduccion_textos_antiguos.mp4)  
-Ficha de clase: [Fuentes](../../../bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf)
+Ficha de clase: [Fuentes](../../../bibliografia/teorico-practico/FICHA_fuentes_2c_2026.pdf)
 
 Suplemento corto: **no** reemplaza el apunte ni un resumen-bib.
 

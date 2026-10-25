@@ -1,0 +1,84 @@
+{
+  "fuentes": [
+    {
+      "pagina": 1,
+      "archivo": "parcial_1_1.jpeg",
+      "sha256": "284ad081da9e78a8f6635b8fcae3c6a05d7acee5210774a6d9eb5ac0a7594ba1",
+      "pixeles": [
+        960,
+        1280
+      ],
+      "jpeg_incrustado_identico": true
+    },
+    {
+      "pagina": 2,
+      "archivo": "parcial_1_2.jpeg",
+      "sha256": "282452a0274e7a2a2dd5c2aa3ae83264c478f77676237ab52a61de83bfca5dbc",
+      "pixeles": [
+        1280,
+        960
+      ],
+      "jpeg_incrustado_identico": true
+    },
+    {
+      "pagina": 3,
+      "archivo": "parcial_1_3.jpeg",
+      "sha256": "c497d5e82c232f54a26d6cfd5a30b084e1d7e131fd19854459c0ced1f13b9b5d",
+      "pixeles": [
+        1280,
+        960
+      ],
+      "jpeg_incrustado_identico": true
+    },
+    {
+      "pagina": 4,
+      "archivo": "parcial_1_4.jpeg",
+      "sha256": "952fb155e2660c416dbc57f79693e65252163c42b70666b56d117e591b77e325",
+      "pixeles": [
+        1280,
+        960
+      ],
+      "jpeg_incrustado_identico": true
+    },
+    {
+      "pagina": 5,
+      "archivo": "parcial_1_5.jpeg",
+      "sha256": "ddc5bb05c0585688b4f70bf9dc7db16ed3675a89f488e06becbdf520d6a28d97",
+      "pixeles": [
+        1280,
+        960
+      ],
+      "jpeg_incrustado_identico": true
+    },
+    {
+      "pagina": 6,
+      "archivo": "parcial_1_6.jpeg",
+      "sha256": "e31a95ae44993e63beeda350edebff65a780bef627056d066e8efe7c433f4100",
+      "pixeles": [
+        960,
+        1280
+      ],
+      "jpeg_incrustado_identico": true
+    }
+  ],
+  "pdf_sha256": "31248f4a96e02e361110ff065228574e251b0e387dac80707446dd79f064d680",
+  "ocr": {
+    "comando": "sk ocr primer_parcial_2c_2026_tema_2_cancela.pdf --target md --mode balanced --force-ocr --use-llm",
+    "resultado": "completado; salida automática corregida por cotejo visual integral",
+    "motor": "Marker + OpenAI gpt-5-mini"
+  },
+  "qa": {
+    "paginas": 6,
+    "orden": "orden explícito del usuario",
+    "renderizado": "seis páginas completas revisadas",
+    "transcripcion": "cotejo de todas las hojas a resolución nativa; copias temporales giradas para lectura",
+    "viewer": "EXÁMENES: enlaces MD y PDF y nota 8/10 verificados",
+    "limites": [
+      "Originales de 960×1280 o 1280×960; sin aumento artificial de resolución",
+      "Falta comienzo de las respuestas",
+      "Discrepancia entre comisión indicada y pasaje respondido",
+      "Lectura dudosa señalada en hoja 5"
+    ]
+  },
+  "calibracion": "consignas y rúbrica docente; respuestas personales no usadas como solución correcta"
+}

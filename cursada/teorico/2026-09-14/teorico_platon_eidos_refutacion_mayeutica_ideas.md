@@ -9,7 +9,7 @@
 | Tipo de clase | Teórico |
 | Unidad | Unidad 4: Platón |
 | Bibliografía | [Selección de textos de Platón (2c.2026)](../../../bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md) · [PDF](../../../bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.pdf); otras alusiones orales indicadas al final |
-| Link a la ficha | [Pregunta socrática (14–16 h)](../../../bibliografia/teorico/unidad_4/ficha_de_clase_pregunta_socratica_y_definicion_universal_2c_2026.md) · [Caracterización de las Ideas (16–18 h)](../../../bibliografia/teorico/unidad_4/ficha_de_clase_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.md) |
+| Link a la ficha | [Pregunta socrática (14–16 h)](../../../bibliografia/teorico/unidad_4/FICHA_pregunta_socratica_y_definicion_universal_2c_2026.md) · [Caracterización de las Ideas (16–18 h)](../../../bibliografia/teorico/unidad_4/FICHA_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.md) |
 
 ---
 

@@ -2,7 +2,7 @@
 
 Apunte: [Platón: universal socrático y teoría de las Ideas](teorico_platon_universal_socratico_ideas.md).  
 Lecture: no generada, por indicación expresa para esta clase.  
-Ficha de clase: [Periodización e influencias en el pensamiento platónico](../../../bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md) · [PDF](../../../bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.pdf). La ficha identifica a **María Angélica Fierro** como docente.
+Ficha de clase: [Periodización e influencias en el pensamiento platónico](../../../bibliografia/teorico/unidad_4/FICHA_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md) · [PDF](../../../bibliografia/teorico/unidad_4/FICHA_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.pdf). La ficha identifica a **María Angélica Fierro** como docente.
 
 ## De qué se trató
 

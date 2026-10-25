@@ -1,0 +1,1019 @@
+{
+  "version": 2,
+  "source": "bibliografia/practica/primario/aristoteles_topicos_i.md",
+  "annotations": [
+    {
+      "id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "type": "comment",
+      "quote": "10. La proposición dialéctica",
+      "prefix": "qué medios evitaremos las dificultades.\n",
+      "suffix": "\nPrimero, no obstante, se ha de precisar",
+      "created": "2026-09-30T23:01:13.673Z",
+      "updated": "2026-09-30T23:01:13.673Z",
+      "comment": "### 10. La proposición dialéctica\n\nEn esta sección, Aristóteles explica **qué tipo de proposiciones pueden servir como punto de partida de una discusión dialéctica**. La cuestión es importante porque un argumento necesita premisas: antes de examinar qué se sigue de ellas, hay que determinar cuáles resulta razonable proponer al interlocutor.\n\n**1. No toda proposición ni todo problema es dialéctico**\n\nAristóteles comienza señalando dos límites:\n\n- No tiene sentido proponer como premisa algo que **nadie considera plausible**, porque el interlocutor no tendría motivos para admitirlo.\n- No tiene sentido plantear como problema algo **manifiesto para todos o para la mayoría**, porque no presenta una dificultad que justifique discutirlo.\n\nAquí aparece una distinción entre las funciones de **proposición** y **problema**. La proposición proporciona un punto de partida admisible; el problema plantea una cuestión que requiere examen. Sus definiciones detalladas corresponden, respectivamente, a esta sección y a la siguiente.\n\nPor ejemplo, en una discusión sobre la amistad, podemos proponer:\n\n> «¿Hay que hacer bien a los amigos?».\n\nSi el interlocutor lo admite, esa respuesta puede utilizarse como premisa de un argumento.\n\n**2. La definición de proposición dialéctica**\n\nAristóteles la define como una **pregunta plausible** para alguno de estos grupos:\n\n- Todos.\n- La mayoría.\n- Los sabios: todos ellos, la mayoría o los más conocidos y reputados.\n\nLa expresión «pregunta plausible» puede resultar extraña. Lo plausible es **la opinión que la pregunta propone aceptar**. La forma interrogativa corresponde al intercambio dialéctico: quien pregunta solicita una respuesta y, mediante ella, obtiene una premisa admitida.\n\nPor eso, una proposición dialéctica no es simplemente una afirmación que el argumentador impone. Se presenta al interlocutor para que este la conceda.\n\n**3. Qué significa aquí «plausible»**\n\n«Plausible» traduce el término griego *éndoxos*. En este contexto, designa una opinión que cuenta con **aceptación o reconocimiento**, según los criterios enumerados.\n\nConviene distinguir:\n\n> **Una opinión reconocida puede servir como premisa dialéctica sin haber sido demostrada como verdadera.**\n\nLa dialéctica parte de esas opiniones para examinarlas y desarrollar argumentos. Su reconocimiento explica por qué resulta razonable admitirlas como punto de partida, pero no garantiza que sean verdaderas.\n\nTampoco se exige unanimidad: una opinión puede ser dialécticamente pertinente por su aceptación mayoritaria o por el reconocimiento de quienes tienen conocimiento sobre el asunto.\n\n**4. La condición de que no sea paradójica**\n\nAristóteles agrega que la proposición no debe ser **paradójica**. Aquí «paradójico» significa contrario a las opiniones habituales; no necesariamente una contradicción lógica.\n\nEl texto precisa que cualquiera admitiría lo plausible para los sabios **siempre que no sea contrario a las opiniones de la mayoría**.\n\nEsta condición muestra que la reputación de quien sostiene una opinión no basta, por sí sola, para convertir cualquier posición suya en una premisa fácilmente admisible.\n\nUna opinión contraria a las creencias habituales puede merecer una discusión, pero su función será diferente: en la sección 11, Aristóteles la considera al tratar la **tesis**.\n\n**5. Proposiciones semejantes a las plausibles**\n\nAdemás de las opiniones reconocidas directamente, Aristóteles admite otras que resultan plausibles **por su semejanza con ellas**.\n\nSu primer ejemplo es:\n\n> Si es plausible que el conocimiento de los contrarios sea el mismo, también parecerá plausible que la sensación de los contrarios sea la misma.\n\nLa idea es que conocer un contrario está relacionado con conocer el otro: por ejemplo, el conocimiento de la salud y la enfermedad pertenece a un mismo ámbito. Aristóteles propone extender una relación semejante a la sensación: una misma facultad sensible percibe contrarios, como lo blanco y lo negro.\n\nTambién compara las artes de leer y escribir con el arte de tocar la flauta: lo que se admite acerca de la unidad o multiplicidad de una de esas técnicas puede proponerse, por semejanza, respecto de la otra.\n\n**El procedimiento permite ampliar el repertorio de premisas.** No se limita a recopilar opiniones ya reconocidas; también formula otras semejantes que el interlocutor podría admitir.\n\nSin embargo, semejanza no equivale automáticamente a demostración: habrá que examinar si la comparación es pertinente.\n\n**6. Contrarios y contradicción: cómo obtener otras proposiciones**\n\nAristóteles también admite las opiniones **contrarias a las plausibles, propuestas en forma contradictoria**. La fórmula se entiende siguiendo su ejemplo:\n\n| Paso | Enunciado |\n|---|---|\n| Opinión plausible inicial | Hay que hacer bien a los amigos |\n| Opinión contraria | Hay que hacer mal a los amigos |\n| Negación de esa opinión contraria | No hay que hacer mal a los amigos |\n\nLa última proposición parece admisible a partir de la primera.\n\nEl punto es distinguir dos operaciones:\n\n- **Contrariedad:** enfrentar contenidos opuestos, como hacer bien y hacer mal.\n- **Contradicción:** afirmar y negar un mismo enunciado, como «hay que hacer mal» y «no hay que hacer mal».\n\nAsí, Aristóteles no propone aceptar la opinión contraria a una plausible. Propone **negar esa opinión contraria**.\n\nAdemás, «hacer bien» y «no hacer mal» no significan exactamente lo mismo: alguien podría no perjudicar a un amigo sin beneficiarlo activamente. El pasaje los relaciona como opiniones plausibles, sin identificarlos.\n\n**7. Lo contrario acerca de lo contrario**\n\nEl texto introduce otras combinaciones:\n\n> Si hay que hacer bien a los amigos, parece plausible que no hay que hacer bien a los enemigos.\n\nY también:\n\n> Si hay que hacer bien a los amigos, parece plausible que hay que hacer mal a los enemigos.\n\nEn el segundo caso se cambia tanto la acción —hacer bien por hacer mal— como su destinatario —amigos por enemigos—. Aristóteles explora cómo esas oposiciones pueden generar nuevas proposiciones.\n\nEstos ejemplos deben leerse atendiendo a su función: **mostrar procedimientos para obtener premisas plausibles dentro de un horizonte de opiniones reconocido**. No constituyen, por sí solos, una demostración de que perjudicar a los enemigos sea moralmente correcto.\n\nEl propio Aristóteles deja abierta una precisión: si «hacer bien a los amigos» es propiamente contrario de «hacer mal a los enemigos» se estudiará en los pasajes dedicados a los contrarios. Por tanto, no da aquí por resuelta toda la clasificación de esas oposiciones.\n\n**8. Las opiniones vinculadas a las técnicas**\n\nPor último, Aristóteles incluye las opiniones que están de acuerdo con las técnicas conocidas:\n\n> Lo que resulta plausible para el médico en medicina y para el geómetra en geometría.\n\nLa competencia proporciona un motivo para admitir una opinión, **dentro del ámbito correspondiente**. La opinión del médico cuenta en cuestiones médicas; la del geómetra, en cuestiones geométricas.\n\nEsto amplía la base de la dialéctica: sus premisas pueden proceder tanto de creencias compartidas como del saber de quienes se especializan en una actividad.\n\n**Para discutir en clase**\n\nTres preguntas permiten reconstruir el sentido de la sección:\n\n- **¿Una proposición dialéctica tiene que ser verdadera?** Su condición inmediata es ser plausible o reconocida; eso no equivale a estar demostrada.\n- **¿Por qué aparece formulada como pregunta?** Porque busca obtener la aceptación del interlocutor y convertir su respuesta en premisa.\n- **¿Cómo se consiguen nuevas proposiciones?** Mediante semejanzas con opiniones reconocidas, relaciones de oposición y opiniones respaldadas por una competencia técnica.\n\nEl núcleo de la sección es que **la dialéctica necesita puntos de partida que puedan ser admitidos razonablemente por quienes discuten**. Aristóteles explica tanto cuáles son esos puntos de partida como los procedimientos que permiten ampliar su repertorio.",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "group_id": "legacy-5ad6e10cb32a061ae64ecfe6"
+    },
+    {
+      "id": "f64c8b2f-f1ef-4ed5-abbb-c1f7a5ad5f08",
+      "type": "comment",
+      "quote": "11. El problema y la tesis dialéctica",
+      "prefix": "de manera semejante en los demás casos.\n",
+      "suffix": "\n104b Un problema dialéctico es la consi",
+      "created": "2026-09-30T23:02:43.094Z",
+      "updated": "2026-09-30T23:02:43.094Z",
+      "comment": "### 11. El problema y la tesis dialéctica\n\nEn esta sección, Aristóteles explica **qué cuestiones merecen ser investigadas mediante la dialéctica**. Distingue el **problema dialéctico** de la **tesis**, señala para qué puede ser útil examinarlos y establece límites: no toda duda necesita una argumentación.\n\nEn la sección 10, la proposición proporcionaba una premisa admisible. Aquí, el problema establece **aquello sobre lo que se discute**.\n\n**1. Qué es un problema dialéctico**\n\nUn problema dialéctico es una cuestión cuyo examen contribuye a:\n\n- **Elegir o rechazar algo:** orientar nuestras decisiones.\n- **Alcanzar verdad y conocimiento:** comprender cómo son las cosas.\n- **Resolver otra cuestión:** servir como instrumento para una investigación posterior.\n\nPero no basta con que una pregunta tenga alguna utilidad. También debe presentar una dificultad: no hay una opinión definida, existen desacuerdos o encontramos obstáculos para resolverla.\n\nPodemos expresarlo así:\n\n> **Un problema dialéctico es una cuestión relevante que permanece abierta y requiere examen mediante argumentos.**\n\n**2. Problemas prácticos, teóricos e instrumentales**\n\nAristóteles distingue las cuestiones según la finalidad de su investigación.\n\n| Tipo de utilidad | Ejemplo del texto | Qué buscamos |\n|---|---|---|\n| **Práctica** | ¿El placer es deseable o no? | Orientar lo que elegimos o rechazamos |\n| **Teórica** | ¿El mundo es eterno o no? | Conocer la verdad acerca de algo |\n| **Instrumental** | Una cuestión que necesitamos resolver para comprender otra | Obtener un resultado útil para otra investigación |\n\nLa pregunta sobre el placer tiene consecuencias para la vida: si el placer es deseable, habrá que determinar cómo debe intervenir en nuestras elecciones.\n\nLa pregunta sobre la eternidad del mundo busca conocimiento, aunque su respuesta no indique directamente qué debemos hacer.\n\nFinalmente, algunas cuestiones no interesan por sí mismas, pero ayudan a resolver otras. Por ejemplo, precisar qué significa «deseable» puede ser necesario antes de discutir si el placer es deseable. Este último es un ejemplo explicativo, no uno formulado en el pasaje.\n\n**3. El desacuerdo como fuente de problemas**\n\nAristóteles enumera varias situaciones que hacen que una cuestión sea problemática:\n\n- No hay una opinión definida en un sentido ni en el otro.\n- La mayoría discrepa de los sabios.\n- Los sabios discrepan de la mayoría.\n- Hay discrepancias dentro de alguno de esos grupos.\n\nPor tanto, **la dialéctica no se limita a enfrentar el saber de unos pocos con las creencias de la mayoría**. También puede examinar desacuerdos entre los propios sabios o entre distintas opiniones comunes.\n\nAdemás, puede haber un problema sin enfrentamiento previo: a veces todavía no contamos con una posición suficientemente definida.\n\nEsto muestra la relación entre las secciones 10 y 11:\n\n> Las opiniones reconocidas pueden proporcionar las premisas de la discusión; sus desacuerdos pueden proporcionar el problema que debemos investigar.\n\n**4. Cuando hay argumentos convincentes en ambos sentidos**\n\nTambién son problemas las cuestiones sobre las que existen **argumentaciones contrarias**.\n\nLa dificultad aparece porque tenemos razones para sostener una posición y razones para sostener la opuesta. No basta con registrar quién cree qué: debemos examinar los argumentos.\n\nPor ejemplo, sobre si el placer es deseable, podríamos encontrar:\n\n> A favor: los seres humanos buscan el placer y lo consideran un bien.  \n> En contra: algunos placeres producen daños y no parecen merecer ser elegidos.\n\nEstos son ejemplos didácticos. Permiten advertir por qué puede ser necesario precisar la pregunta: quizá no debamos preguntar si **todo** placer es deseable, sino cuáles lo son y bajo qué condiciones.\n\n**Que haya argumentos en ambos sentidos no significa que ambos sean igualmente correctos.** Significa que existe una dificultad que exige distinguir, evaluar o reformular.\n\n**5. Cuando no tenemos argumentos suficientes**\n\nAristóteles también incluye cuestiones que, por su amplitud o dificultad, no sabemos justificar adecuadamente. Vuelve a mencionar:\n\n> «¿El mundo es eterno o no?».\n\nAsí, una cuestión puede ser problemática tanto porque **sobran argumentos enfrentados** como porque **faltan argumentos suficientes**.\n\nLa ausencia de una respuesta justificada no obliga a abandonar la investigación. Puede ser precisamente lo que la motiva.\n\nConviene distinguir, entonces:\n\n- No tener una opinión definida.\n- Tener opiniones enfrentadas.\n- Tener argumentos enfrentados.\n- No disponer de argumentos suficientes.\n\nTodas estas situaciones pueden dar lugar a un examen dialéctico, aunque la dificultad sea distinta en cada una.\n\n**6. Qué es una tesis**\n\nAristóteles llama **tesis** a un juicio paradójico sostenido por alguien reconocido en filosofía. Sus ejemplos son:\n\n- **Antístenes:** no es posible contradecir.\n- **Heráclito:** todo se mueve.\n- **Meliso:** lo que es es uno.\n\nAquí «paradójico» significa **contrario a las opiniones habituales**. No significa necesariamente absurdo, contradictorio o falso.\n\nUna tesis puede desafiar lo que comúnmente se acepta y, aun así, merecer un examen filosófico.\n\nAristóteles explica por qué menciona a pensadores reconocidos: no considera razonable prestar atención a cualquier ocurrencia contraria a las creencias habituales por el solo hecho de ser provocadora.\n\nPero el reconocimiento de su autor no es el único respaldo posible.\n\n**7. Una posición paradójica también puede merecer examen por sus argumentos**\n\nAristóteles incluye posiciones contrarias a las opiniones habituales que cuentan con **algún argumento a favor**, aunque inicialmente no resulten plausibles.\n\nSu ejemplo cuestiona la afirmación de que todo lo que es debe ser generado o eterno:\n\n> Un músico que es letrado no es eterno ni ha sido engendrado como «músico letrado».\n\nLa dificultad se entiende distinguiendo **el nacimiento de una persona** de **la adquisición de capacidades**. Esa persona nació, pero no fue engendrada con la combinación de saberes que adquirió posteriormente.\n\nEl ejemplo invita a examinar qué significa «ser generado» y a qué se aplica: a la persona, a sus capacidades o a la combinación de estas.\n\nLo decisivo para esta sección es que **una afirmación poco aceptada puede volverse digna de consideración si está respaldada por un argumento**. La dialéctica permite examinar también desafíos razonados a las opiniones habituales.\n\n**8. Toda tesis es un problema, pero no todo problema es una tesis**\n\nLa relación puede resumirse así:\n\n| Concepto | Qué lo caracteriza |\n|---|---|\n| **Problema** | Una cuestión abierta que presenta una dificultad relevante |\n| **Tesis** | Una posición paradójica determinada, respaldada por reconocimiento filosófico o argumentos |\n\nToda tesis es un problema porque, al contrariar las opiniones habituales, introduce un desacuerdo que debe examinarse.\n\nPero no todo problema es una tesis: puede haber una cuestión sobre la que todavía **no sostenemos ninguna de las dos respuestas**, sin que exista una posición paradójica definida.\n\nPor ejemplo:\n\n> «¿El mundo es eterno o no?» puede plantearse como problema sin que quien pregunta defienda ninguna respuesta.\n\nEn cambio:\n\n> «El mundo es eterno» expresa una posición determinada; para clasificarla como tesis en el sentido de este pasaje habría que considerar además su carácter paradójico y su respaldo.\n\nAristóteles observa que en su época se llama «tesis» a todos los problemas dialécticos. No insiste en imponer nombres: quiere que **las diferencias conceptuales no pasen inadvertidas**, cualquiera sea el vocabulario utilizado.\n\n**9. No toda duda requiere un argumento**\n\nAristóteles limita el alcance del examen dialéctico. Debemos ocuparnos de las dificultades de quien necesita **un argumento**, y no otra clase de respuesta.\n\nDistingue dos casos:\n\n- Quien duda de si la nieve es blanca necesita **percepción sensible**.\n- Quien duda de si debe honrar a los dioses y amar a sus padres necesita, según Aristóteles, **un correctivo**.\n\nEl primer ejemplo es metodológico: cuando una cuestión puede resolverse observando, una discusión argumentativa puede resultar innecesaria.\n\nEl segundo expresa una valoración moral de Aristóteles: considera que ciertas dudas revelan una disposición que debe corregirse, antes que una dificultad intelectual genuina. La palabra traducida como «corrección» tiene aquí el sentido más fuerte de «correctivo», como señala la nota.\n\nEste segundo límite puede discutirse en clase: **¿cómo distinguimos una pregunta filosófica legítima de una duda que alguien considera moralmente inadmisible?** El pasaje establece esa distinción, pero sus ejemplos no deben tomarse como un criterio neutral aceptado por todos.\n\n**10. Tampoco toda dificultad es adecuada para la ejercitación**\n\nAristóteles excluye dos extremos:\n\n- Cuestiones cuya demostración es **inmediata**: no ofrecen suficiente dificultad.\n- Cuestiones cuya demostración es **demasiado larga**: exceden lo conveniente para el ejercicio.\n\nEsto no implica que las cuestiones extensas carezcan de interés filosófico. El límite se refiere aquí a su adecuación para una **ejercitación dialéctica**.\n\nHay, por tanto, una diferencia entre preguntar si una cuestión merece investigación y preguntar si conviene utilizarla en un ejercicio concreto.\n\n**Para discutir en clase**\n\n- **¿Qué convierte una pregunta en problema dialéctico?** Su relevancia práctica o cognoscitiva, junto con una dificultad que requiere argumentos.\n- **¿Un problema exige desacuerdo?** No siempre: también puede haber falta de una opinión definida o insuficiencia de argumentos.\n- **¿Una tesis es necesariamente falsa?** No. Es paradójica respecto de las opiniones habituales, pero puede estar justificada.\n- **¿Por qué toda tesis es un problema?** Porque plantea una posición que entra en conflicto con otras opiniones y exige examen.\n- **¿Qué limita la discusión dialéctica?** El tipo de respuesta que necesita la duda y la dificultad adecuada al ejercicio.\n\nLa sección 11 presenta la dialéctica como una investigación de **dificultades relevantes**, no como una discusión indiscriminada de cualquier pregunta. Su tarea consiste en reconocer qué está verdaderamente en cuestión, qué posiciones y argumentos existen y qué tipo de examen puede ayudarnos a resolverlo.",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "group_id": "legacy-ec678936313244d6997950d8"
+    },
+    {
+      "id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "type": "comment",
+      "quote": "12. Comprobación y razonamiento",
+      "prefix": " de la que conviene a una ejercitación.\n",
+      "suffix": "\n10 Hechas estas distinciones, es necesa",
+      "created": "2026-09-30T23:10:11.280Z",
+      "updated": "2026-09-30T23:10:11.280Z",
+      "comment": "### 12. Comprobación y razonamiento\n\nEn esta sección, Aristóteles distingue **dos tipos de argumentos dialécticos: la comprobación y el razonamiento**. Después de establecer qué premisas podemos admitir —sección 10— y qué problemas podemos investigar —sección 11—, explica cómo argumentamos.\n\nEs una sección breve, pero importante: compara dos maneras de conducir al interlocutor hacia una conclusión y señala las ventajas de cada una.\n\n**1. Los dos tipos de argumentos dialécticos**\n\nAristóteles distingue:\n\n- **El razonamiento** (*syllogismós*): dadas ciertas premisas, una conclusión se sigue necesariamente de ellas.\n- **La comprobación** (*epagōgḗ*, habitualmente traducida como **inducción**): conduce desde los casos singulares hacia lo universal.\n\nAmbos pertenecen a la argumentación dialéctica. No son dos disciplinas separadas, sino dos recursos que podemos emplear al examinar un problema.\n\n**2. Qué es el razonamiento**\n\nAristóteles remite a la definición de la sección 1:\n\n> Un discurso en el que, establecidas ciertas cosas, se sigue necesariamente algo distinto de ellas, a través de lo establecido.\n\nLo decisivo es la **necesidad de la consecuencia**: si admitimos las premisas, no podemos negar coherentemente la conclusión que se sigue de ellas.\n\nEjemplo didáctico:\n\n> Todo hombre es animal.  \n> Sócrates es hombre.  \n> Por lo tanto, Sócrates es animal.\n\nLa conclusión está exigida por las premisas. Aceptarlas y negar esa conclusión produciría una incompatibilidad entre nuestras afirmaciones.\n\nConviene precisar que **no todo razonamiento parte de lo universal para llegar a lo particular**. Esa descripción sirve para algunos ejemplos, pero lo que define al razonamiento en este texto es que la conclusión se siga necesariamente de lo establecido.\n\nAdemás, cuando el razonamiento es dialéctico, sus premisas son opiniones reconocidas o plausibles. La necesidad de la inferencia no convierte automáticamente esas premisas en verdades demostradas.\n\n**3. Qué es la comprobación o inducción**\n\nAristóteles la define como:\n\n> «El camino desde las cosas singulares hasta lo universal».\n\nSu ejemplo es:\n\n> El piloto más eficaz es quien conoce su oficio.  \n> El cochero más eficaz también es quien conoce su oficio.  \n> Por tanto, en general, quien conoce su oficio es el mejor en cada actividad.\n\nAquí se comienza con casos concretos y se reconoce en ellos algo común: **el conocimiento del oficio está relacionado con un mejor desempeño**.\n\nEl movimiento puede reconstruirse así:\n\n1. Examinamos un caso: el piloto.\n2. Examinamos otro: el cochero.\n3. Reconocemos una relación semejante en ambos.\n4. Proponemos esa relación de manera universal: el versado en una actividad es el mejor en ella.\n\nLa conclusión ya no habla solamente de pilotos y cocheros, sino de las actividades en general.\n\n**4. El papel de la semejanza**\n\nAunque esta sección no desarrolla todavía ese instrumento, su ejemplo permite advertir que la inducción requiere **reconocer una semejanza relevante entre los casos**.\n\nEl piloto y el cochero realizan actividades diferentes. Lo que permite relacionarlos es que, en ambos, el dominio de un oficio favorece la eficacia.\n\nNo basta, entonces, con acumular ejemplos: hay que identificar **qué comparten y por qué eso importa para la conclusión**.\n\nAristóteles explicará más adelante, en la sección 18, que captar semejanzas es útil para los argumentos por comprobación.\n\n**5. Por qué esta traducción dice «comprobación»**\n\nEl término griego es *epagōgḗ*, que suele traducirse como **inducción**. Esta edición elige «comprobación».\n\nLa nota del traductor propone entenderla como un proceso en el que lo universal, inicialmente percibido de manera confusa, se verifica y precisa mediante los casos singulares.\n\nConviene distinguir:\n\n- **La definición de Aristóteles en esta sección:** camino desde lo singular hacia lo universal.\n- **La interpretación del traductor:** ese camino puede entenderse como una depuración y comprobación de algo universal inicialmente confuso.\n\nLa segunda es una lectura apoyada en otros textos aristotélicos; no está desarrollada en estas pocas líneas.\n\nPara seguir una discusión en clase, podés reconocer ambos términos:\n\n> **«Comprobación» en esta traducción corresponde a la *epagōgḗ*, generalmente llamada «inducción».**\n\n**6. Por qué la inducción es más convincente y clara**\n\nAristóteles atribuye a la comprobación cuatro ventajas: es más convincente, más clara, más accesible a la sensación y más común a la mayoría.\n\nEstas características están relacionadas: **los ejemplos concretos resultan más fáciles de reconocer y comprender** que una conexión argumentativa abstracta.\n\nPor ejemplo, antes de aceptar una afirmación general sobre el valor del conocimiento técnico, podemos advertir su importancia al considerar cómo actúan un piloto experimentado o un cochero competente.\n\n«Más accesible a la sensación» no significa que percibamos directamente la conclusión universal. Significa que los casos desde los que avanzamos están más próximos a nuestra experiencia.\n\nY «común a la mayoría» indica que este modo de argumentar resulta accesible a un público amplio, sin exigir el mismo grado de preparación para seguir una inferencia.\n\n**7. Por qué el razonamiento es más fuerte frente a los contradictores**\n\nAristóteles sostiene que el razonamiento es **más fuerte y más efectivo frente a quienes contradicen**.\n\nSu ventaja consiste en la necesidad de la consecuencia. Si el interlocutor concede las premisas y la inferencia es correcta, la conclusión queda exigida por sus propias concesiones.\n\nFrente a una inducción, en cambio, alguien puede cuestionar que los casos considerados permitan extender la afirmación a todos los demás. Por ejemplo:\n\n> «Acepto lo que decís del piloto y del cochero, pero ¿por qué debe ocurrir en cualquier actividad?».\n\nEsta objeción muestra la diferencia entre reconocer una regularidad en ejemplos y establecer una consecuencia necesaria.\n\nEl razonamiento no obliga a aceptar cualquier conclusión: su fuerza depende de que las premisas hayan sido admitidas y de que la conclusión se siga efectivamente de ellas.\n\n**8. Convencer y exigir una conclusión**\n\nLa comparación del capítulo permite distinguir dos aspectos de la argumentación:\n\n| Aspecto | Comprobación o inducción | Razonamiento |\n|---|---|---|\n| Movimiento característico | Desde casos singulares hacia lo universal | Desde premisas hacia una consecuencia necesaria |\n| Principal ventaja | Claridad y capacidad de convencer mediante ejemplos | Fuerza de la conexión entre premisas y conclusión |\n| Dificultad que puede plantearse | Si los casos justifican la extensión universal | Si las premisas se admiten y la inferencia es correcta |\n| Interlocutor para quien resulta especialmente útil | Un público amplio | Quien cuestiona o contradice la conclusión |\n\n**Que un argumento sea más convincente no significa que su conclusión esté mejor garantizada.** Aristóteles distingue la facilidad con que comprendemos y aceptamos un argumento de la fuerza con que sus premisas exigen una conclusión.\n\nTampoco presenta la inducción como un recurso inútil o inferior en todos los sentidos: tiene ventajas propias y constituye una de las dos especies de argumentos dialécticos.\n\n**9. Qué no afirma esta sección**\n\nEl texto no desarrolla una teoría completa de la inducción. No explica aquí:\n\n- Cuántos casos debemos examinar.\n- Cómo justificar exhaustivamente el paso a lo universal.\n- Qué condiciones permitirían excluir excepciones.\n\nPor eso, no conviene leer el ejemplo como si Aristóteles hubiera demostrado que cualquier generalización a partir de unos pocos casos es válida. Su propósito inmediato es **identificar el procedimiento y compararlo con el razonamiento**.\n\n**Para discutir en clase**\n\n- **¿Cuál es la diferencia fundamental entre ambos argumentos?** La inducción conduce desde casos hacia lo universal; el razonamiento establece una consecuencia necesaria a partir de premisas.\n- **¿Por qué la inducción es más clara?** Porque parte de ejemplos próximos a la experiencia y permite reconocer lo común entre ellos.\n- **¿Por qué el razonamiento es más fuerte frente a un contradictor?** Porque quien admite sus premisas queda comprometido con la conclusión, si la inferencia es correcta.\n- **¿Una inducción convincente garantiza la verdad de lo universal?** Esta sección no establece esa garantía; reconocer ejemplos favorables no resuelve por sí solo todas las dificultades de la generalización.\n- **¿Un razonamiento dialéctico garantiza una conclusión verdadera?** Garantiza que la conclusión se sigue de las premisas; su verdad depende también de la verdad de esas premisas.\n\nPara recordar el capítulo: **la inducción ayuda a reconocer lo universal mediante casos claros; el razonamiento hace explícito lo que debemos admitir como consecuencia de las premisas concedidas**.",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "group_id": "legacy-fa4abc7dcd80a5cc61bf2582"
+    },
+    {
+      "id": "9a0901bb-b96f-4591-a35b-471db16e17cc",
+      "type": "highlight",
+      "quote": "El propósito de este estudio2 es encontrar un método a partir del cual podamos razonar sobre todo problema que se nos proponga, a partir de cosas plausibles3, y gracias al cual, si nosotros mismos sostenemos 20",
+      "prefix": " DE LA DIALÉCTICA\n1. Objeto del tratado\n",
+      "suffix": "\n\n1 Título de edición a partir de Andrón",
+      "created": "2026-10-01T01:19:44.443Z",
+      "updated": "2026-10-01T01:19:44.443Z"
+    },
+    {
+      "id": "2005c1fe-0afc-44b3-be01-e16147f19fca",
+      "type": "highlight",
+      "quote": "un enunciado, no digamos nada que le sea contrario. Así, pues, hay que decir primero qué es un razonamiento y cuáles sus diferencias, para que pueda comprenderse el razonamiento dialéctico: en efecto, esto es lo que buscamos dentro del estudio presente.",
+      "prefix": "or ejemplo de éndoxos, como «plau-\n2\n\n\n\n",
+      "suffix": "\n25 Un razonamiento es un discurso (lógo",
+      "created": "2026-10-01T01:22:50.012Z",
+      "updated": "2026-10-01T01:22:50.012Z"
+    },
+    {
+      "id": "c7e68919-996d-4538-8776-3ddcdeead57d",
+      "type": "highlight",
+      "quote": "25 Un razonamiento es un discurso (lógos) en el que, sentadas ciertas cosas, necesariamente se da a la vez4, a través de lo establecido, algo distinto de lo establecido. Hay demostración cuando el razonamiento parte de cosas verdaderas y primordiales, o de cosas cuyo conocimiento se origina a través de cosas primordiales\n30 y verdaderas; en cambio, es dialéctico el razonamiento\n100 b construido a partir de cosas plausibles.",
+      "prefix": "e buscamos dentro del estudio presente.\n",
+      "suffix": " Ahora bien, son verdaderas y primordial",
+      "created": "2026-10-01T01:23:46.110Z",
+      "updated": "2026-10-01T01:23:46.110Z"
+    },
+    {
+      "id": "4d7728e5-fb13-42cf-8bec-759003044e07",
+      "type": "highlight",
+      "quote": " plausibles. Ahora bien, son verdaderas y primordiales las cosas que tienen credi-\n20 bilidad, no por otras, sino por sí mismas (en efecto, en los principios cognoscitivos no hay que inquirir el por-qué, sino que cada principio ha de ser digno de crédito en sí mismo); ",
+      "prefix": "iento\n100 b construido a partir de cosas",
+      "suffix": "en cambio, son cosas plausibles las que ",
+      "created": "2026-10-01T01:24:35.694Z",
+      "updated": "2026-10-01T01:24:35.694Z"
+    },
+    {
+      "id": "a16f939a-23fc-474b-8ab6-da22e3205656",
+      "type": "highlight",
+      "quote": "sí mismo); en cambio, son cosas plausibles las que parecen bien a todos, o a la mayoría, o a los sabios, y, entre estos últimos, a todos, o a la mayoría, o a los más conocidos y reputados. Y un razonamiento erístico5 es\n\nsible», que denota una fuerte componente subjetiva en la veracidad del objeto considerado, sin perder de vista —exceso cometido por Brunschwig— el mínimo de respaldo objetivo necesario para que la aceptación del objeto no sea un acto de ciega e irracional adhesión.",
+      "prefix": "principio ha de ser digno de crédito en ",
+      "suffix": "\n4 Symbainei: este verbo tiene el sentid",
+      "created": "2026-10-01T01:25:06.828Z",
+      "updated": "2026-10-01T01:25:06.828Z"
+    },
+    {
+      "id": "8105a296-ed2e-485d-a9e6-878c8e587a07",
+      "type": "highlight",
+      "quote": "A continuación, se podría decir para cuántas y cuáles cosas es útil este estudio. Y lo es para tres cosas: para ejercitarse, para las conversaciones y para los conocimientos en filosofía.",
+      "prefix": " ellas.\n2. Utilidad de la dialéctica\n25 ",
+      "suffix": " Pues bien, que es útil para ejercitarse",
+      "created": "2026-10-01T01:30:10.596Z",
+      "updated": "2026-10-01T01:30:10.596Z"
+    },
+    {
+      "id": "dfe9596c-4286-4f5d-9d78-2c2432ae5da1",
+      "type": "comment",
+      "quote": "5. Definición de los cuatro predicables",
+      "prefix": "",
+      "suffix": "Se ha de precisar, ante todo",
+      "created": "2026-10-01T01:37:03.195Z",
+      "updated": "2026-10-17T23:10:00Z",
+      "comment": "El fragmento combina **una explicación de qué significa «esencia»** con **la división de los predicables y la diferencia entre proposición y problema**. Vamos por partes.\n\n**1. ¿Qué significa *tò ti ên eînai*?**\n\nLa expresión apunta a esta pregunta:\n\n> **¿En qué consiste ser esta cosa?**\n\nPor ejemplo, preguntar **«¿en qué consiste ser sangre?»** no es preguntar si la sangre existe, dónde está o de qué color es. Es preguntar qué la hace ser sangre: aquello que una definición adecuada debe explicar.\n\nPor eso suele traducirse como **«esencia»** o **«quididad»**. «Quididad» deriva del latín *quid*, «qué»: designa el **qué es** de una cosa.\n\nLa diferencia entre estas preguntas ayuda a entenderlo:\n\n| Pregunta | Qué busca |\n|---|---|\n| ¿Existe esta cosa? | Su existencia |\n| ¿Cómo está o qué le ocurre? | Sus estados o características |\n| ¿En qué consiste ser esta cosa? | Su esencia |\n\n**2. ¿Por qué el traductor prefiere «qué es ser»?**\n\nPorque quiere conservar la forma de una expresión que pregunta **qué significa ser algo determinado**, en lugar de reemplazarla por un sustantivo como «esencia».\n\n«Qué es ser» suena extraño en castellano, pero se vuelve más claro si completamos la frase:\n\n> «Qué es ser **hombre**».  \n> «Qué es ser **sangre**».\n\nEl dativo mencionado en la nota permite vincular la expresión con la cosa cuya esencia se investiga: **qué es, para esa cosa, ser lo que es**.\n\nLa expresión griega contiene un imperfecto, «era», que esta traducción reemplaza por «es». La nota señala esa dificultad, pero no la resuelve: **no conviene interpretar ese “era” simplemente como una referencia al pasado de la cosa**.\n\nLa observación sobre la «mojigatería del castellano» es un comentario polémico del traductor. No es una afirmación de Aristóteles ni resulta necesaria para comprender el concepto.\n\n**3. ¿Cómo se relaciona esto con la definición y lo propio?**\n\nAristóteles está separando dos tipos de predicados que pueden corresponder exclusivamente a aquello de lo que se dicen:\n\n- La **definición** expresa en qué consiste ser esa cosa.\n- Lo **propio** corresponde exclusivamente a ella, pero no expresa su esencia.\n\nPor ejemplo, según los ejemplos del texto:\n\n| Predicado del hombre | Clasificación | Motivo |\n|---|---|---|\n| «Animal pedestre bípedo» | Definición propuesta | Pretende expresar qué es el hombre |\n| «Capaz de leer y escribir» | Propio | Es una capacidad que Aristóteles considera exclusiva, pero no expresa qué es ser hombre |\n| «Animal» | Género | Indica una clase esencial más amplia |\n| «Está sentado» | Accidente | Puede darse o no sin que deje de ser hombre |\n\nEl punto decisivo es: **una característica exclusiva no es necesariamente una definición**. Puede permitir reconocer a una cosa sin explicar su esencia.\n\nCuando el texto dice que «se ha de dividir lo propio», utiliza inicialmente «propio» en un sentido más amplio; después reserva el nombre para la característica exclusiva **que no expresa la esencia**. Así obtiene los cuatro predicables: definición, propio, género y accidente.\n\n**4. ¿Por qué esos predicables no son, por sí solos, proposiciones?**\n\nPorque palabras como «animal», «definición» o «accidente» no plantean todavía una afirmación completa.\n\nPara formar una proposición debemos establecer una relación:\n\n> «Animal es el género del hombre».\n\nY para formar un problema debemos poner esa relación en cuestión:\n\n> «¿Animal es el género del hombre o no?».\n\nLos predicables indican **qué tipo de relación examinamos**. No son por sí mismos enunciados completos.\n\n**5. ¿Cuál es la diferencia entre proposición y problema?**\n\nEl contenido puede ser el mismo; cambia **su función en la discusión**.\n\n- **Proposición:** «¿Acaso “animal pedestre bípedo” es la definición de hombre?». Busca que el interlocutor lo admita, para utilizar su respuesta como premisa.\n- **Problema:** «“Animal pedestre bípedo”, ¿es la definición de hombre o no?». Presenta una alternativa que debemos investigar.\n\nAmbas están formuladas como preguntas. La diferencia no consiste en preguntar frente a afirmar, sino en **solicitar una premisa frente a plantear una cuestión por resolver**.\n\nPor eso Aristóteles dice que podemos convertir una proposición en problema cambiando su modo de presentación.\n\nEn tu transcripción aparece «el problema y la **definición** difieren en el modo». Por los ejemplos y la frase final, la comparación que desarrolla el pasaje es entre **problema y proposición**; esa aparición de «definición» parece una errata.\n\n**La conexión principal del fragmento es esta:** la definición explica **en qué consiste ser algo**; esa relación puede proponerse al interlocutor como premisa o plantearse como un problema que debe investigarse.",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "group_id": "legacy-0b7112c97817fc4c9ee85a89"
+    },
+    {
+      "id": "4ab7b149-6c7f-43d9-8b47-65436f7656b5",
+      "type": "highlight",
+      "quote": "en efecto, es posible definir algunas de las cosas ya expresadas por un enunciado.",
+      "prefix": "inológico de su vocabulario.\n8\n\n\n\notro: ",
+      "suffix": " En cambio, todos cuantos dan simplement",
+      "created": "2026-10-01T01:44:06.616Z",
+      "updated": "2026-10-01T01:44:06.616Z"
+    },
+    {
+      "id": "6c97aa5c-87d5-40d1-baf5-686e86c18b29",
+      "type": "highlight",
+      "quote": ". En cambio, todos cuantos dan simplemente como explicación un nombre, sea el que sea, es evidente que no dan como explicación 5 la definición del objeto, puesto que toda definición es un cierto enunciado.",
+      "prefix": "las cosas ya expresadas por un enunciado",
+      "suffix": " Sin embargo, hay que tener por definito",
+      "created": "2026-10-01T01:44:20.550Z",
+      "updated": "2026-10-01T01:44:20.550Z"
+    },
+    {
+      "id": "c4bb2c82-d6c5-4168-baae-59bcec16a66a",
+      "type": "highlight",
+      "quote": "Definición es un enunciado que significa el qué es 102 ser",
+      "prefix": "o, qué es el género y qué el accidente.\n",
+      "suffix": ". O bien se da como explicación un enunc",
+      "created": "2026-10-01T16:49:12.723Z",
+      "updated": "2026-10-01T16:49:12.723Z"
+    },
+    {
+      "id": "f0b3c097-4653-4b2c-9b20-ca4a0dd736a0",
+      "type": "highlight",
+      "quote": "Con todo, lo que acabamos de decir no es reversible: pues, para establecer la definición no es suficiente haber mostrado que (algo) es idéntico (a tal cosa). Mientras que, para refutar, basta haber mostrado que no es idéntico.",
+      "prefix": "), 15 habremos eliminado la definición. ",
+      "suffix": "\nPropio es lo que no indica el qué es se",
+      "created": "2026-10-01T16:52:52.748Z",
+      "updated": "2026-10-01T16:52:52.748Z"
+    },
+    {
+      "id": "700720c1-7b0d-4ae6-a9fc-e0a742e5356a",
+      "type": "highlight",
+      "quote": "Un razonamiento es un discurso, lógos, en el que, sentadas ciertas cosas, necesariamente se da a la vez, a través de lo establecido, algo distinto de lo establecido.",
+      "prefix": "e buscamos dentro del estudio presente.\n",
+      "suffix": " Hay demostración cuando el razonamiento",
+      "created": "2026-10-17T01:46:08.180Z",
+      "updated": "2026-10-17T01:46:08.180Z"
+    },
+    {
+      "id": "273063d3-1f47-4d30-95d1-93840831973a",
+      "type": "highlight",
+      "quote": "Un razonamiento erístico es el que parte de cosas que parecen plausibles pero no lo son, y también el que, pareciendo un razonamiento y no siéndolo, parte de cosas plausibles o de cosas que lo parecen.",
+      "prefix": "ría, o a los más conocidos y reputados.\n",
+      "suffix": " En efecto, no todo lo que parece plausi",
+      "created": "2026-10-17T01:47:04.722Z",
+      "updated": "2026-10-17T01:47:04.722Z"
+    },
+    {
+      "id": "5f1505a8-9c17-42ed-9e88-77baa24f9f21",
+      "type": "highlight",
+      "quote": "Además de todos los razonamientos mencionados, están los razonamientos desviados, que surgen a partir de las cuestiones concernientes exclusivamente a algunos conocimientos, por ejemplo en el caso de la geometría y otros conocimientos emparentados con ésta.",
+      "prefix": "onamiento, pero no lo hace en realidad.\n",
+      "suffix": " En efecto, este tipo parece diferir de ",
+      "created": "2026-10-17T01:50:35.962Z",
+      "updated": "2026-10-17T01:50:35.962Z"
+    },
+    {
+      "id": "e5c849db-4169-4186-8042-76924f5faa04",
+      "type": "highlight",
+      "quote": "Pues bien, que es útil para ejercitarse resulta claro por sí mismo: en efecto, teniendo un método, podremos habérnoslas más fácilmente con lo que nos sea propuesto. Para las conversaciones, porque, habiendo inventariado las opiniones de la mayoría, discutiremos con ellos, no a partir de pareceres ajenos, sino de los suyos propios, forzándoles a modificar aquello que nos parezca que no enuncian bien. Para los conocimientos en filosofía, porque, pudiendo desarrollar una dificultad en ambos sentidos, discerniremos más fácilmente lo verdadero y lo falso en cada cosa.",
+      "prefix": " y para los conocimientos en filosofía.\n",
+      "suffix": "\nPero es que además es útil para las cue",
+      "created": "2026-10-17T01:51:51.871Z",
+      "updated": "2026-10-17T01:51:51.871Z"
+    },
+    {
+      "id": "e372c6b0-4c35-470f-af6a-1996f4037e9c",
+      "type": "highlight",
+      "quote": "Primeramente, pues, hay que considerar en qué cosas consiste el método.",
+      "prefix": "tos fundamentales del método dialéctico\n",
+      "suffix": " Si pudiéramos hacernos cargo de a cuánt",
+      "created": "2026-10-17T01:53:13.496Z",
+      "updated": "2026-10-17T01:53:13.496Z"
+    },
+    {
+      "id": "5421c303-edef-4a52-9a37-fd4f7d1eeade",
+      "type": "highlight",
+      "quote": "Primeramente, pues, hay que considerar en qué cosas consiste el método. Si pudiéramos hacernos cargo de a cuántas y cuáles cosas se refieren y de qué constan los enunciados, así como el modo de disponer sin restricción de ellas, cumpliríamos adecuadamente el programa establecido.",
+      "prefix": "tos fundamentales del método dialéctico\n",
+      "suffix": "\nSon iguales en número e idénticas las c",
+      "created": "2026-10-17T01:53:19.296Z",
+      "updated": "2026-10-17T01:53:19.296Z"
+    },
+    {
+      "id": "979ef95f-b192-4845-b02d-9ea0511593a9",
+      "type": "highlight",
+      "quote": "Así, pues, es evidente, a partir de lo dicho, por qué, de acuerdo con la presente división, todo viene a reducirse a cuatro cosas: propio, definición, género o accidente.",
+      "prefix": "en común a ambas, se la llamará propio.\n",
+      "suffix": " Pero nadie suponga que nosotros decimos",
+      "created": "2026-10-17T01:54:40.475Z",
+      "updated": "2026-10-17T01:54:40.475Z"
+    },
+    {
+      "id": "2a01a1f1-c023-4c1c-923b-0d28c40b7110",
+      "type": "comment",
+      "quote": "1. Objeto del tratado",
+      "prefix": "ades sobre los métodos de la dialéctica\n",
+      "suffix": "\nEl propósito de este estudio es encontr",
+      "group_id": "d72d08cf-ec7d-4137-9a22-5a9c6301fa00",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "# Tópicos I, capítulos 1–4: explicación sencilla\n\n## La idea general\n\nAristóteles presenta la **dialéctica** como un método para razonar sobre preguntas difíciles usando opiniones aceptadas. Para entenderla, primero distingue varios tipos de razonamiento; después explica para qué sirve y con qué elementos trabaja.\n\n## 1. ¿Qué tipos de razonamiento hay?\n\nUn **razonamiento** parte de algunas afirmaciones —las premisas— y llega necesariamente a otra afirmación —la conclusión—.\n\n| Tipo | ¿De dónde parte? | ¿Qué lo caracteriza? |\n|---|---|---|\n| **Demostración** | De principios verdaderos y primeros | Busca probar algo de manera rigurosa. |\n| **Razonamiento dialéctico** | De opiniones plausibles o aceptadas | Examina una cuestión a partir de lo que otros consideran razonable. |\n| **Razonamiento erístico** | De cosas que parecen plausibles, pero no lo son; o de un argumento que solo parece válido | Busca imponerse en la discusión, aunque el razonamiento sea engañoso o defectuoso. |\n| **Razonamiento desviado** | De supuestos equivocados dentro de una disciplina | Parece un razonamiento propio de esa disciplina, pero contiene errores en sus supuestos o en su construcción. |\n\n### ¿Qué significa “plausible”?\n\nNo significa simplemente “posible”. Para Aristóteles, son plausibles las opiniones que aceptan:\n\n- todas las personas;\n- la mayoría;\n- las personas sabias;\n- o, entre quienes saben, las más respetadas.\n\nLa dialéctica trabaja con esas opiniones aceptadas. Eso no garantiza que sean verdaderas: significa que sirven como punto de partida para discutir y examinar una cuestión.\n\n### Diferencia importante: dialéctica y erística\n\nAmbas pueden partir de opiniones aceptadas, pero se usan de manera distinta:\n\n- **La dialéctica** usa opiniones aceptadas para investigar una cuestión.\n- **La erística** usa lo que parece aceptado —o un argumento que parece correcto— para ganar una discusión.\n\nPor eso, no todo argumento que suena convincente es realmente válido.\n\n## 2. ¿Para qué sirve la dialéctica?\n\nAristóteles enumera tres usos principales:\n\n| Uso | ¿Para qué sirve? |\n|---|---|\n| **Ejercitarse** | Practicar cómo responder y argumentar ante preguntas. |\n| **Conversar y discutir** | Discutir con alguien a partir de las opiniones que esa persona acepta. |\n| **Estudiar filosofía** | Examinar una cuestión desde distintos lados para distinguir mejor lo verdadero de lo falso. |\n\nAdemás, la dialéctica ayuda a investigar los **principios de las ciencias**.\n\n### ¿Por qué hace falta la dialéctica para examinar principios?\n\nCada ciencia parte de ciertos principios. Por ejemplo, una ciencia puede tener reglas básicas que utiliza para demostrar otras cosas. Pero esos principios no se prueban fácilmente usando los métodos de esa misma ciencia: son el punto de partida de sus pruebas.\n\nLa dialéctica permite discutir esos principios a partir de opiniones aceptadas y así **abrir el camino para examinarlos**. No significa que cualquier opinión demuestre un principio; significa que la discusión dialéctica ayuda a ponerlo a prueba.\n\n## 3. ¿Cuándo se domina un método?\n\nAristóteles compara la dialéctica con la retórica y la medicina. Un médico no puede garantizar que siempre curará, ni un orador que siempre convencerá. Pero decimos que dominan su disciplina si saben usar bien todos los recursos disponibles.\n\nDel mismo modo, dominar la dialéctica no significa ganar siempre. Significa saber usar adecuadamente el método y sus herramientas.\n\n## 4. ¿Con qué trabaja la dialéctica?\n\nAristóteles distingue dos cosas:\n\n| Elemento | Qué es |\n|---|---|\n| **Proposición** | Una afirmación que se acepta o se rechaza. |\n| **Problema** | Una pregunta que se plantea para discutirla. |\n\nLos argumentos se forman a partir de **proposiciones**. Los razonamientos, en cambio, se ocupan de **problemas**.\n\nPor ejemplo:\n\n- **Proposición:** «El animal es el género del hombre».\n- **Problema:** «¿Es el animal el género del hombre o no?»\n\nEl contenido es parecido, pero cambia la forma: una afirma algo; la otra plantea una pregunta.\n\n### Los cuatro tipos de cosas que se pueden investigar\n\nAristóteles sostiene que las proposiciones y los problemas tratan sobre cuatro tipos de predicados. Un **predicado** es algo que se dice de una cosa.\n\n| Tipo | Pregunta que responde | Ejemplo sencillo |\n|---|---|---|\n| **Definición** | ¿Qué es la cosa? | El ser humano es un animal racional. |\n| **Género** | ¿A qué clase más amplia pertenece? | El ser humano es un animal. |\n| **Propio** | ¿Qué característica le pertenece exclusivamente y puede intercambiarse con él? | En el ejemplo de Aristóteles: el ser capaz de leer y escribir. |\n| **Accidente** | ¿Qué característica puede tener o no tener sin dejar de ser esa cosa? | Una persona puede estar sentada o de pie. |\n\nLa **diferencia** también aparece en esta clasificación: sirve para especificar qué distingue a una especie dentro de un género. Por ejemplo, en la definición tradicional del ser humano como «animal racional», “animal” es el género y “racional” es la diferencia.\n\n### ¿Qué quiere decir que el propio “puede intercambiarse” con la cosa?\n\nEn el ejemplo de Aristóteles, se afirma:\n\n- si alguien es hombre, puede leer y escribir;\n- si puede leer y escribir, es hombre.\n\nLa característica y aquello de lo que se predica se corresponden mutuamente en ese ejemplo. En cambio, «estar sentado» no es propio del ser humano: que alguien esté sentado no permite concluir que sea humano, y ser humano no implica estar sentado.\n\n## Cuadro sinóptico\n\n```text\nDIALÉCTICA\n│\n├── Parte de opiniones plausibles\n│\n├── Sirve para\n│   ├── ejercitarse en la argumentación\n│   ├── discutir a partir de lo que otros aceptan\n│   ├── examinar cuestiones filosóficas\n│   └── abrir camino a la investigación de principios\n│\n├── Distingue tipos de razonamiento\n│   ├── demostración: parte de principios verdaderos\n│   ├── dialéctico: parte de opiniones aceptadas\n│   ├── erístico: busca imponerse con argumentos engañosos\n│   └── desviado: usa supuestos o procedimientos equivocados\n│\n└── Examina cuatro tipos de predicados\n    ├── definición: qué es\n    ├── género: a qué clase pertenece\n    ├── propio: característica exclusiva e intercambiable\n    └── accidente: característica que puede variar\n```\n\n## Para memorizarlo\n\nLa dialéctica es un método para **examinar problemas mediante opiniones aceptadas**. Sirve para practicar, discutir y hacer filosofía. Para hacerlo, organiza lo que decimos de las cosas en cuatro tipos: **definición, género, propio y accidente**.",
+      "created": "2026-10-17T01:58:57.097Z",
+      "updated": "2026-10-17T01:58:57.097Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "b71afcc7-4620-406d-8585-bbd9d80413f1",
+      "type": "comment",
+      "quote": "5. Definición de los cuatro predicables\n",
+      "prefix": " hacer un problema cambiándola de modo.\n",
+      "suffix": "Ahora hay que decir qué es la definición",
+      "group_id": "80ab2ee3-f314-4c38-885e-6548596a16de",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "# Tópicos I, capítulos 5–9: explicación sencilla\n\n## Idea general\n\nEn esta parte, Aristóteles enseña a **clasificar lo que decimos de una cosa**. Primero distingue cuatro tipos de predicados: **definición, propio, género y accidente**. Después explica qué significa que dos cosas sean «idénticas» y cómo se pueden reconocer los predicados. Al final conecta estas cuatro clases con las **diez categorías**, que indican qué tipo de cosa estamos afirmando.\n\n## 1. Los cuatro predicables\n\nUn *predicable* es una manera de decir algo acerca de un sujeto. Por ejemplo, de una persona podemos decir qué es, a qué grupo pertenece, qué característica propia tiene o qué circunstancia accidental presenta.\n\n| Predicable | Pregunta guía | Explicación sencilla | Ejemplo |\n|---|---|---|---|\n| **Definición** | ¿Qué es? | Explica qué es la cosa; debe expresar su esencia. | «El ser humano es un animal racional». |\n| **Género** | ¿A qué clase pertenece? | Dice qué tipo general de cosa es, junto con otras especies distintas. | «El ser humano es un animal». |\n| **Propio** | ¿Qué característica le pertenece exclusivamente? | No explica qué es la cosa, pero se da únicamente en ella y puede intercambiarse con ella. | El texto propone que el ser humano es capaz de leer y escribir. |\n| **Accidente** | ¿Qué puede tener o dejar de tener? | Es algo que se da en una cosa, pero puede aparecer o desaparecer sin que esa cosa deje de ser lo que es. | Una persona puede estar sentada o de pie. |\n\n### Definición: decir qué es algo\n\nPara Aristóteles, una definición debe ser un **enunciado**, no simplemente un nombre. Tiene que explicar qué es la cosa.\n\nAdemás, las discusiones sobre una definición suelen preguntar si una expresión realmente significa lo mismo que aquello que se quiere definir. Si se demuestra que **no significa lo mismo**, la definición queda refutada. Pero mostrar que dos expresiones sí significan lo mismo todavía no basta, por sí solo, para establecer una definición completa.\n\n**En breve:** para refutar una definición alcanza con mostrar que está equivocada; para establecerla hace falta más.\n\n### Propio: una característica exclusiva e intercambiable\n\nEl propio no responde «¿qué es?», sino que señala algo que corresponde exclusivamente a esa cosa y permite una relación recíproca:\n\n- Si algo es humano, tiene esa característica.\n- Si tiene esa característica, es humano.\n\nAristóteles usa como ejemplo la capacidad de leer y escribir. Ese ejemplo sirve para mostrar la forma lógica de un propio, aunque hoy no lo tomaríamos como una característica exclusiva de los seres humanos.\n\nEn cambio, **dormir** no es un propio del ser humano: que algo duerma no demuestra que sea humano.\n\nEl texto también admite expresiones como «propio en cierta ocasión» o «propio respecto de algo». Por ejemplo, si una sola persona está sentada en cierto momento, «estar sentado» podría distinguirla circunstancialmente de las demás. Pero eso no convierte el estar sentado en un propio humano **sin más**.\n\n### Género: la clase general\n\nEl género responde a «¿qué es?» de una manera amplia. Incluye varias especies que son diferentes entre sí.\n\nPor ejemplo:\n\n- El ser humano es un animal.\n- El buey es un animal.\n- Ser humano y buey son especies distintas dentro del género «animal».\n\nPor eso, preguntar si dos cosas pertenecen al mismo género también es una pregunta sobre el género.\n\n### Accidente: algo que puede cambiar\n\nUn accidente puede estar presente o ausente sin que la cosa deje de ser esa cosa.\n\n- Una persona puede estar sentada o levantarse.\n- Algo puede ser blanco en un momento y dejar de serlo después.\n\nEl texto también incluye comparaciones como «¿qué es más agradable, la vida virtuosa o la vida placentera?». Allí se investiga qué característica —por ejemplo, ser agradable— se atribuye más a una opción que a otra.\n\nUn accidente puede parecer propio en una situación particular, pero solo de manera limitada. Si una sola persona está sentada, «estar sentado» la distingue en ese momento; sin embargo, no es un propio suyo de manera permanente o esencial.\n\n## 2. ¿Cómo se relacionan los cuatro predicables?\n\nUna definición puede refutarse examinando los otros tipos de predicado:\n\n- Si lo que se presenta como definición también se da en cosas distintas, no funciona como un propio exclusivo.\n- Si el elemento presentado como definición no es realmente el género adecuado, la definición falla.\n- Si una parte de la explicación solo se da de manera accidental, no expresa la esencia de la cosa.\n\nAristóteles recomienda **no usar una única regla general para todos los casos**. Es mejor tener métodos específicos para revisar definiciones, géneros, propios y accidentes. Así el análisis resulta más claro y útil.\n\n## 3. Tres maneras de decir que algo es «idéntico»\n\nAristóteles distingue tres sentidos:\n\n| Tipo de identidad | Qué significa | Ejemplo del texto |\n|---|---|---|\n| **Idéntico en número** | Es una sola cosa, aunque la nombremos de distintas maneras. | «Sobretodo» y «manto», si se refieren a la misma prenda. |\n| **Idéntico en especie** | Son varias cosas distintas, pero de la misma especie. | Un ser humano y otro ser humano. |\n| **Idéntico en género** | Son cosas de especies distintas, pero del mismo género. | Un caballo y un ser humano: ambos son animales. |\n\n### Una precisión: identidad numérica\n\nDos expresiones pueden señalar **el mismo individuo** aunque lo describan de maneras distintas:\n\n- por su nombre o definición;\n- por un propio;\n- por un accidente.\n\nPor ejemplo, podemos referirnos a Sócrates diciendo «Sócrates», «el que está sentado» o «el que conversa». Si todas esas descripciones apuntan al mismo individuo, hablamos de una misma cosa numérica.\n\n**La clave:** lo que cambia es la descripción; el referente sigue siendo uno.\n\n## 4. ¿Cómo se reconocen los cuatro predicables?\n\nAristóteles propone una prueba paso a paso. Preguntamos primero si lo que se afirma del sujeto puede intercambiarse con él:\n\n1. **¿Puede intercambiarse con el sujeto?**\n   - Si sí, puede ser una **definición** o un **propio**.\n   - Si expresa qué es el sujeto, es una **definición**.\n   - Si no expresa qué es, pero le corresponde exclusivamente, es un **propio**.\n\n2. **Si no puede intercambiarse, ¿forma parte de lo que explica qué es el sujeto?**\n   - Si sí, es **género** o **diferencia**.\n   - Si no, es un **accidente**.\n\n| Prueba | Resultado posible |\n|---|---|\n| Es intercambiable y explica qué es | **Definición** |\n| Es intercambiable, pero no explica qué es | **Propio** |\n| No es intercambiable, pero integra la explicación esencial | **Género o diferencia** |\n| No es intercambiable ni integra la definición, aunque se da en la cosa | **Accidente** |\n\n## 5. Los predicables y las diez categorías\n\nLos cuatro predicables clasifican **qué tipo de relación tiene una característica con el sujeto**. Las categorías clasifican **qué tipo de cosa se está afirmando**.\n\nAristóteles enumera diez:\n\n| Categoría | Pregunta aproximada |\n|---|---|\n| **Qué es** | ¿Qué es? |\n| **Cuanto** | ¿Cuánto mide o cuánto hay? |\n| **Cual** | ¿Cómo es? |\n| **Respecto a algo** | ¿En relación con qué? |\n| **Dónde** | ¿En qué lugar? |\n| **En algún momento** | ¿Cuándo? |\n| **Hallarse situado** | ¿En qué posición está? |\n| **Estar** | ¿En qué estado se encuentra? |\n| **Hacer** | ¿Qué hace? |\n| **Padecer** | ¿Qué le sucede o qué recibe? |\n\nLas cuatro clases —definición, propio, género y accidente— pueden aparecer en cualquiera de estas categorías.\n\nPor ejemplo, cuando decimos «Sócrates es blanco», respondemos qué cualidad tiene. Cuando decimos «Sócrates está sentado», indicamos su posición. La misma clase de predicado, como un accidente, puede aparecer en afirmaciones de distinto tipo.\n\n## Esquema para repasar\n\n```text\n¿Qué decimos de una cosa?\n│\n├── Definición: explica qué es\n├── Género: indica a qué clase pertenece\n├── Propio: característica exclusiva e intercambiable\n└── Accidente: característica que puede cambiar\n│\n├── ¿Qué significa “idéntico”?\n│   ├── Numéricamente: una misma cosa\n│   ├── En especie: cosas distintas de la misma especie\n│   └── En género: cosas de especies distintas del mismo género\n│\n└── ¿En qué aspecto predicamos algo?\n    └── Una de las diez categorías\n```\n\n## Para memorizarlo\n\n- **Definición:** explica qué es.\n- **Género:** indica la clase general a la que pertenece.\n- **Propio:** le corresponde exclusivamente, pero no explica qué es.\n- **Accidente:** puede darse o no darse sin cambiar qué cosa es.\n- **Identidad numérica:** una sola cosa; **específica:** misma especie; **genérica:** mismo género.\n- Las **categorías** indican si hablamos de qué es algo, cuánto es, cómo es, dónde está, qué hace, etc.",
+      "created": "2026-10-17T02:04:51.959Z",
+      "updated": "2026-10-17T02:04:51.959Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "123fa414-8ca1-4442-adfd-a353a9f20326",
+      "type": "comment",
+      "quote": "14. La elección de las proposiciones",
+      "prefix": "rencias, y la tercera, de lo semejante.\n",
+      "suffix": "\nAsí, pues, las proposiciones se han de ",
+      "group_id": "cb7841cc-193e-4e09-9b81-6e77c00e99e0",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "# Tópicos I, capítulos 14–18: explicación sencilla\n\n## Idea general\n\nAristóteles explica cómo preparar y ordenar las **proposiciones** para una discusión dialéctica. Después enseña a detectar cuándo una palabra se usa con **varios sentidos** y por qué sirve comparar diferencias y semejanzas.\n\nLa advertencia que atraviesa estos capítulos es: **antes de discutir si una afirmación es verdadera, hay que aclarar qué significa cada palabra importante**. Si quienes discuten usan una misma palabra con sentidos distintos, pueden creer que están hablando de lo mismo cuando no es así.\n\n## 14. Cómo elegir y ordenar las proposiciones\n\nPara discutir, conviene reunir proposiciones que tengan cierto respaldo:\n\n- las que acepta todo el mundo o la mayoría;\n- las que aceptan las personas sabias o especialmente reconocidas;\n- las que son aceptadas por quienes conocen una disciplina.\n\nTambién es útil considerar opiniones contrarias o parecidas a las aceptadas. Esto permite explorar una cuestión desde más de un lado.\n\n### Organizar las ideas\n\nAristóteles recomienda juntar las proposiciones y ordenarlas por temas, como si armáramos un archivo de argumentos:\n\n- «Acerca del bien»\n- «Acerca de los seres vivos»\n\nTambién propone anotar quién sostuvo cada opinión. Saber, por ejemplo, qué decía Empédocles puede ser útil porque una opinión atribuida a un pensador conocido puede ser aceptada como punto de partida para la discusión.\n\n### Tres clases de cuestiones\n\n| Clase | Tema principal | Ejemplo del texto |\n|---|---|---|\n| **Ética** | Qué conviene hacer o cómo debemos actuar | Si hay que obedecer a los padres o a las leyes cuando discrepan. |\n| **Física** | La naturaleza y el mundo | Si el mundo es eterno. |\n| **Lógica** | El razonamiento y el conocimiento | Si conocemos del mismo modo cosas opuestas. |\n\nAristóteles dice que estas clases se reconocen mejor **practicando con ejemplos** que aprendiendo una definición abstracta.\n\n### Filosofía y dialéctica\n\nEl texto distingue dos maneras de tratar una cuestión:\n\n- **En filosofía**, se busca establecer qué es verdadero.\n- **En dialéctica**, se discute a partir de opiniones aceptadas y se examinan las respuestas posibles.\n\nAdemás, conviene formular las proposiciones de la manera más general posible y luego dividirlas en casos más específicos.\n\nPor ejemplo:\n\n1. El conocimiento de los opuestos es el mismo.\n2. En particular, el conocimiento de lo bueno y lo malo es el mismo.\n3. También puede examinarse si sucede lo mismo con lo blanco y lo negro, o con lo frío y lo caliente.\n\n**Idea clave:** partir de una afirmación amplia y descomponerla en preguntas más concretas.\n\n## 15. Cómo detectar que una palabra tiene varios sentidos\n\nAristóteles llama la atención sobre las palabras que se aplican a cosas distintas con significados diferentes. A eso se lo suele llamar **homonimia**.\n\nPor ejemplo, «agudo» puede referirse a:\n\n- un sonido agudo;\n- un ángulo agudo;\n- una hoja afilada.\n\nLa palabra es la misma, pero el significado no. Si no detectamos el cambio, podemos construir un argumento tramposo o confuso.\n\n### ¿Qué significa que algo se diga «de varias maneras»?\n\nQue una palabra se usa con más de un sentido. Por ejemplo, «bueno» puede querer decir:\n\n- bueno en sí mismo, como una cualidad moral;\n- bueno porque produce algo beneficioso, como un alimento que hace bien.\n\nPor eso no alcanza con notar que se repite una palabra: hay que explicar **qué significa en cada caso**.\n\n### Pistas para detectar distintos sentidos\n\nAristóteles propone varias pruebas. No hace falta memorizarlas como una lista desconectada; todas sirven para preguntar: **¿la palabra mantiene realmente el mismo significado en estos ejemplos?**\n\n| Prueba | Qué hay que comparar | Ejemplo sencillo |\n|---|---|---|\n| **Mirar los contrarios** | ¿La palabra tiene contrarios distintos según el caso? | Lo contrario de «agudo» en un sonido es «grave»; en un objeto puntiagudo, puede ser «obtuso». |\n| **Mirar el tipo de cosa y el sentido que la percibe** | ¿Se percibe de la misma manera? | «Claro» puede referirse a un color —se ve— o a un sonido —se oye—. |\n| **Mirar si hay contrario** | ¿Un uso tiene contrario y otro no? | El placer de beber tiene como contrario la sed; el placer intelectual de comprender algo no tiene necesariamente ese mismo contrario. |\n| **Mirar los términos intermedios** | ¿Hay un punto medio en un caso, pero no en otro? | Entre colores claros y oscuros puede haber varios tonos; en los sonidos, los términos intermedios son distintos. |\n| **Mirar la negación** | ¿La negación de una palabra también tiene varios sentidos? | «No ver» puede ser no tener vista o tenerla, pero no estar usándola. |\n| **Mirar privación y posesión** | ¿Tener y carecer de algo presentan sentidos paralelos? | Sentir e insensibilidad pueden referirse al cuerpo o al alma. |\n| **Mirar las formas de la palabra** | ¿El adjetivo y el adverbio conservan la misma ambigüedad? | «Justo» y «justamente» pueden usarse de más de una manera. |\n| **Mirar qué tipo de predicado es** | ¿La palabra nombra la misma clase de cosa en cada caso? | «Bueno» puede referirse al sabor de una comida, a la capacidad de curar de una medicina o a una cualidad del carácter. |\n| **Mirar la definición** | ¿Se puede dar la misma explicación en todos los usos? | «Claro» como color y «claro» como sonido necesitan explicaciones distintas. |\n| **Mirar si se comparan del mismo modo** | ¿Tiene sentido decir que una cosa es más o menos así que otra? | Un sonido claro y un manto claro no son «claros» en el mismo sentido. |\n| **Mirar los géneros** | ¿Las cosas nombradas pertenecen a clases distintas que no se incluyen entre sí? | El texto juega con *ónos*, que puede significar «asno» o cierto utensilio. |\n| **Mirar las diferencias** | ¿La palabra distingue cosas de modos distintos? | «Agudo» diferencia sonidos de una manera y cuerpos de otra. |\n\n### Un ejemplo importante: «claro»\n\nLa palabra «claro» puede describir un color o un sonido:\n\n- Un color claro se reconoce con la **vista**.\n- Un sonido claro se reconoce con el **oído**.\n\nComo pertenecen a tipos de cosas distintos y se perciben mediante sentidos diferentes, no hay que suponer que «claro» significa exactamente lo mismo en ambos casos.\n\n### Otro ejemplo: «bueno»\n\nLa palabra «bueno» puede referirse a cosas distintas:\n\n- En una comida, puede significar que produce placer.\n- En una medicina, que produce salud.\n- En una persona, una cualidad como la valentía o la justicia.\n- En una ocasión, que algo ocurre en el momento oportuno.\n\nLa palabra se repite, pero el significado cambia según aquello de lo que se habla.\n\n## 16. Cómo comparar diferencias\n\nUna vez que aclaramos qué cosas comparamos, podemos preguntar **en qué se diferencian**.\n\nConviene comparar:\n\n- cosas del mismo género, como la justicia y la valentía;\n- cosas de géneros cercanos, como la sensación y el conocimiento.\n\nLas diferencias entre cosas muy alejadas suelen ser obvias. La comparación es más informativa cuando las cosas son lo bastante parecidas como para que la diferencia no salte inmediatamente a la vista.\n\n**¿Para qué sirve?** Para precisar qué es cada cosa y para mostrar que dos cosas no son idénticas.\n\n## 17. Cómo encontrar semejanzas\n\nTambién podemos comparar cosas diferentes y buscar una relación parecida entre ellas.\n\nAristóteles ofrece ejemplos de relaciones:\n\n- El conocimiento se relaciona con lo cognoscible como la sensación con lo sensible.\n- La vista está en el ojo como el entendimiento está en el alma.\n- La bonanza está en el mar como la calma está en el aire.\n\nLa semejanza no significa que las cosas sean iguales. Significa que **hay una relación parecida entre ellas**.\n\nTambién se pueden comparar cosas del mismo género —por ejemplo, seres humanos, caballos y perros— y observar qué característica comparten.\n\n**Consejo de Aristóteles:** practicar con ejemplos muy distintos, porque encontrar una relación común entre cosas alejadas nos entrena para reconocer semejanzas menos evidentes.\n\n## 18. Para qué sirven estas herramientas\n\nLos tres recursos de los que acaba de hablar Aristóteles son:\n\n1. distinguir los distintos sentidos de una palabra;\n2. encontrar diferencias;\n3. encontrar semejanzas.\n\n| Herramienta | ¿Para qué ayuda? |\n|---|---|\n| **Distinguir sentidos** | Evita confusiones y argumentos engañosos. Asegura que quienes discuten hablen del mismo asunto. |\n| **Encontrar diferencias** | Ayuda a mostrar que dos cosas no son idénticas y a explicar qué es cada una. |\n| **Encontrar semejanzas** | Ayuda a generalizar, apoyar argumentos por casos y construir definiciones. |\n\n### ¿Cómo puede una ambigüedad producir un argumento engañoso?\n\nImaginá que alguien usa una palabra con un sentido en una premisa y con otro sentido en la conclusión. El argumento parece avanzar sin dificultad porque la palabra se repite, pero en realidad el significado cambió.\n\nPor eso Aristóteles insiste en que la discusión debe seguir **el sentido de la palabra que se está examinando**, no limitarse a repetir el nombre.\n\n### Semejanzas y definiciones\n\nLas semejanzas ayudan a encontrar un género común para definir cosas. Por ejemplo:\n\n- La calma en el aire y la bonanza en el mar son estados de reposo.\n- El punto en una línea y la unidad en un número pueden compararse como principios.\n\nLa idea es buscar qué rasgo común permite agrupar o explicar los casos. Ese rasgo puede ayudar a proponer el género de una definición.\n\n## Esquema para repasar\n\n```text\nPreparar una discusión\n│\n├── Elegir opiniones aceptadas\n├── Reunirlas por temas\n├── Registrar quién las sostuvo\n└── Ir de proposiciones generales a casos particulares\n\nAnalizar lo que se dice\n│\n├── Aclarar los sentidos de cada palabra\n├── Comparar diferencias\n└── Buscar semejanzas y relaciones comunes\n\n¿Para qué?\n├── Evitar confusiones y argumentos engañosos\n├── Saber si dos cosas son iguales o distintas\n└── Ayudar a formular argumentos y definiciones\n```\n\n## La idea más importante\n\nAntes de discutir una proposición, preguntate:\n\n1. **¿Qué significa cada palabra clave en este caso?**\n2. **¿Se usa con ese mismo sentido en todo el argumento?**\n3. **¿Qué diferencias hay entre los casos?**\n4. **¿Qué semejanzas permiten compararlos?**\n\nSi resolvés eso, evitás discutir por una palabra ambigua y podés concentrarte en el problema real.",
+      "created": "2026-10-17T02:09:19.421Z",
+      "updated": "2026-10-17T02:09:19.421Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "43fa6705-5a56-4265-869a-c207e9e52f0f",
+      "type": "comment",
+      "quote": "13. Los instrumentos de la dialéctica",
+      "prefix": "s efectivo frente a los contradictores.\n",
+      "suffix": "\nAsí, pues, los géneros en torno a los c",
+      "group_id": "47101b57-5887-41d4-9adb-dafebc151237",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "# Tópicos I, capítulo 13: los cuatro instrumentos de la dialéctica\n\n## Idea general\n\nAristóteles presenta cuatro herramientas para construir y analizar argumentos dialécticos. Sirven para **reunir afirmaciones útiles, aclarar palabras, comparar diferencias y encontrar semejanzas**.\n\n| Instrumento | En simple | ¿Para qué sirve? |\n|---|---|---|\n| **Tomar proposiciones** | Reunir afirmaciones que puedan usarse como punto de partida. | Tener material para armar argumentos. |\n| **Distinguir los sentidos de cada cosa** | Averiguar si una palabra significa varias cosas. | Evitar confusiones por usar una misma palabra con sentidos distintos. |\n| **Encontrar diferencias** | Precisar en qué se distinguen dos cosas. | Mostrar que no son iguales y entender mejor qué es cada una. |\n| **Observar semejanzas** | Comparar cosas y detectar qué relación o rasgo tienen en común. | Extender una conclusión de un caso a otro y ayudar a formular definiciones. |\n\n## Los ejemplos del texto\n\n### 1. Distinguir los sentidos\n\nEl texto propone pensar si lo **bello**, lo **agradable** y lo **conveniente** son deseables en el mismo sentido. La idea es no tratar como equivalentes palabras o expresiones que quizá señalan razones distintas para elegir algo.\n\n### 2. Encontrar diferencias\n\nAristóteles compara la **sensación** con el **conocimiento**:\n\n- Si perdemos un conocimiento, podemos volver a aprenderlo.\n- Si perdemos una sensación, no podemos recuperarla del mismo modo.\n\nLa diferencia permite analizar qué distingue una capacidad de la otra.\n\n### 3. Observar semejanzas\n\nEl texto compara:\n\n- lo **saludable** con la **salud**;\n- lo **vigoroso** con el **vigor**.\n\nLa semejanza está en la relación entre cada cosa y aquello con lo que se vincula: algo saludable se relaciona con la salud, como algo vigoroso se relaciona con el vigor.\n\n## ¿Por qué dice Aristóteles que los tres últimos instrumentos también son proposiciones?\n\nPorque cada herramienta puede producir una afirmación concreta que luego se usa en un argumento.\n\nPor ejemplo:\n\n- Al distinguir sentidos, podemos formular una proposición sobre qué cosas son deseables.\n- Al comparar diferencias, podemos afirmar que sensación y conocimiento no son iguales.\n- Al encontrar semejanzas, podemos afirmar que dos relaciones se corresponden de manera parecida.\n\n## Esquema para memorizar\n\n```text\nLos cuatro instrumentos\n│\n├── Reunir proposiciones\n├── Aclarar los sentidos de las palabras\n├── Encontrar diferencias\n└── Encontrar semejanzas\n```\n\n**En una frase:** para argumentar dialécticamente, Aristóteles propone reunir puntos de partida y luego aclarar, distinguir y comparar aquello de lo que hablamos.",
+      "created": "2026-10-17T02:10:10.628Z",
+      "updated": "2026-10-17T02:10:10.628Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "2ee7bc08-43ee-4eec-99ee-e8cfe3af382b",
+      "type": "highlight",
+      "quote": "Aristóteles presenta la dialéctica como un método para razonar sobre preguntas difíciles usando opiniones aceptadas.",
+      "prefix": "4: explicación sencilla\nLa idea general\n",
+      "suffix": " Para entenderla, primero distingue vari",
+      "parent_id": "2a01a1f1-c023-4c1c-923b-0d28c40b7110",
+      "created": "2026-10-17T02:10:51.519Z",
+      "updated": "2026-10-17T02:10:51.519Z"
+    },
+    {
+      "id": "2ea0d15a-c398-49aa-b346-e8f016c9c186",
+      "type": "highlight",
+      "quote": "Un razonamiento parte de algunas afirmaciones —las premisas— y llega necesariamente a otra afirmación —la conclusión—.",
+      "prefix": "aja.\n1. ¿Qué tipos de razonamiento hay?\n",
+      "suffix": "\n\n\n\nTipo\n¿De dónde parte?\n¿Qué lo caract",
+      "parent_id": "2a01a1f1-c023-4c1c-923b-0d28c40b7110",
+      "created": "2026-10-17T02:11:11.539Z",
+      "updated": "2026-10-17T02:11:11.539Z"
+    },
+    {
+      "id": "7eb435b0-bdf5-4f86-b0d7-fd3094f3517e",
+      "type": "highlight",
+      "quote": "La dialéctica trabaja con esas opiniones aceptadas. Eso no garantiza que sean verdaderas: significa que sirven como punto de partida para discutir y examinar una cuestión.",
+      "prefix": "tre quienes saben, las más respetadas.\n\n",
+      "suffix": "\nDiferencia importante: dialéctica y erí",
+      "parent_id": "2a01a1f1-c023-4c1c-923b-0d28c40b7110",
+      "created": "2026-10-17T11:25:28.878Z",
+      "updated": "2026-10-17T11:25:28.878Z"
+    },
+    {
+      "id": "68f5c77c-988d-433c-aa23-ba2c9cf2f6a4",
+      "type": "highlight",
+      "quote": "Cada ciencia parte de ciertos principios. Por ejemplo, una ciencia puede tener reglas básicas que utiliza para demostrar otras cosas. Pero esos principios no se prueban fácilmente usando los métodos de esa misma ciencia: son el punto de partida de sus pruebas.\nLa dialéctica permite discutir esos principios a partir de opiniones aceptadas y así abrir el camino para examinarlos. No significa que cualquier opinión demuestre un principio; significa que la discusión dialéctica ayuda a ponerlo a prueba.",
+      "prefix": "la dialéctica para examinar principios?\n",
+      "suffix": "\n3. ¿Cuándo se domina un método?\nAristót",
+      "parent_id": "2a01a1f1-c023-4c1c-923b-0d28c40b7110",
+      "created": "2026-10-17T11:28:11.301Z",
+      "updated": "2026-10-17T11:28:11.301Z"
+    },
+    {
+      "id": "556bf811-ffc0-4ba5-ac26-afd13e7a9bef",
+      "type": "highlight",
+      "quote": "Aristóteles sostiene que las proposiciones y los problemas tratan sobre cuatro tipos de predicados. Un predicado es algo que se dice de una cosa.",
+      "prefix": "tipos de cosas que se pueden investigar\n",
+      "suffix": "\n\n\n\nTipo\nPregunta que responde\nEjemplo s",
+      "parent_id": "2a01a1f1-c023-4c1c-923b-0d28c40b7110",
+      "created": "2026-10-17T11:30:38.110Z",
+      "updated": "2026-10-17T11:30:38.110Z"
+    },
+    {
+      "id": "02de5e2f-7c8d-479d-8c48-6b6e059787d2",
+      "type": "highlight",
+      "quote": "La diferencia también aparece en esta clasificación: sirve para especificar qué distingue a una especie dentro de un género. Por ejemplo, en la definición tradicional del ser humano como «animal racional», “animal” es el género y “racional” es la diferencia.\n",
+      "prefix": "persona puede estar sentada o de pie.\n\n\n",
+      "suffix": "¿Qué quiere decir que el propio “puede i",
+      "parent_id": "2a01a1f1-c023-4c1c-923b-0d28c40b7110",
+      "created": "2026-10-17T11:56:26.627Z",
+      "updated": "2026-10-17T11:56:26.627Z"
+    },
+    {
+      "id": "646960d7-bfd1-45cf-a9ac-8acc20bdd941",
+      "type": "highlight",
+      "quote": "La dialéctica es un método para examinar problemas mediante opiniones aceptadas. Sirve para practicar, discutir y hacer filosofía. Para hacerlo, organiza lo que decimos de las cosas en cuatro tipos: definición, género, propio y accidente.",
+      "prefix": "tica que puede variar\n\nPara memorizarlo\n",
+      "suffix": "\nComentario 2Tópicos I, capítulos 5–9: e",
+      "parent_id": "2a01a1f1-c023-4c1c-923b-0d28c40b7110",
+      "created": "2026-10-17T11:57:51.130Z",
+      "updated": "2026-10-17T11:57:51.130Z"
+    },
+    {
+      "id": "e98df88e-ab36-4dd5-bd11-3976901e660b",
+      "type": "highlight",
+      "quote": "Definición: decir qué es algo\nPara Aristóteles, una definición debe ser un enunciado, no simplemente un nombre. Tiene que explicar qué es la cosa.",
+      "prefix": "persona puede estar sentada o de pie.\n\n\n",
+      "suffix": "\nAdemás, las discusiones sobre una defin",
+      "parent_id": "b71afcc7-4620-406d-8585-bbd9d80413f1",
+      "created": "2026-10-17T12:00:45.789Z",
+      "updated": "2026-10-17T12:00:45.789Z"
+    },
+    {
+      "id": "6d7b49a9-e529-4e48-914b-60f36e0600a0",
+      "type": "highlight",
+      "quote": "En breve: para refutar una definición alcanza con mostrar que está equivocada; para establecerla hace falta más.",
+      "prefix": "ara establecer una definición completa.\n",
+      "suffix": "\nPropio: una característica exclusiva e ",
+      "parent_id": "b71afcc7-4620-406d-8585-bbd9d80413f1",
+      "created": "2026-10-17T12:01:36.792Z",
+      "updated": "2026-10-17T12:01:36.792Z"
+    },
+    {
+      "id": "d055ede6-aa7b-46f5-9559-2eeb7a5ad550",
+      "type": "highlight",
+      "quote": "Un predicable es una manera de decir algo acerca de un sujeto. Por ejemplo, de una persona podemos decir qué es, a qué grupo pertenece, qué característica propia tiene o qué circunstancia accidental presenta.",
+      "prefix": "os afirmando.\n1. Los cuatro predicables\n",
+      "suffix": "\n\n\n\nPredicable\nPregunta guía\nExplicación",
+      "parent_id": "b71afcc7-4620-406d-8585-bbd9d80413f1",
+      "created": "2026-10-17T12:02:15.168Z",
+      "updated": "2026-10-17T12:02:15.168Z"
+    },
+    {
+      "id": "542310b2-5135-4118-b191-85c9051ec78b",
+      "type": "highlight",
+      "quote": "Una definición puede refutarse examinando los otros tipos de predicado:\n\nSi lo que se presenta como definición también se da en cosas distintas, no funciona como un propio exclusivo.\nSi el elemento presentado como definición no es realmente el género adecuado, la definición falla.\nSi una parte de la explicación solo se da de manera accidental, no expresa la esencia de la cosa.\n\nAristóteles recomienda no usar una única regla general para todos los casos. Es mejor tener métodos específicos para revisar definiciones, géneros, propios y accidentes. Así el análisis resulta más claro y útil.",
+      "prefix": "o se relacionan los cuatro predicables?\n",
+      "suffix": "\n3. Tres maneras de decir que algo es «i",
+      "parent_id": "b71afcc7-4620-406d-8585-bbd9d80413f1",
+      "created": "2026-10-17T12:04:38.059Z",
+      "updated": "2026-10-17T12:04:38.059Z"
+    },
+    {
+      "id": "30f4a678-9753-4ea1-8e43-185a6df5a0c4",
+      "type": "highlight",
+      "quote": "Los cuatro predicables clasifican qué tipo de relación tiene una característica con el sujeto. Las categorías clasifican qué tipo de cosa se está afirmando.",
+      "prefix": ". Los predicables y las diez categorías\n",
+      "suffix": "\nAristóteles enumera diez:\n\n\n\nCategoría\n",
+      "parent_id": "b71afcc7-4620-406d-8585-bbd9d80413f1",
+      "created": "2026-10-17T12:10:39.079Z",
+      "updated": "2026-10-17T12:10:39.079Z"
+    },
+    {
+      "id": "65f24be1-b355-4487-ba65-f89635a752b2",
+      "type": "highlight",
+      "quote": "2. La definición de proposición dialéctica\nAristóteles la define como una pregunta plausible para alguno de estos grupos:\n\nTodos.\nLa mayoría.\nLos sabios: todos ellos, la mayoría o los más conocidos y reputados.",
+      "prefix": "tilizarse como premisa de un argumento.\n",
+      "suffix": "\n\nLa expresión «pregunta plausible» pued",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T12:20:43.975Z",
+      "updated": "2026-10-17T12:20:43.975Z"
+    },
+    {
+      "id": "e9c09182-ba51-4d98-87cd-a62d14ca38b5",
+      "type": "highlight",
+      "quote": ". Lo plausible es la opinión que la pregunta propone aceptar.",
+      "prefix": "egunta plausible» puede resultar extraña",
+      "suffix": " La forma interrogativa corresponde al i",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T12:20:56.754Z",
+      "updated": "2026-10-17T12:20:56.754Z"
+    },
+    {
+      "id": "4dbeeef6-a745-47fa-99d0-bf438c190bbe",
+      "type": "highlight",
+      "quote": "una proposición dialéctica no es simplemente una afirmación que el argumentador impone. Se presenta al interlocutor para que este la conceda.",
+      "prefix": " obtiene una premisa admitida.\nPor eso, ",
+      "suffix": "\n3. Qué significa aquí «plausible»\n«Plau",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T12:21:12.225Z",
+      "updated": "2026-10-17T12:21:12.225Z"
+    },
+    {
+      "id": "9bc815be-8ff8-4d5a-b622-08a25ab17421",
+      "type": "highlight",
+      "quote": "«Plausible» traduce el término griego éndoxos.",
+      "prefix": "ceda.\n3. Qué significa aquí «plausible»\n",
+      "suffix": " En este contexto, designa una opinión q",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T12:21:22.079Z",
+      "updated": "2026-10-17T12:21:22.079Z"
+    },
+    {
+      "id": "52a28a86-dde4-475f-8a5f-48b84e48be3b",
+      "type": "highlight",
+      "quote": "La dialéctica parte de esas opiniones para examinarlas y desarrollar argumentos. Su reconocimiento explica por qué resulta razonable admitirlas como punto de partida, pero no garantiza que sean verdaderas.",
+      "prefix": " haber sido demostrada como verdadera.\n\n",
+      "suffix": "\nTampoco se exige unanimidad: una opinió",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T12:21:43.478Z",
+      "updated": "2026-10-17T12:21:43.478Z"
+    },
+    {
+      "id": "afab397b-1f16-4e38-aec7-7a6459b63def",
+      "type": "highlight",
+      "quote": "Aristóteles agrega que la proposición no debe ser paradójica.",
+      "prefix": ". La condición de que no sea paradójica\n",
+      "suffix": " Aquí «paradójico» significa contrario a",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T12:22:14.405Z",
+      "updated": "2026-10-17T12:22:14.405Z"
+    },
+    {
+      "id": "dbb98a18-40fe-4685-871f-c22a3e4c00d7",
+      "type": "highlight",
+      "quote": "El texto precisa que cualquiera admitiría lo plausible para los sabios siempre que no sea contrario a las opiniones de la mayoría.",
+      "prefix": "ecesariamente una contradicción lógica.\n",
+      "suffix": "\nEsta condición muestra que la reputació",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T12:23:03.466Z",
+      "updated": "2026-10-17T12:23:03.466Z"
+    },
+    {
+      "id": "01098006-0ed5-40ed-b63c-ad7d93fa6ce6",
+      "type": "highlight",
+      "quote": "Además de las opiniones reconocidas directamente, Aristóteles admite otras que resultan plausibles por su semejanza con ellas.\nSu primer ejemplo es:\n\nSi es plausible que el conocimiento de los contrarios sea el mismo, también parecerá plausible que la sensación de los contrarios sea la misma.",
+      "prefix": "oposiciones semejantes a las plausibles\n",
+      "suffix": "\n\nLa idea es que conocer un contrario es",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T12:23:32.716Z",
+      "updated": "2026-10-17T12:23:32.716Z"
+    },
+    {
+      "id": "e7c5af01-9bad-471b-a29c-c2f85a42a0d4",
+      "type": "highlight",
+      "quote": "La idea es que conocer un contrario está relacionado con conocer el otro: por ejemplo, el conocimiento de la salud y la enfermedad pertenece a un mismo ámbito.",
+      "prefix": "sación de los contrarios sea la misma.\n\n",
+      "suffix": " Aristóteles propone extender una relaci",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T12:37:38.799Z",
+      "updated": "2026-10-17T12:37:38.799Z"
+    },
+    {
+      "id": "b9bd060d-35bb-4fbf-a997-9419da896958",
+      "type": "highlight",
+      "quote": "El procedimiento permite ampliar el repertorio de premisas.",
+      "prefix": "se, por semejanza, respecto de la otra.\n",
+      "suffix": " No se limita a recopilar opiniones ya r",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T12:38:52.801Z",
+      "updated": "2026-10-17T12:38:52.801Z"
+    },
+    {
+      "id": "b069e942-ea14-4037-92d7-774695395fa7",
+      "type": "highlight",
+      "quote": "El punto es distinguir dos operaciones:\n\nContrariedad: enfrentar contenidos opuestos, como hacer bien y hacer mal.\nContradicción: afirmar y negar un mismo enunciado, como «hay que hacer mal» y «no hay que hacer mal».",
+      "prefix": "arece admisible a partir de la primera.\n",
+      "suffix": "\n\nAsí, Aristóteles no propone aceptar la",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T13:16:40.673Z",
+      "updated": "2026-10-17T13:16:40.673Z"
+    },
+    {
+      "id": "16e480db-81d0-4283-9a8a-ef029f22133f",
+      "type": "highlight",
+      "quote": "Además, «hacer bien» y «no hacer mal» no significan exactamente lo mismo: alguien podría no perjudicar a un amigo sin beneficiarlo activamente. El pasaje los relaciona como opiniones plausibles, sin identificarlos.",
+      "prefix": "e. Propone negar esa opinión contraria.\n",
+      "suffix": "\n7. Lo contrario acerca de lo contrario\n",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T13:17:30.164Z",
+      "updated": "2026-10-17T13:17:30.164Z"
+    },
+    {
+      "id": "629c3bdd-38c6-4296-90a3-76766bba6255",
+      "type": "highlight",
+      "quote": "En el segundo caso se cambia tanto la acción —hacer bien por hacer mal— como su destinatario —amigos por enemigos—. Aristóteles explora cómo esas oposiciones pueden generar nuevas proposiciones.",
+      "prefix": " que hay que hacer mal a los enemigos.\n\n",
+      "suffix": "\nEstos ejemplos deben leerse atendiendo ",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T13:18:13.138Z",
+      "updated": "2026-10-17T13:18:13.138Z"
+    },
+    {
+      "id": "0789d127-0c68-49ad-af46-c57f7e87bbf7",
+      "type": "highlight",
+      "quote": "Estos ejemplos deben leerse atendiendo a su función: mostrar procedimientos para obtener premisas plausibles dentro de un horizonte de opiniones reconocido.",
+      "prefix": "es pueden generar nuevas proposiciones.\n",
+      "suffix": " No constituyen, por sí solos, una demos",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T13:18:26.647Z",
+      "updated": "2026-10-17T13:18:26.647Z"
+    },
+    {
+      "id": "d29a553e-cde2-4754-acd9-8a78f1ca4e52",
+      "type": "highlight",
+      "quote": "Esto amplía la base de la dialéctica: sus premisas pueden proceder tanto de creencias compartidas como del saber de quienes se especializan en una actividad.",
+      "prefix": "el geómetra, en cuestiones geométricas.\n",
+      "suffix": "\nPara discutir en clase\nTres preguntas p",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T13:19:37.025Z",
+      "updated": "2026-10-17T13:19:37.025Z"
+    },
+    {
+      "id": "8c53be13-8d00-417c-b7bc-ed51d87159ca",
+      "type": "highlight",
+      "quote": "¿Una proposición dialéctica tiene que ser verdadera?",
+      "prefix": " reconstruir el sentido de la sección:\n\n",
+      "suffix": " Su condición inmediata es ser plausible",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T13:20:06.716Z",
+      "updated": "2026-10-17T13:20:06.716Z"
+    },
+    {
+      "id": "3e626e8e-e11c-4985-b64e-8ad9979465fc",
+      "type": "highlight",
+      "quote": "¿Por qué aparece formulada como pregunta?",
+      "prefix": "da; eso no equivale a estar demostrada.\n",
+      "suffix": " Porque busca obtener la aceptación del ",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T13:20:10.491Z",
+      "updated": "2026-10-17T13:20:10.491Z"
+    },
+    {
+      "id": "4cc5fafc-c29d-45db-acf7-e0cb921b0ff3",
+      "type": "highlight",
+      "quote": "¿Cómo se consiguen nuevas proposiciones?",
+      "prefix": "or y convertir su respuesta en premisa.\n",
+      "suffix": " Mediante semejanzas con opiniones recon",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T13:20:13.574Z",
+      "updated": "2026-10-17T13:20:13.574Z"
+    },
+    {
+      "id": "b821a930-26e8-42b5-99ee-38badb1a1344",
+      "type": "highlight",
+      "quote": "El núcleo de la sección es que la dialéctica necesita puntos de partida que puedan ser admitidos razonablemente por quienes discuten.",
+      "prefix": "spaldadas por una competencia técnica.\n\n",
+      "suffix": " Aristóteles explica tanto cuáles son es",
+      "parent_id": "fe118af5-2aae-44d6-bea5-817553a18033",
+      "created": "2026-10-17T13:20:18.232Z",
+      "updated": "2026-10-17T13:20:18.232Z"
+    },
+    {
+      "id": "0132b86e-133b-45f2-9cc3-f1b6031d2e1b",
+      "type": "highlight",
+      "quote": "1. Qué es un problema dialéctico\nUn problema dialéctico es una cuestión cuyo examen contribuye a:\n\nElegir o rechazar algo: orientar nuestras decisiones.\nAlcanzar verdad y conocimiento: comprender cómo son las cosas.\nResolver otra cuestión: servir como instrumento para una investigación posterior.",
+      "prefix": "ablece aquello sobre lo que se discute.\n",
+      "suffix": "\n\nPero no basta con que una pregunta ten",
+      "parent_id": "f64c8b2f-f1ef-4ed5-abbb-c1f7a5ad5f08",
+      "created": "2026-10-17T13:21:08.249Z",
+      "updated": "2026-10-17T13:21:08.249Z"
+    },
+    {
+      "id": "29751dc5-ec96-4f95-80d0-71cd20ad9cac",
+      "type": "highlight",
+      "quote": "Un problema dialéctico es una cuestión relevante que permanece abierta y requiere examen mediante argumentos.",
+      "prefix": "ra resolverla.\nPodemos expresarlo así:\n\n",
+      "suffix": "\n\n2. Problemas prácticos, teóricos e ins",
+      "parent_id": "f64c8b2f-f1ef-4ed5-abbb-c1f7a5ad5f08",
+      "created": "2026-10-17T13:21:31.090Z",
+      "updated": "2026-10-17T13:21:31.090Z"
+    },
+    {
+      "id": "ed31a05b-bfe2-49c4-bd5b-26b49c9e0236",
+      "type": "highlight",
+      "quote": "Las opiniones reconocidas pueden proporcionar las premisas de la discusión; sus desacuerdos pueden proporcionar el problema que debemos investigar.",
+      "prefix": " relación entre las secciones 10 y 11:\n\n",
+      "suffix": "\n\n4. Cuando hay argumentos convincentes ",
+      "parent_id": "f64c8b2f-f1ef-4ed5-abbb-c1f7a5ad5f08",
+      "created": "2026-10-17T13:25:29.529Z",
+      "updated": "2026-10-17T13:25:29.529Z"
+    },
+    {
+      "id": "326b3604-5875-4786-ab6a-b6ce6afd8a2e",
+      "type": "highlight",
+      "quote": "A favor: los seres humanos buscan el placer y lo consideran un bien.En contra: algunos placeres producen daños y no parecen merecer ser elegidos.",
+      "prefix": "acer es deseable, podríamos encontrar:\n\n",
+      "suffix": "\n\nEstos son ejemplos didácticos. Permite",
+      "parent_id": "f64c8b2f-f1ef-4ed5-abbb-c1f7a5ad5f08",
+      "created": "2026-10-17T13:26:00.528Z",
+      "updated": "2026-10-17T13:26:00.528Z"
+    },
+    {
+      "id": "424487fc-5659-4972-96cd-88d984a705ea",
+      "type": "highlight",
+      "quote": "Aristóteles llama tesis a un juicio paradójico sostenido por alguien reconocido en filosofía. Sus ejemplos son:\n\nAntístenes: no es posible contradecir.\nHeráclito: todo se mueve.\nMeliso: lo que es es uno.",
+      "prefix": "stinta en cada una.\n6. Qué es una tesis\n",
+      "suffix": "\n\nAquí «paradójico» significa contrario ",
+      "parent_id": "f64c8b2f-f1ef-4ed5-abbb-c1f7a5ad5f08",
+      "created": "2026-10-17T13:27:32.272Z",
+      "updated": "2026-10-17T13:27:32.272Z"
+    },
+    {
+      "id": "03960bd8-bb3a-4c84-bda9-a9fd89e9e88c",
+      "type": "highlight",
+      "quote": "sible contradecir.\nHeráclito: todo se mueve.\nMeliso: lo que es es uno.\n\nAquí «paradójico» significa contrario a las opiniones habituales.",
+      "prefix": " Sus ejemplos son:\n\nAntístenes: no es po",
+      "suffix": " No significa necesariamente absurdo, co",
+      "parent_id": "f64c8b2f-f1ef-4ed5-abbb-c1f7a5ad5f08",
+      "created": "2026-10-17T13:27:44.505Z",
+      "updated": "2026-10-17T13:27:44.505Z"
+    },
+    {
+      "id": "c20eb68a-824c-4abb-8d18-83969d44ef83",
+      "type": "highlight",
+      "quote": "Aquí «paradójico» significa contrario a las opiniones habituales. No significa necesariamente absurdo, contradictorio o falso.\nUna tesis puede desafiar lo que comúnmente se acepta y, aun así, merecer un examen filosófico.",
+      "prefix": "do se mueve.\nMeliso: lo que es es uno.\n\n",
+      "suffix": "\nAristóteles explica por qué menciona a ",
+      "parent_id": "f64c8b2f-f1ef-4ed5-abbb-c1f7a5ad5f08",
+      "created": "2026-10-17T13:27:54.772Z",
+      "updated": "2026-10-17T13:27:54.772Z"
+    },
+    {
+      "id": "c67f9024-1954-4903-bb92-8b7546b04e96",
+      "type": "highlight",
+      "quote": "Un músico que es letrado no es eterno ni ha sido engendrado como «músico letrado».",
+      "prefix": " lo que es debe ser generado o eterno:\n\n",
+      "suffix": "\n\nLa dificultad se entiende distinguiend",
+      "parent_id": "f64c8b2f-f1ef-4ed5-abbb-c1f7a5ad5f08",
+      "created": "2026-10-17T13:28:35.462Z",
+      "updated": "2026-10-17T13:28:35.462Z"
+    },
+    {
+      "id": "cb350f5e-30ca-4358-a368-6b5450fb5db6",
+      "type": "highlight",
+      "quote": "Lo decisivo para esta sección es que una afirmación poco aceptada puede volverse digna de consideración si está respaldada por un argumento.",
+      "prefix": "apacidades o a la combinación de estas.\n",
+      "suffix": " La dialéctica permite examinar también ",
+      "parent_id": "f64c8b2f-f1ef-4ed5-abbb-c1f7a5ad5f08",
+      "created": "2026-10-17T13:29:10.270Z",
+      "updated": "2026-10-17T13:29:10.270Z"
+    },
+    {
+      "id": "b52f1b5e-4185-4c07-b8f6-45f3965f6945",
+      "type": "highlight",
+      "quote": "Toda tesis es un problema porque, al contrariar las opiniones habituales, introduce un desacuerdo que debe examinarse.\nPero no todo problema es una tesis: puede haber una cuestión sobre la que todavía no sostenemos ninguna de las dos respuestas, sin que exista una posición paradójica definida.",
+      "prefix": "econocimiento filosófico o argumentos\n\n\n",
+      "suffix": "\nPor ejemplo:\n\n«¿El mundo es eterno o no",
+      "parent_id": "f64c8b2f-f1ef-4ed5-abbb-c1f7a5ad5f08",
+      "created": "2026-10-17T13:29:38.094Z",
+      "updated": "2026-10-17T13:29:38.094Z"
+    },
+    {
+      "id": "ad12988d-7b46-49eb-bfc8-a7e0fce5fe1d",
+      "type": "highlight",
+      "quote": "«El mundo es eterno» expresa una posición determinada; para clasificarla como tesis en el sentido de este pasaje habría que considerar además su carácter paradójico y su respaldo.",
+      "prefix": "efienda ninguna respuesta.\n\nEn cambio:\n\n",
+      "suffix": "\n\nAristóteles observa que en su época se",
+      "parent_id": "f64c8b2f-f1ef-4ed5-abbb-c1f7a5ad5f08",
+      "created": "2026-10-17T13:29:59.386Z",
+      "updated": "2026-10-17T13:29:59.386Z"
+    },
+    {
+      "id": "3c4562bc-4ffd-4ad7-a733-b2b9fbd5a1dd",
+      "type": "highlight",
+      "quote": "Aristóteles observa que en su época se llama «tesis» a todos los problemas dialécticos. No insiste en imponer nombres: quiere que las diferencias conceptuales no pasen inadvertidas, cualquiera sea el vocabulario utilizado.",
+      "prefix": " su carácter paradójico y su respaldo.\n\n",
+      "suffix": "\n9. No toda duda requiere un argumento\nA",
+      "parent_id": "f64c8b2f-f1ef-4ed5-abbb-c1f7a5ad5f08",
+      "created": "2026-10-17T13:30:13.035Z",
+      "updated": "2026-10-17T13:30:13.035Z"
+    },
+    {
+      "id": "42ba0710-7460-46e9-a877-677c03c7052c",
+      "type": "highlight",
+      "quote": "El primer ejemplo es metodológico: cuando una cuestión puede resolverse observando, una discusión argumentativa puede resultar innecesaria.",
+      "prefix": "ita, según Aristóteles, un correctivo.\n\n",
+      "suffix": "\nEl segundo expresa una valoración moral",
+      "parent_id": "f64c8b2f-f1ef-4ed5-abbb-c1f7a5ad5f08",
+      "created": "2026-10-17T13:30:53.593Z",
+      "updated": "2026-10-17T13:30:53.593Z"
+    },
+    {
+      "id": "6cf20ca6-d7ea-4048-8590-73b7497b587b",
+      "type": "highlight",
+      "quote": "El segundo expresa una valoración moral de Aristóteles: considera que ciertas dudas revelan una disposición que debe corregirse, antes que una dificultad intelectual genuina. La palabra traducida como «corrección» tiene aquí el sentido más fuerte de «correctivo», como señala la nota.",
+      "prefix": "gumentativa puede resultar innecesaria.\n",
+      "suffix": "\nEste segundo límite puede discutirse en",
+      "parent_id": "f64c8b2f-f1ef-4ed5-abbb-c1f7a5ad5f08",
+      "created": "2026-10-17T13:31:07.626Z",
+      "updated": "2026-10-17T13:31:07.626Z"
+    },
+    {
+      "id": "0914c100-6fc4-4bfa-b366-8931b7f9bfbe",
+      "type": "highlight",
+      "quote": "En esta sección, Aristóteles distingue dos tipos de argumentos dialécticos: la comprobación y el razonamiento. Después de establecer qué premisas podemos admitir —sección 10— y qué problemas podemos investigar —sección 11—, explica cómo argumentamos.",
+      "prefix": "ntario 512. Comprobación y razonamiento\n",
+      "suffix": "\nEs una sección breve, pero importante: ",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T13:34:13.964Z",
+      "updated": "2026-10-17T13:34:13.964Z"
+    },
+    {
+      "id": "5bcf6cdd-a1fa-46e0-b3da-51351ee6ad9d",
+      "type": "highlight",
+      "quote": "1. Los dos tipos de argumentos dialécticos\nAristóteles distingue:\n\nEl razonamiento (syllogismós): dadas ciertas premisas, una conclusión se sigue necesariamente de ellas.\nLa comprobación (epagōgḗ, habitualmente traducida como inducción): conduce desde los casos singulares hacia lo universal.\n\nAmbos pertenecen a la argumentación dialéctica. No son dos disciplinas separadas, sino dos recursos que podemos emplear al examinar un problema.",
+      "prefix": "sión y señala las ventajas de cada una.\n",
+      "suffix": "\n2. Qué es el razonamiento\nAristóteles r",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T13:34:24.872Z",
+      "updated": "2026-10-17T13:34:24.872Z"
+    },
+    {
+      "id": "af4028ef-ac6a-45a5-9c76-3cc1bf50e04a",
+      "type": "highlight",
+      "quote": "Lo decisivo es la necesidad de la consecuencia: si admitimos las premisas, no podemos negar coherentemente la conclusión que se sigue de ellas.",
+      "prefix": " de ellas, a través de lo establecido.\n\n",
+      "suffix": "\nEjemplo didáctico:\n\nTodo hombre es anim",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T13:35:46.528Z",
+      "updated": "2026-10-17T13:35:46.528Z"
+    },
+    {
+      "id": "9a5e2fc9-8f49-499d-86bb-5cd5ab0d08be",
+      "type": "highlight",
+      "quote": "La conclusión está exigida por las premisas. Aceptarlas y negar esa conclusión produciría una incompatibilidad entre nuestras afirmaciones.",
+      "prefix": "mbre.Por lo tanto, Sócrates es animal.\n\n",
+      "suffix": "\nConviene precisar que no todo razonamie",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T13:35:54.928Z",
+      "updated": "2026-10-17T13:35:54.928Z"
+    },
+    {
+      "id": "d6a73be7-767b-4301-a237-ee15c6ed9bd6",
+      "type": "highlight",
+      "quote": "Conviene precisar que no todo razonamiento parte de lo universal para llegar a lo particular. Esa descripción sirve para algunos ejemplos, pero lo que define al razonamiento en este texto es que la conclusión se siga necesariamente de lo establecido.",
+      "prefix": "atibilidad entre nuestras afirmaciones.\n",
+      "suffix": "\nAdemás, cuando el razonamiento es dialé",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T13:36:10.119Z",
+      "updated": "2026-10-17T13:36:10.119Z"
+    },
+    {
+      "id": "1f8a047d-f88a-415d-b2ca-6ab9d0d7cd62",
+      "type": "highlight",
+      "quote": "Aunque esta sección no desarrolla todavía ese instrumento, su ejemplo permite advertir que la inducción requiere reconocer una semejanza relevante entre los casos.",
+      "prefix": "en general.\n4. El papel de la semejanza\n",
+      "suffix": "\nEl piloto y el cochero realizan activid",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T13:37:43.067Z",
+      "updated": "2026-10-17T13:37:43.067Z"
+    },
+    {
+      "id": "58928b9b-fe2d-45ab-8a5a-411433cc6e06",
+      "type": "highlight",
+      "quote": "La nota del traductor propone entenderla como un proceso en el que lo universal, inicialmente percibido de manera confusa, se verifica y precisa mediante los casos singulares.",
+      "prefix": "ión. Esta edición elige «comprobación».\n",
+      "suffix": "\nConviene distinguir:\n\nLa definición de ",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T13:38:28.387Z",
+      "updated": "2026-10-17T13:38:28.387Z"
+    },
+    {
+      "id": "cfd17c1a-37b0-44f1-9f4c-852f818930b4",
+      "type": "highlight",
+      "quote": "La definición de Aristóteles en esta sección: camino desde lo singular hacia lo universal.",
+      "prefix": "casos singulares.\nConviene distinguir:\n\n",
+      "suffix": "\nLa interpretación del traductor: ese ca",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T13:38:37.479Z",
+      "updated": "2026-10-17T13:38:37.479Z"
+    },
+    {
+      "id": "47ead530-88d7-40bf-b6ee-ecd5aef8e3e6",
+      "type": "highlight",
+      "quote": "Aristóteles remite a la definición de la sección 1:\n\nUn discurso en el que, establecidas ciertas cosas, se sigue necesariamente algo distinto de ellas, a través de lo establecido.",
+      "prefix": " un problema.\n2. Qué es el razonamiento\n",
+      "suffix": "\n\nLo decisivo es la necesidad de la cons",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T13:53:53.931Z",
+      "updated": "2026-10-17T13:53:53.931Z"
+    },
+    {
+      "id": "4d285ec7-983f-4507-8d8d-405e63231df0",
+      "type": "highlight",
+      "quote": "Estas características están relacionadas: los ejemplos concretos resultan más fáciles de reconocer y comprender que una conexión argumentativa abstracta.",
+      "prefix": " la sensación y más común a la mayoría.\n",
+      "suffix": "\nPor ejemplo, antes de aceptar una afirm",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T13:55:59.587Z",
+      "updated": "2026-10-17T13:55:59.587Z"
+    },
+    {
+      "id": "89d64957-8a24-49c8-9385-a44e51ee3451",
+      "type": "highlight",
+      "quote": "«Más accesible a la sensación» no significa que percibamos directamente la conclusión universal. Significa que los casos desde los que avanzamos están más próximos a nuestra experiencia.",
+      "prefix": " experimentado o un cochero competente.\n",
+      "suffix": "\nY «común a la mayoría» indica que este ",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T13:56:40.465Z",
+      "updated": "2026-10-17T13:56:40.465Z"
+    },
+    {
+      "id": "e43d4369-bf44-4ff5-8027-b9c8cff7c7a4",
+      "type": "highlight",
+      "quote": "El razonamiento no obliga a aceptar cualquier conclusión: su fuerza depende de que las premisas hayan sido admitidas y de que la conclusión se siga efectivamente de ellas.",
+      "prefix": " establecer una consecuencia necesaria.\n",
+      "suffix": "\n8. Convencer y exigir una conclusión\nLa",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T14:13:28.046Z",
+      "updated": "2026-10-17T14:13:28.046Z"
+    },
+    {
+      "id": "d5b1127a-f1a6-437a-876c-fd81471ec8aa",
+      "type": "highlight",
+      "quote": "La necesidad de la inferencia no convierte automáticamente esas premisas en verdades demostradas.",
+      "prefix": "son opiniones reconocidas o plausibles. ",
+      "suffix": "\n3. Qué es la comprobación o inducción\nA",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T22:25:08.016Z",
+      "updated": "2026-10-17T22:25:08.016Z"
+    },
+    {
+      "id": "15848d30-79c5-447f-80c0-adcc8f3ded6e",
+      "type": "highlight",
+      "quote": "¿Cuál es la diferencia fundamental entre ambos argumentos?",
+      "prefix": "l razonamiento.\nPara discutir en clase\n\n",
+      "suffix": " La inducción conduce desde casos hacia ",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T22:33:00.663Z",
+      "updated": "2026-10-17T22:33:00.663Z"
+    },
+    {
+      "id": "2089a2b4-140e-4766-baec-e325de6b058c",
+      "type": "highlight",
+      "quote": "¿Por qué la inducción es más clara?",
+      "prefix": "cuencia necesaria a partir de premisas.\n",
+      "suffix": " Porque parte de ejemplos próximos a la ",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T22:33:07.163Z",
+      "updated": "2026-10-17T22:33:07.163Z"
+    },
+    {
+      "id": "4c0f5d8e-3fbf-49bd-b5a5-6ab17253683e",
+      "type": "highlight",
+      "quote": "¿Por qué el razonamiento es más fuerte frente a un contradictor?",
+      "prefix": "permite reconocer lo común entre ellos.\n",
+      "suffix": " Porque quien admite sus premisas queda ",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T22:33:14.900Z",
+      "updated": "2026-10-17T22:33:14.900Z"
+    },
+    {
+      "id": "5a6944d7-be63-47e0-a474-cf3264139f1e",
+      "type": "highlight",
+      "quote": "¿Una inducción convincente garantiza la verdad de lo universal?",
+      "prefix": "nclusión, si la inferencia es correcta.\n",
+      "suffix": " Esta sección no establece esa garantía;",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T22:33:54.151Z",
+      "updated": "2026-10-17T22:33:54.151Z"
+    },
+    {
+      "id": "aaf9cade-cf12-4e0d-9352-69585afc00c2",
+      "type": "highlight",
+      "quote": "¿Un razonamiento dialéctico garantiza una conclusión verdadera?",
+      "prefix": " las dificultades de la generalización.\n",
+      "suffix": " Garantiza que la conclusión se sigue de",
+      "parent_id": "b2527e0a-866a-4766-bff0-4461941f97f1",
+      "created": "2026-10-17T22:34:27.629Z",
+      "updated": "2026-10-17T22:34:27.629Z"
+    },
+    {
+      "id": "c794252a-5181-4e3b-9116-169a9e150c3c",
+      "type": "highlight",
+      "quote": "El texto propone pensar si lo bello, lo agradable y lo conveniente son deseables en el mismo sentido. La idea es no tratar como equivalentes palabras o expresiones que quizá señalan razones distintas para elegir algo.",
+      "prefix": "os del texto\n1. Distinguir los sentidos\n",
+      "suffix": "\n2. Encontrar diferencias\nAristóteles co",
+      "parent_id": "43fa6705-5a56-4265-869a-c207e9e52f0f",
+      "created": "2026-10-17T22:38:28.919Z",
+      "updated": "2026-10-17T22:38:28.919Z"
+    },
+    {
+      "id": "1d20ddb6-c338-4a97-87de-7158e00cf82b",
+      "type": "highlight",
+      "quote": "para argumentar dialécticamente, Aristóteles propone reunir puntos de partida y luego aclarar, distinguir y comparar aquello de lo que hablamos.",
+      "prefix": "└── Encontrar semejanzas\n\nEn una frase: ",
+      "suffix": "\nTópicos I, capítulos 14–18: explicación",
+      "parent_id": "43fa6705-5a56-4265-869a-c207e9e52f0f",
+      "created": "2026-10-17T22:40:32.460Z",
+      "updated": "2026-10-17T22:40:32.460Z"
+    },
+    {
+      "id": "e970ee40-3f3d-433b-a687-82af80bbedc4",
+      "type": "highlight",
+      "quote": "Idea clave: partir de una afirmación amplia y descomponerla en preguntas más concretas.",
+      "prefix": "lo negro, o con lo frío y lo caliente.\n\n",
+      "suffix": "\n15. Cómo detectar que una palabra tiene",
+      "parent_id": "123fa414-8ca1-4442-adfd-a353a9f20326",
+      "created": "2026-10-17T22:43:35.388Z",
+      "updated": "2026-10-17T22:43:35.388Z"
+    },
+    {
+      "id": "bb3b1b1c-90f4-46b8-94a5-37716505e635",
+      "type": "highlight",
+      "quote": "Aristóteles llama la atención sobre las palabras que se aplican a cosas distintas con significados diferentes. A eso se lo suele llamar homonimia.",
+      "prefix": "r que una palabra tiene varios sentidos\n",
+      "suffix": "\nPor ejemplo, «agudo» puede referirse a:",
+      "parent_id": "123fa414-8ca1-4442-adfd-a353a9f20326",
+      "created": "2026-10-17T22:43:54.575Z",
+      "updated": "2026-10-17T22:43:54.575Z"
+    },
+    {
+      "id": "60ac9ee5-8134-4625-a916-2593e9c326cd",
+      "type": "highlight",
+      "quote": "Aristóteles propone varias pruebas. No hace falta memorizarlas como una lista desconectada; todas sirven para preguntar: ¿la palabra mantiene realmente el mismo significado en estos ejemplos?",
+      "prefix": "Pistas para detectar distintos sentidos\n",
+      "suffix": "\n\n\n\nPrueba\nQué hay que comparar\nEjemplo ",
+      "parent_id": "123fa414-8ca1-4442-adfd-a353a9f20326",
+      "created": "2026-10-17T22:44:48.305Z",
+      "updated": "2026-10-17T22:44:48.305Z"
+    },
+    {
+      "id": "fc61234f-ad6e-4f5c-ab2f-0be0592d6711",
+      "type": "highlight",
+      "quote": "La palabra se repite, pero el significado cambia según aquello de lo que se habla.",
+      "prefix": "ue algo ocurre en el momento oportuno.\n\n",
+      "suffix": "\n16. Cómo comparar diferencias\nUna vez q",
+      "parent_id": "123fa414-8ca1-4442-adfd-a353a9f20326",
+      "created": "2026-10-17T22:50:33.730Z",
+      "updated": "2026-10-17T22:50:33.730Z"
+    },
+    {
+      "id": "0568256f-49ab-40a8-b4f4-365f9adbc1b0",
+      "type": "highlight",
+      "quote": "Las diferencias entre cosas muy alejadas suelen ser obvias. La comparación es más informativa cuando las cosas son lo bastante parecidas como para que la diferencia no salte inmediatamente a la vista.\n",
+      "prefix": ", como la sensación y el conocimiento.\n\n",
+      "suffix": "¿Para qué sirve? Para precisar qué es ca",
+      "parent_id": "123fa414-8ca1-4442-adfd-a353a9f20326",
+      "created": "2026-10-17T22:51:11.256Z",
+      "updated": "2026-10-17T22:51:11.256Z"
+    },
+    {
+      "id": "1fd2464a-dcaa-4f23-bbfd-0c1e589b96e9",
+      "type": "highlight",
+      "quote": "Los tres recursos de los que acaba de hablar Aristóteles son:\n\ndistinguir los distintos sentidos de una palabra;\nencontrar diferencias;\nencontrar semejanzas.",
+      "prefix": "\n18. Para qué sirven estas herramientas\n",
+      "suffix": "\n\n\n\n\nHerramienta\n¿Para qué ayuda?\n\n\n\nDis",
+      "parent_id": "123fa414-8ca1-4442-adfd-a353a9f20326",
+      "created": "2026-10-17T22:52:59.916Z",
+      "updated": "2026-10-17T22:52:59.916Z"
+    },
+    {
+      "id": "1ffda79f-7f09-410a-acd8-050be7e7f7cd",
+      "type": "highlight",
+      "quote": "Imaginá que alguien usa una palabra con un sentido en una premisa y con otro sentido en la conclusión. El argumento parece avanzar sin dificultad porque la palabra se repite, pero en realidad el significado cambió.",
+      "prefix": "igüedad producir un argumento engañoso?\n",
+      "suffix": "\nPor eso Aristóteles insiste en que la d",
+      "parent_id": "123fa414-8ca1-4442-adfd-a353a9f20326",
+      "created": "2026-10-17T22:56:03.224Z",
+      "updated": "2026-10-17T22:56:03.224Z"
+    }
+  ]
+}

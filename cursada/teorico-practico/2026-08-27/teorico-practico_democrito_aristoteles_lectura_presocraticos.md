@@ -9,7 +9,7 @@
 | Tipo de clase | teórico-práctico |
 | Unidad | 2 |
 | Bibliografía | Selección de textos de atomismo; ficha “Atomismo antiguo”; Kirk–Raven–Schofield, cap. XV; Aristóteles, *Metafísica* I; Platón, *Menón* |
-| Link a la ficha | [PDF](../../../bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.pdf) · [MD](../../../bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md) |
+| Link a la ficha | [PDF](../../../bibliografia/teorico/unidad_2/FICHA_atomismo_27_08_2026.pdf) · [MD](../../../bibliografia/teorico/unidad_2/FICHA_atomismo_27_08_2026.md) |
 
 ---
 

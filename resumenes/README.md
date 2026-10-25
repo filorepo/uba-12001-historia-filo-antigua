@@ -1,16 +1,5 @@
 # Resúmenes
 
-Raíz estándar. Estructura: `resumenes/<nombre_archivo_libro_snake>/<archivo>.md`
-
-Perfil: **`filosofia`**.  
-Contrato: `/Users/jcancela/Documents/education/uba-filo-base/docs/agent-contratos/resumenes-bib.md`  
-Plantilla: `/Users/jcancela/Documents/education/uba-filo-base/templates/TEMPLATE_RESUMEN_BIB_FILO.md`  
-Skill: `uba-filo-resumen-bib` · CLI: `sk summary` / `sk lecture` (prompt [`../prompts/SUMMARY_PROMPT.md`](../prompts/SUMMARY_PROMPT.md))
-
-**Regla:** `bibliografia/` = fuentes originales + OCR al lado del PDF (`sk ocr`). Acá van resúmenes / audio / lecture (`.md`, `.mp3`, `.say.txt`, `.mp4`, …).
-
-**Formato:** Meta con links `../../…`; Prioridad/No confundir en tablas; tablas de mapa / Commons cuando aporte (sin mermaid: Cursor preview no lo renderiza; ver contrato + `SUMMARY_PROMPT.md`).
-
 ## Mapas de estudio
 
 - **Primer parcial:** [Cuadro / resumen interactivo de Historia Antigua](cuadro_sinoptico_primer_parcial/cuadro_sinoptico.html) — mapa desplegable con búsqueda. [Versión Markdown](cuadro_sinoptico_primer_parcial/cuadro_sinoptico.md). Corte: 15/09/2026.

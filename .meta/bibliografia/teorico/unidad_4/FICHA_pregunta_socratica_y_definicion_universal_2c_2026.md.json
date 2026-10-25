@@ -1,0 +1,402 @@
+{
+  "version": 2,
+  "source": "bibliografia/teorico/unidad_4/FICHA_pregunta_socratica_y_definicion_universal_2c_2026.md",
+  "annotations": [
+    {
+      "id": "e8b42c2f-7890-4d01-bbdf-3cbb42cb6222",
+      "type": "highlight",
+      "quote": "¿Cuál sería, para Sócrates, la pregunta primaria o prioritaria, esa pregunta que vemos aparecer de forma recurrente en los diálogos platónicos? La siguiente: \"¿qué es x?\" (en términos griegos, τί ἐστι tí esti).",
+      "prefix": "onio aristotélico–, algunas cuestiones. ",
+      "suffix": " Esa x  puede ser un valor ético, religi",
+      "created": "2026-10-02T13:45:34.536Z",
+      "updated": "2026-10-02T13:45:34.536Z"
+    },
+    {
+      "id": "250ada22-ca85-430a-8163-68e471ee5abe",
+      "type": "highlight",
+      "quote": "iegos, τί ἐστι tí esti). Esa x  puede ser un valor ético, religioso o estético, y a lo que se apunta a través de esa pregunta es a dar con el carácter común de la x en cuestión.",
+      "prefix": " siguiente: \"¿qué es x?\" (en términos gr",
+      "suffix": " Ese carácter común es lo que Aristótele",
+      "created": "2026-10-02T13:45:46.460Z",
+      "updated": "2026-10-02T13:45:46.460Z"
+    },
+    {
+      "id": "b0e18e29-94ce-4f92-90fa-f90a89704827",
+      "type": "highlight",
+      "quote": ". Ese carácter común es lo que Aristóteles, al\n2\n\n\n\nhablar en el texto 1 de la búsqueda en la que andaba el Sócrates histórico, llamaba el \"universal\" o \"lo uno que abarca a una multiplicidad\"",
+      "prefix": "on el carácter común de la x en cuestión",
+      "suffix": " (Metafísica, I 9; VII, 16). El universa",
+      "created": "2026-10-02T13:46:54.216Z",
+      "updated": "2026-10-02T13:46:54.216Z"
+    },
+    {
+      "id": "2cd4fd84-ddde-4fcb-9088-65083e2afb75",
+      "type": "highlight",
+      "quote": "El universal como aquella característica que comparten los particulares sensibles y que se abstrae mentalmente en un concepto general y se expresa en la \"definición común\"",
+      "prefix": "tiplicidad\" (Metafísica, I 9; VII, 16). ",
+      "suffix": ". Se trata, como ya anticipamos, del uni",
+      "created": "2026-10-02T13:47:07.765Z",
+      "updated": "2026-10-02T13:47:07.765Z"
+    },
+    {
+      "id": "4c2f430a-2cb6-4a2c-a35b-7c055bea4aaf",
+      "type": "highlight",
+      "quote": "La pregunta secundaria o derivada, que también es importante y por la que siempre responden los interlocutores en primera instancia, puesto que no entienden el juego interrogativo que propone Sócrates, es: \"¿cómo es x?\", en el sentido de \"¿qué índole es x?\", \"¿cuál es x?\" (en términos griegos, (ποῖον ἐστι;/poîon esti;). \"¿Cómo es x?\" es la pregunta por las cualidades/propiedades/instancias de esa x en cuestión.",
+      "prefix": "los diálogos tempranos y de transición.\n",
+      "suffix": " Se trata de preguntas tales como: \"¿cóm",
+      "created": "2026-10-02T13:48:30.755Z",
+      "updated": "2026-10-02T13:48:30.755Z"
+    },
+    {
+      "id": "debb4a24-5188-4ed3-bb64-6d9fdfd2e8f1",
+      "type": "highlight",
+      "quote": "En el Eutifrón, como veremos, esa x es lo pío o la piedad, que era una virtud cardinal dentro de la plataforma ético-religiosa griega.",
+      "prefix": "entan los primeros diálogos platónicos. ",
+      "suffix": " Y, como verán también, se trata siempre",
+      "created": "2026-10-02T13:49:19.512Z",
+      "updated": "2026-10-02T13:49:19.512Z"
+    },
+    {
+      "id": "ba590b0f-9797-46c9-8c41-a7cb5e45eb3b",
+      "type": "highlight",
+      "quote": "Y, como verán también, se trata siempre de la misma estructura argumental: mientras que Sócrates pretende que sus interlocutores deduzcan el cómo es x a partir de saber previamente qué es x, las respuestas que ellos ofrecen ilustran el camino inverso: pretenden deducir qué es x a partir de cómo es x.",
+      "prefix": "e la plataforma ético-religiosa griega. ",
+      "suffix": "\nComencemos con el texto 2 de la Selecci",
+      "created": "2026-10-02T13:49:36.436Z",
+      "updated": "2026-10-02T13:49:36.436Z"
+    },
+    {
+      "id": "c2828171-b6ca-445a-a123-f3e3dd3d1f5e",
+      "type": "highlight",
+      "quote": "¿Es que lo pío en sí mismo (tò hósion autò) no es una sola cosa en sí en toda acción, y por su parte lo impío no es todo lo contrario de lo pío, pero igual a sí mismo, y tiene un solo carácter (idéa) conforme a la impiedad, todo lo que vaya a ser impío?",
+      "prefix": "o al homicidio y a cualquier otro acto? ",
+      "suffix": "\nEut. –Sin ninguna duda, Sócrates.\n3\n\n\n\n",
+      "created": "2026-10-02T13:51:31.333Z",
+      "updated": "2026-10-02T13:51:31.333Z"
+    },
+    {
+      "id": "bbd1e9e1-4a56-4b95-adca-83035d9f4f66",
+      "type": "highlight",
+      "quote": "Les aclaro que Meleto, junto con Anito, son los acusadores de Sócrates tal como se ralata en la Apología. En este pasaje tenemos el primer uso platónico especializado o técnico del término \"idéa\" en griego.",
+      "prefix": "\nEut. –Sin ninguna duda, Sócrates.\n3\n\n\n\n",
+      "suffix": " ¿Cuáles son los términos técnicos que u",
+      "created": "2026-10-02T14:24:01.551Z",
+      "updated": "2026-10-02T14:24:01.551Z"
+    },
+    {
+      "id": "4d54a277-a520-44fc-961a-d28a062fc1fc",
+      "type": "highlight",
+      "quote": "Los términos técnicos que van a leer con mayor frecuencia son eîdos e idéa, que se traducen por \"visión\", \"aspecto\", \"lo que se ve\",",
+      "prefix": "δέα, εἶδος, οὐσὶα (idéa, eîdos, ousía). ",
+      "suffix": " en el sentido de que la Idea (eîdos o i",
+      "created": "2026-10-02T14:24:19.976Z",
+      "updated": "2026-10-02T14:24:19.976Z"
+    },
+    {
+      "id": "71b14111-4066-4e5f-b2a3-16914a7b191d",
+      "type": "highlight",
+      "quote": "\", en el sentido de que la Idea (eîdos o idéa) para Platón sería el \"aspecto\", ya no sensible, sino el aspecto esencial de x, su \"aspecto interno\" o \"estructura conceptual-esencial\".",
+      "prefix": "n por \"visión\", \"aspecto\", \"lo que se ve",
+      "suffix": " El sentido corriente u ordinario de tal",
+      "created": "2026-10-02T14:24:29.944Z",
+      "updated": "2026-10-02T14:24:29.944Z"
+    },
+    {
+      "id": "b08df7da-1eb7-40d4-8d66-01dbdf5509e3",
+      "type": "highlight",
+      "quote": "no se trata de términos inventados por Platón, sino que él les otorga un nuevo sentido técnico o especializado. Así como para los hipocráticos la enfermedad tenía un eîdos, para Platón el eîdos o idéa vendrá a dar cuenta del aspecto ejemplar (paradigmático) y esencial de un valor x, en términos teóricos y prácticos.",
+      "prefix": "s de un \"aspecto\" corpóreo. Con lo cual ",
+      "suffix": " Menciono estas cuestiones para que teng",
+      "created": "2026-10-02T14:25:48.954Z",
+      "updated": "2026-10-02T14:25:48.954Z"
+    },
+    {
+      "id": "5613ac3f-0efd-48be-ad9b-da49fcde1bea",
+      "type": "highlight",
+      "quote": "Entonces, en este texto 2 aparece por primera vez el término griego idéa (se pregunta por la \"idéa\" de lo pío) en sentido técnico; pero no se trata aún de la Idea o Forma en sentido suprasensible o separado de los particulares sensibles, como vamos a ver a partir de los diálogos de madurez (y tal como vimos a modo de anticipo a la luz del testimonio aristotélico), sino que se trata del universal \"piedad\", del \"carácter común\" que subyace a todos los casos particulares de piedad o en toda acción pía y que constituye la esencia de estos: \"lo pío en sí\".",
+      "prefix": " Heráclito respecto del término lógos).\n",
+      "suffix": " Aquí, decíamos, encontramos el uso técn",
+      "created": "2026-10-02T14:27:36.712Z",
+      "updated": "2026-10-02T14:27:36.712Z"
+    },
+    {
+      "id": "51cd299a-7e5c-4ddb-8dd9-a8711ed22613",
+      "type": "highlight",
+      "quote": "Sóc. –Dime exactamente qué afirmas tú que es lo pío y lo impío. Eut. –Pues bien, digo que lo pío es lo que ahora yo hago, acusar al que comete delito y peca, sea por homicidio, sea por robo de templos o por otra cosa de este tipo, aunque se trate precisamente del padre, de la madre o de otro cualquiera; no acusarle es impío.",
+      "prefix": "eparado. Continuamos leyendo el pasaje:\n",
+      "suffix": "\nComo ven, tanto Eutifrón como en genera",
+      "created": "2026-10-02T14:28:12.628Z",
+      "updated": "2026-10-02T14:28:12.628Z"
+    },
+    {
+      "id": "32b0da5b-10d6-45ab-a09d-3cc419491e61",
+      "type": "highlight",
+      "quote": "Al igual que Eutifrón, todos los interlocutores responden cómo es x, y generalmente ejemplifican a partir de un caso particular de x. Sin embargo, lo que Sócrates busca es la fórmula o definición universal que, en tanto da cuenta del carácter común de la x en cuestión (en este caso, la piedad), nos permita conocer la x (piedad) en una persona, en una acción o en un discurso.",
+      "prefix": "esa x por la que acabamos de preguntar. ",
+      "suffix": "\nConsideremos el texto 3. Se trata de Eu",
+      "created": "2026-10-02T14:34:51.138Z",
+      "updated": "2026-10-02T14:34:51.138Z"
+    },
+    {
+      "id": "6ee2e060-2c01-4971-a7f4-a4b42fad7322",
+      "type": "highlight",
+      "quote": "Sóc. –¿Te acuerdas de que yo no te incitaba a exponerme uno o dos de los muchos actos píos, sino el carácter (eîdos) propio por el que todas las cosas pías son pías? En efecto, tú afirmabas que por un solo carácter (idéa) las cosas impías son impías y las cosas pías son pías. ¿No te acuerdas?",
+      "prefix": "ue son pías.\nEut. –Ciertamente, lo son.\n",
+      "suffix": "\nEut. –Sí.\nSóc. –Exponme, pues, cuál es ",
+      "created": "2026-10-02T14:37:40.067Z",
+      "updated": "2026-10-02T14:37:40.067Z"
+    },
+    {
+      "id": "8905816e-d8a9-4f99-b7ea-2fd0c9ec9935",
+      "type": "highlight",
+      "quote": "En lugar de decir qué es la \"virtud\", en lugar de dar una definición o fórmula universal de ella, lo que hace Menón es ofrecer un \"enjambre de virtudes\", como le objetará en su momento Sócrates. Acá sucede lo mismo: Eutifrón habla en términos de multiplicidades, mientras que lo que está buscando Sócrates es ese algo uno, único, el rasgo común de la multiplicidad de casos píos que sería deseable conocer en tanto unidad (conceptual/universal) y expresar en una definición.",
+      "prefix": "culares de virtud o de actos virtuosos. ",
+      "suffix": "\nEn este segundo pasaje del Eutifrón vol",
+      "created": "2026-10-02T14:45:14.133Z",
+      "updated": "2026-10-02T14:45:14.133Z"
+    },
+    {
+      "id": "1a604834-f20f-4a05-862c-f646028f9863",
+      "type": "highlight",
+      "quote": "Esto se vincula con el denominado \"intelectualismo socrático\", esa idea según la cual nadie obra mal a sabiendas, en el sentido de que quien sabe qué es x, actúa en correspondencia con esa x.",
+      "prefix": "r y por tanto actuar de manera x (pía). ",
+      "suffix": " Entonces, saber qué es x no solo es una",
+      "created": "2026-10-02T14:46:58.030Z",
+      "updated": "2026-10-02T14:46:58.030Z"
+    },
+    {
+      "id": "bda7ff9c-21fc-45b3-9d39-196a493bd76b",
+      "type": "highlight",
+      "quote": " con esa x. Entonces, saber qué es x no solo es una cuestión epistemológicamente importante, sino que también lo es en términos prácticos (o sea, ético-políticos), porque solo al saber qué es lo pío, qué es lo justo, etc., podemos saber cómo actuar de manera pía o justa, o, al menos, poder reconocer si una acción es justa o injusta.",
+      "prefix": " sabe qué es x, actúa en correspondencia",
+      "suffix": " Ahora, por tanto, podemos decir que esa",
+      "created": "2026-10-02T14:47:07.352Z",
+      "updated": "2026-10-02T14:47:07.352Z"
+    },
+    {
+      "id": "b65229e6-f41e-4638-a663-6e7a5f698627",
+      "type": "highlight",
+      "quote": "De modo que para el Sócrates de estos primeros diálogos platónicos, la \"medida\" –para trazar un paralelo con la famosa sentencia protagórica (\"el hombre es la medida de todas las cosas\") que vieron en clases pasadas– estaría puesta en ese eîdos/idéa, no en un \"hombre\", término que en la sentencia de Protágoras puede ser entendido como la sensación particular de cada hombre, la comunidad de una pólis, o bien como el género humano.",
+      "prefix": "o contamos con ese parádeigma acerca x. ",
+      "suffix": " La \"medida\" para el Sócrates de estos p",
+      "created": "2026-10-02T14:48:12.443Z",
+      "updated": "2026-10-02T14:48:12.443Z"
+    },
+    {
+      "id": "c6744e02-980d-4759-9e44-e9539fd23690",
+      "type": "highlight",
+      "quote": "Ese eîdos/idéa vendría a ser entonces la medida o criterio de verdad en relación con la x indagada; de ahí la necesidad –sobre todo teniendo en cuenta el trasfondo de la sofística– de una fundamentación epistémica de la ética y de la política que ya encontramos expresada desde los primeros diálogos de Platón y que va a ser una constante en los posteriores.",
+      "prefix": "cendente (todos términos equivalentes). ",
+      "suffix": "\nPero además, al conocer qué es x, no so",
+      "created": "2026-10-02T14:48:49.603Z",
+      "updated": "2026-10-02T14:48:49.603Z"
+    },
+    {
+      "id": "8fdd6363-594d-43f5-82d5-de65c532a5d5",
+      "type": "highlight",
+      "quote": "A continuación, vamos a considerar el texto 5 de la Selección. Se trata de un muy breve pasaje del Hipias Mayor, donde la pregunta socrática es qué es \"lo bello en sí mismo\" (autò tò kalòn)\" o \"qué es bello para todos y siempre\"",
+      "prefix": "sto: sobre el mejor modo de adquirirla?\n",
+      "suffix": ". Leamos:\nHip. –¿Quieres que te diga lo ",
+      "created": "2026-10-02T14:51:22.204Z",
+      "updated": "2026-10-02T14:51:22.204Z"
+    },
+    {
+      "id": "995673d3-6ea0-4e36-bfcd-47067471ccb2",
+      "type": "highlight",
+      "quote": "Me parece que tú tratas de definir lo bello como algo tal que nunca parezca feo a nadie en ninguna parte.\nSóc. –Exactamente Hipias. Ahora lo comprendes muy bien.",
+      "prefix": "que es lo bello? Hip. –Voy a decírtelo. ",
+      "suffix": "\nLa estructura de la pregunta socrática ",
+      "created": "2026-10-02T14:52:37.814Z",
+      "updated": "2026-10-02T14:52:37.814Z"
+    },
+    {
+      "id": "c8244466-e4b4-40a9-a418-1345f5673bc8",
+      "type": "highlight",
+      "quote": "La estructura de la pregunta socrática implica siempre, como dijimos, la prioridad de la pregunta qué es x por sobre aquella pregunta secundaria –derivada de la primera– que era cómo es x/cuál es x.",
+      "prefix": "e Hipias. Ahora lo comprendes muy bien.\n",
+      "suffix": " Aquí, cuando Hipias dice \"me parece que",
+      "created": "2026-10-02T14:52:53.714Z",
+      "updated": "2026-10-02T14:52:53.714Z"
+    },
+    {
+      "id": "56de38c4-32a8-4e7e-8ca6-2cf5a9d13a8d",
+      "type": "highlight",
+      "quote": "Menón ofrece estas tres definiciones de la areté, que son refutadas por Sócrates, una por una:\nDefinición 1: Según cada una de nuestras ocupaciones y edades, en relación con cada una de nuestras funciones, se presenta a nosotros la virtud… (Menón, 71e-72a)\nDefinición 2: Pues, ¿qué otra cosa que el ser capaz de gobernar a los hombres? (Menón, 73c-d)\nDefinición 3: … y así yo llamo virtud a esto: desear las cosas bellas y ser capaz de procurárselas. (Menón, 77b )",
+      "prefix": " se debe saber qué es la virtud. Luego, ",
+      "suffix": "\nSócrates rechaza las tres definiciones ",
+      "created": "2026-10-02T14:55:57.096Z",
+      "updated": "2026-10-02T14:55:57.096Z"
+    },
+    {
+      "id": "5d08cb1a-9a22-4d50-8b07-60506c8a800c",
+      "type": "highlight",
+      "quote": "Men. –No hay dificultad en ello, Sócrates. En primer lugar, si quieres la virtud del hombre, es fácil decir que ésta consiste en ser capaz de manejar los asuntos del Estado, y manejándolos, hacer bien por un lado a los amigos, y mal, por el otro, a los enemigos, cuidándose uno mismo de que no le suceda nada de esto último. ",
+      "prefix": "o he encontrado a nadie que lo conozca.\n",
+      "suffix": "Si quieres, en cambio, la virtud de la m",
+      "created": "2026-10-02T15:02:14.300Z",
+      "updated": "2026-10-02T15:02:14.300Z"
+    },
+    {
+      "id": "e0aa4e31-2f3a-4d5a-bd45-2f52769d2a12",
+      "type": "highlight",
+      "quote": "Sóc. –Parece que he tenido mucha suerte. Menón, pues buscando una sola virtud he hallado que tienes todo un enjambre de virtudes en ti para ofrecer.",
+      "prefix": "formidad con ella. Continuemos leyendo:\n",
+      "suffix": "\nBuscando el universal de x (en este cas",
+      "created": "2026-10-02T15:07:19.097Z",
+      "updated": "2026-10-02T15:07:19.097Z"
+    },
+    {
+      "id": "f1191cb9-16ca-4459-877c-93845fed4338",
+      "type": "highlight",
+      "quote": "El término para \"naturaleza\" es ousía, otro de los términos técnicos, junto con eîdos e idéa, que Platón utilizará más tarde, en los diálogos de madurez y tardíos, para aludir a las Ideas y que refiere, como venimos viendo, tanto a aquello que se da en todos los particulares que se pretende definir y únicamente en esos particulares. La traducción \"naturaleza\" se la suele reservar para φύσις phúsis; pero, como ya habrán visto en Heráclito, en el fragmento 22 B 123 la phúsis refiere a la \"estructura interna\" de algo; en ese sentio es lo mismo que lo que acá se llama ousía. Ousía es un término que también va a ser muy importante en Aristóteles y que tiene la misma raíz que algunas de la formas del verbo εἰμί/eimí que significa \"ser o existir\". En el griego de uso corriente este sustantivo remitía a la \"riqueza, fortuna, hacienda\" de una persona; nuevamente Platón lo convierte en un término técnico y pasa a significar \"la riqueza ontológica de algo\", \"lo más real\" de algo.",
+      "prefix": "¿qué contestarías si te preguntara así?\n",
+      "suffix": " Por eso las traducciones posibles son \"",
+      "created": "2026-10-02T15:37:15.608Z",
+      "updated": "2026-10-02T15:37:15.608Z"
+    },
+    {
+      "id": "a14c0b2c-f9ea-48c1-9767-b2f1b11a4eda",
+      "type": "highlight",
+      "quote": "ica de algo\", \"lo más real\" de algo. Por eso las traducciones posibles son \"realidad\" (en el sentido de lo más real), también \"esencia\" y, en Aristóteles, como verán, \"entidad\" (porque para Aristóteles lo más real es, por un lado, el particular concreto y, por el otro, la esencia ínsita en ese particular, que hace que sea lo que es).",
+      "prefix": " y pasa a significar \"la riqueza ontológ",
+      "suffix": " Para Platón, en cambio, como verán la p",
+      "created": "2026-10-02T15:37:33.800Z",
+      "updated": "2026-10-02T15:37:33.800Z"
+    },
+    {
+      "id": "229a55df-14a0-4cd0-baba-670b51f8efb4",
+      "type": "highlight",
+      "quote": "De modo que, como venimos diciendo, ese universal socrático de los primeros diálogos tempranos y de transición, ese eîdos que abarca todos los particulares, los hace ser lo que son y aquello a lo cual hay que dirigir la mirada intelectual se erige no solo como norma de conocimiento en términos epistémicos, sino también como norma de regulación de nuestra praxis en términos ético-políticos.",
+      "prefix": "a virtud. ¿O no comprendes lo que digo?\n",
+      "suffix": " Sigamos leyendo:\nMen. –Me parece que co",
+      "created": "2026-10-02T15:39:48.626Z",
+      "updated": "2026-10-02T15:39:48.626Z"
+    },
+    {
+      "id": "c99291fa-2848-4ac4-9868-c977a5ce9874",
+      "type": "highlight",
+      "quote": "el personaje de Teeteto da cuenta de este problema al señalar que es difícil, como interlocutor de Sócrates, no quedar mal parado ante sus interrogatorios, porque al fin y al cabo todos los interlocutores terminan por revelarse incompetentes en la materia objeto de discusión: \"Te aseguro, Sócrates, que muchas veces he intentado examinar esta cuestión, al oír las noticias que me llegaban de tus preguntas. Pero no estoy convencido de que pueda decir algo que valga la pena, ni he oído a nadie que haya dado una respuesta en los términos exigidos por ti\" (148e). Son, en efecto, pocos los casos en los que, de cara a la pregunta qué es x, Sócrates nos facilita un ejemplo del tipo de respuesta concreta que espera de su interlocutor.",
+      "prefix": "e indagación es el saber (la epistéme), ",
+      "suffix": " En Menón, por ejemplo, nos ofrece una d",
+      "created": "2026-10-02T15:42:02.022Z",
+      "updated": "2026-10-02T15:42:02.022Z"
+    },
+    {
+      "id": "fee21b94-8f2d-41ab-aa91-bcbfcf8e4074",
+      "type": "highlight",
+      "quote": "Fedr. –Me parece que entiendo lo que dices pero dímelo todavía más claramente. Sóc. –Cuando alguien pronuncia el nombre de \"hierro\" u \"oro\", ¿acaso no tenemos en mente todos lo mismo? Fedr. –Absolutamente. Sóc. –Pero, ¿qué pasa cuando se pronuncia el nombre de \"justo\" o \"bueno\"? ¿No va cada uno por su lado y disentimos unos con otros y con nosotros mismos? Fedr. –Totalmente de acuerdo.",
+      "prefix": " (este pasaje no está en la Selección):\n",
+      "suffix": "\nLeamos un poco más del texto 7:\nSóc. –¿",
+      "created": "2026-10-02T15:46:52.209Z",
+      "updated": "2026-10-02T15:46:52.209Z"
+    },
+    {
+      "id": "cdff2bbf-7ae2-4845-bd0d-c99dca443384",
+      "type": "highlight",
+      "quote": "Así terminan la mayor parte de los diálogos tempranos y de transición: sin dar cuenta del universal o carácter común de la x que se busca definir a partir de la pregunta socrática.",
+      "prefix": "n todas ellas, no logramos encontrarla.\n",
+      "suffix": " En vez de dar cuenta del universal \"vir",
+      "created": "2026-10-02T15:50:44.750Z",
+      "updated": "2026-10-02T15:50:44.750Z"
+    },
+    {
+      "id": "753b7838-4d0f-4131-bee5-bdafbfedf129",
+      "type": "highlight",
+      "quote": "Entonces, lo que encontramos al final de la mayor parte de estos diálogos tempranos y de transición es algo muy raro: obras filosóficas que no nos terminan ofreciendo una solución (euporía) de la cuestión que sirve de punto de partida, sino que concluyen con dos interlocutores (Sócrates y el interrogado) que prometen seguir indagando la cuestión en otro momento, instancia que por lo demás nunca llega ya que no hay un Eutifrón II o Menón II. Lo que sí queda claro es que la \"refutación\" (en griego, ἔλεγξος/élenchos) socrática apunta fundamentalmente su mira hacia aquel \"dar por sabido lo que no se sabe\" (Hipas mayor, 298c), o, lo que es lo mismo, hacia \"la vana apariencia de sabiduría\" (Sofista, 231b), al tiempo que, en ese \"examen\" (otro de los sentidos de la palabra élenchos) se da una orientación acerca de la posible respuesta",
+      "prefix": "cuentro con Sócrates, se creía experto. ",
+      "suffix": ", si bien no se la llega a formular: por",
+      "created": "2026-10-02T15:56:28.791Z",
+      "updated": "2026-10-02T15:56:28.791Z"
+    },
+    {
+      "id": "f0911deb-0ecd-4685-a154-2bc3d6769cb5",
+      "type": "highlight",
+      "quote": "Ese examen o \"puesta a prueba\" constituye asimismo para Sócrates una oportunidad para investigarse a sí mismo, es decir, no se trata de un problematizar por el problematizar mismo, sino que él problematiza a sus interlocutores por hallarse completamente problematizado, tal como reconoce en el Menón.",
+      "prefix": "s, además del obviamente \"destructivo\". ",
+      "suffix": " De todos modos lo que fundamentalmente ",
+      "created": "2026-10-02T15:58:37.418Z",
+      "updated": "2026-10-02T15:58:37.418Z"
+    },
+    {
+      "id": "0536224c-0522-4fa4-b58a-41e785fdd504",
+      "type": "highlight",
+      "quote": "La costumbre socrática consiste, en una palabra, en \"poner a prueba\" (basanízo) los argumentos (lógoi) del interlocutor, examinándolos desde todos los puntos de vista:",
+      "prefix": "nos de la vana apariencia de sabiduría. ",
+      "suffix": "\nSoc. –Estás pensando que, por refutarte",
+      "created": "2026-10-02T15:59:27.442Z",
+      "updated": "2026-10-02T15:59:27.442Z"
+    },
+    {
+      "id": "21c3efb1-ab10-4afd-b1a3-d3b657a5cd84",
+      "type": "highlight",
+      "quote": "Sóc. –\"Pues yo examino sobre todo el argumento (lógos), aunque sucede que eventualmente nos sometemos a examen el que interroga, yo mismo, y el que responde\". (Protágoras, 333c)",
+      "prefix": " manera son. (Hipias menor, 372a)\n14\n\n\n\n",
+      "suffix": "\nSóc. –¿Qué clase de hombre soy yo? Soy ",
+      "created": "2026-10-02T16:00:47.515Z",
+      "updated": "2026-10-02T16:00:47.515Z"
+    },
+    {
+      "id": "33ee980e-dad5-4a04-aea9-31503e1be1bc",
+      "type": "highlight",
+      "quote": "Sóc. –¿Qué clase de hombre soy yo? Soy de aquellos que aceptan gustosamente que se les refute, si no dicen la verdad, y de los que refutan con gusto a su interlocutor, si yerra; pero que prefieren ser refutados a refutar a otro, pues pienso que lo primero es un bien mayor, por cuanto vale más librarse del peor de los males que librar a otro; porque creo que no existe mal tan grave como una opinión errónea sobre el tema que ahora discutimos ",
+      "prefix": " y el que responde\". (Protágoras, 333c)\n",
+      "suffix": "[i.e. sobre la retórica y el tipo de per",
+      "created": "2026-10-02T16:01:13.519Z",
+      "updated": "2026-10-02T16:01:13.519Z"
+    },
+    {
+      "id": "2b0aab7a-3b3d-492f-9a8b-0c27b51a62d7",
+      "type": "highlight",
+      "quote": "Soc. –En efecto, no es que no teniendo yo problemas, problematice sin embargo a los demás, sino que estando yo totalmente problematizado, también hago que lo estén los demás. (Menón, 80c-d)",
+      "prefix": "que ella implica]. (Gorgias, 457c-458a)\n",
+      "suffix": "\nPodemos decir que ese es el cometido pr",
+      "created": "2026-10-02T16:01:37.339Z",
+      "updated": "2026-10-02T16:01:37.339Z"
+    },
+    {
+      "id": "f73c2093-0cb6-4a99-bcf5-6024d13b05bd",
+      "type": "highlight",
+      "quote": "Se trata de la refutación de aquello que damos por sabido para, una vez purificada el alma del interlocutor, empezar a buscar mayéuticamente y de manera intersubjetiva un conocimiento fundado acerca de la x que se está indagando. En este sentido se dice que el uso de la \"refutación\" (élenchos) en Sócrates tiene un valor propedéutico (para después poder extraer o hacer parir, en términos mayéuticos, un saber del alma del interlocutor), catártico (purificador del error) y ético-religioso (autoconocimiento y correlativo mejoramiento del alma de los ciudadanos).",
+      "prefix": "platónica, la peor forma de ignorancia. ",
+      "suffix": " Ya verán más detalles sobre la técnica ",
+      "created": "2026-10-02T16:02:46.189Z",
+      "updated": "2026-10-02T16:02:46.189Z"
+    },
+    {
+      "id": "efacb9a2-7d1d-49e0-b558-aed4112581be",
+      "type": "highlight",
+      "quote": "Por todo ello, Teeteto, debe proclamarse que la refutación es la más grande y la más poderosa de las purificaciones, y a su vez debe admitirse que quien no es refutado, así se trate del Gran Rey, será un gran impuro, y dejará inculto y afeado aquello que tendría que ser lo más puro y lo mejor para quien aspire a ser realmente.",
+      "prefix": " sólo aquello que sabe, y nada más. […] ",
+      "suffix": " (Sofista, 230b-231b)\nEn estos diálogos ",
+      "created": "2026-10-02T16:07:20.196Z",
+      "updated": "2026-10-02T16:07:20.196Z"
+    },
+    {
+      "id": "c220eadd-8820-4e66-a1a6-10afd629d11d",
+      "type": "highlight",
+      "quote": "En este sentido el interlocutor refutado se encuentra en una mejor situación que antes, cuando creía saber acerca de x, pero en verdad no sabía. Al menos ahora va a tener la sensatez de no creer que sabe lo que ignora. Al menos ahora va a contar con aquel saber del no saber; un saber que no tiene que ser visto como un fracaso sino, todo lo contrario, como una parte imprescindible del proceso de aprendizaje.",
+      "prefix": " con Jorge Luis Borges, Taurus, p. 13). ",
+      "suffix": " Ese saber del no saber es el que hace n",
+      "created": "2026-10-02T16:16:15.390Z",
+      "updated": "2026-10-02T16:16:15.390Z"
+    },
+    {
+      "id": "ce5a0756-604d-489b-ad83-0f0b00553528",
+      "type": "highlight",
+      "quote": "Si se lo formula bien, ya está resuelto\" (p. 80). En una línea similar, para Borges Platón concibe la discusión como \"el no imposible camino para llegar a una verdad\"",
+      "prefix": "comunes (Libros del zorzal): \"PROBLEMA. ",
+      "suffix": ":\nLa idea que se encuentra en Platón tam",
+      "created": "2026-10-02T16:21:24.620Z",
+      "updated": "2026-10-02T16:21:24.620Z"
+    },
+    {
+      "id": "54685835-9470-40a1-a841-5d29f3a84a8f",
+      "type": "highlight",
+      "quote": "Esa mera vanidad personal de tener razón; por qué querer tener razón. Lo importante es llegar a la razón, y si alguien puede ayudarnos mejor. (J. L. Borges y O. Ferrari, En diálogo, pp. 1505-1506)",
+      "prefix": "la verdad o de hacerla\n16\n\n\n\nimposible. ",
+      "suffix": "\nAlgo similar le dice Sócrates a Fedro d",
+      "created": "2026-10-02T16:21:58.330Z",
+      "updated": "2026-10-02T16:21:58.330Z"
+    }
+  ]
+}

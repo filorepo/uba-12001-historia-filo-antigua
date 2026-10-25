@@ -1,21 +1,13 @@
 # Trabajos prácticos
 
-Índice de TPs de Historia de la Filosofía Antigua (com. 3, Macías). Parseable para el viewer (HOME / calendario).
-
-- Carpeta por TP: `tps/<nn>_<slug>/`.
-- Al crear un TP: copiar la plantilla de entrega (canónica `uba-filo-base/templates/TEMPLATE_TP.md`; override local `templates/TEMPLATE_TP.md` si existe) a `tps/<nn>_<slug>/entrega.md` o `consigna_NN.md`. Linkear esa copia **aquí** y en el README de la carpeta.
-- Fechas ISO `YYYY-MM-DD`. Si no está confirmada: `TBD`.
-- `estado`: `pendiente` · `entregado` · `devuelto` · `cerrado`
-- Notas: [`CALIFICACIONES.md`](../CALIFICACIONES.md). Parciales: [`examenes/fechas.md`](../examenes/fechas.md). Cronograma: [`CRONOGRAMA.md`](../CRONOGRAMA.md).
-
 ## Índice (parseable)
 
 | Id | Enunciado | Entrega | Tema | Estado | Path |
 | --- | --- | --- | --- | --- | --- |
-| 01.1 | 2026-08-20 | 2026-08-26 | Bloque I · C1 Aporía y paradoja erística (*Menón* 79e–84d) | pendiente | tps/01_bloque_i_platon/consigna_01.md |
-| 01.2 | 2026-08-27 | 2026-09-02 | Bloque I · C2 Anámnesis y esclavo (*Menón* 81a–86c) | pendiente | tps/01_bloque_i_platon/consigna_02.md |
-| 01.3 | 2026-09-03 | 2026-09-09 | Bloque I · C3 Método hipotético (*Menón* 86c–96d) | pendiente | tps/01_bloque_i_platon/consigna_03.md |
-| 01.4 | 2026-09-10 | 2026-09-16 | Bloque I · C4 Dóxa, epistḗmē, virtud (*Menón* 96d–100b) | pendiente | tps/01_bloque_i_platon/consigna_04.md |
+| 01.1 | 2026-08-20 | 2026-08-26 | Bloque I · C1 Aporía y paradoja erística (*Menón* 79e–84d) | pendiente | [tps/01_bloque_i_platon/consigna_01.md](01_bloque_i_platon/consigna_01.md) |
+| 01.2 | 2026-08-27 | 2026-09-02 | Bloque I · C2 Anámnesis y esclavo (*Menón* 81a–86c) | pendiente | [tps/01_bloque_i_platon/consigna_02.md](01_bloque_i_platon/consigna_02.md) |
+| 01.3 | 2026-09-03 | 2026-09-09 | Bloque I · C3 Método hipotético (*Menón* 86c–96d) | pendiente | [tps/01_bloque_i_platon/consigna_03.md](01_bloque_i_platon/consigna_03.md) |
+| 01.4 | 2026-09-10 | 2026-09-16 | Bloque I · C4 Dóxa, epistḗmē, virtud (*Menón* 96d–100b) | pendiente | [tps/01_bloque_i_platon/consigna_04.md](01_bloque_i_platon/consigna_04.md) |
 
 ## 01 — Bloque I (Platón · *Menón*)
 
@@ -33,3 +25,9 @@ Cuadernillo de ejercitación de la comisión 3. Las cuatro consignas son **optat
 | Entregas redactadas | [Consigna 1](01_bloque_i_platon/consigna_01.md) · [Consigna 2](01_bloque_i_platon/consigna_02.md) · [Consigna 3](01_bloque_i_platon/consigna_03.md) · [Consigna 4 — borrador generado](01_bloque_i_platon/consigna_04.md) |
 
 Cotejo del 15/09/2026: el PDF aportado coincide byte por byte con el cuadernillo ya incorporado; se conserva su Markdown y las respuestas 1–3. Se agregó la respuesta 4 para revisión, sin marcar ninguna entrega como realizada. El cuadernillo dice «martes 16/9», pero el 16/09/2026 es miércoles: confirmar el vencimiento en Campus; la fecha registrada no se cambió por conjetura.
+
+## Ejercitación — Segundo parcial
+
+Guía docente de la comisión 3 (Macías): [PDF](../bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.pdf) · <a class="ocr-md" href="../bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. Seis consignas (1a–3b) sobre los símiles del sol, la línea dividida y la caverna, y la reminiscencia en el *Menón*, el *Fedón* y el *Fedro*. Basadas en las fichas del 21, 24 y 28/09/2026; el documento no indica modalidad ni fechas de entrega.
+
+La copia original y su digitalización se conservan en el [índice de materiales del práctico](../bibliografia/practica/README.md); incorporado el 06/10/2026 desde el PDF aportado por el estudiante.

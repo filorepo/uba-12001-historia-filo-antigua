@@ -6,7 +6,7 @@ Origen: `/Users/jcancela/Downloads/21-09-historia`. El aviso de Lucas Soares ide
 
 | Original recibido | Copia incorporada | Resultado |
 | --- | --- | --- |
-| `FICHA Símiles del sol y la línea dividida_2c.2026.pdf` | [PDF](../../bibliografia/teorico/unidad_4/ficha_de_clase_similes_del_sol_y_la_linea_dividida_2c_2026.pdf) · [MD](../../bibliografia/teorico/unidad_4/ficha_de_clase_similes_del_sol_y_la_linea_dividida_2c_2026.md) | 31 páginas; una ficha de la clase completa |
+| `FICHA Símiles del sol y la línea dividida_2c.2026.pdf` | [PDF](../../bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.pdf) · [MD](../../bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.md) | 31 páginas; una ficha de la clase completa |
 | `Vallejo Campos_Sol y línea dividida.pdf` | [PDF](../../bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.pdf) · [MD](../../bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.md) | 11 hojas, con páginas impresas 182–202, dos por hoja salvo la última |
 | `Grube - El pensamiento de Platón_cap 1.pdf` | [copia existente](../../bibliografia/teorico/unidad_4/grube_el_pensamiento_de_platon_cap_1.pdf) · [MD](../../bibliografia/teorico/unidad_4/grube_el_pensamiento_de_platon_cap_1.md) | SHA-256 idéntico (`17cfc6694423e607ea96aa88b391e82daa09cb9fe1caefb3c3470219d1ee3217`); ya asignado al segundo parcial desde el 14/09; no se duplicó |
 

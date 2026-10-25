@@ -9,7 +9,7 @@
 | Tipo de clase | Teórico |
 | Unidad | Unidad 4 |
 | Bibliografía | Aristóteles, *Metafísica* I, 6, 987a29–b15, en selección de textos de Platón |
-| Fuente disponible | [Selección de textos de Platón (2c.2026)](../../../bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md), texto 1. [Ficha de clase](../../../bibliografia/teorico/unidad_4/ficha_de_clase_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md). |
+| Fuente disponible | [Selección de textos de Platón (2c.2026)](../../../bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md), texto 1. [Ficha de clase](../../../bibliografia/teorico/unidad_4/FICHA_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md). |
 
 ---
 

@@ -1,5 +1,9 @@
 # Incorporación y cotejo de bibliografía del Campus
 
+**Notas al pie:** al generar o regenerar el MD, aplicar el [contrato de delimitación explícita](../../uba-filo-base/docs/agent-contratos/notas-al-pie.md): llamadas obligatoriamente en `<sup>…</sup>` y marcas `FOOTNOTE START/END` emparejadas, todos los párrafos y continuaciones cotejados, sin encerrar texto principal ni marcas de página.
+
+**Al crear OCR u otro `.md`:** aplicá `../../uba-filo-base/docs/agent-contratos/markdown-indice-zen.md`: título y encabezados ATX `#` a `####` que reflejen divisiones reales y pueblen el índice Zen, sin alterar el contenido fuente.
+
 Versión: 2 · 18/09/2026
 
 ## Parámetros
@@ -29,7 +33,7 @@ Compará exhaustivamente los recursos publicados en la sección indicada con el 
 - Dos fichas de una misma fecha pueden ser bloques sucesivos de una sola clase: conservar ambas y sus horarios, vincularlas a la misma fila de cursada y no duplicar audio/desgrabado.
 - El nombre «cap. 1» no certifica un capítulo completo. Cotejar páginas impresas con la bibliografía indicada en la ficha; mantener el extracto recibido sin añadir continuación desde otra edición. Una frase cortada al final del recorte no es necesariamente un fallo de OCR.
 - Una capa de texto presente puede ser un OCR viejo defectuoso: si hay letras cambiadas o griego corrupto, repetir con OCR forzado y comparar. En dos columnas verificar especialmente las continuaciones y llamadas de notas; conservar erratas reales de la fuente, sin corregir doctrina ni referencias por conjetura.
-- Conservar diagramas como imágenes enlazadas en `.assets/<stem>/`, verificar legibilidad y preservar al menos una vez la atribución/licencia del original, aunque se supriman pies repetidos.
+- Conservar diagramas como imágenes enlazadas en `.assets/<stem>/` y verificar legibilidad. En fichas de clase compartidas por docentes, no buscar, verificar ni añadir avisos de licencia o atribución como encabezado editorial del Markdown. Si el PDF trae un aviso dentro de su propio texto, tratarlo como parte de la digitalización, sin duplicarlo ni anteponer una nota nueva. Para otros extractos, conservar la atribución que figure en la fuente.
 - Si el segundo parcial deriva su lista de etiquetas, no crear un manifiesto parcial que oculte los materiales ya presentes. Incorporar tipo + parcial sin tocar estados personales ni la selección del primer parcial.
 
 ## Criterio de aceptación

@@ -16,7 +16,7 @@ Licenciatura en Filosofía
 | Comisión | 3 (jueves 10-12, B-402) |
 | Período | 2º cuatrimestre 2026 |
 | Instancia | TP 01 · consigna 2 |
-| Fecha de entrega | 2 de septiembre de 2026 |
+| Fecha de entrega | Mié 02/09/26 |
 
 <div class="page-break" aria-hidden="true"></div>
 
