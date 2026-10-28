@@ -1,0 +1,198 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e5]:
+      - img "Universidad de Buenos Aires" [ref=e6]
+      - paragraph [ref=e7]: UBA Filosofía
+    - button "Historia Antigua" [ref=e9]
+    - navigation "Atajos" [ref=e13]:
+      - button "HOME" [ref=e14]
+      - button "PROGRESO" [ref=e18]
+      - button "EVALUAR" [ref=e22]
+      - button "TODO" [ref=e26]
+      - button "README" [ref=e30]
+      - button "CRONOGRAMA" [ref=e34]
+      - button "CURSADA" [ref=e38]
+      - button "TRABAJOS PRÁCTICOS" [ref=e42]
+      - button "RECURSOS" [ref=e46]
+      - button "EXAMENES" [ref=e50]
+      - button "BIBLIOGRAFIA" [ref=e54]
+      - button "ADMINISTRACION" [ref=e58]
+    - generic "Arrastrá para ensanchar" [ref=e62]
+  - main [ref=e63]:
+    - generic [ref=e64]:
+      - generic "Historia Antigua · __recursos__" [ref=e65]:
+        - strong [ref=e66]: Historia Antigua
+        - text: · RECURSOS
+      - generic [ref=e67]:
+        - button "Conversar" [disabled] [ref=e68]
+        - button "Chat (Option/Alt+1)" [disabled] [ref=e70]
+        - button "Leer texto en voz alta (voz IA)" [disabled] [ref=e72]
+        - button "Mostrar solo comentarios (Option/Alt+8)" [disabled] [ref=e74]
+        - button "Buscar documentos" [ref=e76]
+        - button "Practicar con una pregunta" [ref=e78]
+        - button "Activar modo conceptos" [disabled] [ref=e80]
+        - button "Activar modo zen" [disabled] [ref=e82]
+        - button "Marcar contenido" [disabled] [ref=e84]
+        - button "Agregar bookmark" [disabled] [ref=e86]
+        - button "Ajustes" [ref=e88]
+    - generic [ref=e91]:
+      - generic [ref=e92]:
+        - generic [ref=e93]:
+          - heading "Recursos" [level=1] [ref=e94]
+          - paragraph [ref=e95]: Resúmenes, cuadros, mapas y materiales para estudiar.
+        - button "Añadir material" [ref=e96]
+      - generic [ref=e97]:
+        - generic [ref=e98]:
+          - text: Buscar recurso
+          - searchbox "Buscar recurso" [ref=e99]
+        - generic [ref=e100]:
+          - text: Tipo
+          - 'button "Tipo: Todos los tipos" [ref=e102]':
+            - generic [ref=e103]: Todos los tipos
+        - generic [ref=e106]:
+          - text: Parcial
+          - 'button "Parcial: Todos los parciales" [ref=e108]':
+            - generic [ref=e109]: Todos los parciales
+      - status [ref=e112]: 19 de 19 recursos
+      - generic [ref=e113]:
+        - article [ref=e114]:
+          - generic [ref=e117]:
+            - paragraph [ref=e118]: Interactivo
+            - heading [level=2] [ref=e119]:
+              - 'link "Guía integral del segundo parcial: Platón y Aristóteles" [ref=e120]':
+                - /url: "#/12001/resumenes/guia_integral_segundo_parcial/guia_integral_segundo_parcial.html"
+            - paragraph [ref=e121]: 110 puntos de repaso basados en las 11 fichas, con loci primarios. Desarrollo especial de los sentidos de ser, Categorías y Metafísica VII.
+            - paragraph [ref=e122]: 2º parcial
+        - article [ref=e125]:
+          - generic [ref=e128]:
+            - paragraph [ref=e129]: Interactivo
+            - heading [level=2] [ref=e130]:
+              - link "Historia Antigua" [ref=e131]:
+                - /url: "#/12001/resumenes/cuadro_sinoptico_primer_parcial/cuadro_sinoptico.html"
+            - paragraph [ref=e132]: 1º parcial
+            - link "Leer en Markdown" [ref=e133]:
+              - /url: "#/12001/resumenes/cuadro_sinoptico_primer_parcial/cuadro_sinoptico.md"
+        - article [ref=e136]:
+          - generic [ref=e139]:
+            - paragraph [ref=e140]: Esquema
+            - heading [level=2] [ref=e141]:
+              - link "Historia de la Filosofía Antigua · Cuadro sinóptico del primer parcial" [ref=e142]:
+                - /url: "#/12001/resumenes/cuadro_sinoptico_primer_parcial/cuadro_sinoptico.md"
+            - paragraph [ref=e143]: 1º parcial
+        - article [ref=e146]:
+          - generic [ref=e149]:
+            - paragraph [ref=e150]: Síntesis
+            - heading [level=2] [ref=e151]:
+              - link "menon 185 266" [ref=e152]:
+                - /url: "#/12001/resumenes/platon_menon_laques_losada/menon_185_266.txt"
+            - paragraph
+        - article [ref=e155]:
+          - generic [ref=e158]:
+            - paragraph [ref=e159]: Síntesis
+            - heading [level=2] [ref=e160]:
+              - link "periodizacion de la filosofia antigua 2oc 2026 definitiva.say" [ref=e161]:
+                - /url: "#/12001/resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.say.txt"
+            - paragraph
+        - article [ref=e164]:
+          - generic [ref=e167]:
+            - paragraph [ref=e168]: Síntesis
+            - heading [level=2] [ref=e169]:
+              - link "Platón — *Menón* 70b–80a" [ref=e170]:
+                - /url: "#/12001/resumenes/platon_menon_laques_losada/menon_185_210.md"
+            - paragraph
+        - article [ref=e173]:
+          - generic [ref=e176]:
+            - paragraph [ref=e177]: Síntesis
+            - heading [level=2] [ref=e178]:
+              - 'link "Resumen — Benavides (2025), «La memoria como saber olvidado: notas sobre la anámnesis platónica»" [ref=e179]':
+                - /url: "#/12001/resumenes/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica/resumen.md"
+            - paragraph
+        - article [ref=e182]:
+          - generic [ref=e185]:
+            - paragraph [ref=e186]: Síntesis
+            - heading [level=2] [ref=e187]:
+              - link "Resumen — Bravo (2004), «Teoría de la definición en el Menón»" [ref=e188]:
+                - /url: "#/12001/resumenes/bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md"
+            - paragraph
+        - article [ref=e191]:
+          - generic [ref=e194]:
+            - paragraph [ref=e195]: Síntesis
+            - heading [level=2] [ref=e196]:
+              - link "Resumen — Colecciones de fragmentos, doxografía, escolios y comentarios (Canto-Sperber y Brisson, pp. 819–826)" [ref=e197]:
+                - /url: "#/12001/resumenes/canto_sperber_y_brisson/819_a_826.md"
+            - paragraph
+        - article [ref=e200]:
+          - generic [ref=e203]:
+            - paragraph [ref=e204]: Síntesis
+            - heading [level=2] [ref=e205]:
+              - link "Resumen — Conrado Eggers Lan (s.f.), «Sobre el problema del comienzo histórico de la filosofía en Grecia»" [ref=e206]:
+                - /url: "#/12001/resumenes/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia/comienzo_historico.md"
+            - paragraph
+        - article [ref=e209]:
+          - generic [ref=e212]:
+            - paragraph [ref=e213]: Síntesis
+            - heading [level=2] [ref=e214]:
+              - 'link "Resumen — Correa Rosell (2025), «Recordar lo eterno: una propuesta interpretativa de la anámnesis platónica»" [ref=e215]':
+                - /url: "#/12001/resumenes/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica/resumen.md"
+            - paragraph
+        - article [ref=e218]:
+          - generic [ref=e221]:
+            - paragraph [ref=e222]: Síntesis
+            - heading [level=2] [ref=e223]:
+              - link "Resumen — Detienne (s.f.), «Los maestros de la verdad en la Grecia arcaica»" [ref=e224]:
+                - /url: "#/12001/resumenes/los_maestros_de_la_verdad_en_la_grecia_arcaica/18_35_y_142_146.md"
+            - paragraph
+        - article [ref=e227]:
+          - generic [ref=e230]:
+            - paragraph [ref=e231]: Síntesis
+            - heading [level=2] [ref=e232]:
+              - link "Resumen — Devereux (1978), «Naturaleza y enseñanza en el Menón de Platón»" [ref=e233]:
+                - /url: "#/12001/resumenes/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad/resumen.md"
+            - paragraph
+        - article [ref=e236]:
+          - generic [ref=e239]:
+            - paragraph [ref=e240]: Síntesis
+            - heading [level=2] [ref=e241]:
+              - link "Resumen — Francisco Bravo (2009), «La distinción entre doxa y epistêmê. Del Menón a la República»" [ref=e242]:
+                - /url: "#/12001/resumenes/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica/resumen.md"
+            - paragraph
+        - article [ref=e245]:
+          - generic [ref=e248]:
+            - paragraph [ref=e249]: Síntesis
+            - heading [level=2] [ref=e250]:
+              - link "Resumen — Luc Brisson (s.f.), «Mito y saber»" [ref=e251]:
+                - /url: "#/12001/resumenes/bibliografia_sobre_periodizacion_brisson/periodizacion.md"
+            - paragraph
+        - article [ref=e254]:
+          - generic [ref=e257]:
+            - paragraph [ref=e258]: Síntesis
+            - heading [level=2] [ref=e259]:
+              - link "Resumen — Néstor Luis Cordero, *Siendo, se es. La tesis de Parménides* (Biblos, 2005)" [ref=e260]:
+                - /url: "#/12001/resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md"
+            - paragraph
+        - article [ref=e263]:
+          - generic [ref=e266]:
+            - paragraph [ref=e267]: Síntesis
+            - heading [level=2] [ref=e268]:
+              - link "Resumen — Periodización de la filosofía antigua" [ref=e269]:
+                - /url: "#/12001/resumenes/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/periodizacion.md"
+            - paragraph
+        - article [ref=e272]:
+          - generic [ref=e275]:
+            - paragraph [ref=e276]: Síntesis
+            - heading [level=2] [ref=e277]:
+              - link "Resumen — Qué es necesario saber antes de abordar el estudio del pensamiento antiguo (Canto-Sperber y Brisson, pp. 787–805)" [ref=e278]:
+                - /url: "#/12001/resumenes/canto_sperber_y_brisson/787_a_805.md"
+            - paragraph
+        - article [ref=e281]:
+          - generic [ref=e284]:
+            - paragraph [ref=e285]: Síntesis
+            - heading [level=2] [ref=e286]:
+              - link "Resumen — W. K. C. Guthrie (s.f.), «Introducción y sumario»" [ref=e287]:
+                - /url: "#/12001/resumenes/historia_de_la_filosofia_griega_i/14_a_35.md"
+            - paragraph
+      - group [ref=e290]:
+        - generic "Añadir un archivo o crear una nota" [ref=e291]
+      - paragraph [ref=e292]:
+        - link "Ver índice original de resúmenes" [ref=e293]:
+          - /url: "#/12001/resumenes/README.md"

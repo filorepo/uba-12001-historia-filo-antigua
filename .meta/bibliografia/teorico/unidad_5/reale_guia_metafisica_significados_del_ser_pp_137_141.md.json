@@ -21,6 +21,126 @@
       },
       "concept_map": null,
       "media": []
+    },
+    {
+      "id": "1627bb7b-5b31-41e8-8f50-d899ce517f2f",
+      "type": "highlight",
+      "quote": "«ser» no tiene un único significado. Aristóteles identifica cuatro grandes grupos de significaciones: el ser por accidente, el ser por sí o según las categorías, el ser como verdadero —y el no ser como falso—, y el ser en potencia y en acto.",
+      "prefix": "lrededor de una distinción fundamental: ",
+      "suffix": "\nReale aclara que es más preciso hablar ",
+      "parent_id": "cf41befa-f265-48ac-8785-316ee1829a67",
+      "created": "2026-10-26T14:22:06.695Z",
+      "updated": "2026-10-26T14:22:06.695Z"
+    },
+    {
+      "id": "cb788d8c-2b4d-4dc9-90c5-b24ccee890d1",
+      "type": "highlight",
+      "quote": "La distinción tiene una función decisiva: permite entender cómo realidades muy diferentes pueden llamarse «ser» sin que todas lo sean del mismo modo. Según Reale, esta clasificación constituye «el hilo lógico en torno al cual se articula, a lo largo de la Metafísica, todo el discurso de Aristóteles sobre el ente».",
+      "prefix": "ersos modos en que decimos que algo es.\n",
+      "suffix": "\n2. Los cuatro grupos de significados\n2.",
+      "parent_id": "cf41befa-f265-48ac-8785-316ee1829a67",
+      "created": "2026-10-26T14:22:45.095Z",
+      "updated": "2026-10-26T14:22:45.095Z"
+    },
+    {
+      "id": "5f19d259-6904-401f-9d4c-d4b85f994b97",
+      "type": "highlight",
+      "quote": "Decimos que algo es por accidente cuando una característica le acontece a un sujeto, pero no expresa su esencia.",
+      "prefix": " de significados\n2.1. Ser por accidente\n",
+      "suffix": " Por ejemplo, decir «el hombre es músico",
+      "parent_id": "cf41befa-f265-48ac-8785-316ee1829a67",
+      "created": "2026-10-26T14:27:41.035Z",
+      "updated": "2026-10-26T14:27:41.035Z"
+    },
+    {
+      "id": "ab39c9f1-3d64-484e-90c0-e7dc17eb866e",
+      "type": "highlight",
+      "quote": "Reale resume esta idea diciendo que el accidente es «una forma de ser que subsiste únicamente en otro ser y de manera fortuita».",
+      "prefix": "e sin modificar la esencia del sujeto.\n\n",
+      "suffix": " Esto explica por qué Aristóteles consid",
+      "parent_id": "cf41befa-f265-48ac-8785-316ee1829a67",
+      "created": "2026-10-26T14:28:37.598Z",
+      "updated": "2026-10-26T14:28:37.598Z"
+    },
+    {
+      "id": "915b0816-e1c9-4a49-8f15-953bdd4b1c0d",
+      "type": "highlight",
+      "quote": "El ser en sí se opone al ser por accidente. Lo que es en sí no existe simplemente como una característica que le acontece a otra cosa. Reale señala, sin embargo, que en Metafísica V Aristóteles aplica esta expresión no solo a las sustancias: también incluye aquí las distintas categorías. Por eso el ser en sí tiene tantos sentidos como categorías.",
+      "prefix": "2. Ser en sí y ser según las categorías\n",
+      "suffix": "\nLas categorías expresan maneras diferen",
+      "parent_id": "cf41befa-f265-48ac-8785-316ee1829a67",
+      "created": "2026-10-26T14:29:13.240Z",
+      "updated": "2026-10-26T14:29:13.240Z"
+    },
+    {
+      "id": "2e56ffcc-5453-4680-8b21-8ee43a5645b8",
+      "type": "highlight",
+      "quote": "Aristóteles sostiene, no obstante, que estos sentidos están ordenados: la sustancia es el sentido primero y las demás categorías se dicen de manera derivada. Por eso el pasaje citado por Reale afirma que el ser significa, por una parte, «la esencia y algo determinado» y, por otra, «la cualidad, la cantidad o alguna de las restantes categorías».",
+      "prefix": "r que es blanco o que está en un lugar.\n",
+      "suffix": "\nEste orden permite comprender cómo se p",
+      "parent_id": "cf41befa-f265-48ac-8785-316ee1829a67",
+      "created": "2026-10-26T14:30:53.120Z",
+      "updated": "2026-10-26T14:30:53.120Z"
+    },
+    {
+      "id": "049de3af-84a8-4e60-98df-6e7d2e73d733",
+      "type": "highlight",
+      "quote": "En este sentido, «ser» y «no ser» no describen directamente una cosa, sino el valor de verdad de un juicio o enunciado.",
+      "prefix": " Ser como verdadero y no ser como falso\n",
+      "suffix": " Decir «Sócrates es músico» puede signif",
+      "parent_id": "cf41befa-f265-48ac-8785-316ee1829a67",
+      "created": "2026-10-26T14:31:57.004Z",
+      "updated": "2026-10-26T14:31:57.004Z"
+    },
+    {
+      "id": "a41c6ff5-7aef-4e99-8070-6f0c085a34dd",
+      "type": "highlight",
+      "quote": "La potencia es un modo real de ser, aunque no sea todavía la realización completa de aquello para lo que se tiene capacidad.",
+      "prefix": " puede llegar a serlo; no es pura nada. ",
+      "suffix": "\nReale subraya la importancia de esta di",
+      "parent_id": "cf41befa-f265-48ac-8785-316ee1829a67",
+      "created": "2026-10-26T14:33:57.022Z",
+      "updated": "2026-10-26T14:33:57.022Z"
+    },
+    {
+      "id": "b826e063-e37a-40ec-9d9e-332ce723e437",
+      "type": "highlight",
+      "quote": "Reale subraya la importancia de esta distinción frente a los megáricos. Negar el ser en potencia equivaldría a admitir solamente lo que ya está ocurriendo en acto. Eso impediría explicar capacidades que existen aunque no se estén ejerciendo en un momento dado y llevaría a bloquear el devenir en un «inmovilismo actualista».",
+      "prefix": "aquello para lo que se tiene capacidad.\n",
+      "suffix": " La experiencia muestra que hay capacida",
+      "parent_id": "cf41befa-f265-48ac-8785-316ee1829a67",
+      "created": "2026-10-26T14:34:11.422Z",
+      "updated": "2026-10-26T14:34:11.422Z"
+    },
+    {
+      "id": "862fe8c8-3a56-4c94-804c-20918eeac6ec",
+      "type": "highlight",
+      "quote": "Es una afección del pensamiento: las cosas no se vuelven verdaderas o falsas por sí mismas como lo son una sustancia, una cualidad o una cantidad.",
+      "prefix": "n están en la mente y no en las cosas». ",
+      "suffix": "\nEl pasaje central citado por Reale conc",
+      "parent_id": "cf41befa-f265-48ac-8785-316ee1829a67",
+      "created": "2026-10-26T14:38:31.987Z",
+      "updated": "2026-10-26T14:38:31.987Z"
+    },
+    {
+      "id": "8b14991a-6d19-4f64-aba9-456641517665",
+      "type": "highlight",
+      "quote": "Así, la multiplicidad no se convierte en una dispersión sin unidad. La sustancia ofrece un centro de referencia para los sentidos categoriales; la potencia y el acto permiten explicar el cambio; y los sentidos accidental y veritativo se distinguen de aquello que existe de manera más fundamental.",
+      "prefix": "los con los modos fundamentales de ser.\n",
+      "suffix": "\n6. Síntesis para estudiar\nLa propuesta ",
+      "parent_id": "cf41befa-f265-48ac-8785-316ee1829a67",
+      "created": "2026-10-26T14:41:15.525Z",
+      "updated": "2026-10-26T14:41:15.525Z"
+    },
+    {
+      "id": "46542217-2960-456b-ae4a-66a5386dda7a",
+      "type": "highlight",
+      "quote": "La idea que debe conservarse es que Aristóteles no trata el ser como una noción homogénea. Distingue varios modos de ser y, al mismo tiempo, establece entre ellos relaciones de prioridad y dependencia. El ser accidental es contingente; el ser categorial se ordena alrededor de la sustancia; el ser verdadero pertenece al juicio y a la actividad del pensamiento; y la pareja potencia–acto permite explicar tanto lo que una cosa puede llegar a ser como su realización efectiva.",
+      "prefix": "inada\nExplica capacidad y realización\n\n\n",
+      "suffix": "\n",
+      "parent_id": "cf41befa-f265-48ac-8785-316ee1829a67",
+      "created": "2026-10-26T14:42:13.564Z",
+      "updated": "2026-10-26T14:42:13.564Z"
     }
   ]
 }

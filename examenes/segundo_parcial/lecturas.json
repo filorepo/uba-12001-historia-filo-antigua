@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "note": "Lista curada para evitar una fila casi repetida: el apéndice de reminiscencia en Fedro conserva su PDF/MD y su etiqueta académica, pero sus tres pasajes están transcritos en la ficha de reminiscencia y los dos primeros se solapan con la selección general de Platón. El estado personal de lectura se conserva en .meta/reading_progress.json. Al incorporar nuevas lecturas del segundo parcial, agregar sus rutas también a este catálogo.",
+  "items": [
+    {
+      "title": "Selección de textos de Platón (2.º cuatrimestre 2026)",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Dialéctica y ciencia en Aristóteles - Marcello Zanatta",
+      "path": "bibliografia/practica/secundario/zanatta_m_2002_dialectica_y_ciencia_en_aristoteles.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Dialéctica y ciencia en Aristóteles - Fabián Mié",
+      "path": "bibliografia/practica/secundario/mie_f_2009_dialectica_y_ciencia_en_aristoteles.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "La defensa pragmática del principio de no contradicción: comentarios a Metafísica IV - Héctor Zagal Arreguín",
+      "path": "bibliografia/practica/secundario/zagal_arreguin_h_1992_la_defensa_pragmatica_del_principio_de_no_contradiccion_comentarios_a_metafisica_iv.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Persuasión y coerción: a propósito de la estrategia aristotélica en defensa del principio de no contradicción en Metafísica IV - Graciela E. Marcos de Pinotti",
+      "path": "bibliografia/practica/secundario/marcos_de_pinotti_g_e_2013_persuasion_y_coercion_a_proposito_de_la_estrategia_aristotelica_en_defensa_del_principio_de_no_contradiccion_en_metafisica_iv.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "FICHA: 14/09/2026 - Pregunta socrática y definición universal",
+      "path": "bibliografia/teorico/unidad_4/FICHA_pregunta_socratica_y_definicion_universal_2c_2026.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "FICHA: 14/09/2026 - Caracterización de las Ideas en los diálogos platónicos de madurez",
+      "path": "bibliografia/teorico/unidad_4/FICHA_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "¿Qué podía entender Sócrates por la pregunta «¿Qué es F?»? - Gregory Vlastos",
+      "path": "bibliografia/teorico/unidad_4/bibliografia_vlastos.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "La teoría de las Ideas - G. M. A. Grube",
+      "path": "bibliografia/teorico/unidad_4/grube_el_pensamiento_de_platon_cap_1.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "FICHA: 21/09/2026 - Símiles del sol y de la línea dividida",
+      "path": "bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "La analogía del bien con el sol y la línea dividida - Álvaro Vallejo Campos",
+      "path": "bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "GUÍA: Guías de lectura Aristóteles 2",
+      "path": "bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "FICHA: 24/09/2026 - El símil de la caverna",
+      "path": "bibliografia/teorico/unidad_4/FICHA_el_simil_de_la_caverna_2c_2026.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "La caverna (Historia de la filosofía griega IV, pp. 492–506) - W. K. C. Guthrie",
+      "path": "bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "PRESENTACIÓN: 24/09/2026 - Aristóteles, Tópicos I, 1–2",
+      "path": "bibliografia/practica/complementario/clase_07_aristoteles_topicos_i_1_2.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "PRESENTACIÓN: 24/09/2026 - Método diaporemático",
+      "path": "bibliografia/practica/complementario/clase_07_aristoteles_metodo_diaporematico.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "PRESENTACIÓN: 24/09/2026 - Eje conocimiento y opinión",
+      "path": "bibliografia/practica/complementario/clase_07_eje_conocimiento_y_opinion.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "APUNTE: 01/10/2026 - Aristóteles, Tópicos I, 3–9",
+      "path": "bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Tópicos I (Gredos) - Aristóteles",
+      "path": "bibliografia/practica/primario/aristoteles_topicos_i.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Metafísica IV (fragmento hasta IV, 5; Gredos) - Aristóteles",
+      "path": "bibliografia/practica/primario/aristoteles_metafisica_iv.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "APUNTE: 28/09/2026 - Platón: reminiscencia en Menón, Fedón y Fedro",
+      "path": "cursada/teorico/2026-09-28/teorico_platon_reminiscencia_menon_fedon_fedro.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "FICHA: 28/09/2026 - Reminiscencia",
+      "path": "bibliografia/teorico/unidad_4/FICHA_reminiscencia_2c_2026.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Argumento a partir de la reminiscencia - Alejandro G. Vigo",
+      "path": "bibliografia/teorico/unidad_4/bibliografia_sobre_reminiscencia_vigo.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Práctico 01/10: Tópicos I, proposición, problema y tesis",
+      "path": "cursada/practico/2026-10-01/practico_aristoteles_topicos_proposicion_problema_tesis.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Teórico 01/10: Platón, Parménides, lo uno y lo múltiple",
+      "path": "cursada/teorico/2026-10-01/teorico_platon_parmenides_uno_multiple_ideas.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "GUÍA: Ejercitación – 2.º Parcial (comisión 3, Macías)",
+      "path": "bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "FICHA: 01/10/2026 - Críticas a las Ideas en el Parménides de Platón",
+      "path": "bibliografia/teorico/unidad_4/FICHA_criticas_a_las_ideas_en_el_parmenides_de_platon_2c_2026.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "La autocrítica del Parménides - Néstor Luis Cordero",
+      "path": "bibliografia/teorico/unidad_4/cordero_la_autocritica_del_parmenides_2016_pp_61_88.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "FICHA: 08/10/2026 - Introducción a Aristóteles y críticas a los platónicos",
+      "path": "bibliografia/teorico-practico/FICHA_introduccion_a_aristoteles_08_10_2026.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Aristóteles. Una introducción, pp. 1–13 - Alejandro G. Vigo",
+      "path": "bibliografia/teorico-practico/vigo_aristoteles_una_introduccion_pp_1_13.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "FICHA: 08/10/2026 - Críticas a los platónicos en Sobre las Ideas (segunda parte)",
+      "path": "bibliografia/teorico-practico/FICHA_criticas_a_los_platonicos_ii_08_10_2026.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Aristóteles historiador: crítica de los argumentos platónicos, pp. 105–141 y 173–179 - Silvana Gabriela Di Camillo",
+      "path": "bibliografia/teorico-practico/di_camillo_aristoteles_historiador_criticas_a_los_platonicos.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "FICHA: 15/10/2026 - Sentidos de ser",
+      "path": "bibliografia/teorico/unidad_5/FICHA_sentidos_de_ser_15_10_2026.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Los significados del ser - Giovanni Reale",
+      "path": "bibliografia/teorico/unidad_5/reale_guia_metafisica_significados_del_ser_pp_137_141.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "FICHA: 19/10/2026 - Ousía en Categorías",
+      "path": "bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_categorias_19_10_2026.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Guía de lectura de la «Metafísica» de Aristóteles, pp. 146–170 - Giovanni Reale",
+      "path": "bibliografia/teorico/unidad_5/bibliografia_ousia_en_categorias.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Selección de textos de Aristóteles (textos 15, 17–21 y 27–30)",
+      "path": "bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "FICHA: 22/10/2026 - Ousía en Metafísica",
+      "path": "bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Aristóteles. Una introducción, pp. 149–164 - Alejandro G. Vigo",
+      "path": "bibliografia/teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.md",
+      "group": "Materiales del parcial"
+    }
+  ]
+}

@@ -1621,6 +1621,80 @@
       "full": true,
       "ranges": [],
       "title": "Guía de lectura de la «Metafísica» de Aristóteles, pp. 146–170 - Giovanni Reale"
+    },
+    {
+      "id": "aristoteles-seleccion-2026-primaria",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md",
+      "full": false,
+      "ranges": [
+        [
+          13,
+          13
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          24,
+          28
+        ]
+      ],
+      "title": "Selección de textos de Aristóteles (textos 15, 17–21 y 27–30)"
+    },
+    {
+      "id": "aristoteles-seleccion-2026-segundo_parcial",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md",
+      "full": false,
+      "ranges": [
+        [
+          13,
+          13
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          24,
+          28
+        ]
+      ],
+      "title": "Selección de textos de Aristóteles (textos 15, 17–21 y 27–30)"
+    },
+    {
+      "id": "clase-20261022-FICHA_ousia_en_metafisica-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md",
+      "full": true,
+      "ranges": [],
+      "title": "FICHA: 22/10/2026 - Ousía en Metafísica"
+    },
+    {
+      "id": "clase-20261022-FICHA_ousia_en_metafisica-segundo_parcial",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md",
+      "full": true,
+      "ranges": [],
+      "title": "FICHA: 22/10/2026 - Ousía en Metafísica"
+    },
+    {
+      "id": "clase-20261022-vigo_ousia_en_metafisica-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.md",
+      "full": true,
+      "ranges": [],
+      "title": "Aristóteles. Una introducción, pp. 149–164 - Alejandro G. Vigo"
+    },
+    {
+      "id": "clase-20261022-vigo_ousia_en_metafisica-segundo_parcial",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.md",
+      "full": true,
+      "ranges": [],
+      "title": "Aristóteles. Una introducción, pp. 149–164 - Alejandro G. Vigo"
     }
   ]
 }

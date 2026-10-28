@@ -2,8 +2,10 @@
 
 ## Items
 
-- [ ] Obtener la selección de textos de Aristóteles indicada por la ficha del 19/10 (textos 15 y 27–30; lectura primaria para el segundo parcial). No llegó en `Downloads/19-10-his` y no hay copia en `bibliografia/`; no inferir el contenido ni crear una transcripción sustituta.
-  - [Ficha y cotejo](administracion/auditorias/2026-10-22-ousia-en-categorias.md).
+- [x] Incorporar la selección de textos de Aristóteles indicada por las fichas del 19 y 22/10 (textos 15, 17–21 y 27–30; lectura primaria para el segundo parcial) · Lun 26/10/26.
+  - [PDF](bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.pdf) · [MD](bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md) · [cotejo y rangos](administracion/auditorias/2026-10-26-drive-aristoteles-segundo-parcial.md).
+- [x] Incorporar la ficha «Ousía en Metafísica» y el recorte de Vigo, pp. 149–164, desde [Drive](https://drive.google.com/drive/folders/1tZfq8XpUx3su9z1i5Ig6YQGMkAuTTlYG) · Lun 26/10/26.
+  - [Ficha PDF](bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.pdf) · [MD](bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md) · [Vigo PDF](bibliografia/teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.pdf) · [MD](bibliografia/teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.md). [Cotejo](administracion/auditorias/2026-10-26-drive-aristoteles-segundo-parcial.md).
 
 - [x] Incorporar la ejercitación del segundo parcial (comisión 3, Macías) · 06/10/2026
   - [PDF](bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. Dos páginas cotejadas y seis consignas; índices y etiqueta de segundo parcial actualizados. Este ítem registra la incorporación del material, no la resolución ni una entrega.

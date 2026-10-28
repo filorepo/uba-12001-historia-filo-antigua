@@ -1,0 +1,2131 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e5]:
+      - img "Universidad de Buenos Aires" [ref=e6]
+      - paragraph [ref=e7]: UBA Filosofía
+    - button "Historia Antigua" [ref=e9]
+    - navigation "Atajos" [ref=e13]:
+      - button "HOME" [ref=e14]
+      - button "PROGRESO" [ref=e18]
+      - button "EVALUAR" [ref=e22]
+      - button "TODO" [ref=e26]
+      - button "README" [ref=e30]
+      - button "CRONOGRAMA" [ref=e34]
+      - button "CURSADA" [ref=e38]
+      - button "TRABAJOS PRÁCTICOS" [ref=e42]
+      - button "RECURSOS" [ref=e46]
+      - button "EXAMENES" [ref=e50]
+      - button "BIBLIOGRAFIA" [ref=e54]
+      - button "ADMINISTRACION" [ref=e58]
+    - generic "Arrastrá para ensanchar" [ref=e62]
+  - main [ref=e63]:
+    - generic [ref=e64]:
+      - generic "Historia Antigua · resumenes/guia_integral_segundo_parcial/guia_integral_segundo_parcial.html" [ref=e294]:
+        - strong [ref=e295]: Historia Antigua
+        - generic [ref=e296]: guia integral segundo parcial.html
+      - generic [ref=e67]:
+        - button "Conversar" [disabled] [ref=e68]
+        - button "Chat (Option/Alt+1)" [disabled] [ref=e70]
+        - button "Leer texto en voz alta (voz IA)" [disabled] [ref=e72]
+        - button "Mostrar solo comentarios (Option/Alt+8)" [disabled] [ref=e74]
+        - button "Buscar documentos" [ref=e76]
+        - button "Practicar con una pregunta" [ref=e78]
+        - button "Activar modo conceptos" [disabled] [ref=e80]
+        - button "Activar modo zen" [disabled] [ref=e82]
+        - button "Marcar contenido" [disabled] [ref=e84]
+        - button "Agregar bookmark" [ref=e86]
+        - button "Ajustes" [ref=e88]
+    - generic [ref=e298]:
+      - generic [ref=e299]:
+        - link "← Recursos" [ref=e300]:
+          - /url: "#/12001/__recursos__"
+        - generic [ref=e301]: Vista aislada. Buscar, plegar e imprimir se realizan dentro del recurso.
+      - iframe [ref=e302]:
+        - generic [ref=f1e2]:
+          - complementary [ref=f1e3]:
+            - generic [ref=f1e4]: HFA · 2.º parcial
+            - heading "Índice de temas" [level=2] [ref=f1e5]
+            - navigation "Bloques de la guía" [ref=f1e6]:
+              - link "1. Pregunta socrática y definición universal" [ref=f1e7] [cursor=pointer]:
+                - /url: "#socrates"
+              - link "2. Las Ideas de los diálogos de madurez" [ref=f1e8] [cursor=pointer]:
+                - /url: "#ideas"
+              - link "3. Sol, Bien y línea dividida" [ref=f1e9] [cursor=pointer]:
+                - /url: "#sol-linea"
+              - 'link "4. La caverna: educación y política" [ref=f1e10] [cursor=pointer]':
+                - /url: "#caverna"
+              - link "5. Reminiscencia en Menón, Fedón y Fedro" [ref=f1e11] [cursor=pointer]:
+                - /url: "#reminiscencia"
+              - link "6. Parménides y autocrítica de las Formas" [ref=f1e12] [cursor=pointer]:
+                - /url: "#parmenides"
+              - link "7. Aristóteles y las Ideas platónicas" [ref=f1e13] [cursor=pointer]:
+                - /url: "#aristoteles-critica"
+              - 'link "8. Sobre las Ideas: reconstrucción y crítica" [ref=f1e14] [cursor=pointer]':
+                - /url: "#sobre-ideas"
+              - link "9. Los sentidos de «ser» en Metafísica" [ref=f1e15] [cursor=pointer]:
+                - /url: "#ser"
+              - 'link "10. Ousía en Categorías: mapa completo" [ref=f1e16] [cursor=pointer]':
+                - /url: "#categorias"
+              - 'link "11. Ousía en Metafísica VII: explicación paso a paso" [ref=f1e17] [cursor=pointer]':
+                - /url: "#metafisica"
+          - main [ref=f1e18]:
+            - generic [ref=f1e19]:
+              - paragraph [ref=f1e20]: Recurso de repaso · 12001
+              - heading "Guía integral del segundo parcial" [level=1] [ref=f1e21]
+              - paragraph [ref=f1e22]: Todos los núcleos de las once fichas del parcial, explicados en unidades breves y vinculados con pasajes primarios de Platón y Aristóteles.
+              - paragraph [ref=f1e23]:
+                - text: "Recorrido recomendado: formular la idea con tus palabras, ubicar su locus y volver a la ficha cuando necesites el argumento completo. En Aristóteles, seguí la secuencia sentidos de ser →"
+                - emphasis [ref=f1e24]: Categorías
+                - text: →
+                - emphasis [ref=f1e25]: Metafísica
+                - text: VII.
+              - paragraph [ref=f1e26]: 11 bloques · 110 puntos de repaso · fuentes primarias y fichas enlazadas
+            - generic [ref=f1e27]:
+              - strong [ref=f1e28]: Cómo leer las referencias.
+              - text: «Fuente primaria / locus» identifica la obra y el tramo del argumento. «Abrir texto» lleva a la selección primaria del curso; cuando el pasaje está fuera de esa selección, la ficha enlazada documenta la referencia. Las explicaciones son síntesis de las fichas y bibliografía del segundo parcial, no citas textuales.
+            - generic [ref=f1e29]:
+              - searchbox "Buscar en la guía" [ref=f1e30]
+              - status [ref=f1e31]: 110 puntos
+            - generic [ref=f1e32]:
+              - generic [ref=f1e33]:
+                - paragraph [ref=f1e34]: Bloque 01
+                - heading "1. Pregunta socrática y definición universal" [level=2] [ref=f1e35]
+                - paragraph [ref=f1e36]:
+                  - link "Ficha de clase" [ref=f1e37] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Selección primaria" [ref=f1e38] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Lectura complementaria" [ref=f1e39] [cursor=pointer]:
+                    - /url: "#"
+              - generic [ref=f1e40]:
+                - article [ref=f1e41]:
+                  - heading "001 La pregunta primaria «¿qué es x?»" [level=3] [ref=f1e42]:
+                    - generic [ref=f1e43]: "001"
+                    - text: La pregunta primaria «¿qué es x?»
+                  - paragraph [ref=f1e44]: "Sócrates busca qué es la piedad, valentía o virtud en cuanto tal: un rasgo único, idéntico y estable que se reconozca en todos sus casos. No pide un ejemplo ni una lista de cualidades, sino la definición de aquello en virtud de lo cual cada caso cuenta como x."
+                  - paragraph [ref=f1e45]:
+                    - strong [ref=f1e46]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e47]: Eutifrón
+                    - text: 5c–6e;
+                    - emphasis [ref=f1e48]: Laques
+                    - text: 189e–190c;
+                    - emphasis [ref=f1e49]: Menón
+                    - text: 71d–72c. ·
+                    - link "abrir selección" [ref=f1e50] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e51] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e52]:
+                  - heading "002 Idéa, eîdos y ousía en los diálogos tempranos" [level=3] [ref=f1e53]:
+                    - generic [ref=f1e54]: "002"
+                    - emphasis [ref=f1e55]: Idéa
+                    - text: ","
+                    - emphasis [ref=f1e56]: eîdos
+                    - text: "y"
+                    - emphasis [ref=f1e57]: ousía
+                    - text: en los diálogos tempranos
+                  - paragraph [ref=f1e58]:
+                    - emphasis [ref=f1e59]: Idéa
+                    - text: "y"
+                    - emphasis [ref=f1e60]: eîdos
+                    - text: pueden significar aspecto o figura en el uso corriente; en la búsqueda socrática designan el carácter común que una definición debe captar.
+                    - emphasis [ref=f1e61]: Ousía
+                    - text: señala lo que la cosa es. El uso de estos vocablos aquí no autoriza, por sí solo, a atribuir al Sócrates temprano Ideas separadas.
+                  - paragraph [ref=f1e62]:
+                    - strong [ref=f1e63]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e64]: Eutifrón
+                    - text: 6d–e;
+                    - emphasis [ref=f1e65]: Menón
+                    - text: 72c–73c; Aristóteles,
+                    - emphasis [ref=f1e66]: Metafísica
+                    - text: I 6, 987b1–14 (testimonio de la diferencia). ·
+                    - link "abrir selección" [ref=f1e67] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e68] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e69]:
+                  - heading "003 Universal, regla de reconocimiento y norma" [level=3] [ref=f1e70]:
+                    - generic [ref=f1e71]: "003"
+                    - text: Universal, regla de reconocimiento y norma
+                  - paragraph [ref=f1e72]:
+                    - text: El
+                    - emphasis [ref=f1e73]: eîdos
+                    - text: "funciona como unidad en los múltiples casos y como criterio para juzgar si un acto es piadoso o valiente. Su función es también práctica: saber qué es la virtud orientaría el obrar y permitiría aconsejar cómo adquirirla. La exigencia de definición conecta conocer con actuar sin suponer que una sola fórmula produzca automáticamente virtud."
+                  - paragraph [ref=f1e74]:
+                    - strong [ref=f1e75]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e76]: Eutifrón
+                    - text: 6e;
+                    - emphasis [ref=f1e77]: Laques
+                    - text: 189e–190c;
+                    - emphasis [ref=f1e78]: Menón
+                    - text: 70a–71b. ·
+                    - link "abrir selección" [ref=f1e79] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e80] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e81]:
+                  - heading "004 La pregunta secundaria «¿cómo es x?»" [level=3] [ref=f1e82]:
+                    - generic [ref=f1e83]: "004"
+                    - text: La pregunta secundaria «¿cómo es x?»
+                  - paragraph [ref=f1e84]:
+                    - text: Preguntar si la virtud se enseña, se adquiere por ejercicio o es natural pregunta por una propiedad o modo de adquisición. Para Sócrates hay que aclarar primero
+                    - strong [ref=f1e85]: qué
+                    - text: es virtud; de otro modo, las respuestas sobre
+                    - strong [ref=f1e86]: cómo
+                    - text: es carecen de objeto definido.
+                  - paragraph [ref=f1e87]:
+                    - strong [ref=f1e88]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e89]: Menón
+                    - text: 70a–71b;
+                    - emphasis [ref=f1e90]: Hipias mayor
+                    - text: 304d (pasaje discutido en la ficha). ·
+                    - link "abrir selección" [ref=f1e91] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e92] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e93]:
+                  - heading "005 El «enjambre» y la unidad" [level=3] [ref=f1e94]:
+                    - generic [ref=f1e95]: "005"
+                    - text: El «enjambre» y la unidad
+                  - paragraph [ref=f1e96]: Enumerar la virtud del hombre, de la mujer, del niño o del gobernante produce un enjambre de virtudes. La definición debe indicar la única forma común por la que todas son virtudes, aunque los ejemplos ayuden a iniciar la indagación.
+                  - paragraph [ref=f1e97]:
+                    - strong [ref=f1e98]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e99]: Menón
+                    - text: 71d–73c;
+                    - emphasis [ref=f1e100]: Eutifrón
+                    - text: 5c–6e. ·
+                    - link "abrir selección" [ref=f1e101] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e102] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e103]:
+                  - heading "006 Cómo debe responder una definición" [level=3] [ref=f1e104]:
+                    - generic [ref=f1e105]: "006"
+                    - text: Cómo debe responder una definición
+                  - paragraph [ref=f1e106]: La respuesta debe valer para todos los casos pertinentes, no circularmente presuponer lo definido, y dar una razón que permita distinguir casos auténticos de aparentes. Señalar una acción piadosa sólo ilustra el término; no dice qué hace piadosas a todas las acciones piadosas.
+                  - paragraph [ref=f1e107]:
+                    - strong [ref=f1e108]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e109]: Eutifrón
+                    - text: 5c–6e;
+                    - emphasis [ref=f1e110]: Menón
+                    - text: 72a–74a. ·
+                    - link "abrir selección" [ref=f1e111] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e112] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e113]:
+                  - heading "007 Élenchos e ignorancia presumida" [level=3] [ref=f1e114]:
+                    - generic [ref=f1e115]: "007"
+                    - emphasis [ref=f1e116]: Élenchos
+                    - text: e ignorancia presumida
+                  - paragraph [ref=f1e117]: "La refutación contrasta las respuestas del interlocutor con compromisos que él mismo admite, exhibiendo contradicciones y llevando a la aporía. Su resultado inmediato no es una definición positiva: deshace la peor ignorancia, creer saber lo que no se sabe, y dispone a investigar."
+                  - paragraph [ref=f1e118]:
+                    - strong [ref=f1e119]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e120]: Menón
+                    - text: 80a–b;
+                    - emphasis [ref=f1e121]: Eutifrón
+                    - text: 5c–6e; ficha de la pregunta socrática. ·
+                    - link "abrir selección" [ref=f1e122] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e123] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e124]:
+                  - heading "008 Universal socrático e Idea platónica" [level=3] [ref=f1e125]:
+                    - generic [ref=f1e126]: "008"
+                    - text: Universal socrático e Idea platónica
+                  - paragraph [ref=f1e127]: En los diálogos iniciales la definición buscada es un universal inteligible sin afirmación de existencia separada. En los diálogos medios, la Idea es además una realidad suprasensible, estable y distinta de sus instancias sensibles. Esta diferencia de estatus ontológico está formulada retrospectivamente por Aristóteles.
+                  - paragraph [ref=f1e128]:
+                    - strong [ref=f1e129]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e130]: Metafísica
+                    - text: I 6, 987b1–14; Platón,
+                    - emphasis [ref=f1e131]: Fedón
+                    - text: 78c–80b. ·
+                    - link "abrir selección" [ref=f1e132] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e133] [cursor=pointer]:
+                      - /url: "#"
+            - generic [ref=f1e134]:
+              - generic [ref=f1e135]:
+                - paragraph [ref=f1e136]: Bloque 02
+                - heading "2. Las Ideas de los diálogos de madurez" [level=2] [ref=f1e137]
+                - paragraph [ref=f1e138]:
+                  - link "Ficha de clase" [ref=f1e139] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Selección primaria" [ref=f1e140] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Lectura complementaria" [ref=f1e141] [cursor=pointer]:
+                    - /url: "#"
+              - generic [ref=f1e142]:
+                - article [ref=f1e143]:
+                  - heading "009 Vocabulario y hypóthesis" [level=3] [ref=f1e144]:
+                    - generic [ref=f1e145]: "009"
+                    - text: Vocabulario y
+                    - emphasis [ref=f1e146]: hypóthesis
+                  - paragraph [ref=f1e147]:
+                    - emphasis [ref=f1e148]: Idéa
+                    - text: "y"
+                    - emphasis [ref=f1e149]: eîdos
+                    - text: adquieren el sentido de Forma inteligible;
+                    - emphasis [ref=f1e150]: ousía
+                    - text: alude al ser que le corresponde. El
+                    - emphasis [ref=f1e151]: Fedón
+                    - text: "presenta su existencia como hipótesis de trabajo para explicar conocimiento, estabilidad y causalidad: afirmar la hipótesis no equivale a haber demostrado sin resto todo el sistema."
+                  - paragraph [ref=f1e152]:
+                    - strong [ref=f1e153]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e154]: Fedón
+                    - text: 78c–80b; ficha de las Ideas, sección sobre la
+                    - emphasis [ref=f1e155]: hypóthesis
+                    - text: . ·
+                    - link "abrir selección" [ref=f1e156] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e157] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e158]:
+                  - heading "010 Dos perfiles contrapuestos" [level=3] [ref=f1e159]:
+                    - generic [ref=f1e160]: "010"
+                    - text: Dos perfiles contrapuestos
+                  - paragraph [ref=f1e161]: Las Ideas son en sí, idénticas, invisibles, inteligibles y no sujetas a generación ni corrupción. Las cosas sensibles son múltiples, visibles, compuestas, cambiantes y pueden presentar propiedades contrarias según respecto o comparación. La contraposición es ontológica y epistemológica.
+                  - paragraph [ref=f1e162]:
+                    - strong [ref=f1e163]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e164]: Fedón
+                    - text: 78c–79a;
+                    - emphasis [ref=f1e165]: Banquete
+                    - text: 210e–211b. ·
+                    - link "abrir selección" [ref=f1e166] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e167] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e168]:
+                  - heading "011 Afinidad del alma y del cuerpo" [level=3] [ref=f1e169]:
+                    - generic [ref=f1e170]: "011"
+                    - text: Afinidad del alma y del cuerpo
+                  - paragraph [ref=f1e171]:
+                    - text: El alma, por su invisibilidad y capacidad de inteligir, se asemeja más a lo divino e inmutable; el cuerpo se asemeja a lo visible y mutable. El argumento habla de
+                    - strong [ref=f1e172]: afinidad
+                    - text: ", no de identidad literal entre alma e Idea, y sustenta la orientación del alma hacia lo inteligible."
+                  - paragraph [ref=f1e173]:
+                    - strong [ref=f1e174]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e175]: Fedón
+                    - text: 79a–80b. ·
+                    - link "abrir selección" [ref=f1e176] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e177] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e178]:
+                  - heading "012 Perfección y deficiencia sensible" [level=3] [ref=f1e179]:
+                    - generic [ref=f1e180]: "012"
+                    - text: Perfección y deficiencia sensible
+                  - paragraph [ref=f1e181]: "La Belleza misma es bella sin condiciones ni grados; una cosa bella puede dejar de serlo o ser bella bajo un aspecto y fea bajo otro. La deficiencia del particular no significa que carezca de toda belleza: su belleza es dependiente y parcial respecto del paradigma."
+                  - paragraph [ref=f1e182]:
+                    - strong [ref=f1e183]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e184]: Banquete
+                    - text: 210e–211b;
+                    - emphasis [ref=f1e185]: Fedón
+                    - text: 74a–75b. ·
+                    - link "abrir selección" [ref=f1e186] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e187] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e188]:
+                  - heading "013 La Belleza en sí" [level=3] [ref=f1e189]:
+                    - generic [ref=f1e190]: "013"
+                    - text: La Belleza en sí
+                  - paragraph [ref=f1e191]: Es siempre, no nace ni perece, no aumenta ni disminuye, no es bella sólo en cierto lugar, tiempo o relación, ni tiene una parte corporal. Es una en sí y las cosas bellas participan de ella sin alterarla. La «escalera» erótica conduce de cuerpos y prácticas bellas hacia su contemplación.
+                  - paragraph [ref=f1e192]:
+                    - strong [ref=f1e193]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e194]: Banquete
+                    - text: 210a–212a. ·
+                    - link "abrir selección" [ref=f1e195] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e196] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e197]:
+                  - heading "014 Extensión de las Ideas" [level=3] [ref=f1e198]:
+                    - generic [ref=f1e199]: "014"
+                    - text: Extensión de las Ideas
+                  - paragraph [ref=f1e200]:
+                    - text: Los textos de madurez mencionan valores, relaciones y otras Formas, pero no ofrecen una lista cerrada que resuelva de qué hay Idea. El
+                    - emphasis [ref=f1e201]: Parménides
+                    - text: volverá problema la extensión respecto de hombres, fuego, agua y objetos despreciados; conviene no inferir una Forma por cada palabra común.
+                  - paragraph [ref=f1e202]:
+                    - strong [ref=f1e203]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e204]: Banquete
+                    - text: 211a–b;
+                    - emphasis [ref=f1e205]: Parménides
+                    - text: 130b–e. ·
+                    - link "abrir selección" [ref=f1e206] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e207] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e208]:
+                  - heading "015 Cuatro funciones de la Idea" [level=3] [ref=f1e209]:
+                    - generic [ref=f1e210]: "015"
+                    - text: Cuatro funciones de la Idea
+                  - paragraph [ref=f1e211]: "Es universal inteligible para muchos casos, modelo perfecto que permite evaluarlos, causa explicativa de que reciban una propiedad y objeto de contemplación intelectual. Estas funciones no son sinónimas: que algo sea universal no demuestra por sí solo que exista separado ni cómo causa a sus participantes."
+                  - paragraph [ref=f1e212]:
+                    - strong [ref=f1e213]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e214]: Fedón
+                    - text: 74a–75b;
+                    - emphasis [ref=f1e215]: Banquete
+                    - text: 211a–212a;
+                    - emphasis [ref=f1e216]: Parménides
+                    - text: 132d–133a. ·
+                    - link "abrir selección" [ref=f1e217] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e218] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e219]:
+                  - heading "016 Participación, presencia, semejanza" [level=3] [ref=f1e220]:
+                    - generic [ref=f1e221]: "016"
+                    - text: Participación, presencia, semejanza
+                  - paragraph [ref=f1e222]:
+                    - text: "«Participar» expresa que una cosa bella es bella por la Belleza; «presencia» y «comunidad» son otras maneras de nombrar el vínculo, y la «semejanza» enfatiza la relación con un paradigma. Los diálogos no fijan un mecanismo físico de conexión: precisamente esa dificultad anima las críticas del"
+                    - emphasis [ref=f1e223]: Parménides
+                    - text: .
+                  - paragraph [ref=f1e224]:
+                    - strong [ref=f1e225]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e226]: Fedón
+                    - text: 100c–e (citado en la ficha);
+                    - emphasis [ref=f1e227]: Parménides
+                    - text: 130e–133a. ·
+                    - link "abrir selección" [ref=f1e228] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e229] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e230]:
+                  - heading "017 Motivación ética y política" [level=3] [ref=f1e231]:
+                    - generic [ref=f1e232]: "017"
+                    - text: Motivación ética y política
+                  - paragraph [ref=f1e233]:
+                    - text: Si el bien, la justicia y la belleza dependieran sólo de opiniones mudables, faltaría un criterio estable para formar el alma y juzgar la vida común. Las Ideas permiten pensar una medida objetiva para educación y gobierno; la
+                    - emphasis [ref=f1e234]: República
+                    - text: sitúa al Bien en el punto máximo de esa exigencia.
+                  - paragraph [ref=f1e235]:
+                    - strong [ref=f1e236]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e237]: Banquete
+                    - text: 210a–212a;
+                    - emphasis [ref=f1e238]: República
+                    - text: VI 504a–509b, VII 517b–520c. ·
+                    - link "abrir selección" [ref=f1e239] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e240] [cursor=pointer]:
+                      - /url: "#"
+            - generic [ref=f1e241]:
+              - generic [ref=f1e242]:
+                - paragraph [ref=f1e243]: Bloque 03
+                - heading "3. Sol, Bien y línea dividida" [level=2] [ref=f1e244]
+                - paragraph [ref=f1e245]:
+                  - link "Ficha de clase" [ref=f1e246] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Selección primaria" [ref=f1e247] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Lectura complementaria" [ref=f1e248] [cursor=pointer]:
+                    - /url: "#"
+              - generic [ref=f1e249]:
+                - article [ref=f1e250]:
+                  - heading "018 Marco del libro VI y función de los símiles" [level=3] [ref=f1e251]:
+                    - generic [ref=f1e252]: "018"
+                    - text: Marco del libro VI y función de los símiles
+                  - paragraph [ref=f1e253]:
+                    - text: La naturaleza del filósofo y su educación culminan en el conocimiento del Bien, objeto más alto que las restantes Ideas. El sol aclara
+                    - strong [ref=f1e254]: la función causal del Bien
+                    - text: ; la línea distingue
+                    - strong [ref=f1e255]: objetos y modos de conocer
+                    - text: . Ambos presuponen la jerarquía entre visible e inteligible que la caverna hará narrativa.
+                  - paragraph [ref=f1e256]:
+                    - strong [ref=f1e257]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e258]: República
+                    - text: VI 504a–506d, 506d–511e; VII 514a–517b. ·
+                    - link "abrir selección" [ref=f1e259] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e260] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e261]:
+                  - heading "019 Por qué una analogía y no una definición" [level=3] [ref=f1e262]:
+                    - generic [ref=f1e263]: "019"
+                    - text: Por qué una analogía y no una definición
+                  - paragraph [ref=f1e264]: Sócrates propone hablar del «hijo» visible, el sol, para aproximarse al «padre», el Bien. La analogía explica relaciones y efectos sin reducir el Bien a astro ni pretender describir exhaustivamente su esencia.
+                  - paragraph [ref=f1e265]:
+                    - strong [ref=f1e266]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e267]: República
+                    - text: VI 506d–507a. ·
+                    - link "abrir selección" [ref=f1e268] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e269] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e270]:
+                  - heading "020 Correspondencias del sol" [level=3] [ref=f1e271]:
+                    - generic [ref=f1e272]: "020"
+                    - text: Correspondencias del sol
+                  - paragraph [ref=f1e273]: "En lo visible: sol, ojo, objetos visibles, luz y visión. En lo inteligible: Bien, alma o intelecto, Ideas, verdad e intelección. El sol permite ver y también contribuye a la generación y crecimiento de lo visible; el Bien hace cognoscibles las Ideas y fundamenta su ser."
+                  - paragraph [ref=f1e274]:
+                    - strong [ref=f1e275]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e276]: República
+                    - text: VI 507b–509b. ·
+                    - link "abrir selección" [ref=f1e277] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e278] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e279]:
+                  - heading "021 La visión y su primacía epistémica" [level=3] [ref=f1e280]:
+                    - generic [ref=f1e281]: "021"
+                    - text: La visión y su primacía epistémica
+                  - paragraph [ref=f1e282]: "Ojo y objeto visible no bastan sin luz: la visión requiere un tercer término. La imagen visual muestra por qué el conocimiento requiere verdad y capacidad cognoscitiva. Es una metáfora cognitiva; no convierte la intelección en percepción ocular."
+                  - paragraph [ref=f1e283]:
+                    - strong [ref=f1e284]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e285]: República
+                    - text: VI 507c–508d. ·
+                    - link "abrir selección" [ref=f1e286] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e287] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e288]:
+                  - heading "022 Bien, verdad y ser" [level=3] [ref=f1e289]:
+                    - generic [ref=f1e290]: "022"
+                    - text: Bien, verdad y ser
+                  - paragraph [ref=f1e291]: "El Bien confiere a lo cognoscible verdad y al sujeto potencia de conocer; además, a las Ideas su ser y esencia. Se dice «más allá de la ousía» en dignidad y poder: su trascendencia no equivale a una negación simple de que sea ni a una definición positiva de qué es."
+                  - paragraph [ref=f1e292]:
+                    - strong [ref=f1e293]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e294]: República
+                    - text: VI 508e–509b. ·
+                    - link "abrir selección" [ref=f1e295] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e296] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e297]:
+                  - heading "023 Alcance ético político del Bien" [level=3] [ref=f1e298]:
+                    - generic [ref=f1e299]: "023"
+                    - text: Alcance ético político del Bien
+                  - paragraph [ref=f1e300]: "Conocer el Bien orienta el uso correcto de los demás saberes y la acción justa de quien gobierna. La línea y la caverna exigen que la educación del filósofo no termine en contemplación privada: la ciudad reclama su retorno."
+                  - paragraph [ref=f1e301]:
+                    - strong [ref=f1e302]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e303]: República
+                    - text: VI 504d–505a, VII 517b–520e. ·
+                    - link "abrir selección" [ref=f1e304] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e305] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e306]:
+                  - heading "024 Estructura básica de la línea" [level=3] [ref=f1e307]:
+                    - generic [ref=f1e308]: "024"
+                    - text: Estructura básica de la línea
+                  - paragraph [ref=f1e309]: Un segmento visible y otro inteligible se dividen nuevamente según imágenes y modelos; a mayor claridad del objeto corresponde mayor claridad del conocimiento. La proporción ordena grados de ser y saber sin convertir los dos subtramos inteligibles en dos clases ontológicas distintas de Ideas.
+                  - paragraph [ref=f1e310]:
+                    - strong [ref=f1e311]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e312]: República
+                    - text: VI 509d–510b, 511d–e. ·
+                    - link "abrir selección" [ref=f1e313] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e314] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e315]:
+                  - heading "025 Eikasía y pístis" [level=3] [ref=f1e316]:
+                    - generic [ref=f1e317]: "025"
+                    - emphasis [ref=f1e318]: Eikasía
+                    - text: "y"
+                    - emphasis [ref=f1e319]: pístis
+                  - paragraph [ref=f1e320]:
+                    - text: La imaginación se dirige a sombras y reflejos; la creencia, a animales, plantas y artefactos de los que esas imágenes son copia. Ambas pertenecen a la
+                    - emphasis [ref=f1e321]: dóxa
+                    - text: ", porque conciernen al ámbito visible y cambiante."
+                  - paragraph [ref=f1e322]:
+                    - strong [ref=f1e323]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e324]: República
+                    - text: VI 509e–510a, 511d–e. ·
+                    - link "abrir selección" [ref=f1e325] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e326] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e327]:
+                  - heading "026 Diánoia y nóesis" [level=3] [ref=f1e328]:
+                    - generic [ref=f1e329]: "026"
+                    - emphasis [ref=f1e330]: Diánoia
+                    - text: "y"
+                    - emphasis [ref=f1e331]: nóesis
+                  - paragraph [ref=f1e332]:
+                    - text: Las dos son modos de conocer lo inteligible. La
+                    - emphasis [ref=f1e333]: diánoia
+                    - text: matemática parte de supuestos que trata como puntos de partida y usa figuras visibles como imágenes; la
+                    - emphasis [ref=f1e334]: nóesis
+                    - text: dialéctica interroga los supuestos y procede con las Ideas mismas hasta un principio no hipotético.
+                  - paragraph [ref=f1e335]:
+                    - strong [ref=f1e336]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e337]: República
+                    - text: VI 510b–511d; VII 532a–534b. ·
+                    - link "abrir selección" [ref=f1e338] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e339] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e340]:
+                  - heading "027 Ascenso y descenso dialécticos" [level=3] [ref=f1e341]:
+                    - generic [ref=f1e342]: "027"
+                    - text: Ascenso y descenso dialécticos
+                  - paragraph [ref=f1e343]: El ascenso toma las hipótesis como peldaños, busca su fundamento y alcanza el principio no hipotético, que ya no depende de un supuesto superior y se presenta como inteligible por sí mismo. El retorno deduce articulaciones y consecuencias desde ese principio; «cancelar» hipótesis es quitarles su carácter de fundamento último, no negar sin examen todos sus contenidos.
+                  - paragraph [ref=f1e344]:
+                    - strong [ref=f1e345]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e346]: República
+                    - text: VI 511b–c; VII 532a–533d. ·
+                    - link "abrir selección" [ref=f1e347] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e348] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e349]:
+                  - heading "028 Cuadro conjunto de los cuatro grados" [level=3] [ref=f1e350]:
+                    - generic [ref=f1e351]: "028"
+                    - text: Cuadro conjunto de los cuatro grados
+                  - paragraph [ref=f1e352]:
+                    - text: Imágenes →
+                    - emphasis [ref=f1e353]: eikasía
+                    - text: ; cosas visibles →
+                    - emphasis [ref=f1e354]: pístis
+                    - text: ; inteligibles tratados mediante supuestos e imágenes →
+                    - emphasis [ref=f1e355]: diánoia
+                    - text: ; inteligibles comprendidos dialécticamente desde el principio →
+                    - emphasis [ref=f1e356]: nóesis
+                    - text: . La gran división es opinión/conocimiento, y la diferencia interna del inteligible es ante todo metodológica.
+                  - paragraph [ref=f1e357]:
+                    - strong [ref=f1e358]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e359]: República
+                    - text: VI 509d–511e, VII 533e–534a. ·
+                    - link "abrir selección" [ref=f1e360] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e361] [cursor=pointer]:
+                      - /url: "#"
+            - generic [ref=f1e362]:
+              - generic [ref=f1e363]:
+                - paragraph [ref=f1e364]: Bloque 04
+                - 'heading "4. La caverna: educación y política" [level=2] [ref=f1e365]'
+                - paragraph [ref=f1e366]:
+                  - link "Ficha de clase" [ref=f1e367] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Selección primaria" [ref=f1e368] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Lectura complementaria" [ref=f1e369] [cursor=pointer]:
+                    - /url: "#"
+              - generic [ref=f1e370]:
+                - article [ref=f1e371]:
+                  - heading "029 Alegoría y condición inicial" [level=3] [ref=f1e372]:
+                    - generic [ref=f1e373]: "029"
+                    - text: Alegoría y condición inicial
+                  - paragraph [ref=f1e374]:
+                    - text: La alegoría relata con imágenes la condición de personas sin educación filosófica (
+                    - emphasis [ref=f1e375]: apaideusía
+                    - text: ) y el efecto de educarlas. Cadenas, fuego, tabique, sombras y ecos hacen de un orden construido el único mundo conocido para los prisioneros. El relato requiere interpretación, no identificación mecánica de cada objeto con una entidad teórica.
+                  - paragraph [ref=f1e376]:
+                    - strong [ref=f1e377]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e378]: República
+                    - text: VII 514a–515c, 517a–b. ·
+                    - link "abrir selección" [ref=f1e379] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e380] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e381]:
+                  - heading "030 Geografía y grados de realidad" [level=3] [ref=f1e382]:
+                    - generic [ref=f1e383]: "030"
+                    - text: Geografía y grados de realidad
+                  - paragraph [ref=f1e384]: Dentro de la caverna hay sombras proyectadas, objetos portados y fuego; fuera, objetos naturales, astros y sol. El ascenso desplaza la mirada desde imágenes hacia aquello de lo que dependen. La relación recuerda la línea, aunque no exige superponer sus cuatro segmentos uno a uno a cada estación del relato.
+                  - paragraph [ref=f1e385]:
+                    - strong [ref=f1e386]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e387]: República
+                    - text: VII 514a–516b; VI 509d–511e. ·
+                    - link "abrir selección" [ref=f1e388] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e389] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e390]:
+                  - heading "031 Pasividad y condescendencia" [level=3] [ref=f1e391]:
+                    - generic [ref=f1e392]: "031"
+                    - text: Pasividad y condescendencia
+                  - paragraph [ref=f1e393]: Los encadenados sólo ven lo que se les muestra y compiten por acertar la secuencia de sombras; consienten ese juego porque ignoran su carácter derivado. Su problema no es una falta de agudeza perceptiva sino el tomar apariencia y opinión por realidad y saber.
+                  - paragraph [ref=f1e394]:
+                    - strong [ref=f1e395]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e396]: República
+                    - text: VII 515a–c, 516c–d. ·
+                    - link "abrir selección" [ref=f1e397] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e398] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e399]:
+                  - heading "032 Educación como conversión" [level=3] [ref=f1e400]:
+                    - generic [ref=f1e401]: "032"
+                    - text: Educación como conversión
+                  - paragraph [ref=f1e402]:
+                    - emphasis [ref=f1e403]: Paideía
+                    - text: "no introduce visión en un alma ciega: gira el alma entera desde el devenir hacia lo que es. Soltar al prisionero causa dolor, resistencia y desorientación; aprender exige trabajo propio y guía, no mera transmisión de datos."
+                  - paragraph [ref=f1e404]:
+                    - strong [ref=f1e405]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e406]: República
+                    - text: VII 515c–516a, 518b–519b. ·
+                    - link "abrir selección" [ref=f1e407] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e408] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e409]:
+                  - heading "033 Gradualidad de la subida" [level=3] [ref=f1e410]:
+                    - generic [ref=f1e411]: "033"
+                    - text: Gradualidad de la subida
+                  - paragraph [ref=f1e412]: La vista se acostumbra primero a sombras, luego reflejos, objetos, cielo nocturno y finalmente el sol. La secuencia expresa la dificultad de pasar de lo familiar a lo más verdadero y evita exigir una captación inmediata del principio máximo.
+                  - paragraph [ref=f1e413]:
+                    - strong [ref=f1e414]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e415]: República
+                    - text: VII 516a–b. ·
+                    - link "abrir selección" [ref=f1e416] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e417] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e418]:
+                  - heading "034 El sol exterior y la Idea del Bien" [level=3] [ref=f1e419]:
+                    - generic [ref=f1e420]: "034"
+                    - text: El sol exterior y la Idea del Bien
+                  - paragraph [ref=f1e421]: El sol hace visibles y genera los objetos del exterior; en la interpretación de Sócrates, el Bien es causa de verdad e inteligencia en lo inteligible y hace posible actuar con sabiduría en lo privado y público. El paralelo remite a la analogía del sol.
+                  - paragraph [ref=f1e422]:
+                    - strong [ref=f1e423]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e424]: República
+                    - text: VII 516b–c, 517b–c; VI 508e–509b. ·
+                    - link "abrir selección" [ref=f1e425] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e426] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e427]:
+                  - heading "035 Descenso y ruptura de ilusiones" [level=3] [ref=f1e428]:
+                    - generic [ref=f1e429]: "035"
+                    - text: Descenso y ruptura de ilusiones
+                  - paragraph [ref=f1e430]: "El que vuelve ve mal en la oscuridad y parece torpe a quienes nunca salieron; intentar liberarlos puede provocar hostilidad e incluso violencia. La dificultad es política y pedagógica: las opiniones arraigadas protegen el orden conocido."
+                  - paragraph [ref=f1e431]:
+                    - strong [ref=f1e432]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e433]: República
+                    - text: VII 516e–517a. ·
+                    - link "abrir selección" [ref=f1e434] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e435] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e436]:
+                  - heading "036 Obligación de volver y justicia" [level=3] [ref=f1e437]:
+                    - generic [ref=f1e438]: "036"
+                    - text: Obligación de volver y justicia
+                  - paragraph [ref=f1e439]: Los filósofos educados deben gobernar por el bien de la ciudad que los formó, aunque prefieran contemplar. Juzgar «sombras de lo justo» exige haber visto la justicia misma y el Bien; por eso la política platónica recibe una fundamentación metafísica y educativa.
+                  - paragraph [ref=f1e440]:
+                    - strong [ref=f1e441]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e442]: República
+                    - text: VII 517d–520e. ·
+                    - link "abrir selección" [ref=f1e443] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e444] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e445]:
+                  - heading "037 Relación con sol y línea" [level=3] [ref=f1e446]:
+                    - generic [ref=f1e447]: "037"
+                    - text: Relación con sol y línea
+                  - paragraph [ref=f1e448]: "Sol: el principio que permite verdad y vida. Línea: paso de imágenes y opinión a conocimiento inteligible. Caverna: el itinerario vital y colectivo que vuelve costosa esa transición y exige retorno. Las tres figuras articulan ontología, epistemología y educación política."
+                  - paragraph [ref=f1e449]:
+                    - strong [ref=f1e450]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e451]: República
+                    - text: VI 506d–511e; VII 514a–521d. ·
+                    - link "abrir selección" [ref=f1e452] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e453] [cursor=pointer]:
+                      - /url: "#"
+            - generic [ref=f1e454]:
+              - generic [ref=f1e455]:
+                - paragraph [ref=f1e456]: Bloque 05
+                - heading "5. Reminiscencia en Menón, Fedón y Fedro" [level=2] [ref=f1e457]
+                - paragraph [ref=f1e458]:
+                  - link "Ficha de clase" [ref=f1e459] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Selección primaria" [ref=f1e460] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Apéndice de Fedro" [ref=f1e461] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Lectura complementaria" [ref=f1e462] [cursor=pointer]:
+                    - /url: "#"
+              - generic [ref=f1e463]:
+                - article [ref=f1e464]:
+                  - heading "038 La tesis y sus condiciones" [level=3] [ref=f1e465]:
+                    - generic [ref=f1e466]: "038"
+                    - text: La tesis y sus condiciones
+                  - paragraph [ref=f1e467]: Aprender puede describirse como recordar un saber anterior a la vida encarnada. Hace falta que el alma haya conocido antes, que un encuentro presente provoque el recuerdo y que haya distancia entre lo recordado y la ocasión sensible. La tesis enlaza una explicación epistemológica con la preexistencia del alma.
+                  - paragraph [ref=f1e468]:
+                    - strong [ref=f1e469]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e470]: Menón
+                    - text: 81a–86c;
+                    - emphasis [ref=f1e471]: Fedón
+                    - text: 72e–76a;
+                    - emphasis [ref=f1e472]: Fedro
+                    - text: 249b–c (apéndice). ·
+                    - link "abrir selección" [ref=f1e473] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e474] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e475]:
+                  - heading "039 La paradoja del Menón" [level=3] [ref=f1e476]:
+                    - generic [ref=f1e477]: "039"
+                    - text: La paradoja del
+                    - emphasis [ref=f1e478]: Menón
+                  - paragraph [ref=f1e479]: "Si se conoce lo buscado, parece inútil investigar; si se lo ignora del todo, parece imposible reconocer la respuesta. Sócrates responde con la reminiscencia: puede buscarse algo sin tener de ello conocimiento explícito actual, y el examen reactiva recursos latentes."
+                  - paragraph [ref=f1e480]:
+                    - strong [ref=f1e481]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e482]: Menón
+                    - text: 80d–81e. ·
+                    - link "abrir selección" [ref=f1e483] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e484] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e485]:
+                  - heading "040 El sirviente y el interrogatorio" [level=3] [ref=f1e486]:
+                    - generic [ref=f1e487]: "040"
+                    - text: El sirviente y el interrogatorio
+                  - paragraph [ref=f1e488]: El problema geométrico del cuadrado lleva al sirviente de una respuesta confiada al reconocimiento de su error y luego a opiniones verdaderas obtenidas mediante preguntas. La escena ilustra la posibilidad de avanzar por investigación, no demuestra que el sirviente ya posea ciencia acabada ni que no necesite más trabajo.
+                  - paragraph [ref=f1e489]:
+                    - strong [ref=f1e490]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e491]: Menón
+                    - text: 82b–85c. ·
+                    - link "abrir selección" [ref=f1e492] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e493] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e494]:
+                  - heading "041 Esfuerzo, opinión y conocimiento" [level=3] [ref=f1e495]:
+                    - generic [ref=f1e496]: "041"
+                    - text: Esfuerzo, opinión y conocimiento
+                  - paragraph [ref=f1e497]: El interrogatorio da ocasión al recuerdo; la reiteración y la justificación deben «atar» las opiniones verdaderas para convertirlas en conocimiento estable. La aporía inicial es productiva porque reemplaza una falsa seguridad por disposición a indagar.
+                  - paragraph [ref=f1e498]:
+                    - strong [ref=f1e499]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e500]: Menón
+                    - text: 84a–86c; 97e–98a (pasaje citado en la ficha). ·
+                    - link "abrir selección" [ref=f1e501] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e502] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e503]:
+                  - heading "042 El giro del Fedón" [level=3] [ref=f1e504]:
+                    - generic [ref=f1e505]: "042"
+                    - text: El giro del
+                    - emphasis [ref=f1e506]: Fedón
+                  - paragraph [ref=f1e507]: "Allí el argumento se concentra en la Idea de Igualdad: las cosas iguales evocan lo Igual en sí, que es distinto de ellas. El interés central es explicar cómo juzgamos insuficientes a los iguales sensibles y apoyar que conocíamos la Idea antes de percibirlos."
+                  - paragraph [ref=f1e508]:
+                    - strong [ref=f1e509]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e510]: Fedón
+                    - text: 72e–76a. ·
+                    - link "abrir selección" [ref=f1e511] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e512] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e513]:
+                  - heading "043 Leños iguales y copresencia de opuestos" [level=3] [ref=f1e514]:
+                    - generic [ref=f1e515]: "043"
+                    - text: Leños iguales y copresencia de opuestos
+                  - paragraph [ref=f1e516]: Dos leños pueden parecer iguales bajo una comparación y desiguales bajo otra; lo Igual en sí nunca resulta desigual. La percepción ofrece la ocasión, pero no la norma perfecta con la que advertimos que los casos sensibles «aspiran» a la igualdad y fallan.
+                  - paragraph [ref=f1e517]:
+                    - strong [ref=f1e518]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e519]: Fedón
+                    - text: 74a–75b. ·
+                    - link "abrir selección" [ref=f1e520] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e521] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e522]:
+                  - heading "044 Conocimiento anterior y preexistencia" [level=3] [ref=f1e523]:
+                    - generic [ref=f1e524]: "044"
+                    - text: Conocimiento anterior y preexistencia
+                  - paragraph [ref=f1e525]: Para reconocer la deficiencia de los iguales sensibles frente a lo Igual, el alma debió conocer la Idea antes de sus primeras percepciones. El razonamiento apunta a la preexistencia del alma; por sí solo no prueba su supervivencia posterior a la muerte.
+                  - paragraph [ref=f1e526]:
+                    - strong [ref=f1e527]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e528]: Fedón
+                    - text: 74c–76a. ·
+                    - link "abrir selección" [ref=f1e529] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e530] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e531]:
+                  - heading "045 Tipos y alcance del recuerdo" [level=3] [ref=f1e532]:
+                    - generic [ref=f1e533]: "045"
+                    - text: Tipos y alcance del recuerdo
+                  - paragraph [ref=f1e534]:
+                    - text: El
+                    - emphasis [ref=f1e535]: Fedón
+                    - text: "distingue recordar algo a partir de algo semejante o desemejante; en ambos casos se reconoce la distancia entre señal y objeto recordado. Que todos usen comparaciones no implica que todos articulen reflexivamente la Idea como el filósofo: hay grados de recuerdo y de claridad."
+                  - paragraph [ref=f1e536]:
+                    - strong [ref=f1e537]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e538]: Fedón
+                    - text: 73c–75a; ficha de reminiscencia. ·
+                    - link "abrir selección" [ref=f1e539] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e540] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e541]:
+                  - heading "046 El mito del carro alado" [level=3] [ref=f1e542]:
+                    - generic [ref=f1e543]: "046"
+                    - text: El mito del carro alado
+                  - paragraph [ref=f1e544]:
+                    - text: En el
+                    - emphasis [ref=f1e545]: Fedro
+                    - text: el alma divina sigue sin dificultad el orden inteligible; la humana, con auriga y caballos en tensión, alcanza una visión desigual y puede caer. La verdad se vincula con la contemplación previa de las Ideas, pero el retorno a ellas es trabajoso.
+                  - paragraph [ref=f1e546]:
+                    - strong [ref=f1e547]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e548]: Fedro
+                    - text: 247c–e y 249b–c (apéndice); mito de 246a–249d explicado en la ficha. ·
+                    - link "abrir selección" [ref=f1e549] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e550] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e551]:
+                  - heading "047 Belleza, eros y recuerdo" [level=3] [ref=f1e552]:
+                    - generic [ref=f1e553]: "047"
+                    - text: Belleza, eros y recuerdo
+                  - paragraph [ref=f1e554]: La belleza sensible del amado conserva un fulgor que suscita recuerdo de la Belleza contemplada antes. El eros puede elevar el alma desde la conmoción visible a una orientación filosófica; otras Ideas dejan huellas sensibles menos brillantes.
+                  - paragraph [ref=f1e555]:
+                    - strong [ref=f1e556]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e557]: Fedro
+                    - text: 250a–d (apéndice); 249d–251a explicado en la ficha. ·
+                    - link "abrir selección" [ref=f1e558] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e559] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e560]:
+                  - heading "048 Recuerdo parcial y dialéctica" [level=3] [ref=f1e561]:
+                    - generic [ref=f1e562]: "048"
+                    - text: Recuerdo parcial y dialéctica
+                  - paragraph [ref=f1e563]:
+                    - text: Recordar puede ser una reacción prerreflexiva ante una semejanza o un trabajo filosófico de reunir lo múltiple bajo un género y dividirlo según especies. En el
+                    - emphasis [ref=f1e564]: Fedro
+                    - text: la reminiscencia abre un puente hacia los procedimientos de reunión y división de los diálogos posteriores, sin identificar sin más mito y método.
+                  - paragraph [ref=f1e565]:
+                    - strong [ref=f1e566]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e567]: Fedro
+                    - text: 249b–c (apéndice); 265d–266b comentado en la ficha. ·
+                    - link "abrir selección" [ref=f1e568] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e569] [cursor=pointer]:
+                      - /url: "#"
+            - generic [ref=f1e570]:
+              - generic [ref=f1e571]:
+                - paragraph [ref=f1e572]: Bloque 06
+                - heading "6. Parménides y autocrítica de las Formas" [level=2] [ref=f1e573]
+                - paragraph [ref=f1e574]:
+                  - link "Ficha de clase" [ref=f1e575] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Selección primaria" [ref=f1e576] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Lectura complementaria" [ref=f1e577] [cursor=pointer]:
+                    - /url: "#"
+              - generic [ref=f1e578]:
+                - article [ref=f1e579]:
+                  - heading "049 Lugar, personajes y estructura" [level=3] [ref=f1e580]:
+                    - generic [ref=f1e581]: "049"
+                    - text: Lugar, personajes y estructura
+                  - paragraph [ref=f1e582]: El diálogo tardío pone al joven Sócrates frente a Zenón y Parménides. Primero discute la multiplicidad sensible; luego Parménides somete las Formas a objeciones; la larga tercera parte ensaya hipótesis sobre lo uno. El hilo es cómo pensar unidad y multiplicidad sin destruir la inteligibilidad.
+                  - paragraph [ref=f1e583]:
+                    - strong [ref=f1e584]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e585]: Parménides
+                    - text: 127d–135d (selección); 135d–166c (estructura consignada en ficha). ·
+                    - link "abrir selección" [ref=f1e586] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e587] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e588]:
+                  - heading "050 Zenón y la respuesta de Sócrates" [level=3] [ref=f1e589]:
+                    - generic [ref=f1e590]: "050"
+                    - text: Zenón y la respuesta de Sócrates
+                  - paragraph [ref=f1e591]: Zenón arguye que, si hay muchos, las mismas cosas serán semejantes y desemejantes, una contrariedad imposible. Sócrates replica que los sensibles pueden participar de Formas contrarias bajo distintos respectos; lo sorprendente sería hallar esa contrariedad en las Formas en sí mismas.
+                  - paragraph [ref=f1e592]:
+                    - strong [ref=f1e593]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e594]: Parménides
+                    - text: 127e–130a. ·
+                    - link "abrir selección" [ref=f1e595] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e596] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e597]:
+                  - heading "051 Extensión eidética" [level=3] [ref=f1e598]:
+                    - generic [ref=f1e599]: "051"
+                    - text: Extensión eidética
+                  - paragraph [ref=f1e600]: Sócrates admite con seguridad Formas de semejanza, uno, justicia y belleza; vacila ante hombre, fuego y agua y rechaza pelo, barro y suciedad. Parménides le reprocha que el desprecio de lo ordinario decida la ontología. El diálogo deja abierta la extensión, que los textos medios no habían fijado.
+                  - paragraph [ref=f1e601]:
+                    - strong [ref=f1e602]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e603]: Parménides
+                    - text: 130a–e. ·
+                    - link "abrir selección" [ref=f1e604] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e605] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e606]:
+                  - heading "052 El dilema de la participación" [level=3] [ref=f1e607]:
+                    - generic [ref=f1e608]: "052"
+                    - text: El dilema de la participación
+                  - paragraph [ref=f1e609]: Si una Forma una está en muchos participantes, ¿está entera en cada uno o dividida en partes? La primera opción parece multiplicarla o separarla de sí; la segunda amenaza su indivisibilidad y produce paradojas, como las partes de Grandeza. La crítica depende de tomar «participar» en sentido casi espacial.
+                  - paragraph [ref=f1e610]:
+                    - strong [ref=f1e611]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e612]: Parménides
+                    - text: 130e–131e. ·
+                    - link "abrir selección" [ref=f1e613] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e614] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e615]:
+                  - heading "053 Grandeza y primer regreso" [level=3] [ref=f1e616]:
+                    - generic [ref=f1e617]: "053"
+                    - text: Grandeza y primer regreso
+                  - paragraph [ref=f1e618]: Al ver muchos grandes se postula una Grandeza una «sobre» ellos. Si la Grandeza es ella misma grande (autopredicación) y ninguna cosa explica por sí sola su propiedad (no identidad), la Forma y sus participantes requieren otra Grandeza, y así indefinidamente. La regresión pone a prueba la combinación de supuestos, no prueba aisladamente que toda Forma sea imposible.
+                  - paragraph [ref=f1e619]:
+                    - strong [ref=f1e620]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e621]: Parménides
+                    - text: 132a–b. ·
+                    - link "abrir selección" [ref=f1e622] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e623] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e624]:
+                  - heading "054 La Forma como pensamiento" [level=3] [ref=f1e625]:
+                    - generic [ref=f1e626]: "054"
+                    - text: La Forma como pensamiento
+                  - paragraph [ref=f1e627]: Sócrates propone que cada Forma sea un pensamiento del alma; Parménides objeta que el pensamiento debe ser de algo que es y es uno, y que convertir la Forma en pensamiento vuelve también pensamientos a los participantes. La salida no explica aún la relación de uno y muchos.
+                  - paragraph [ref=f1e628]:
+                    - strong [ref=f1e629]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e630]: Parménides
+                    - text: 132b–c. ·
+                    - link "abrir selección" [ref=f1e631] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e632] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e633]:
+                  - heading "055 Paradigma y segundo regreso" [level=3] [ref=f1e634]:
+                    - generic [ref=f1e635]: "055"
+                    - text: Paradigma y segundo regreso
+                  - paragraph [ref=f1e636]: Si las Formas son modelos y los sensibles copias semejantes, la semejanza recíproca entre modelo y copia parece requerir otra Forma común. La semejanza ordinaria reintroduce el problema que el paradigma buscaba resolver; una respuesta exige precisar el tipo de relación, no limitarse a repetir «se parece».
+                  - paragraph [ref=f1e637]:
+                    - strong [ref=f1e638]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e639]: Parménides
+                    - text: 132d–133a. ·
+                    - link "abrir selección" [ref=f1e640] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e641] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e642]:
+                  - heading "056 Separación y cognoscibilidad" [level=3] [ref=f1e643]:
+                    - generic [ref=f1e644]: "056"
+                    - text: Separación y cognoscibilidad
+                  - paragraph [ref=f1e645]: Si las relaciones entre Formas sólo vinculan Formas, y las relaciones sensibles sólo cosas sensibles, el conocimiento humano parece no alcanzar las Formas; incluso el saber divino quedaría aislado de lo humano. Es una consecuencia extrema del modo rígido de entender la separación.
+                  - paragraph [ref=f1e646]:
+                    - strong [ref=f1e647]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e648]: Parménides
+                    - text: 133a–134e. ·
+                    - link "abrir selección" [ref=f1e649] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e650] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e651]:
+                  - heading "057 Necesidad de las Formas" [level=3] [ref=f1e652]:
+                    - generic [ref=f1e653]: "057"
+                    - text: Necesidad de las Formas
+                  - paragraph [ref=f1e654]: Parménides concluye que, pese a las dificultades, negar Formas estables impediría fijar hacia qué se dirige el pensamiento y destruiría la dialéctica. La tarea es elaborar mejor su relación con lo múltiple, no abandonar la investigación.
+                  - paragraph [ref=f1e655]:
+                    - strong [ref=f1e656]: "Fuente primaria / locus:"
+                    - text: Platón,
+                    - emphasis [ref=f1e657]: Parménides
+                    - text: 135a–d. ·
+                    - link "abrir selección" [ref=f1e658] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e659] [cursor=pointer]:
+                      - /url: "#"
+            - generic [ref=f1e660]:
+              - generic [ref=f1e661]:
+                - paragraph [ref=f1e662]: Bloque 07
+                - heading "7. Aristóteles y las Ideas platónicas" [level=2] [ref=f1e663]
+                - paragraph [ref=f1e664]:
+                  - link "Ficha de clase" [ref=f1e665] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Selección primaria" [ref=f1e666] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Lectura complementaria" [ref=f1e667] [cursor=pointer]:
+                    - /url: "#"
+              - generic [ref=f1e668]:
+                - article [ref=f1e669]:
+                  - heading "058 Contexto y biografía intelectual" [level=3] [ref=f1e670]:
+                    - generic [ref=f1e671]: "058"
+                    - text: Contexto y biografía intelectual
+                  - paragraph [ref=f1e672]: "Aristóteles estudió en la Academia de Platón, luego desarrolló su propia investigación y fundó el Liceo. La ficha sitúa su filosofía en esa interlocución crítica: comparte la exigencia de conocimiento universal, pero cuestiona que las Formas separadas expliquen los individuos sensibles."
+                  - paragraph [ref=f1e673]:
+                    - strong [ref=f1e674]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e675]: Metafísica
+                    - text: I 6–9 (testimonio y crítica); Diógenes Laercio,
+                    - emphasis [ref=f1e676]: Vidas
+                    - text: V 1 (selección, texto 1). ·
+                    - link "abrir selección" [ref=f1e677] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e678] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e679]:
+                  - heading "059 Escritos exotéricos y esotéricos" [level=3] [ref=f1e680]:
+                    - generic [ref=f1e681]: "059"
+                    - text: Escritos exotéricos y esotéricos
+                  - paragraph [ref=f1e682]: Los diálogos y escritos dirigidos a un público amplio suelen llamarse exotéricos; los tratados de trabajo escolar conservados, esotéricos. Su forma condensada y a veces reiterativa obliga a reconstruir contexto y argumentos, evitando leer cada tratado como exposición definitiva y homogénea.
+                  - paragraph [ref=f1e683]:
+                    - strong [ref=f1e684]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e685]: Sobre la filosofía
+                    - text: fr. 13a;
+                    - emphasis [ref=f1e686]: Metafísica
+                    - text: I 9; ficha introductoria, sección «Los escritos aristotélicos». ·
+                    - link "abrir selección" [ref=f1e687] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e688] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e689]:
+                  - heading "060 La hipótesis evolucionista" [level=3] [ref=f1e690]:
+                    - generic [ref=f1e691]: "060"
+                    - text: La hipótesis evolucionista
+                  - paragraph [ref=f1e692]:
+                    - text: Jaeger propuso una evolución desde un Aristóteles más platónico a uno más autónomo. La ficha presenta la cuestión como debate interpretativo, no como regla para ordenar automáticamente todas las tesis ni resolver tensiones entre
+                    - emphasis [ref=f1e693]: Categorías
+                    - text: "y"
+                    - emphasis [ref=f1e694]: Metafísica
+                    - text: .
+                  - paragraph [ref=f1e695]:
+                    - strong [ref=f1e696]: "Fuente primaria / locus:"
+                    - text: Ficha introductoria, «La cuestión de la evolución»; Aristóteles,
+                    - emphasis [ref=f1e697]: Metafísica
+                    - text: I 9. ·
+                    - link "abrir selección" [ref=f1e698] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e699] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e700]:
+                  - heading "061 Duplicación de entidades" [level=3] [ref=f1e701]:
+                    - generic [ref=f1e702]: "061"
+                    - text: Duplicación de entidades
+                  - paragraph [ref=f1e703]:
+                    - text: La primera crítica de
+                    - emphasis [ref=f1e704]: Metafísica
+                    - text: I 9 dice que las Ideas agregan a los sensibles otras entidades casi homónimas, como si contar las cosas fuera más fácil al duplicarlas. Postular una Forma separada exige mostrar qué explica, no sólo nombrar un modelo adicional.
+                  - paragraph [ref=f1e705]:
+                    - strong [ref=f1e706]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e707]: Metafísica
+                    - text: I 9, 990b1–8. ·
+                    - link "abrir selección" [ref=f1e708] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e709] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e710]:
+                  - heading "062 Argumentos que prueban poco" [level=3] [ref=f1e711]:
+                    - generic [ref=f1e712]: "062"
+                    - text: Argumentos que prueban poco
+                  - paragraph [ref=f1e713]: Los argumentos desde la ciencia muestran que hay objetos comunes y estables de conocimiento, pero no que deban existir como Ideas separadas. Aristóteles acepta el lugar cognoscitivo de lo universal y rechaza la inferencia ontológica platónica.
+                  - paragraph [ref=f1e714]:
+                    - strong [ref=f1e715]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e716]: Metafísica
+                    - text: I 9, 990b8–17;
+                    - emphasis [ref=f1e717]: Sobre las Ideas
+                    - text: ", argumento de las ciencias (selección, texto 3). ·"
+                    - link "abrir selección" [ref=f1e718] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e719] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e720]:
+                  - heading "063 Argumentos que prueban demasiado" [level=3] [ref=f1e721]:
+                    - generic [ref=f1e722]: "063"
+                    - text: Argumentos que prueban demasiado
+                  - paragraph [ref=f1e723]: Si el mismo razonamiento se aplica a toda ciencia, también fuerza Ideas de artefactos, accidentes, negaciones o relaciones que los platónicos no quieren admitir. La metodología no coincide con su extensión eidética.
+                  - paragraph [ref=f1e724]:
+                    - strong [ref=f1e725]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e726]: Metafísica
+                    - text: I 9, 990b9–22;
+                    - emphasis [ref=f1e727]: Sobre las Ideas
+                    - text: (selección, textos 3–4). ·
+                    - link "abrir selección" [ref=f1e728] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e729] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e730]:
+                  - 'heading "064 La crítica principal: ineficacia causal" [level=3] [ref=f1e731]':
+                    - generic [ref=f1e732]: "064"
+                    - text: "La crítica principal: ineficacia causal"
+                  - paragraph [ref=f1e733]: "Las Ideas separadas no causan el movimiento ni el cambio de las cosas; llamar «participación» a la relación carece de explicación suficiente. Tampoco basta decir que son paradigmas: hay que mostrar cómo un individuo llega a ser lo que es."
+                  - paragraph [ref=f1e734]:
+                    - strong [ref=f1e735]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e736]: Metafísica
+                    - text: I 9, 991a8–b9. ·
+                    - link "abrir selección" [ref=f1e737] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e738] [cursor=pointer]:
+                      - /url: "#"
+            - generic [ref=f1e739]:
+              - generic [ref=f1e740]:
+                - paragraph [ref=f1e741]: Bloque 08
+                - 'heading "8. Sobre las Ideas: reconstrucción y crítica" [level=2] [ref=f1e742]'
+                - paragraph [ref=f1e743]:
+                  - link "Ficha de clase" [ref=f1e744] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Selección primaria" [ref=f1e745] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Lectura complementaria" [ref=f1e746] [cursor=pointer]:
+                    - /url: "#"
+              - generic [ref=f1e747]:
+                - article [ref=f1e748]:
+                  - heading "065 Estado fragmentario y relación con Metafísica" [level=3] [ref=f1e749]:
+                    - generic [ref=f1e750]: "065"
+                    - text: Estado fragmentario y relación con
+                    - emphasis [ref=f1e751]: Metafísica
+                  - paragraph [ref=f1e752]:
+                    - emphasis [ref=f1e753]: Sobre las Ideas
+                    - text: "no se conserva como libro completo: los fragmentos transmitidos desarrollan argumentos que"
+                    - emphasis [ref=f1e754]: Metafísica
+                    - text: I 9 alude de modo comprimido. Hay que distinguir la voz platónica reconstruida, la objeción de Aristóteles y la evaluación posterior del intérprete.
+                  - paragraph [ref=f1e755]:
+                    - strong [ref=f1e756]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e757]: Sobre las Ideas
+                    - text: ", fragmentos I, II y IV (selección, textos 3–5);"
+                    - emphasis [ref=f1e758]: Metafísica
+                    - text: I 9, 990b8–17. ·
+                    - link "abrir selección" [ref=f1e759] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e760] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e761]:
+                  - 'heading "066 Las ciencias: unidad del objeto" [level=3] [ref=f1e762]':
+                    - generic [ref=f1e763]: "066"
+                    - text: "Las ciencias: unidad del objeto"
+                  - paragraph [ref=f1e764]: El argumento platónico parte de que cada ciencia trata algo uno, idéntico y determinado, distinto de particulares indefinidos y cambiantes; concluye que hay una Idea eterna como objeto y modelo. La medicina se ocupa de la salud, la geometría de lo igual, no sólo de casos individuales.
+                  - paragraph [ref=f1e765]:
+                    - strong [ref=f1e766]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e767]: Sobre las Ideas
+                    - text: ", fr. I.A (selección, texto 3). ·"
+                    - link "abrir selección" [ref=f1e768] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e769] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e770]:
+                  - 'heading "067 Las ciencias: objeción doble" [level=3] [ref=f1e771]':
+                    - generic [ref=f1e772]: "067"
+                    - text: "Las ciencias: objeción doble"
+                  - paragraph [ref=f1e773]:
+                    - text: Aristóteles concede un objeto común de ciencia, pero eso prueba
+                    - strong [ref=f1e774]: poco
+                    - text: para la separación; si se generaliza, prueba
+                    - strong [ref=f1e775]: demasiado
+                    - text: ", pues incluye productos de artes y otros casos incómodos. Una conclusión universal no equivale a una Forma trascendente."
+                  - paragraph [ref=f1e776]:
+                    - strong [ref=f1e777]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e778]: Sobre las Ideas
+                    - text: ", fr. I.B (selección, texto 3). ·"
+                    - link "abrir selección" [ref=f1e779] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e780] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e781]:
+                  - heading "068 Lo uno sobre lo múltiple" [level=3] [ref=f1e782]:
+                    - generic [ref=f1e783]: "068"
+                    - text: Lo uno sobre lo múltiple
+                  - paragraph [ref=f1e784]: "De múltiples hombres se predica «hombre» sin que el predicado sea idéntico a uno de ellos: el platónico infiere un Hombre en sí aparte. Aristóteles responde que basta un universal predicable; la misma pauta aplicada a «no hombre» generaría Formas negativas y heterogéneas."
+                  - paragraph [ref=f1e785]:
+                    - strong [ref=f1e786]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e787]: Sobre las Ideas
+                    - text: ", fr. II.A–B (selección, texto 4). ·"
+                    - link "abrir selección" [ref=f1e788] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e789] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e790]:
+                  - heading "069 El tercer hombre" [level=3] [ref=f1e791]:
+                    - generic [ref=f1e792]: "069"
+                    - text: El tercer hombre
+                  - paragraph [ref=f1e793]: Si hombres particulares son hombres por una Idea y la Idea misma es hombre, habrá que explicar lo común a todos con una tercera entidad, y así al infinito. La regresión combina autopredicación, separación y no identidad; obliga a precisar qué quiere decir que la Idea es ejemplar de su propiedad.
+                  - paragraph [ref=f1e794]:
+                    - strong [ref=f1e795]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e796]: Sobre las Ideas
+                    - text: ", fr. IV.ii (selección, texto 5); Platón,"
+                    - emphasis [ref=f1e797]: Parménides
+                    - text: 132a–133a. ·
+                    - link "abrir selección" [ref=f1e798] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e799] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e800]:
+                  - heading "070 Balance" [level=3] [ref=f1e801]:
+                    - generic [ref=f1e802]: "070"
+                    - text: Balance
+                  - paragraph [ref=f1e803]:
+                    - text: La crítica no rechaza que el saber alcance lo universal; rechaza que el universal deba ser una entidad separada y causalmente inoperante. Su alternativa se aclarará con la
+                    - emphasis [ref=f1e804]: ousía
+                    - text: como forma inmanente y principio de unidad del individuo.
+                  - paragraph [ref=f1e805]:
+                    - strong [ref=f1e806]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e807]: Metafísica
+                    - text: I 9, 991a8–b9; VII 16–17. ·
+                    - link "abrir selección" [ref=f1e808] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e809] [cursor=pointer]:
+                      - /url: "#"
+            - generic [ref=f1e810]:
+              - generic [ref=f1e811]:
+                - paragraph [ref=f1e812]: Bloque 09
+                - heading "9. Los sentidos de «ser» en Metafísica" [level=2] [ref=f1e813]
+                - paragraph [ref=f1e814]:
+                  - link "Ficha de clase" [ref=f1e815] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Selección primaria" [ref=f1e816] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Lectura complementaria" [ref=f1e817] [cursor=pointer]:
+                    - /url: "#"
+              - generic [ref=f1e818]:
+                - article [ref=f1e819]:
+                  - heading "071 Qué investiga la Metafísica" [level=3] [ref=f1e820]:
+                    - generic [ref=f1e821]: "071"
+                    - text: Qué investiga la
+                    - emphasis [ref=f1e822]: Metafísica
+                  - paragraph [ref=f1e823]: La filosofía primera estudia el ser en tanto ser y sus atributos, no un recorte particular como cantidad o movimiento. El ser se dice de muchas maneras, por lo que la investigación debe atender a sus sentidos y a su unidad referencial.
+                  - paragraph [ref=f1e824]:
+                    - strong [ref=f1e825]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e826]: Metafísica
+                    - text: IV 1, 1003a21–32; IV 2, 1003a33–b19. ·
+                    - link "abrir selección" [ref=f1e827] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e828] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e829]:
+                  - heading "072 Por sí y por accidente" [level=3] [ref=f1e830]:
+                    - generic [ref=f1e831]: "072"
+                    - text: Por sí y por accidente
+                  - paragraph [ref=f1e832]: «El hombre es músico» puede expresar que a un sujeto le ocurre ser músico; ese vínculo contingente no define qué es hombre. El ser por accidente depende de encuentros fortuitos y no constituye el objeto principal de una ciencia demostrativa.
+                  - paragraph [ref=f1e833]:
+                    - strong [ref=f1e834]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e835]: Metafísica
+                    - text: V 7, 1017a7–19; VI 2, 1026b2–27 (comentado en ficha). ·
+                    - link "abrir selección" [ref=f1e836] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e837] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e838]:
+                  - heading "073 Ser por sí y categorías" [level=3] [ref=f1e839]:
+                    - generic [ref=f1e840]: "073"
+                    - text: Ser por sí y categorías
+                  - paragraph [ref=f1e841]: "«Ser por sí» se articula según las figuras de la predicación: qué es, cuánto, cómo, respecto de qué, dónde, cuándo y otras categorías. No hay un género unívoco «ser» del que todas sean especies; la entidad ocupa un lugar primero."
+                  - paragraph [ref=f1e842]:
+                    - strong [ref=f1e843]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e844]: Metafísica
+                    - text: V 7, 1017a22–30;
+                    - emphasis [ref=f1e845]: Categorías
+                    - text: 4, 1b25–2a10. ·
+                    - link "abrir selección" [ref=f1e846] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e847] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e848]:
+                  - heading "074 Categoría no equivale a accidente" [level=3] [ref=f1e849]:
+                    - generic [ref=f1e850]: "074"
+                    - text: Categoría no equivale a accidente
+                  - paragraph [ref=f1e851]:
+                    - text: Una categoría es un modo fundamental de predicar o significar lo que es; la primera es
+                    - emphasis [ref=f1e852]: ousía
+                    - text: . Un accidente es una determinación que se da en un sujeto, o un vínculo contingente en ciertos contextos. Por eso ni «categoría» significa «accidente» ni todas las categorías son accidentes.
+                  - paragraph [ref=f1e853]:
+                    - strong [ref=f1e854]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e855]: Categorías
+                    - text: 2, 1a20–b9; 4, 1b25–2a10;
+                    - emphasis [ref=f1e856]: Metafísica
+                    - text: V 7. ·
+                    - link "abrir selección" [ref=f1e857] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e858] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e859]:
+                  - heading "075 Unidad focal en la ousía" [level=3] [ref=f1e860]:
+                    - generic [ref=f1e861]: "075"
+                    - text: Unidad focal en la
+                    - emphasis [ref=f1e862]: ousía
+                  - paragraph [ref=f1e863]:
+                    - text: Algo se llama «ser» porque es entidad, cantidad de una entidad, cualidad de ella, afección, privación o proceso relacionado con ella. La relación
+                    - emphasis [ref=f1e864]: pròs hén
+                    - text: reúne los sentidos como «sano» remite a salud; no los reduce a uno solo ni los vuelve meros homónimos.
+                  - paragraph [ref=f1e865]:
+                    - strong [ref=f1e866]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e867]: Metafísica
+                    - text: IV 2, 1003a33–b19; VII 1, 1028a10–31. ·
+                    - link "abrir selección" [ref=f1e868] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e869] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e870]:
+                  - heading "076 Verdadero y falso" [level=3] [ref=f1e871]:
+                    - generic [ref=f1e872]: "076"
+                    - text: Verdadero y falso
+                  - paragraph [ref=f1e873]: «Es» puede significar que una afirmación es verdadera y «no es» que es falsa. En el enunciado y el pensamiento se unen o separan términos según estén unidos o separados en las cosas; la verdad no es una nueva entidad situada junto a las categorías.
+                  - paragraph [ref=f1e874]:
+                    - strong [ref=f1e875]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e876]: Metafísica
+                    - text: V 7, 1017a31–35; IX 10, 1051b1–17. ·
+                    - link "abrir selección" [ref=f1e877] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e878] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e879]:
+                  - heading "077 Potencia y acto" [level=3] [ref=f1e880]:
+                    - generic [ref=f1e881]: "077"
+                    - text: Potencia y acto
+                  - paragraph [ref=f1e882]: Algo es en potencia si puede llegar a una determinación que todavía no ejerce; es en acto cuando la realiza. La misma palabra «ser» designa así modos distintos de actualidad, como quien sabe sin usar su saber y quien lo está ejercitando.
+                  - paragraph [ref=f1e883]:
+                    - strong [ref=f1e884]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e885]: Metafísica
+                    - text: V 7, 1017a35–b9; IX 6–8 (exposición de la ficha). ·
+                    - link "abrir selección" [ref=f1e886] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e887] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e888]:
+                  - heading "078 Prioridad del acto" [level=3] [ref=f1e889]:
+                    - generic [ref=f1e890]: "078"
+                    - text: Prioridad del acto
+                  - paragraph [ref=f1e891]: "El acto orienta e identifica la potencia: una capacidad se describe por aquello que puede realizar. En los procesos naturales la forma y la función actual explican el desarrollo; la prioridad es explicativa y ontológica, aunque una potencia individual preceda temporalmente a su propia actualización."
+                  - paragraph [ref=f1e892]:
+                    - strong [ref=f1e893]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e894]: Metafísica
+                    - text: IX 8, 1049b4–1051a3 (desarrollado en ficha); V 7. ·
+                    - link "abrir selección" [ref=f1e895] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e896] [cursor=pointer]:
+                      - /url: "#"
+            - generic [ref=f1e897]:
+              - generic [ref=f1e898]:
+                - paragraph [ref=f1e899]: Bloque 10
+                - 'heading "10. Ousía en Categorías: mapa completo" [level=2] [ref=f1e900]'
+                - paragraph [ref=f1e901]:
+                  - link "Ficha de clase" [ref=f1e902] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Selección primaria" [ref=f1e903] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Lectura complementaria" [ref=f1e904] [cursor=pointer]:
+                    - /url: "#"
+              - generic [ref=f1e905]:
+                - article [ref=f1e906]:
+                  - heading "079 Dos preguntas que conviene separar" [level=3] [ref=f1e907]:
+                    - generic [ref=f1e908]: "079"
+                    - text: Dos preguntas que conviene separar
+                  - paragraph [ref=f1e909]:
+                    - text: «¿Qué cosas son
+                    - emphasis [ref=f1e910]: ousíai
+                    - text: "?» identifica entidades:"
+                    - emphasis [ref=f1e911]: Categorías
+                    - text: responde, en primer término, este hombre y este caballo. «¿Cuál es la
+                    - emphasis [ref=f1e912]: ousía
+                    - text: "de esta cosa?» indaga qué la hace ser lo que es: será el centro de"
+                    - emphasis [ref=f1e913]: Metafísica
+                    - text: VII. Mezclar ambas preguntas oscurece la diferencia entre los tratados.
+                  - paragraph [ref=f1e914]:
+                    - strong [ref=f1e915]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e916]: Categorías
+                    - text: 5, 2a11–19;
+                    - emphasis [ref=f1e917]: Metafísica
+                    - text: VII 1, 1028b2–4. ·
+                    - link "abrir selección" [ref=f1e918] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e919] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e920]:
+                  - heading "080 Homonimia" [level=3] [ref=f1e921]:
+                    - generic [ref=f1e922]: "080"
+                    - text: Homonimia
+                  - paragraph [ref=f1e923]:
+                    - text: "Dos cosas son homónimas si comparten nombre pero difiere el enunciado de su entidad: «viviente» dicho de un hombre y de su retrato. «Ser» presenta una pluralidad especial de sentidos relacionados con la"
+                    - emphasis [ref=f1e924]: ousía
+                    - text: ", no una mera coincidencia verbal entre significados inconexos."
+                  - paragraph [ref=f1e925]:
+                    - strong [ref=f1e926]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e927]: Categorías
+                    - text: 1, 1a1–6;
+                    - emphasis [ref=f1e928]: Metafísica
+                    - text: IV 2, 1003a33–b19. ·
+                    - link "abrir selección" [ref=f1e929] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e930] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e931]:
+                  - heading "081 Sinonimia y paronimia" [level=3] [ref=f1e932]:
+                    - generic [ref=f1e933]: "081"
+                    - text: Sinonimia y paronimia
+                  - paragraph [ref=f1e934]: Son sinónimas en el sentido aristotélico las cosas con nombre y definición común, como hombre y buey llamados «vivientes»; no se trata del uso moderno de dos palabras equivalentes. Son parónimas las cosas denominadas por derivación, como «gramático» de «gramática».
+                  - paragraph [ref=f1e935]:
+                    - strong [ref=f1e936]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e937]: Categorías
+                    - text: 1, 1a6–15. ·
+                    - link "abrir selección" [ref=f1e938] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e939] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e940]:
+                  - heading "082 Dicho con combinación o sin ella" [level=3] [ref=f1e941]:
+                    - generic [ref=f1e942]: "082"
+                    - text: Dicho con combinación o sin ella
+                  - paragraph [ref=f1e943]: «Hombre», «blanco» y «corre» aislados no afirman verdad o falsedad; «el hombre corre» combina términos y puede ser verdadero o falso. Esta distinción prepara la lista de categorías, que clasifica expresiones sin combinación, y la cuestión de la predicación.
+                  - paragraph [ref=f1e944]:
+                    - strong [ref=f1e945]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e946]: Categorías
+                    - text: 2, 1a16–19; 4, 1b25–2a10. ·
+                    - link "abrir selección" [ref=f1e947] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e948] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e949]:
+                  - heading "083 Los dos criterios del capítulo 2" [level=3] [ref=f1e950]:
+                    - generic [ref=f1e951]: "083"
+                    - text: Los dos criterios del capítulo 2
+                  - paragraph [ref=f1e952]: «Se dice de un sujeto» nombra predicación de un universal acerca de algo; «está en un sujeto» nombra inherencia, dependencia de una cosa que no puede subsistir aparte de aquello en que se da. Al cruzarlos aparecen cuatro posiciones, que no deben confundirse con las diez categorías.
+                  - paragraph [ref=f1e953]:
+                    - strong [ref=f1e954]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e955]: Categorías
+                    - text: 2, 1a20–b9. ·
+                    - link "abrir selección" [ref=f1e956] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e957] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e958]:
+                  - 'heading "084 Primera posición: sustancia segunda" [level=3] [ref=f1e959]':
+                    - generic [ref=f1e960]: "084"
+                    - text: "Primera posición: sustancia segunda"
+                  - paragraph [ref=f1e961]:
+                    - text: «Hombre» se dice de este hombre, pero no está en él como el blanco en un cuerpo. Es especie universal; «animal» es su género. En
+                    - emphasis [ref=f1e962]: Categorías
+                    - text: ambos son
+                    - emphasis [ref=f1e963]: ousíai
+                    - text: segundas por indicar qué es la sustancia primera.
+                  - paragraph [ref=f1e964]:
+                    - strong [ref=f1e965]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e966]: Categorías
+                    - text: 2, 1a20–21; 5, 2a11–19. ·
+                    - link "abrir selección" [ref=f1e967] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e968] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e969]:
+                  - 'heading "085 Segunda posición: accidente particular" [level=3] [ref=f1e970]':
+                    - generic [ref=f1e971]: "085"
+                    - text: "Segunda posición: accidente particular"
+                  - paragraph [ref=f1e972]: Este blanco concreto está en este cuerpo y no se dice de otro sujeto. Es individual, pero depende ontológicamente de aquello en que está. Su particularidad no lo transforma en sustancia primera.
+                  - paragraph [ref=f1e973]:
+                    - strong [ref=f1e974]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e975]: Categorías
+                    - text: 2, 1a23–28. ·
+                    - link "abrir selección" [ref=f1e976] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e977] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e978]:
+                  - 'heading "086 Tercera posición: accidente universal" [level=3] [ref=f1e979]':
+                    - generic [ref=f1e980]: "086"
+                    - text: "Tercera posición: accidente universal"
+                  - paragraph [ref=f1e981]: El conocimiento está en el alma y se dice de la gramática como un tipo de conocimiento. Combina inherencia y predicabilidad. Así se ve por qué «universal» no significa automáticamente «sustancia».
+                  - paragraph [ref=f1e982]:
+                    - strong [ref=f1e983]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e984]: Categorías
+                    - text: 2, 1a29–b3. ·
+                    - link "abrir selección" [ref=f1e985] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e986] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e987]:
+                  - 'heading "087 Cuarta posición: sustancia primera" [level=3] [ref=f1e988]':
+                    - generic [ref=f1e989]: "087"
+                    - text: "Cuarta posición: sustancia primera"
+                  - paragraph [ref=f1e990]: Este hombre o este caballo ni se dice de otro sujeto ni está en otro sujeto; sirve de sujeto último para especies, géneros y accidentes. Es individuo numéricamente uno. Sin sustancias primeras las restantes determinaciones no podrían darse.
+                  - paragraph [ref=f1e991]:
+                    - strong [ref=f1e992]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e993]: Categorías
+                    - text: 2, 1b3–9; 5, 2a11–b6. ·
+                    - link "abrir selección" [ref=f1e994] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e995] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e996]:
+                  - heading "088 Las diez categorías" [level=3] [ref=f1e997]:
+                    - generic [ref=f1e998]: "088"
+                    - text: Las diez categorías
+                  - paragraph [ref=f1e999]: Entidad, cantidad, cualidad, relación, lugar, tiempo, posición, estado o posesión, acción y pasión son figuras de lo dicho sin combinar. Son modos básicos de significar y clasificar, no diez propiedades simultáneas de cada cosa ni diez accidentes.
+                  - paragraph [ref=f1e1000]:
+                    - strong [ref=f1e1001]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1002]: Categorías
+                    - text: 4, 1b25–2a10. ·
+                    - link "abrir selección" [ref=f1e1003] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1004] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1005]:
+                  - heading "089 Por qué la ousía es primera" [level=3] [ref=f1e1006]:
+                    - generic [ref=f1e1007]: "089"
+                    - text: Por qué la
+                    - emphasis [ref=f1e1008]: ousía
+                    - text: es primera
+                  - paragraph [ref=f1e1009]: Las demás determinaciones dependen de sustancias primeras como sujetos de predicación o inherencia; «blanco» requiere algo blanco. «Hombre», en cambio, identifica qué es el individuo y por eso es sustancia segunda, no accidente. La prioridad aquí se entiende desde la función de sujeto.
+                  - paragraph [ref=f1e1010]:
+                    - strong [ref=f1e1011]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1012]: Categorías
+                    - text: 5, 2a11–b6. ·
+                    - link "abrir selección" [ref=f1e1013] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1014] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1015]:
+                  - heading "090 Especie antes que género" [level=3] [ref=f1e1016]:
+                    - generic [ref=f1e1017]: "090"
+                    - text: Especie antes que género
+                  - paragraph [ref=f1e1018]: "«Hombre» informa con más precisión qué es Sócrates que «animal»: la especie está más próxima al individuo. Entre las sustancias segundas, por eso la especie es más sustancia que el género, aunque ambas se predican de muchas sustancias primeras."
+                  - paragraph [ref=f1e1019]:
+                    - strong [ref=f1e1020]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1021]: Categorías
+                    - text: 5, 2b7–22. ·
+                    - link "abrir selección" [ref=f1e1022] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1023] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1024]:
+                  - heading "091 «Esto» determinado y sin gradación" [level=3] [ref=f1e1025]:
+                    - generic [ref=f1e1026]: "091"
+                    - text: «Esto» determinado y sin gradación
+                  - paragraph [ref=f1e1027]:
+                    - text: La sustancia primera designa un
+                    - emphasis [ref=f1e1028]: tóde ti
+                    - text: ", un este determinado; un individuo no es «más hombre» o «menos hombre» que otro en cuanto a su sustancia. Grados como más blanco o menos blanco pertenecen a cualidades."
+                  - paragraph [ref=f1e1029]:
+                    - strong [ref=f1e1030]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1031]: Categorías
+                    - text: 5, 3b10–24. ·
+                    - link "abrir selección" [ref=f1e1032] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1033] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1034]:
+                  - 'heading "092 Contrarios: dos afirmaciones distintas" [level=3] [ref=f1e1035]':
+                    - generic [ref=f1e1036]: "092"
+                    - text: "Contrarios: dos afirmaciones distintas"
+                  - paragraph [ref=f1e1037]: "La sustancia no tiene un contrario sustancial, pero el mismo individuo puede admitir accidentes contrarios en momentos diferentes: estar sano y enfermo, caliente y frío. Esto no significa que sea simultáneamente contrarios bajo el mismo respecto."
+                  - paragraph [ref=f1e1038]:
+                    - strong [ref=f1e1039]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1040]: Categorías
+                    - text: 5, 3b24–4a21. ·
+                    - link "abrir selección" [ref=f1e1041] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1042] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1043]:
+                  - heading "093 Lo que el tratado todavía no dice" [level=3] [ref=f1e1044]:
+                    - generic [ref=f1e1045]: "093"
+                    - text: Lo que el tratado todavía no dice
+                  - paragraph [ref=f1e1046]:
+                    - emphasis [ref=f1e1047]: Categorías
+                    - text: no explica la sustancia primera con el par materia/forma ni llama a la forma inmanente sustancia primera. Su jerarquía de individuo, especie y género responde sobre todo a sujeto y predicación. La explicación causal de por qué el individuo es lo que es se profundiza en
+                    - emphasis [ref=f1e1048]: Metafísica
+                    - text: VII.
+                  - paragraph [ref=f1e1049]:
+                    - strong [ref=f1e1050]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1051]: Categorías
+                    - text: 5;
+                    - emphasis [ref=f1e1052]: Metafísica
+                    - text: VII 3, 16–17. ·
+                    - link "abrir selección" [ref=f1e1053] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1054] [cursor=pointer]:
+                      - /url: "#"
+            - generic [ref=f1e1055]:
+              - generic [ref=f1e1056]:
+                - paragraph [ref=f1e1057]: Bloque 11
+                - 'heading "11. Ousía en Metafísica VII: explicación paso a paso" [level=2] [ref=f1e1058]'
+                - paragraph [ref=f1e1059]:
+                  - link "Ficha de clase" [ref=f1e1060] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Selección primaria" [ref=f1e1061] [cursor=pointer]:
+                    - /url: "#"
+                  - text: ·
+                  - link "Lectura complementaria" [ref=f1e1062] [cursor=pointer]:
+                    - /url: "#"
+              - generic [ref=f1e1063]:
+                - article [ref=f1e1064]:
+                  - heading "094 De «¿qué es ser?» a «¿qué es ousía?»" [level=3] [ref=f1e1065]:
+                    - generic [ref=f1e1066]: "094"
+                    - text: De «¿qué es ser?» a «¿qué es ousía?»
+                  - paragraph [ref=f1e1067]:
+                    - text: La investigación del ser sigue siendo aporética, pero los múltiples sentidos de ser se ordenan focalmente a la entidad; por eso la pregunta antigua por lo que es se concentra en qué es la
+                    - emphasis [ref=f1e1068]: ousía
+                    - text: . Concentrar la investigación no borra los demás sentidos ni los identifica con la entidad.
+                  - paragraph [ref=f1e1069]:
+                    - strong [ref=f1e1070]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1071]: Metafísica
+                    - text: IV 2, 1003a33–b19; VII 1, 1028b2–7. ·
+                    - link "abrir selección" [ref=f1e1072] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1073] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1074]:
+                  - heading "095 Prioridad lógica" [level=3] [ref=f1e1075]:
+                    - generic [ref=f1e1076]: "095"
+                    - text: Prioridad lógica
+                  - paragraph [ref=f1e1077]:
+                    - text: La definición de cantidades, cualidades y otros predicados termina remitiendo a una entidad de la que son; la entidad puede definirse sin introducirlos como soporte previo. «Primero» significa aquí prioridad en el
+                    - emphasis [ref=f1e1078]: lógos
+                    - text: ", no que los accidentes carezcan de significado."
+                  - paragraph [ref=f1e1079]:
+                    - strong [ref=f1e1080]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1081]: Metafísica
+                    - text: VII 1, 1028a31–b2. ·
+                    - link "abrir selección" [ref=f1e1082] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1083] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1084]:
+                  - heading "096 Prioridad gnoseológica" [level=3] [ref=f1e1085]:
+                    - generic [ref=f1e1086]: "096"
+                    - text: Prioridad gnoseológica
+                  - paragraph [ref=f1e1087]:
+                    - text: Conocer
+                    - strong [ref=f1e1088]: qué es
+                    - text: una cosa da una comprensión más precisa que conocer sólo cómo es. El conocimiento causal de su entidad esclarece sus propiedades; ello recuerda la pregunta socrática, aunque Aristóteles no exige ignorar toda propiedad hasta poseer una definición final.
+                  - paragraph [ref=f1e1089]:
+                    - strong [ref=f1e1090]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1091]: Metafísica
+                    - text: VII 1, 1028a35–b2. ·
+                    - link "abrir selección" [ref=f1e1092] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1093] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1094]:
+                  - heading "097 Prioridad temporal u ontológica" [level=3] [ref=f1e1095]:
+                    - generic [ref=f1e1096]: "097"
+                    - text: Prioridad temporal u ontológica
+                  - paragraph [ref=f1e1097]: "La entidad puede subsistir separada en un sentido en que los demás predicados no: una blancura depende de algo blanco. El pasaje admite interpretación sobre el sentido temporal exacto, pero la asimetría de dependencia es la clave que destaca la ficha."
+                  - paragraph [ref=f1e1098]:
+                    - strong [ref=f1e1099]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1100]: Metafísica
+                    - text: VII 1, 1028a31–b2. ·
+                    - link "abrir selección" [ref=f1e1101] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1102] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1103]:
+                  - heading "098 Alcance del libro VII" [level=3] [ref=f1e1104]:
+                    - generic [ref=f1e1105]: "098"
+                    - text: Alcance del libro VII
+                  - paragraph [ref=f1e1106]: Aristóteles reconoce entidades sensibles corruptibles, sensibles incorruptibles y suprasensibles incorruptibles. El libro VII se concentra en las sensibles, especialmente seres naturales; el examen específico del primer motor pertenece al XII. No trasladar sin más rasgos de uno a otro tipo.
+                  - paragraph [ref=f1e1107]:
+                    - strong [ref=f1e1108]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1109]: Metafísica
+                    - text: VII 2, 1028b8–27; XII 1, 1069a30–b2. ·
+                    - link "abrir selección" [ref=f1e1110] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1111] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1112]:
+                  - heading "099 De las opiniones a cuatro candidatos" [level=3] [ref=f1e1113]:
+                    - generic [ref=f1e1114]: "099"
+                    - text: De las opiniones a cuatro candidatos
+                  - paragraph [ref=f1e1115]: "VII 2 releva propuestas de entidades sensibles, límites geométricos, números e Ideas. VII 3 formula esencia, universal, género y sujeto; al analizar el sujeto como materia, forma o compuesto, agrupar género con universal e identificar forma con esencia, quedan cuatro candidatos: materia, compuesto, forma y universal."
+                  - paragraph [ref=f1e1116]:
+                    - strong [ref=f1e1117]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1118]: Metafísica
+                    - text: VII 2, 1028b8–27; VII 3, 1028b33–1029a7. ·
+                    - link "abrir selección" [ref=f1e1119] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1120] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1121]:
+                  - 'heading "100 Sujeto o sustrato: criterio insuficiente" [level=3] [ref=f1e1122]':
+                    - generic [ref=f1e1123]: "100"
+                    - text: "Sujeto o sustrato: criterio insuficiente"
+                  - paragraph [ref=f1e1124]:
+                    - emphasis [ref=f1e1125]: Hypokeímenon
+                    - text: es aquello de lo que se predica lo demás y que subyace a los cambios. Si bastara ser sustrato último, la materia indeterminada sería la entidad por excelencia; Aristóteles exige además determinación y separación.
+                  - paragraph [ref=f1e1126]:
+                    - strong [ref=f1e1127]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1128]: Metafísica
+                    - text: VII 3, 1029a1–30. ·
+                    - link "abrir selección" [ref=f1e1129] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1130] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1131]:
+                  - heading "101 La materia y su indeterminación" [level=3] [ref=f1e1132]:
+                    - generic [ref=f1e1133]: "101"
+                    - text: La materia y su indeterminación
+                  - paragraph [ref=f1e1134]: La materia considerada por sí, apartada analíticamente de toda forma, no es un «esto», cantidad o cualidad definida. Como potencia de recibir forma, no explica sola la unidad y lo que la cosa es. El bronce de una estatua es materia próxima, ya determinada; no debe confundirse con materia absolutamente indeterminada.
+                  - paragraph [ref=f1e1135]:
+                    - strong [ref=f1e1136]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1137]: Metafísica
+                    - text: VII 3, 1029a20–30; ficha de
+                    - emphasis [ref=f1e1138]: Ousía en Metafísica
+                    - text: . ·
+                    - link "abrir selección" [ref=f1e1139] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1140] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1141]:
+                  - 'heading "102 Compuesto: entidad concreta" [level=3] [ref=f1e1142]':
+                    - generic [ref=f1e1143]: "102"
+                    - text: "Compuesto: entidad concreta"
+                  - paragraph [ref=f1e1144]:
+                    - text: "Este caballo, materia organizada por una forma, es determinado y posee independencia ontológica: por eso es más entidad que la materia. Aristóteles, sin embargo, busca el principio que hace que ese individuo sea un caballo; el compuesto es entidad"
+                    - strong [ref=f1e1145]: por su forma
+                    - text: .
+                  - paragraph [ref=f1e1146]:
+                    - strong [ref=f1e1147]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1148]: Metafísica
+                    - text: VII 3, 1029a27–33; VII 17, 1041b5–9. ·
+                    - link "abrir selección" [ref=f1e1149] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1150] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1151]:
+                  - heading "103 Sentidos de «separado»" [level=3] [ref=f1e1152]:
+                    - generic [ref=f1e1153]: "103"
+                    - text: Sentidos de «separado»
+                  - paragraph [ref=f1e1154]: El individuo es separado porque existe con relativa independencia de sus accidentes; la forma sensible no es una Idea platónica en otro mundo, sino principio inmanente pensable por abstracción. Llamar «separada» a la forma en este contexto no debe convertirla en entidad extramental desligada de sus individuos.
+                  - paragraph [ref=f1e1155]:
+                    - strong [ref=f1e1156]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1157]: Metafísica
+                    - text: VII 3, 1029a27–33; VII 16, 1040b26–1041a5; ficha de
+                    - emphasis [ref=f1e1158]: Ousía en Metafísica
+                    - text: . ·
+                    - link "abrir selección" [ref=f1e1159] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1160] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1161]:
+                  - heading "104 Más conocido para nosotros y por naturaleza" [level=3] [ref=f1e1162]:
+                    - generic [ref=f1e1163]: "104"
+                    - text: Más conocido para nosotros y por naturaleza
+                  - paragraph [ref=f1e1164]: Comenzamos por individuos sensibles, más accesibles a nosotros, para remontar a causas y principios, más cognoscibles por sí. Que el análisis parta del compuesto no significa que éste sea la explicación última de su propia unidad.
+                  - paragraph [ref=f1e1165]:
+                    - strong [ref=f1e1166]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1167]: Metafísica
+                    - text: VII 3, 1029b3–12; I 1–2. ·
+                    - link "abrir selección" [ref=f1e1168] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1169] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1170]:
+                  - 'heading "105 Esencia: tò ti ên eînai" [level=3] [ref=f1e1171]':
+                    - generic [ref=f1e1172]: "105"
+                    - text: "Esencia:"
+                    - emphasis [ref=f1e1173]: tò ti ên eînai
+                  - paragraph [ref=f1e1174]: "La expresión nombra «lo que era ser» una cosa: aquello que una definición expresa de ella en cuanto tal, sin añadir rasgos accidentales. En los seres naturales examinados, la forma es esencia porque determina qué es el individuo y qué funciones puede cumplir."
+                  - paragraph [ref=f1e1175]:
+                    - strong [ref=f1e1176]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1177]: Metafísica
+                    - text: VII 4–6 (explicados en ficha); VII 17, 1041b5–9. ·
+                    - link "abrir selección" [ref=f1e1178] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1179] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1180]:
+                  - heading "106 El universal no es entidad" [level=3] [ref=f1e1181]:
+                    - generic [ref=f1e1182]: "106"
+                    - text: El universal no es entidad
+                  - paragraph [ref=f1e1183]: Lo universal se predica de muchos; la entidad de cada individuo, en cambio, debe ser una y propia de ese individuo. Un género común no puede ser la unidad intrínseca que organiza numéricamente a varios seres a la vez, ni subsistir aparte como duplicado platónico.
+                  - paragraph [ref=f1e1184]:
+                    - strong [ref=f1e1185]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1186]: Metafísica
+                    - text: VII 16, 1040b16–1041a5. ·
+                    - link "abrir selección" [ref=f1e1187] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1188] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1189]:
+                  - heading "107 Forma inmanente, unidad y acto" [level=3] [ref=f1e1190]:
+                    - generic [ref=f1e1191]: "107"
+                    - text: Forma inmanente, unidad y acto
+                  - paragraph [ref=f1e1192]:
+                    - text: La forma organiza materiales en un todo con función propia y hace actual lo que la materia podía ser. La sílaba no es mera suma de letras, como un viviente no es mero montón de elementos. La analogía de la sílaba aclara la causa formal; no afirma que una sílaba sea una
+                    - emphasis [ref=f1e1193]: ousía
+                    - text: viva.
+                  - paragraph [ref=f1e1194]:
+                    - strong [ref=f1e1195]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1196]: Metafísica
+                    - text: VII 17, 1041b11–33. ·
+                    - link "abrir selección" [ref=f1e1197] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1198] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1199]:
+                  - heading "108 La forma como causa" [level=3] [ref=f1e1200]:
+                    - generic [ref=f1e1201]: "108"
+                    - text: La forma como causa
+                  - paragraph [ref=f1e1202]: Preguntar «¿por qué estos materiales son una casa?» pide aquello por lo que la materia constituye tal cosa. Para el individuo natural, la forma es causa de que sea lo que es; la explicación atiende a la organización y función internas, no a una Idea remota que sólo comparta nombre.
+                  - paragraph [ref=f1e1203]:
+                    - strong [ref=f1e1204]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1205]: Metafísica
+                    - text: VII 17, 1041b5–9, 1041b25–33. ·
+                    - link "abrir selección" [ref=f1e1206] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1207] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1208]:
+                  - heading "109 Cinco rasgos para repasar" [level=3] [ref=f1e1209]:
+                    - generic [ref=f1e1210]: "109"
+                    - text: Cinco rasgos para repasar
+                  - paragraph [ref=f1e1211]: Sustrato, separación, determinación, unidad intrínseca y acto orientan la evaluación de candidatos. La materia satisface sólo sustrato; el compuesto es un «esto» efectivo; la forma explica su unidad y actualidad; el universal no es causa individual suficiente. Los rasgos se articulan, no forman una lista mecánica independiente del argumento.
+                  - paragraph [ref=f1e1212]:
+                    - strong [ref=f1e1213]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1214]: Metafísica
+                    - text: VII 3, 16–17; ficha de
+                    - emphasis [ref=f1e1215]: Ousía en Metafísica
+                    - text: ", síntesis final. ·"
+                    - link "abrir selección" [ref=f1e1216] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1217] [cursor=pointer]:
+                      - /url: "#"
+                - article [ref=f1e1218]:
+                  - heading "110 Categorías frente a Metafísica" [level=3] [ref=f1e1219]:
+                    - generic [ref=f1e1220]: "110"
+                    - emphasis [ref=f1e1221]: Categorías
+                    - text: frente a
+                    - emphasis [ref=f1e1222]: Metafísica
+                  - paragraph [ref=f1e1223]:
+                    - text: En
+                    - emphasis [ref=f1e1224]: Categorías
+                    - text: es primera la entidad individual y especie/género son entidades segundas; en VII la forma inmanente es primaria como causa de que el compuesto sea lo que es, mientras que universal y género no son
+                    - emphasis [ref=f1e1225]: ousía
+                    - text: . La diferencia de pregunta y criterio explica la tensión sin fusionar las dos listas de propiedades.
+                  - paragraph [ref=f1e1226]:
+                    - strong [ref=f1e1227]: "Fuente primaria / locus:"
+                    - text: Aristóteles,
+                    - emphasis [ref=f1e1228]: Categorías
+                    - text: 5, 2a11–19;
+                    - emphasis [ref=f1e1229]: Metafísica
+                    - text: VII 3, 16–17. ·
+                    - link "abrir selección" [ref=f1e1230] [cursor=pointer]:
+                      - /url: "#"
+                    - text: ·
+                    - link "ver ficha" [ref=f1e1231] [cursor=pointer]:
+                      - /url: "#"
+            - generic [ref=f1e1232]: Elaborado a partir de las fichas de clase y de las selecciones primarias incluidas en las lecturas del segundo parcial. La indicación de pasajes permite cotejar cada afirmación con su texto.

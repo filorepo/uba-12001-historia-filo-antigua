@@ -22,6 +22,8 @@ El marcador impreso salta de 1/15 a 3/15; la hoja 2/15 no está en el PDF. No se
 
 La ficha también indica como lectura primaria los textos 15 y 27–30 de una selección de Aristóteles. Esa selección no estaba en el lote y no se encontró una copia en `bibliografia/`; se agregó el faltante a [TODO.md](../../TODO.md) sin inventar su contenido.
 
+Actualización del Lun 26/10/26: la selección apareció en la carpeta Aristóteles de Drive y fue [incorporada en PDF y MD](../../bibliografia/teorico/unidad_5/README.md#clase-del-22102026--ousía-en-metafísica--segundo-parcial). Se conservaron los textos 15 y 27–30 como alcance de esta ficha; [cotejo posterior](2026-10-26-drive-aristoteles-segundo-parcial.md).
+
 ## Referencias actualizadas
 
 Se actualizaron [`BIBLIOGRAFIA.md`](../../BIBLIOGRAFIA.md), [`bibliografia/README.md`](../../bibliografia/README.md), el índice de la Unidad 5, [`cursada/README.md`](../../cursada/README.md), las notas de clase del 19/10 y `.meta/content_tags.json`.

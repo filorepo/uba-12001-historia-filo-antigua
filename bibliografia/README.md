@@ -113,6 +113,14 @@ Fuente obligatoria del segundo parcial, prioridad ★★★, incorporada desde e
 - **Los significados del ser - Giovanni Reale**, extracto pp. 137–141 de *Guía de lectura de la «Metafísica» de Aristóteles* — [PDF](teorico/unidad_5/reale_guia_metafisica_significados_del_ser_pp_137_141.pdf) · [MD](teorico/unidad_5/reale_guia_metafisica_significados_del_ser_pp_137_141.md).
 - [Procedencia, alcance y control](teorico/unidad_5/README.md).
 
+## Teórico · Unidad 5 — Clases del 19 y 22/10/2026 — segundo parcial
+
+- **FICHA: 19/10/2026 - Ousía en Categorías** — [PDF](teorico/unidad_5/FICHA_de_clase_ousia_en_categorias_19_10_2026.pdf) · <a class="ocr-md" href="teorico/unidad_5/FICHA_de_clase_ousia_en_categorias_19_10_2026.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+- **FICHA: 22/10/2026 - Ousía en Metafísica** — [PDF](teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.pdf) · <a class="ocr-md" href="teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+- **Selección de textos de Aristóteles (2.º cuatrimestre 2026)** — [PDF](teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.pdf) · <a class="ocr-md" href="teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. Alcance indicado: textos 15, 17–21 y 27–30.
+- **Aristóteles. Una introducción, pp. 149–164 - Alejandro G. Vigo** — [PDF](teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.pdf) · <a class="ocr-md" href="teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+- [Procedencia, rangos y control](teorico/unidad_5/README.md).
+
 ## Teórico-práctico (`teorico-practico/`)
 
 Gorgias (03/09 y continuación del 07/09): las copias compartidas se guardan en `teorico/unidad_3/`:

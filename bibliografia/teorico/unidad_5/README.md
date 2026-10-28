@@ -13,6 +13,14 @@ La ficha cubre los sentidos de ser en *Metafísica* V 7, las categorías, la *ou
 
 - **FICHA: 19/10/2026 - Ousía en Categorías**, 15 páginas — [PDF](FICHA_de_clase_ousia_en_categorias_19_10_2026.pdf) · [MD](FICHA_de_clase_ousia_en_categorias_19_10_2026.md).
 - **Giovanni Reale, *Guía de lectura de la «Metafísica» de Aristóteles*, pp. 146–170**, lectura secundaria obligatoria según la ficha — [PDF](bibliografia_ousia_en_categorias.pdf) · [MD](bibliografia_ousia_en_categorias.md). El archivo recibido contiene 14 páginas PDF de un escaneo marcado 1/15, 3/15–15/15; falta el marcador 2/15 y la página final del escaneo contiene pp. 170–171. La etiqueta conserva el documento recibido completo; alcance confirmado por la ficha: pp. 146–170.
-- La ficha prescribe como lectura primaria los textos 15 y 27–30 de una selección de Aristóteles. No se encontró esa selección en el lote ni en el repo; está registrada en [TODO.md](../../../TODO.md).
+- La ficha prescribe como lectura primaria los textos 15 y 27–30 de la [selección de Aristóteles](seleccion_de_textos_aristotelicos_2_2026.pdf) · <a class="ocr-md" href="seleccion_de_textos_aristotelicos_2_2026.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
 - **Reale, pp. 137–141**, de la clase del 15/10 — [PDF](reale_guia_metafisica_significados_del_ser_pp_137_141.pdf) · [MD](reale_guia_metafisica_significados_del_ser_pp_137_141.md). SHA-256 idéntico al PDF remitido el 19/10; no se duplicó.
+
+## Clase del 22/10/2026 — ousía en *Metafísica* — segundo parcial
+
+- **FICHA: 22/10/2026 - Ousía en Metafísica**, 16 páginas PDF, de María Elena Díaz — [PDF](FICHA_de_clase_ousia_en_metafisica.pdf) · <a class="ocr-md" href="FICHA_de_clase_ousia_en_metafisica.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+- **Selección de textos de Aristóteles (2.º cuatrimestre 2026)**, 32 páginas PDF — [PDF](seleccion_de_textos_aristotelicos_2_2026.pdf) · <a class="ocr-md" href="seleccion_de_textos_aristotelicos_2_2026.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. La ficha del 22/10 prescribe los textos 17–21; junto con la del 19/10, el alcance confirmado del segundo parcial en esta copia es 15, 17–21 y 27–30. La etiqueta usa páginas OCR 13, 15–19 y 24–28; la página 24 incluye el final del texto 26 antes del comienzo del 27.
+- **Aristóteles. Una introducción, pp. 149–164 - Alejandro G. Vigo**, lectura secundaria obligatoria según la ficha — [PDF](bibliografia_sobre_ousia_en_metafisica_vigo.pdf) · <a class="ocr-md" href="bibliografia_sobre_ousia_en_metafisica_vigo.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. El PDF contiene portada y las 16 páginas impresas indicadas, sin extender la asignación al resto del libro.
+
+[Cotejo del lote de Drive, OCR y alcance](../../../administracion/auditorias/2026-10-26-drive-aristoteles-segundo-parcial.md).
 

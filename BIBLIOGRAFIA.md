@@ -523,7 +523,7 @@ La ficha también prescribe el texto 1 de la [selección de Platón](bibliografi
 <summary>U5 · Fuentes de lectura obligatoria</summary>
 
 - Aristóteles, selección de textos (teóricos y teórico-prácticos).
-  - (bibliografia) n/a (pendiente de publicación en campus)
+  - (copia de la cátedra; **segundo parcial**, textos 15, 17–21 y 27–30 según las fichas del 19 y 22/10) [PDF](bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
   - (externo) n/a
 - Aristóteles, selección de *Tópicos*, *Refutaciones sofísticas*, *Ética Nicomáquea* y *Metafísica* (prácticos).
   - (copia de Campus, com. 3; **segundo parcial**) [*Tópicos* I PDF](bibliografia/practica/primario/aristoteles_topicos_i.pdf) · [MD](bibliografia/practica/primario/aristoteles_topicos_i.md) · [*Metafísica* IV PDF](bibliografia/practica/primario/aristoteles_metafisica_iv.pdf) · [MD](bibliografia/practica/primario/aristoteles_metafisica_iv.md). El pack de la comisión no incluye aquí *Refutaciones sofísticas* ni *Ética Nicomáquea*.
@@ -562,6 +562,8 @@ La ficha también prescribe el texto 1 de la [selección de Platón](bibliografi
   - (externo) n/a
 - Vigo, Alejandro G., *Estudios Aristotélicos*, Pamplona, EUNSA, 2006, pp. 107-154.
   - (externo) n/a
+- Vigo, Alejandro G., *Aristóteles. Una introducción*, Santiago de Chile, IES, 2007, pp. 149–164 (lectura de la ficha del 22/10).
+  - (copia de la cátedra; **segundo parcial**) [PDF](bibliografia/teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
 
 </details>
 
@@ -739,9 +741,17 @@ Para el segundo parcial: [FICHA: 15/10/2026 - Sentidos de ser](bibliografia/teor
 - Ficha de clase: [FICHA: 19/10/2026 - Ousía en Categorías](bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_categorias_19_10_2026.pdf) · [MD](bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_categorias_19_10_2026.md).
 - Reale, Giovanni, *Guía de lectura de la «Metafísica» de Aristóteles*, pp. 146–170: [PDF](bibliografia/teorico/unidad_5/bibliografia_ousia_en_categorias.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/bibliografia_ousia_en_categorias.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. La ficha prescribe pp. 146–170; el escaneo recibido incluye también p. 171 en la misma página PDF que p. 170, y omite el marcador impreso 2/15.
 - Reale, *Guía de lectura de la «Metafísica» de Aristóteles*, pp. 137–141: [PDF](bibliografia/teorico/unidad_5/reale_guia_metafisica_significados_del_ser_pp_137_141.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/reale_guia_metafisica_significados_del_ser_pp_137_141.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. Esta copia ya estaba incorporada y es idéntica por SHA-256 a la enviada.
-- La ficha enumera como fuentes primarias obligatorias los textos 15 y 27–30 de una selección de Aristóteles; esa selección no vino en la carpeta ni se encontró en el repositorio. Queda pendiente obtener la copia, sin alterar el alcance.
+- La ficha enumera como fuentes primarias obligatorias los textos 15 y 27–30 de la [selección de Aristóteles](bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
 
 [PDFs, cotejo, paginación y límites](administracion/auditorias/2026-10-22-ousia-en-categorias.md).
+
+## Material obligatorio del 22/10/2026 — Ousía en Metafísica
+
+- Ficha de clase: [FICHA: 22/10/2026 - Ousía en Metafísica](bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+- Fuentes primarias: [Selección de textos de Aristóteles](bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>; textos 17–21 indicados por esta ficha. La del 19/10 agrega 15 y 27–30.
+- Bibliografía secundaria obligatoria: Vigo, *Aristóteles. Una introducción*, pp. 149–164 — [PDF](bibliografia/teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+
+[PDFs, OCR, alcance y control](administracion/auditorias/2026-10-26-drive-aristoteles-segundo-parcial.md).
 
 ## Ejercitación del segundo parcial · Comisión 3
 
