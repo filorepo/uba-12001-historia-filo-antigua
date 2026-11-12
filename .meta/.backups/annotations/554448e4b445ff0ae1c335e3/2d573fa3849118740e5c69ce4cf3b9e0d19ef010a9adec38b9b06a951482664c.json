@@ -1,0 +1,565 @@
+{
+  "version": 2,
+  "source": "bibliografia/teorico/unidad_4/FICHA_reminiscencia_2c_2026.md",
+  "annotations": [
+    {
+      "id": "d1f3b9fb-3c69-481e-8bed-e6c8576a9739",
+      "type": "highlight",
+      "quote": "En esta ficha de clase desarrollaremos la concepción del conocimiento como reminiscencia (anánmesis). ",
+      "prefix": "os.]\nEl conocimiento como reminiscencia\n",
+      "suffix": "Es una teoría fundamental que ofrece Pla",
+      "created": "2026-10-12T17:35:34.584Z",
+      "updated": "2026-10-12T17:35:34.584Z"
+    },
+    {
+      "id": "e27e1996-dc49-4d89-85f0-3bb75e827900",
+      "type": "highlight",
+      "quote": "Hay dos maneras básicas en que Platón explica el fenómeno del conocimiento en los diálogos de madurez: a través de la analogía con la visión o captación noética de la Idea, que se alcanza por medio del ascenso dialéctico (la visión de la Idea de Belleza en el ascenso erótico en Banquete y el ascenso al principio anhipotético e Idea del Bien en República VI y VII), y a través de la teoría del conocimiento como recuerdo o reminiscencia (anámnesis).",
+      "prefix": "go que en cierto modo traemos nosotros. ",
+      "suffix": " La primera aborda el conocimiento como ",
+      "created": "2026-10-12T17:36:49.887Z",
+      "updated": "2026-10-12T17:36:49.888Z"
+    },
+    {
+      "id": "ac7cf7b5-f886-4866-831a-8a9b243435a2",
+      "type": "comment",
+      "quote": "En cualquier caso, en ambos diálogos platónicos reminiscencia e inmortalidad del alma se presentan como inescindibles, pero en el orden en que se vinculan es opuesto.",
+      "prefix": " allí concluir que el alma es inmortal. ",
+      "suffix": "\nSin embargo, aunque en Platón las dos d",
+      "group_id": "1b73a777-c0a1-4be0-8e6f-3d9eee75e5a4",
+      "title": "Orden de ambos",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "1. **La reminiscencia** (o anámnesis): la idea de que conocer es recordar; el conocimiento no se adquiere por la experiencia, sino que ya está en el alma porque esta ha visto las Ideas en una existencia anterior, antes de encarnar.\n\n2. **La inmortalidad del alma**: la creencia de que el alma no muere, que existe antes y después del cuerpo.\n\nCuando dice que \"en ambos diálogos platónicos reminiscencia e inmortalidad del alma se presentan como inescindibles, pero en el orden en que se vinculan es opuesto\", se refiere a dos diálogos específicos de Platón:\n\n- En **Menón**: Sócrates parte de que el alma es inmortal para concluir que conocer es recordar. Es decir, primero se asume que el alma existe antes de la vida corporal, y por eso puede recordar esas Ideas.\n\n- En **Fedón**: el razonamiento es inverso; se parte de que conocer es recordar para concluir, a partir de eso, que el alma es inmortal. O sea que, desde el hecho de que el conocimiento requiere memoria de algo no empírico, se infiere que el alma debe existir antes y después de la vida corporal.\n\nEntonces ese \"orden\" es la dirección de la argumentación filosófica: en un diálogo se toma la inmortalidad del alma como punto de partida para explicar la reminiscencia, en el otro se toma la idea de reminiscencia para probar la inmortalidad del alma.\n\nEsto muestra que para Platón estas dos ideas están muy relacionadas y no se pueden separar, pero hay dos maneras de encarar cómo se conectan entre sí.",
+      "created": "2026-10-12T17:45:57.877Z",
+      "updated": "2026-10-12T17:45:57.877Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "958caabc-2a66-4257-b54c-4cc4ede5781a",
+      "type": "highlight",
+      "quote": "Más allá de las ventajas que sin duda tienen estas aproximaciones, no hay que perder de vista esta presencia de elementos míticos que atraviesan determinadas doctrinas filosóficas antiguas. Por ejemplo, también según el mito del libro X de República, el alma liberada del cuerpo tiene contacto con las Ideas; luego, el alma, cansada tras un largo peregrinaje antes de volver a encarnar, toma agua del río del olvido (el Leteo), se olvida de estas Ideas que ha visto y luego encarna en un cuerpo; entonces, lo que nosotros tenemos que hacer en nuestra vida corporal es, mediante ciertos procedimientos, recuperar aquellos conocimientos olvidados.",
+      "prefix": "n compatible con planteos más modernos. ",
+      "suffix": " Este es un aspecto más bien mítico de l",
+      "created": "2026-10-12T17:52:50.088Z",
+      "updated": "2026-10-12T17:52:50.088Z"
+    },
+    {
+      "id": "994a0c08-dd4b-48ef-85fa-621d21701938",
+      "type": "highlight",
+      "quote": "Ambos casos resultan imposibles: es absurdo buscar lo que se sabe, puesto que ya se lo sabe; pero tampoco es posible buscar lo que no se sabe, porque en tal caso ni siquiera sabríamos qué buscar; aunque estuviéramos frente a lo que buscamos, no lo reconoceríamos.",
+      "prefix": ") o a lo que no se sabe (por completo). ",
+      "suffix": "\nParadoja del conocimiento\nde lo que sé ",
+      "created": "2026-10-12T21:23:28.726Z",
+      "updated": "2026-10-12T21:23:28.726Z"
+    },
+    {
+      "id": "55b177b8-5b09-4667-983b-1e29b179b036",
+      "type": "highlight",
+      "quote": "De acuerdo con lo que ya vieron respecto de la pregunta socrática presentada en los diálogos de juventud de Platón, es posible establecer como primer obstáculo para este recuerdo el hecho de que, a diferencia de Sócrates que es consciente de su no saber, la mayoría de nosotros cree que sabe aquello que no sabe. En general, los seres humanos no somos conscientes de nuestra propia ignorancia.",
+      "prefix": ". Se necesita esfuerzo para alcanzarlo.\n",
+      "suffix": " Lo más difícil para superar nuestro est",
+      "created": "2026-10-12T21:26:34.201Z",
+      "updated": "2026-10-12T21:26:34.201Z"
+    },
+    {
+      "id": "d295c856-69e9-445a-b009-bbe69d9cf83d",
+      "type": "highlight",
+      "quote": "Sóc. –Los que lo dicen son aquellos sacerdotes y sacerdotisas que se han ocupado de ser capaces de justificar el objeto de su ministerio. Pero también lo dice Píndaro y muchos otros de los poetas divinamente inspirados. Y las cosas que dicen son éstas —y tú pon atención si te parece que dicen verdad—: afirman, en efecto, que el alma del hombre es inmortal, y que a veces termina de vivir —lo que llaman morir—, a veces vuelve a renacer, pero no perece jamás.",
+      "prefix": "o.\nMen. –¿Y qué es, y quiénes lo dicen?\n",
+      "suffix": "\nReparen en las referencias a la verdad ",
+      "created": "2026-10-12T21:27:49.860Z",
+      "updated": "2026-10-12T21:27:49.860Z"
+    },
+    {
+      "id": "c500ec4c-6a7d-4703-8de8-c824d33a9dbd",
+      "type": "highlight",
+      "quote": "Reparen en las referencias a la verdad (en conexión con el tema principal de este curso) que aparecen en este pasaje. A Sócrates le parece que estos sacerdotes y sacerdotisas, caracterizados como \"hombres y mujeres sabios en asuntos divinos\", dicen algo verdadero y le propone a Menón que evalúe si a él también le parece que dicen la verdad.",
+      "prefix": "vuelve a renacer, pero no perece jamás.\n",
+      "suffix": " La inmortalidad y la reencarnación del ",
+      "created": "2026-10-12T21:28:30.798Z",
+      "updated": "2026-10-12T21:28:30.798Z"
+    },
+    {
+      "id": "298bea0a-cb64-4977-b82f-97a2aa28f7d5",
+      "type": "highlight",
+      "quote": "En general, se pasa por alto el hecho de que aquí Sócrates no dice que lo que conocemos es lo contemplado en el más allá y lo recordado es lo que recuperamos solo en esta vida, sino que lo que recordamos es lo aprendido en las sucesivas vidas y muertes.",
+      "prefix": "onocer, olvidamos y pasamos a recordar. ",
+      "suffix": " En cierto modo se podría pensar que la ",
+      "created": "2026-10-12T21:30:52.568Z",
+      "updated": "2026-10-12T21:30:52.568Z"
+    },
+    {
+      "id": "30ec352e-97d5-427c-bc13-f5dfd989108d",
+      "type": "comment",
+      "quote": "La explicación ",
+      "prefix": "ilidad de que el conocimiento progrese. ",
+      "suffix": "en términos de anámnesis le permitirá re",
+      "group_id": "434d0f01-0efa-47ef-be62-8624382d6967",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "tesfas\nasadas\ndasda\nsdas\nd\nasdasd\nad\nasd\na\nda\nsda\nsd\nasd\na\nda\nd\nasd\nas\ndas\ndas\ndas\nd\nas\nd\nasd\nas\nd\nas\ndas\nd\na\ndtesfas\nasadas\ndasda\nsdas\nd\nasdasd\nad\nasd\na\nda\nsda\nsd\nasd\na\nda\nd\nasd\nas\ndas\ndas\ndas\nd\nas\nd\nasd\nas\nd\nas\ndas\nd\na\ndtesfas\nasadas\ndasda\nsdas\nd\nasdasd\nad\nasd\na\nda\nsda\nsd\nasd\na\nda\nd\nasd\nas\ndas\ndas\ndas\nd\nas\nd\nasd\nas\nd\nas\ndas\nd\na\ndtesfas\nasadas\ndasda\nsdas\nd\nasdasd\nad\nasd\na\nda\nsda\nsd\nasd\na\nda\nd\nasd\nas\ndas\ndas\ndas\nd\nas\nd\nasd\nas\nd\nas\ndas\nd\na\ndtesfas\nasadas\ndasda\nsdas\nd\nasdasd\nad\nasd\na\nda\nsda\nsd\nasd\na\nda\nd\nasd\nas\ndas\ndas\ndas\nd\nas\nd\nasd\nas\nd\nas\ndas\nd\na\ndtesfas\nasadas\ndasda\nsdas\nd\nasdasd\nad\nasd\na\nda\nsda\nsd\nasd\na\nda\nd\nasd\nas\ndas\ndas\ndas\nd\nas\nd\nasd\nas\nd\nas\ndas\nd\na\nd",
+      "created": "2026-10-12T21:31:53.665Z",
+      "updated": "2026-10-12T21:32:31.464Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "2a329802-762c-4d70-9685-2cb6f087db55",
+      "type": "highlight",
+      "quote": "Aquí aparece una nota que tiene suma importancia: la realidad está toda emparentada entre sí, de modo que al recordar una sola cosa es posible ir reconstruyendo el plexo que constituye lo real a través de la búsqueda; esta búsqueda estará guiada por un interrogatorio.",
+      "prefix": "a cosa, en suma, que una reminiscencia.\n",
+      "suffix": " De modo que a partir de la recuperación",
+      "created": "2026-10-12T21:33:43.252Z",
+      "updated": "2026-10-12T21:33:43.252Z"
+    },
+    {
+      "id": "b4747c4f-1f28-4ead-9165-8ee4b0dbfeae",
+      "type": "highlight",
+      "quote": "En relación con esto último, a continuación, sigue un pasaje muy lindo que, desde mi punto de vista, es clave para entender la filosofía platónica en general. Dice Sócrates:\nNo debemos, en consecuencia, dejarnos persuadir por ese argumento erístico. Nos volvería indolentes, y es propio de los débiles escuchar lo agradable; este otro, por el contrario, nos hace laboriosos e indagadores. Y porque confío en que es verdadero, quiero buscar contigo en qué consiste la virtud.\n",
+      "prefix": " valeroso para poder llevarlo adelante.\n",
+      "suffix": "Sócrates tienen confianza en la verdad d",
+      "created": "2026-10-12T21:34:36.620Z",
+      "updated": "2026-10-12T21:34:36.620Z"
+    },
+    {
+      "id": "bb8d93bb-fcde-4fde-9f76-908d89010cdc",
+      "type": "highlight",
+      "quote": "porque confío en que es verdadero, quiero buscar contigo en qué consiste la virtud.\nSócrates tienen confianza en la verdad de este argumento que afirma que conocer es recordar, pero básicamente esta confianza se explica en función de los beneficios prácticos: a diferencia del argumento erístico planteado por Menón que lleva a la imposibilidad de conocer, este otro argumento nos hace \"laboriosos e indagadores\"",
+      "prefix": "o, nos hace laboriosos e indagadores. Y ",
+      "suffix": ". Es decir, hay tesis que vale la pena s",
+      "created": "2026-10-12T21:35:06.777Z",
+      "updated": "2026-10-12T21:35:06.777Z"
+    },
+    {
+      "id": "7c68a8d3-fe1a-4655-ae0a-7ef877869e3e",
+      "type": "highlight",
+      "quote": "a veces no es posible alcanzar certezas en relación con temas que, aun siendo centrales en nuestra existencia, tienen un carácter que escapa a cualquier demostración definitiva. En tales casos, debemos atender a lo que se sigue de la admisión de una cierta tesis en términos ético-políticos. Creer en la inmortalidad del alma y en la capacidad de conocer nos hace mejores seres humanos que creer en la tesis opuesta.",
+      "prefix": " fundamentos últimos de su pensamiento: ",
+      "suffix": "\n7\n\n\n\nEsta misma idea está retomada en e",
+      "created": "2026-10-12T21:36:50.426Z",
+      "updated": "2026-10-12T21:36:50.426Z"
+    },
+    {
+      "id": "bdccc8d0-723a-40a0-91e2-66de11e83649",
+      "type": "highlight",
+      "quote": "La teoría de la reminiscencia parece tener algunos puntos o aspectos algo discutibles en los que no hay que insistir demasiado, pero sí hay que insistir en lo beneficioso de creer en la verdad de esta doctrina por las consecuencias beneficiosas que tiene para la conducta de los seres humanos.",
+      "prefix": "i puedo, tanto de palabra como de obra.\n",
+      "suffix": " Y este es el problema más grave del arg",
+      "created": "2026-10-12T21:41:26.072Z",
+      "updated": "2026-10-12T21:41:26.072Z"
+    },
+    {
+      "id": "21815cd2-dcfd-4a1e-8228-af329616096d",
+      "type": "highlight",
+      "quote": "Aquí queda claro que el interrogatorio es el \"motor\" o el \"disparador\" de este recuerdo. Estrictamente, no es del todo cierto que el esclavo \"recuerda\", sino que llega por sí mismo a opiniones verdaderas gracias a que ejercita su capacidad de razonar y de derivar conclusiones fundadas, quedando abierta la posibilidad de que estas opiniones verdaderas, con la práctica y el entrenamiento adecuado, pasen a ser conocimiento (epistéme).",
+      "prefix": " su totalidad es y no es un ser humano.\n",
+      "suffix": " Para esto hay que seguir trabajando, co",
+      "created": "2026-10-12T21:43:28.054Z",
+      "updated": "2026-10-12T21:43:28.054Z"
+    },
+    {
+      "id": "514aaeeb-cf6e-401a-8f40-a14f5d233d4d",
+      "type": "highlight",
+      "quote": "Aclaro que, en este diálogo, el Menón, parece posible un tránsito desde la opinión (dóxa) hacia el conocimiento (epistéme); en los diálogos de madurez esto será diferente, dado que opinión y conocimiento tendrán objetos distintos: la opinión será sobre lo sensible y el conocimiento, sobre lo inteligible.",
+      "prefix": "jando, continuar con el interrogatorio. ",
+      "suffix": "\n9\n\n\n\nAl cabo de este episodio, una vez ",
+      "created": "2026-10-12T21:44:03.885Z",
+      "updated": "2026-10-12T21:44:03.885Z"
+    },
+    {
+      "id": "e287fc8a-0757-4cd1-b636-d171bed081c9",
+      "type": "highlight",
+      "quote": "Sóc. — Por tanto, si siempre la verdad de las cosas está en nuestra alma, ella habrá de ser inmortal. De modo que es necesario que lo que ahora no conozcas —es decir, no recuerdes— te pongas valerosamente a buscarlo y a recordarlo.",
+      "prefix": "n conclusión. En 86b-c Sócrates afirma:\n",
+      "suffix": "\nMen. — Me parece que dices bien, Sócrat",
+      "created": "2026-10-12T21:44:29.292Z",
+      "updated": "2026-10-12T21:44:29.293Z"
+    },
+    {
+      "id": "b7a8f1e0-804c-495c-9fc5-b7c704fb5c10",
+      "type": "highlight",
+      "quote": "Vemos entonces que reminiscencia e inmortalidad del alma son inescindibles, se implican una a la otra, siendo en el Menón la inmortalidad del alma el presupuesto necesario para la anámnesis.",
+      "prefix": "i puedo, tanto de palabra como de obra.\n",
+      "suffix": " El pasaje exhibe también que la adquisi",
+      "created": "2026-10-12T21:44:51.491Z",
+      "updated": "2026-10-12T21:44:51.491Z"
+    },
+    {
+      "id": "527efdd3-ef3d-4fa1-83d2-e891c61219df",
+      "type": "highlight",
+      "quote": "Los contextos son diferentes. La reminiscencia es tratada en Menón en un contexto en que primariamente se aborda el problema del conocimiento; en el Fedón, en cambio, el tema del diálogo es la inmortalidad del alma.",
+      "prefix": "l planteo que encontramos en Menón:\n1º) ",
+      "suffix": " Platón ofrece allí distintos argumentos",
+      "created": "2026-10-12T21:45:37.581Z",
+      "updated": "2026-10-12T21:45:37.581Z"
+    },
+    {
+      "id": "6ced7f11-db80-4a76-86e6-7f0741bd6862",
+      "type": "highlight",
+      "quote": "En Menón no hay referencia a las Formas o Ideas, mientras que en Fedón Platón introduce su teoría y, específicamente en el argumento de la reminiscencia, las Ideas juegan un papel crucial.",
+      "prefix": "ece la creencia en la inmortalidad.\n2º) ",
+      "suffix": " En Menón la perspectiva dominante es la",
+      "created": "2026-10-12T21:45:59.997Z",
+      "updated": "2026-10-12T21:45:59.997Z"
+    },
+    {
+      "id": "007d1270-6ae5-427c-8f33-72717561b049",
+      "type": "highlight",
+      "quote": "El proceso de recuerdo exige un motor o estímulo que lo ponga en marcha. En Menón la ocasión del recuerdo es sobre todo el interrogatorio socrático, aunque el episodio con el esclavo muestra que la utilización de diagramas sensibles juega también un papel importante. En Fedón, en cambio, es el uso de los sentidos justamente el que oficia de motor del proceso de recuerdo. La visión de leños iguales, dirá Platón, bajo ciertas condiciones, dispara el recuerdo de lo igual en sí.",
+      "prefix": "los objetos de conocimiento. \n10\n\n\n\n3º) ",
+      "suffix": "\n4º) En Menón Sócrates interroga a un jo",
+      "created": "2026-10-12T21:46:16.996Z",
+      "updated": "2026-10-12T21:46:16.996Z"
+    },
+    {
+      "id": "e07b1f14-0a36-4cc4-bb1c-c7b762e93000",
+      "type": "highlight",
+      "quote": "(i) Recordar supone un saber anterior: sólo recuerdo algo que previamente tuve que conocer.\n(ii) El recuerdo se presenta en ocasión de algo. Veamos el importante pasaje de 73d-74a:",
+      "prefix": " o reminiscencia de las Formas o Ideas:\n",
+      "suffix": "\nSóc.: -¿Acaso reconocemos también esto,",
+      "created": "2026-10-12T21:52:00.303Z",
+      "updated": "2026-10-12T21:52:00.303Z"
+    },
+    {
+      "id": "82025bf0-26eb-48ff-9c13-ce424376ac37",
+      "type": "highlight",
+      "quote": "(iii) En este caso del recuerdo que se produce a partir de cosas semejantes, quien recuerda se percata de la deficiencia de aquello que se presenta a sus sentidos y lo evocado. Por eso, en 74a se afirma:",
+      "prefix": "al relación es justamente la imitación.\n",
+      "suffix": "\n12\n\n\n\n-Así que, cuando uno recuerda alg",
+      "created": "2026-10-12T21:52:08.478Z",
+      "updated": "2026-10-12T21:52:08.478Z"
+    },
+    {
+      "id": "e54f79e2-1187-4339-b42b-0da57476b3fa",
+      "type": "highlight",
+      "quote": " lo sensible se asemeja, imita, participa de lo inteligible, pero no a la inversa.",
+      "prefix": "l, donde la semejanza no será simétrica:",
+      "suffix": " Sócrates se va a servir de los puntos (",
+      "created": "2026-10-12T21:57:51.326Z",
+      "updated": "2026-10-12T21:57:51.326Z"
+    },
+    {
+      "id": "b3d026fd-60c3-43d0-9ae9-1cfd8a7cd88d",
+      "type": "highlight",
+      "quote": "La existencia de lo igual en sí –diferente de las cosas iguales– y el reconocimiento de saber qué es lo igual son admisiones que Simmias hace sin vacilar.",
+      "prefix": "que es?\n-Desde luego que sí -repuso él.\n",
+      "suffix": " Este es un gran presupuesto en este diá",
+      "created": "2026-10-12T21:58:44.174Z",
+      "updated": "2026-10-12T21:58:44.174Z"
+    },
+    {
+      "id": "81e80dca-5695-4c36-95e7-fe40832f0ea4",
+      "type": "highlight",
+      "quote": "Hay aquí además dos afirmaciones importantes acerca de las cosas iguales sensibles. Por un lado, se rechaza que podamos saber qué es lo igual a partir de ellas. En virtud de la imperfección y de la naturaleza cambiante que las caracteriza, los leños son tanto iguales como desiguales, de modo que sería imposible saber qué es lo igual partiendo de la percepción de cosas en las que se da una co-presencia de opuestos. Las cosas iguales son, por supuesto, iguales (en tanto participan de lo igual en sí) pero también son desiguales (en tanto no son perfectamente iguales y están sujetas a procesos de cambio, diferencias de pareceres, etc.), de modo que nuestra noción de igualdad no pudo haberse forjado empíricamente a partir de ellas; es algo que conocemos a priori e independientemente de la experiencia. Debe, por lo tanto, remitir a una entidad perfectamente igual: lo igual en sí y por sí, la Idea de lo igual, que \"subsiste al margen de todas las cosas iguales\" (74b). Este punto es fundamental: no podemos haber obtenido el conocimiento de ciertos conceptos a partir de la multiplicidad sensible, porque en ella no se muestra cabalmente la propiedad en cuestión; todo lo sensible está atravesado por opuestos. Pero, por otro lado, la visión de cosas iguales parece ser decisiva para el reconocimiento de esa diferencia ontológica entre las cosas iguales y lo igual en sí. Sócrates expresa esto como pregunta, y Simmias, otra vez, asiente sin dudar.",
+      "prefix": " esa percepción sensible con las Ideas. ",
+      "suffix": "\nLos supuestos sobre los que reposa el a",
+      "created": "2026-10-12T22:02:10.460Z",
+      "updated": "2026-10-12T22:02:10.460Z"
+    },
+    {
+      "id": "9cd8a99c-b686-4f75-a216-fcb4101fc6e3",
+      "type": "highlight",
+      "quote": "(i) Se asume como punto de partida que existe lo igual, no un objeto sensible igual, sino \"lo igual en sí mismo\". El interlocutor de Sócrates, Simmias, pertenece al círculo de sus seguidores y admite enfáticamente la existencia de lo igual y su diferencia ontológica respecto de las cosas iguales, algo que el común de la gente, alguien ajeno a la filosofía, posiblemente no admitiría.",
+      "prefix": "estos puntos que acabamos de mencionar.\n",
+      "suffix": " No es un dato menor el uso de la primer",
+      "created": "2026-10-12T22:03:38.483Z",
+      "updated": "2026-10-12T22:03:38.483Z"
+    },
+    {
+      "id": "04287713-589a-4395-86d8-184b1eb71016",
+      "type": "highlight",
+      "quote": "(ii) Simmias admite, además, saber qué es lo igual. Esta afirmación es, en principio, ambigua: ¿está sugiriendo que tiene verdadero conocimiento de lo igual, o un saber de menor rango?",
+      "prefix": "na la posición del propio Platón.\n14\n\n\n\n",
+      "suffix": " Dado que más adelante, en 76b, atribuye",
+      "created": "2026-10-12T22:04:29.440Z",
+      "updated": "2026-10-12T22:04:29.440Z"
+    },
+    {
+      "id": "6d823931-246e-4d4c-ac9e-c79a3c68d3ac",
+      "type": "highlight",
+      "quote": "-Por tanto, ¿reconocemos que, cuando uno al ver algo piensa: lo que ahora yo veo pretende ser como tal otra cosa entre las cosas que son, pero carece de algo y no consigue ser tal como aquél, sino que resulta inferior, necesariamente el que piensa esto tuvo que haber tenido oportunidad de ver antes aquello a lo cual dice que esto se asemeja, y que le resulta inferior?",
+      "prefix": "l en sí. Sigamos leyendo Fedón 74d-75a:\n",
+      "suffix": "\n-Necesariamente.\n-¿Qué, pues? ¿Hemos ex",
+      "created": "2026-10-12T22:05:39.396Z",
+      "updated": "2026-10-12T22:05:39.396Z"
+    },
+    {
+      "id": "1f638ef4-0682-4c9b-8c88-f612b38e348a",
+      "type": "highlight",
+      "quote": "(iii) A las dos admisiones anteriores se añade aquí una tercera, clave: al ver cosas iguales, nos percatamos de la deficiencia de ellas respecto de igual. Se usa la primera persona del plural y el sentido, otra vez, es 'nosotros, los filósofos', más que una referencia al género humano en su conjunto. ¿Por qué? Porque el reconocimiento de que las cosas sensibles son copias imperfectas de la Idea no es algo comúnmente aceptado sino privativo del filósofo, del amante del saber; no todo hombre (más bien casi ninguno, expresa a menudo Platón) en ocasión de percibir, reconoce la deficiencia de las igualdades sensibles respecto de lo igual en sí.",
+      "prefix": " que lo son insuficientemente.\n-Así es.\n",
+      "suffix": " Para aclarar este punto, fundamental pa",
+      "created": "2026-10-12T22:06:50.281Z",
+      "updated": "2026-10-12T22:06:50.281Z"
+    },
+    {
+      "id": "24ddf8d2-8f28-4c4c-b326-63bbd94359a7",
+      "type": "highlight",
+      "quote": "Sin embargo, es importante subrayar que Platón reconoce que los sentidos y la percepción sensorial representa la ocasión para el recuerdo. Si bien a menudo son abordados en su obra como fuente de engaño para la mayoría de los hombres, son un estímulo imprescindible para la especulación filosófica. Los sentidos no son en sí mismos engañosos, sino que admiten \n15\n\n\n\nun uso legítimo: bajo ciertas condiciones, allí cuando quien percibe ama el saber, los sentidos ponen en marcha el \"recuerdo\" de estas entidades inteligibles que son las Ideas",
+      "prefix": "l percibir algo percibe su deficiencia. ",
+      "suffix": ". Si aceptamos el sentido restringido de",
+      "created": "2026-10-12T22:08:27.312Z",
+      "updated": "2026-10-12T22:08:27.312Z"
+    },
+    {
+      "id": "3e5f7061-60ac-4c49-8cd7-c3047d8c2b40",
+      "type": "highlight",
+      "quote": "as.",
+      "prefix": "s entidades inteligibles que son las Ide",
+      "suffix": " Si aceptamos el sentido restringido de ",
+      "created": "2026-10-12T22:08:30.404Z",
+      "updated": "2026-10-12T22:08:30.404Z"
+    },
+    {
+      "id": "0ca43054-9173-4120-b95e-29e0d8a0f439",
+      "type": "comment",
+      "quote": "La cuestión es cómo puede reconocerse un alcance amplio, universal, a la reminiscencia descripta en Fedón, si aceptamos que solo algunos, ante la visión de cosas iguales, recuerdan lo igual. Uno podría pensar que lo propio del filósofo no es recordar en la medida en que en cierto modo todos recuerdan al poder reconocer los leños iguales en tanto que iguales y llamarlos así. Pero no todos son conscientes de este proceso ni de la diferencia ontológica entre lo igual en sí y las cosas iguales, y menos aún sienten esa suerte de añoranza de la Idea que caracteriza la percepción del filósofo; lo que sí podría adjudicársele a la mayoría es un conocimiento pre-reflexivo de lo igual en sí que les permite reconocer que los leños son iguales, si bien quedan atados al conocimiento de la multiplicidad sensible sin preguntarse ni percartarse de su fundamento inteligible, en este caso la Forma de lo igual en sí. ",
+      "prefix": "prender, son prueba suficiente de ello. ",
+      "suffix": "Ahora bien, se podría, además, considera",
+      "group_id": "2e3a746c-5295-4cbe-b69b-9424a0131722",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "### Texto simplificado\n\nLa pregunta es cómo puede decirse que la reminiscencia (término técnico: recuerdo que, según Platón en el Fedón, remite a conocimientos previos de las Formas o Ideas) descrita en el Fedón tiene un alcance amplio y universal, si aceptamos que solo algunas personas, al ver cosas iguales, recuerdan lo igual.\n\nSe podría pensar que lo característico del filósofo no es tanto “recordar”, porque en cierto modo todos recuerdan: todos pueden reconocer que dos leños son iguales y llamarles “iguales”.  \n\nSin embargo, no todos son conscientes de ese proceso ni de la diferencia ontológica (término técnico: relacionada con la naturaleza o el ser de algo) entre “lo igual en sí” y las cosas iguales que percibimos. Menos aún todos sienten esa especie de añoranza de la Idea (término técnico: la Idea o Forma es el modelo inteligible, no sensible, de las cosas) que, según el texto, caracteriza la percepción del filósofo.\n\nLo que puede atribuirse a la mayoría es un conocimiento pre-reflexivo (término técnico: un conocimiento inmediato y no examinado) de “lo igual en sí” que les permite reconocer que los leños son iguales. Pero esas personas permanecen atadas al conocimiento de la multiplicidad sensible (término técnico: el conjunto variado de objetos percibidos por los sentidos) y no se preguntan ni advierten el fundamento inteligible de esa igualdad, que aquí es la Forma de “lo igual en sí”.",
+      "created": "2026-10-12T22:11:34.334Z",
+      "updated": "2026-10-12T22:11:34.334Z",
+      "provenance": {
+        "kind": "ai",
+        "action_id": "simplificar",
+        "prompt_version": 1,
+        "source_hash": "dcbc77bdfa5a521e4ccae9a96c549dc55c713bb05facfa0501c361df1c65ed77",
+        "config_hash": "169889cdec3017a42ed58557cb5855047664e5f662a8e704ba0aeea31b946b57"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "a80793f1-398b-4167-a727-027164e40156",
+      "type": "highlight",
+      "quote": "Esta conciencia con respecto al proceso y con relación a la aspiración de las cosas iguales a ser como lo igual en sí no se da siempre, ni siquiera frecuentemente, sino que es fruto del entrenamiento filosófico y es justamente esto lo que distingue al amante del saber del resto de los individuos, quienes verán cosas iguales y las percibirán en tanto tales por haber contemplado en algún momento la igualdad en sí, pero no serán capaces de hacer mayores reflexiones ni tendrán conciencia de este proceso del recuerdo ni de los objetos que operan en él.",
+      "prefix": "ero que lo son insuficientemente.\n16\n\n\n\n",
+      "suffix": " Sócrates no se está refiriendo a la pri",
+      "created": "2026-10-12T22:15:38.276Z",
+      "updated": "2026-10-12T22:15:38.276Z"
+    },
+    {
+      "id": "d02af415-5998-4ad3-8694-01628af7f6cf",
+      "type": "highlight",
+      "quote": "¿Cuándo adquirimos el conocimiento de lo igual en sí? La respuesta está en 75b-c:\n-Por consiguiente, antes de que empezáramos a ver, oír, y percibir todo lo demás, es necesario que hayamos obtenido captándolo en algún lugar el conocimiento acerca de qué es lo igual en sí mismo, si es que a él hemos de poder referir las igualdades aprehendidas por nuestros sentidos, y que todas ellas se esfuerzan por ser tales como aquello, pero le resultan inferiores.\n-Es necesario de acuerdo con lo que está dicho, Sócrates.\n-¿Acaso desde que nacimos veíamos, oíamos, y teníamos los demás sentidos?\n-Desde luego que sí.\n-¿Es preciso, entonces, decimos, que hayamos obtenido el conocimiento de lo igual antes de eso?\n-Sí.\n-Por lo tanto, es necesario, según parece, que hayamos obtenido tal conocimiento antes de nacer.\n-Eso parece.",
+      "prefix": " mantenga vivo en él el deseo de saber.\n",
+      "suffix": "\nEl proceso de recuerdo que llevan a cab",
+      "created": "2026-10-12T22:17:32.549Z",
+      "updated": "2026-10-12T22:17:32.549Z"
+    },
+    {
+      "id": "a36b6f23-1af3-4afd-ab5d-9960158a1242",
+      "type": "highlight",
+      "quote": "Eso parece.\nEl proceso de recuerdo que llevan a cabo algunos permite concluir que todos hemos adquirido un conocimiento anterior al uso de los sentidos, antes de nacer. Y caben dos posibilidades: nacemos con este saber y lo conservamos a lo largo de toda nuestra vida, en cuyo caso será un saber actual, o bien lo perdemos (lo olvidamos) y es preciso recuperarlo (recordarlo). El hecho de que sólo unos pocos posean conocimiento y puedan dar razón de las realidades en sí, confirma que se trata de lo segundo. Y si existen las Ideas, previas a todo aquello que se ofrece al testimonio de los sentidos, también existe el alma antes de su unión con el cuerpo. De esta manera, la reminiscencia sirve para probar la inmortalidad del alma; o, al menos, su preexistencia antes de encarnar, si bien no su continuidad después de la muerte.",
+      "prefix": "enido tal conocimiento antes de nacer.\n-",
+      "suffix": "\n17\n\n\n\nSi bien el mensaje del argumento ",
+      "created": "2026-10-12T22:19:11.718Z",
+      "updated": "2026-10-12T22:19:11.718Z"
+    },
+    {
+      "id": "df634e23-87b0-4e1f-9719-54ea1c6c944a",
+      "type": "highlight",
+      "quote": " Fíjense que el disparador del proceso es diferente en Menón y Fedón. En Menón, a través del interrogatorio al esclavo, se prueba que conocer no es otra cosa que recordar, indagar a través del interrogatorio para recuperar el conocimiento que en forma latente está en todos nosotros. En Fedón, en cambio, el diálogo no intenta exhibir esto, que en cierto modo se repone al principio, sino que hace hincapié en la percepción como punto de partida y en la conciencia por parte del filósofo de la deficiencia de lo percibido en relación con la Idea y en la aspiración de lo sensible a ser como la Idea pero sin lograrlo nunca. Sin embargo, de acuerdo a la interpretación propuesta, a partir de la reminiscencia que lleva a cabo el filósofo, Platón avanza hacia una tesis de alcance general, que deja abierta la posibilidad de que todos recuerden. En este sentido puede decirse que la concepción acerca del conocimiento en Menón y Fedón es similar: en ambos casos todo conocimiento será presentado como recuerdo.",
+      "prefix": "l proceso que reactiva ese conocimiento.",
+      "suffix": "\nSobre el final del pasaje se aplica tod",
+      "created": "2026-10-12T22:20:52.117Z",
+      "updated": "2026-10-12T22:20:52.117Z"
+    },
+    {
+      "id": "e9ad44ad-c5c8-4856-92d6-db50edfd83ec",
+      "type": "highlight",
+      "quote": "Sobre el final del pasaje se aplica todo lo dicho respecto de lo igual a otras Ideas: es importante reparar en los ejemplos de Ideas que aparecen, dado que este será un problema (¿de qué cosas hay Ideas?) que verán al abordar el diálogo Parménides. Se mencionan propiedades matemáticas, como lo igual, lo mayor y lo menor, y propiedades éticas y estéticas, como lo bello, lo bueno, lo justo y lo sagrado. Estos son los ejemplos típicos que aparecen en los diálogos de madurez de Platón. En todos estos casos, es la Idea la causa de que las cosas sensibles tengan estas propiedades o características (igual, mayor, menor, justo, bello, bueno) y puedan ser percibidas y descriptas gracias a ellas.",
+      "prefix": "cimiento será presentado como recuerdo.\n",
+      "suffix": " La Forma o Idea es el modelo perfecto d",
+      "created": "2026-10-12T22:21:18.609Z",
+      "updated": "2026-10-12T22:21:18.609Z"
+    },
+    {
+      "id": "52242aec-8109-42c6-acdf-bdd5432dff6d",
+      "type": "highlight",
+      "quote": "El Fedro es ya un diálogo de transición hacia la producción en la vejez de Platón; por este motivo aparecen tanto motivos típicos de la madurez (tales como el tema de éros, la inmortalidad del alma y la reencarnación, la reminiscencia) como anticipos de los tratamientos propios de los diálogos tardíos (principalmente, una reformulación del método dialéctico explicitada en la segunda parte de este diálogo).",
+      "prefix": "\n\nLa reminiscencia en el mito del Fedro\n",
+      "suffix": " En el caso de la reminiscencia, si bien",
+      "created": "2026-10-12T22:22:26.891Z",
+      "updated": "2026-10-12T22:22:26.891Z"
+    },
+    {
+      "id": "e128c50b-d987-41dc-8001-834447e158b6",
+      "type": "highlight",
+      "quote": "Al lugar supraceleste no ha habido hasta ahora poeta alguno de los de aquí que lo celebre como merece ni nunca lo habrá. Pero es así, ya que, ciertamente, uno debe atreverse a decir la verdad, sobre todo al referirse a la verdad.",
+      "prefix": "enamente los dioses. Leemos allí:\n19\n\n\n\n",
+      "suffix": " De hecho, esta región la ocupa la reali",
+      "created": "2026-10-12T22:27:01.148Z",
+      "updated": "2026-10-12T22:27:01.148Z"
+    },
+    {
+      "id": "1cc799d5-8aff-4da6-a156-4f659361784d",
+      "type": "highlight",
+      "quote": "Ahora bien, este saber o ciencia absoluta de lo que realmente es, ese conocimiento completo, inmediato y verdadero en el sentido más pleno de la palabra –ya que conoce lo más verdadero y lo que más es, el entramado de las Ideas en su totalidad– es solo accesible a los dioses, que para Platón son ante todo el paradigma del conocimiento al que el alma humana, especialmente la del filósofo, trata de aproximarse.",
+      "prefix": "gado al devenir cambiante (la génesis). ",
+      "suffix": " Por eso en el relato mítico de este seg",
+      "created": "2026-10-12T22:33:50.281Z",
+      "updated": "2026-10-12T22:33:50.281Z"
+    },
+    {
+      "id": "b5e2310a-59a1-4035-b07f-de1420e0fe17",
+      "type": "highlight",
+      "quote": "n todos, sino que es algo bastante restringido: solo aquellas almas que tienen \"suficiente memoria (mnéme)\" logran recordar (anamimnésko) estos seres verdaderos al contemplar algo semejante, aunque deficiente.",
+      "prefix": "erdo no es algo sencillo ni se produce e",
+      "suffix": " Por otra parte, algunas Formas son más ",
+      "created": "2026-10-12T22:36:53.141Z",
+      "updated": "2026-10-12T22:36:53.141Z"
+    },
+    {
+      "id": "dd2fdff9-f216-4062-9a61-571d5c4e7699",
+      "type": "highlight",
+      "quote": "Entonces éramos instruidos en aquel de los misterios que es justo llamar el más dichoso, el cual celebrábamos siendo íntegramente nosotros mismos y sin padecer los males que nos aguardaban posteriormente. Todo ello por estar iniciados en revelaciones íntegras, absolutas, inconmovibles y felices, alcanzar la iniciación final en la pura luminosidad, ser puros y no estar sepultados en esto que ahora llevamos alrededor y llamamos \"cuerpo\", encadenados a él al modo de una ostra.",
+      "prefix": "s una visión y un espectáculo dichosos. ",
+      "suffix": "\n21\n\n\n\nSean entonces estas cosas gratas ",
+      "created": "2026-10-12T22:38:12.042Z",
+      "updated": "2026-10-12T22:38:12.042Z"
+    },
+    {
+      "id": "067fff1a-7cc9-4fcf-b8c2-28976a98ab9d",
+      "type": "highlight",
+      "quote": "En efecto, la visión es para nosotros la más vívida de las sensaciones que nos llegan a través del cuerpo. Pero la sabiduría no se puede mirar, pues, si se ofreciera alguna imagen clara de sí misma y llegara a la vista, causaría terribles amores, y del mismo modo con las restantes cosas que provocan amor.",
+      "prefix": "a más palmaria de nuestras sensaciones. ",
+      "suffix": " Pero no: únicamente la belleza ha tenid",
+      "created": "2026-10-12T22:38:49.148Z",
+      "updated": "2026-10-12T22:38:49.148Z"
+    },
+    {
+      "id": "b1ce1377-a921-458a-9545-07eca14b145f",
+      "type": "highlight",
+      "quote": "Recordar no consiste en recuperar pasivamente la visión del plano eidético previo a la encarnación, sino en remontarse activamente desde las copias sensibles hasta las realidades inteligibles que estas imitan. En este sentido, resulta significativo el vocabulario de la imagen y de la imitación, mediante el cual Platón contrapone ambos ámbitos.",
+      "prefix": "e las Formas, pero parcial y esforzada. ",
+      "suffix": "\nPero hay algo más. No todas las Formas ",
+      "created": "2026-10-12T22:39:50.147Z",
+      "updated": "2026-10-12T22:39:50.147Z"
+    },
+    {
+      "id": "8040228d-5207-4797-82a5-39a55c07da20",
+      "type": "highlight",
+      "quote": "Mientras que el alma corrompida queda detenida en el placer corporal, solo el amante-filósofo reconoce en el amado la manifestación de una realidad que lo trasciende. Su conmoción ante el cuerpo bello reactiva el recuerdo de la belleza pura y da lugar a una forma privilegiada de reminiscencia.",
+      "prefix": " diálogo a continuación de este pasaje. ",
+      "suffix": " La experiencia erótica del enamoramient",
+      "created": "2026-10-12T22:41:30.544Z",
+      "updated": "2026-10-12T22:41:30.544Z"
+    },
+    {
+      "id": "4e665489-3eb5-4cdd-985f-9db71c8f5048",
+      "type": "highlight",
+      "quote": "El deseo suscitado por el amado proporciona un impulso adicional para la ardua reconstrucción reflexiva de la cartografía eidética: el ascenso desde las imágenes sensibles no solo hacia la belleza en sí, sino también hacia el entramado inteligible del que forman parte la justicia, la sensatez y las demás Ideas.",
+      "prefix": " rememoración en un sentido más amplio. ",
+      "suffix": " Sobre el final de este pasaje que hemos",
+      "created": "2026-10-12T22:42:03.478Z",
+      "updated": "2026-10-12T22:42:03.478Z"
+    },
+    {
+      "id": "fe748c67-73b0-4a4f-8fda-ea5dfbd9d68d",
+      "type": "highlight",
+      "quote": "el cuerpo (sôma) es como una tumba (sêma) que aprisiona las almas; por lo tanto, es cuando el alma está libre de esa prisión que puede contemplar las Ideas.",
+      "prefix": "l Fedón y en otros diálogos de madurez: ",
+      "suffix": "\n22\n\n\n\nAhora bien, esta reminiscencia de",
+      "created": "2026-10-12T22:42:15.328Z",
+      "updated": "2026-10-12T22:42:15.328Z"
+    },
+    {
+      "id": "d8b0ccb3-94e5-4485-bf1b-244832e8f9ee",
+      "type": "highlight",
+      "quote": "Como vemos, la anámnesis no consiste en la recuperación pasiva de un contenido olvidado, sino en un proceso activo y gradual de reconstrucción de la cartografía de lo real, cuyo resultado puede ser siempre parcial.",
+      "prefix": " por cuya proximidad el dios es divino.\n",
+      "suffix": " Su descripción anticipa la caracterizac",
+      "created": "2026-10-12T22:44:22.788Z",
+      "updated": "2026-10-12T22:44:22.788Z"
+    },
+    {
+      "id": "269df592-6bd9-4375-9bd9-8f70bbf4c81e",
+      "type": "highlight",
+      "quote": "Ahora bien, la capacidad de organizar la multiplicidad sensible mediante conceptos universales constituye la marca distintiva de toda alma no divina que puede adoptar una existencia humana.",
+      "prefix": "as durante una existencia desencarnada.\n",
+      "suffix": " En este aspecto, la razón opera de un m",
+      "created": "2026-10-12T22:45:40.885Z",
+      "updated": "2026-10-12T22:45:40.885Z"
+    },
+    {
+      "id": "961337c7-9726-4472-aac4-4c7e6bb9babf",
+      "type": "highlight",
+      "quote": "ar una existencia humana. En este aspecto, la razón opera de un modo comparable a las categorías a priori de Kant, mediante las cuales, junto con las intuiciones puras del espacio y el tiempo, se estructura la multiplicidad de la experiencia.",
+      "prefix": "a de toda alma no divina que puede adopt",
+      "suffix": " Por eso, aun quienes llevan una vida no",
+      "created": "2026-10-12T22:45:52.709Z",
+      "updated": "2026-10-12T22:45:52.709Z"
+    },
+    {
+      "id": "94abbdb6-9701-42c7-8873-c9cc8340c109",
+      "type": "highlight",
+      "quote": ". Por eso, aun quienes llevan una vida no filosófica y no practican la dialéctica deben poseer cierta preconcepción, mejor o peor articulada, acerca de cómo agrupar y clasificar lo real; de lo contrario, la experiencia fenoménica de la multiplicidad se les presentaría como un caos ininteligible e inexpresable.",
+      "prefix": "ctura la multiplicidad de la experiencia",
+      "suffix": " Sin embargo, estas almas no llegan a ha",
+      "created": "2026-10-12T22:46:17.234Z",
+      "updated": "2026-10-12T22:46:17.234Z"
+    },
+    {
+      "id": "3a21475a-a8d1-4100-a96e-6e485ad78a5e",
+      "type": "highlight",
+      "quote": "El énfasis de la filosofía platónica recae precisamente en este segundo nivel: \"recordar\" significa reconocer de manera activa y reflexiva la organización eidética de la realidad y reconstruirla dialécticamente mediante argumentos. La vida filosófica así orientada se contrapone a la de quienes, alejados de la verdad, \"se sirven de un alimento aparente o basado en la opinión\"",
+      "prefix": "ssical Quarterly 37.2 (1987): 345-366).\n",
+      "suffix": " (τροφῇ δοξαστῇ χρῶνται, Fedro 248b) y p",
+      "created": "2026-10-12T22:48:41.339Z",
+      "updated": "2026-10-12T22:48:41.339Z"
+    },
+    {
+      "id": "a642e023-daef-4352-b3e4-cfc41dcddf80",
+      "type": "highlight",
+      "quote": "Mientras la mayoría se limita a ordenar implícitamente la multiplicidad fenoménica en géneros y especies, el filósofo procura recuperar del olvido, aunque nunca de manera completa, el entramado inteligible de lo real, y avivar así el crecimiento de las alas de su ἔρως por la verdad.",
+      "prefix": "ada a la belleza corporal (Fedro 250e). ",
+      "suffix": "\nEstos pasajes del Fedro retoman así el ",
+      "created": "2026-10-12T22:49:10.930Z",
+      "updated": "2026-10-12T22:49:10.930Z"
+    },
+    {
+      "id": "31b54ef5-ce3f-4b71-a3e7-54e27e17792e",
+      "type": "highlight",
+      "quote": "Su importancia reside, además, en que permiten vincular la reminiscencia con una concepción ontológica de la verdad: aquello que se recuerda es el ser verdadero contemplado, sesgadamente, por el alma antes de encarnarse.",
+      "prefix": "ra no reducirlos a una lectura literal. ",
+      "suffix": " En los tres diálogos estudiados, conoce",
+      "created": "2026-10-12T22:49:46.772Z",
+      "updated": "2026-10-12T22:49:46.772Z"
+    },
+    {
+      "id": "4fee1f00-ccde-43e9-863f-a872a3875440",
+      "type": "highlight",
+      "quote": ". En los tres diálogos estudiados, conocer consiste, pues, en recuperar un saber previo, que se ha adquirido antes del nacimiento al contemplar las Formas y que permanece latente y debe ser reactivado mediante la búsqueda, el razonamiento y el esfuerzo filosófico.",
+      "prefix": "damente, por el alma antes de encarnarse",
+      "suffix": " La reminiscencia se vincula así con la ",
+      "created": "2026-10-12T22:50:07.872Z",
+      "updated": "2026-10-12T22:50:07.872Z"
+    },
+    {
+      "id": "05a3218a-288c-499f-86fa-6462be196184",
+      "type": "highlight",
+      "quote": "ueda, el razonamiento y el esfuerzo filosófico. La reminiscencia se vincula así con la preexistencia o inmortalidad del alma y constituye una capacidad natural de todo ser humano, aunque no todos la desarrollen del mismo modo.",
+      "prefix": "e y debe ser reactivado mediante la búsq",
+      "suffix": " Resulta importante, por tanto, atender ",
+      "created": "2026-10-12T22:50:17.347Z",
+      "updated": "2026-10-12T22:50:17.347Z"
+    }
+  ]
+}

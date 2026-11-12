@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "64cb51c3-670b-4072-906d-caa244c52747",
+      "title": "Guía integral del segundo parcial: Platón y Aristóteles",
+      "path": "resumenes/guia_integral_segundo_parcial/guia_integral_segundo_parcial.html",
+      "type": "interactive",
+      "fallback_path": null,
+      "description": "110 puntos de repaso basados en las 11 fichas, con loci primarios. Desarrollo especial de los sentidos de ser, Categorías y Metafísica VII.",
+      "updated_at": "2026-10-28T00:24:46.008985+00:00",
+      "topics": [
+        "Platón",
+        "Aristóteles",
+        "Ideas",
+        "reminiscencia",
+        "ousía",
+        "categorías",
+        "Metafísica"
+      ],
+      "exam_ids": [
+        "segundo_parcial"
+      ],
+      "related_sources": [
+        "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+        "bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md",
+        "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026_apendice.md",
+        "bibliografia/teorico/unidad_4/FICHA_pregunta_socratica_y_definicion_universal_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_el_simil_de_la_caverna_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_reminiscencia_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_criticas_a_las_ideas_en_el_parmenides_de_platon_2c_2026.md",
+        "bibliografia/teorico-practico/FICHA_introduccion_a_aristoteles_08_10_2026.md",
+        "bibliografia/teorico-practico/FICHA_criticas_a_los_platonicos_ii_08_10_2026.md",
+        "bibliografia/teorico/unidad_5/FICHA_sentidos_de_ser_15_10_2026.md",
+        "bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_categorias_19_10_2026.md",
+        "bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md"
+      ]
+    },
+    {
+      "id": "466147b8-663b-42c9-b982-88f2d24ca5f6",
+      "title": "Repaso del 30/10: recomendaciones para el segundo parcial",
+      "path": "resumenes/recomendaciones_parcial_31_10_2026/guia.html",
+      "type": "interactive",
+      "fallback_path": "resumenes/recomendaciones_parcial_31_10_2026/guia.md",
+      "description": "Audio de 11:44 transcrito íntegramente y depurado. Guía visual con matrices de Categorías, extensión de las Ideas, tercer hombre, línea dividida, precisiones cotejadas y referencias primarias. Incluye audio original y versión Markdown anotable.",
+      "updated_at": "2026-10-30T15:50:18.917272+00:00",
+      "topics": [
+        "Platón",
+        "Aristóteles",
+        "Parménides",
+        "Categorías",
+        "Metafísica",
+        "reminiscencia",
+        "línea dividida",
+        "repaso"
+      ],
+      "exam_ids": [
+        "segundo_parcial"
+      ],
+      "related_sources": [
+        "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_pregunta_socratica_y_definicion_universal_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_criticas_a_las_ideas_en_el_parmenides_de_platon_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_el_simil_de_la_caverna_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_reminiscencia_2c_2026.md",
+        "bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md",
+        "bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_categorias_19_10_2026.md",
+        "bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md"
+      ]
+    },
+    {
+      "id": "7296220c-d2d2-4f76-afbb-70b0b0017d58",
+      "title": "Mapa de textos de Platón y Aristóteles — segundo parcial",
+      "path": "resumenes/mapa_textos_segundo_parcial/guia.html",
+      "type": "interactive",
+      "fallback_path": null,
+      "description": "Guía de estudio de 95 pasajes con explicaciones y un grafo interactivo de 141 relaciones conceptuales; permite buscar, resaltar conexiones y acercar el mapa.",
+      "updated_at": "2026-10-30T20:03:25.184149+00:00",
+      "topics": [
+        "Platón",
+        "Aristóteles",
+        "Fedón",
+        "Fedro",
+        "República",
+        "Tópicos",
+        "Metafísica",
+        "Categorías"
+      ],
+      "exam_ids": [
+        "segundo_parcial"
+      ],
+      "related_sources": [
+        "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+        "bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md"
+      ]
+    }
+  ]
+}

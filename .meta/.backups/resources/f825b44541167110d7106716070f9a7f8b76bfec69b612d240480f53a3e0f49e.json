@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "64cb51c3-670b-4072-906d-caa244c52747",
+      "title": "Guía integral del segundo parcial: Platón y Aristóteles",
+      "path": "resumenes/guia_integral_segundo_parcial/guia_integral_segundo_parcial.html",
+      "type": "interactive",
+      "fallback_path": null,
+      "description": "110 puntos de repaso basados en las 11 fichas, con loci primarios. Desarrollo especial de los sentidos de ser, Categorías y Metafísica VII.",
+      "updated_at": "2026-10-28T00:24:46.008985+00:00",
+      "topics": [
+        "Platón",
+        "Aristóteles",
+        "Ideas",
+        "reminiscencia",
+        "ousía",
+        "categorías",
+        "Metafísica"
+      ],
+      "exam_ids": [
+        "segundo_parcial"
+      ],
+      "related_sources": [
+        "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+        "bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md",
+        "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026_apendice.md",
+        "bibliografia/teorico/unidad_4/FICHA_pregunta_socratica_y_definicion_universal_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_el_simil_de_la_caverna_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_reminiscencia_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_criticas_a_las_ideas_en_el_parmenides_de_platon_2c_2026.md",
+        "bibliografia/teorico-practico/FICHA_introduccion_a_aristoteles_08_10_2026.md",
+        "bibliografia/teorico-practico/FICHA_criticas_a_los_platonicos_ii_08_10_2026.md",
+        "bibliografia/teorico/unidad_5/FICHA_sentidos_de_ser_15_10_2026.md",
+        "bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_categorias_19_10_2026.md",
+        "bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md"
+      ]
+    }
+  ]
+}

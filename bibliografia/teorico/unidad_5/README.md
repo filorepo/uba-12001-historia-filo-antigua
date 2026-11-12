@@ -24,3 +24,19 @@ La ficha cubre los sentidos de ser en *Metafísica* V 7, las categorías, la *ou
 
 [Cotejo del lote de Drive, OCR y alcance](../../../administracion/auditorias/2026-10-26-drive-aristoteles-segundo-parcial.md).
 
+
+## Clase del 02/11/2026 — clasificación de las ciencias y método diaporemático
+
+Material de lectura obligatoria anunciado por María Elena Díaz para la clase del lunes 2/11, de 14 a 16 hs. No se le asigna un parcial en los registros disponibles.
+
+- **FICHA: 02/11/2026 - Clasificación de las ciencias y método diaporemático**, 18 páginas PDF — [PDF](FICHA_de_clase_clasificacion_de_las_ciencias_y_metodo_diaporematico_02_11_2026.pdf) · [MD](FICHA_de_clase_clasificacion_de_las_ciencias_y_metodo_diaporematico_02_11_2026.md).
+- **Sobre la noción aristotélica de aporía - Pierre Aubenque**, traducción de Graciela E. Marcos; extracto asignado de *Lecturas sobre Platón y Aristóteles*, vol. I, pp. 89–101; 8 páginas PDF. La nota del artículo además consigna la referencia de su publicación francesa original, pp. 3–19 — [PDF](aubenque_sobre_la_nocion_aristotelica_de_aporia.pdf) · [MD](aubenque_sobre_la_nocion_aristotelica_de_aporia.md).
+- [Cotejo del Campus, OCR y QA](../../../administracion/auditorias/2026-11-05-aristoteles-metodo-diaporematico.md).
+
+## Clase del 02/11/2026 — caracterizaciones de la filosofía primera
+
+Material de lectura obligatoria anunciado por Lucas Soares para la clase del lunes 2/11, de 16 a 18 hs. No se le asigna un parcial en los registros disponibles.
+
+- **FICHA: 02/11/2026 - Caracterizaciones de la filosofía primera (primera parte)**, 16 páginas PDF — [PDF](FICHA_caracterizaciones_de_la_filosofia_primera_1ra_parte_02_11_2026.pdf) · [MD](FICHA_caracterizaciones_de_la_filosofia_primera_1ra_parte_02_11_2026.md).
+- **Cristina Rossitto, “Metafísica”**, *Lecturas sobre Platón y Aristóteles* I, OPFyL, 2000, pp. 71–88 — copia PDF pendiente; el material no estaba en Descargas al cotejar.
+- [Cotejo del Campus, OCR y faltante](../../../administracion/auditorias/2026-11-07-caracterizaciones-filosofia-primera.md).

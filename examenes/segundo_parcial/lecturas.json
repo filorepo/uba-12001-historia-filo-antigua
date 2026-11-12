@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "Lista curada para evitar una fila casi repetida: el apéndice de reminiscencia en Fedro conserva su PDF/MD y su etiqueta académica, pero sus tres pasajes están transcritos en la ficha de reminiscencia y los dos primeros se solapan con la selección general de Platón. El estado personal de lectura se conserva en .meta/reading_progress.json. Al incorporar nuevas lecturas del segundo parcial, agregar sus rutas también a este catálogo.",
+  "note": "Lista curada para evitar una fila casi repetida: el apéndice de reminiscencia en Fedro conserva su PDF/MD y su etiqueta académica, pero sus tres pasajes están transcritos en la ficha de reminiscencia y los dos primeros se solapan con la selección general de Platón. El estado personal de lectura se conserva en .meta/reading_progress.json. Al incorporar nuevas lecturas del segundo parcial, agregar sus rutas también a este catálogo. A pedido del estudiante, la ficha y la lectura de Aubenque de la clase del 02/11 se agregaron a esta lista curada personal; esto no cambia la asignación académica ni el alcance confirmado por la cátedra.",
   "items": [
     {
       "title": "Selección de textos de Platón (2.º cuatrimestre 2026)",
@@ -195,6 +195,16 @@
     {
       "title": "Aristóteles. Una introducción, pp. 149–164 - Alejandro G. Vigo",
       "path": "bibliografia/teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "FICHA: 02/11/2026 - Clasificación de las ciencias y método diaporemático",
+      "path": "bibliografia/teorico/unidad_5/FICHA_de_clase_clasificacion_de_las_ciencias_y_metodo_diaporematico_02_11_2026.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Sobre la noción aristotélica de aporía - Pierre Aubenque",
+      "path": "bibliografia/teorico/unidad_5/aubenque_sobre_la_nocion_aristotelica_de_aporia.md",
       "group": "Materiales del parcial"
     }
   ]

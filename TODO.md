@@ -2,6 +2,9 @@
 
 ## Items
 
+- [ ] Incorporar la bibliografía secundaria obligatoria de Rossitto para la clase del 02/11, 16–18 h — falta el PDF de pp. 71–88.
+  - La ficha ya está incorporada: [PDF](bibliografia/teorico/unidad_5/FICHA_caracterizaciones_de_la_filosofia_primera_1ra_parte_02_11_2026.pdf) · [MD](bibliografia/teorico/unidad_5/FICHA_caracterizaciones_de_la_filosofia_primera_1ra_parte_02_11_2026.md). [Cotejo y estado](administracion/auditorias/2026-11-07-caracterizaciones-filosofia-primera.md).
+
 - [x] Incorporar la selección de textos de Aristóteles indicada por las fichas del 19 y 22/10 (textos 15, 17–21 y 27–30; lectura primaria para el segundo parcial) · Lun 26/10/26.
   - [PDF](bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.pdf) · [MD](bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md) · [cotejo y rangos](administracion/auditorias/2026-10-26-drive-aristoteles-segundo-parcial.md).
 - [x] Incorporar la ficha «Ousía en Metafísica» y el recorte de Vigo, pp. 149–164, desde [Drive](https://drive.google.com/drive/folders/1tZfq8XpUx3su9z1i5Ig6YQGMkAuTTlYG) · Lun 26/10/26.

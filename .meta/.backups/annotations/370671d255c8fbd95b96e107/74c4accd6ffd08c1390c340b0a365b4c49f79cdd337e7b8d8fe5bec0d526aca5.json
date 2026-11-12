@@ -1,0 +1,190 @@
+{
+  "version": 2,
+  "source": "bibliografia/teorico/unidad_5/FICHA_sentidos_de_ser_15_10_2026.md",
+  "annotations": [
+    {
+      "id": "c406e33e-a4c5-4dbe-9549-f68d881fa25e",
+      "type": "comment",
+      "quote": "ÍNDICE ANALÍTICO DE TEMAS",
+      "prefix": "\n\n\n\nSentidos de ser en Aristóteles\n",
+      "suffix": "\n[Introducción a la lectura de Metafísic",
+      "group_id": "345f9fbf-94eb-4225-98a4-1f2a6b50410e",
+      "title": "Resumen",
+      "tags": [],
+      "order": 0,
+      "pinned": true,
+      "comment": "# Resumen exhaustivo: los sentidos de «ser» en Aristóteles\n\n## 1. Introducción a la lectura de la *Metafísica*\n\nLos catorce libros que hoy conocemos como *Metafísica* no forman un tratado unitario redactado de manera sistemática. Son escritos independientes que, según el material, fueron reunidos posteriormente por Andrónico de Rodas, en el siglo I a. e. c. Conviene distinguir tres cuestiones: cómo se compuso la obra, de dónde viene su título y cómo caracteriza Aristóteles la ciencia que desarrolla en esos escritos.\n\nAristóteles no usó el término «metafísica». La expresión griega *tà metà tà physiká* aparece en la compilación de Andrónico. La preposición *metá* admite varias interpretaciones:\n\n- **Orden editorial:** los tratados de filosofía primera aparecen después de los de física.\n- **Orden de la realidad:** «más allá de la física», lectura asociada a Simplicio.\n- **Orden del conocimiento:** la filosofía primera se estudia después de la física, lectura asociada a Alejandro de Afrodisia.\n\nEl material destaca que estas interpretaciones suponen distintas maneras de leer la obra, pero no debemos confundir la unidad de los textos reunidos bajo el título *Metafísica* con la unidad de la ciencia aristotélica. Aristóteles caracteriza esa ciencia con nombres como *sophía* —sabiduría—, «ciencia buscada», «ciencia que investiga lo que es en tanto que es», filosofía primera y teología.\n\n## 2. La pluralidad de sentidos de «ser»\n\nAristóteles se aparta tanto de la concepción parmenídea de un ser único y homogéneo como de la idea de que el ser sea un género común con distintas especies. Su punto de partida es que «lo que es» se dice de muchas maneras. El texto cita la fórmula: **«La expresión ‘algo que es’ se dice en muchos sentidos»** (*Metafísica* IV, 2; V, 7; VI, 2; VII, 1).\n\nQue algo pueda predicarse de todo no significa que «ser» tenga siempre el mismo significado. Para Aristóteles, si se lo pensara de forma completamente unívoca y sin determinaciones, perdería sentido. Pero la diversidad de significados tampoco es arbitraria: los sentidos se relacionan entre sí y, como veremos, remiten de manera central a la *ousía*.\n\nEn *Metafísica* V, 7 se distinguen cuatro sentidos:\n\n1. Ser por accidente.\n2. Ser por sí, articulado según las categorías.\n3. Ser como verdadero y no ser como falso.\n4. Ser en potencia y ser en acto.\n\nLa clasificación es a la vez lingüística y ontológica: examina cómo se dice «ser» y qué modos de ser corresponden a esas expresiones.\n\n## 3. Ser por accidente\n\nAristóteles afirma: **«‘Lo que es’ se dice tal, ya accidentalmente, ya por sí mismo»**. El accidente, *symbebekós*, tiene dos rasgos básicos:\n\n- **Inherencia:** existe en otra cosa y depende de ella como de un sujeto o sustrato.\n- **Contingencia:** puede estar o no estar sin que eso altere qué es esencialmente el sujeto.\n\nPor eso el accidente no tiene autonomía ontológica. El material lo ilustra con ejemplos como «el hombre es músico», «el justo es músico» o «el músico es hombre». «Músico» puede darse en el hombre, pero no define necesariamente qué es un hombre. También puede decirse que el músico construye una casa porque quien construye resulta ser músico: la música y la construcción coinciden en el mismo sujeto, pero no están conectadas por necesidad.\n\nAristóteles distingue varias formas de hablar accidentalmente de algo: dos determinaciones pueden darse en una misma cosa que es; una determinación puede darse en algo que es; o algo puede ser el sujeto en el que se da otra determinación. En todos los casos, el rasgo decisivo es que la determinación necesita un soporte y puede variar.\n\nComo el accidente carece de conexión necesaria o universal con la entidad, no puede haber ciencia estricta de él. La metafísica puede distinguir este sentido de ser, pero el accidente, precisamente por ser contingente, no es el fundamento de una explicación científica necesaria.\n\n## 4. Ser por sí, categorías y *ousía*\n\nAl ser accidental se opone el ser por sí. Aristóteles sostiene: **«se dice que son por sí mismas todas las cosas significadas por las distintas figuras de la predicación»**. Esas figuras son las categorías: modos básicos en los que se puede decir que algo es.\n\nLas categorías expresan predicados generales y necesarios en cuanto modos de ser. El material las contrasta con los accidentes particulares. En «este hombre es alto», por ejemplo:\n\n- «este hombre» señala la entidad concreta o *ousía*;\n- «alto» es una determinación accidental que puede cambiar;\n- «cualidad» es la categoría bajo la cual se clasifica ese predicado.\n\nEl hombre no deja de ser hombre cuando cambia de altura u otra cualidad. La categoría «cualidad» identifica un modo general de predicar; «alto» es una determinación concreta que se da en un sujeto y puede ser contingente. Así se entiende la diferencia entre **categoría** y **accidente**: la categoría es una clase general de predicación y de ser; el accidente es una determinación particular que puede darse dentro de una categoría sin ser necesaria para el sujeto.\n\nAristóteles identifica diez categorías:\n\n| Categoría | Ejemplos del material |\n|---|---|\n| *Ousía* o entidad | hombre, caballo |\n| Cantidad | de dos codos, de tres codos |\n| Cualidad | blanco, letrado |\n| Relación | doble, mayor que |\n| Lugar | en el Liceo, en la plaza |\n| Tiempo | ayer, el año pasado |\n| Situación o posición | yace, está sentado |\n| Hábito o estado | va calzado, va armado |\n| Acción | quemar, cortar |\n| Pasión | ser cortado, ser quemado |\n\nCada categoría responde a una manera distinta de decir qué es algo: qué es, cuánto es, cómo es, respecto de qué, dónde, cuándo, en qué posición o estado se encuentra, qué hace o qué padece. Una predicación puede expresar la categoría incluso sin usar explícitamente el verbo «ser»: «el hombre pasea» y «el hombre está paseando» expresan la misma acción.\n\nLa *ousía* ocupa un lugar primero. Las demás categorías se dan en entidades o se relacionan con ellas: lo que está en un lugar, dura un tiempo, posee una cualidad o mantiene una relación es algo que es. Por eso Aristóteles puede investigar «lo que es en tanto que es» sin convertir el ser en un género uniforme: sus significaciones se organizan alrededor de un sentido principal.\n\nEl texto presenta esta relación como la *ousía* en cuanto **unidad referencial** o «significado focal» de los sentidos de ser. No todos los significados son iguales ni independientes, pero tampoco son simples especies de un género. Las categorías remiten a la entidad como aquello de lo que dependen sus determinaciones. La *ousía* es así la categoría primera y el centro de referencia que articula la pluralidad de sentidos.\n\n## 5. Ser como verdadero y no ser como falso\n\nEl tercer sentido concierne al lenguaje y al pensamiento. Aristóteles dice que **«‘ser’ y ‘es’ significan que algo es verdadero, y ‘no ser’ que no es verdadero, sino falso»**. Aquí «es» no funciona simplemente como la cópula dentro de una oración. Afecta a la proposición completa:\n\n- «Es verdad que Sócrates es músico».\n- «No es verdad que la diagonal sea conmensurable».\n\nPodemos parafrasear este uso con expresiones como «es el caso que» o «es verdad que». Así, «la luna es redonda» y «la luna no es cuadrada» pueden ser ambas verdaderas, mientras que «no es el caso que la luna es cuadrada» también expresa la falsedad de una afirmación concreta.\n\nLa verdad y la falsedad no son propiedades de términos aislados como «Sócrates» o «blanco». Surgen cuando el pensamiento o el enunciado **une o separa** términos: por ejemplo, al afirmar que Sócrates es blanco, o negar que lo sea. El material recoge la formulación aristotélica: **«la combinación y la división tienen lugar en el pensamiento y no en las cosas»**. El pensamiento compone o divide aquello que atribuye a un sujeto; en esa composición o división puede acertar o equivocarse.\n\nLa relación con la realidad importa para evaluar esa composición. Aristóteles afirma: **«tú no eres blanco porque sea verdadero nuestro juicio de que tú eres blanco, sino, al contrario, porque tú eres blanco, nosotros decimos algo verdadero al afirmarlo»**. La cosa no se vuelve blanca porque la juzguemos así; el juicio es verdadero porque se ajusta a cómo son las cosas. El material presenta esto como una noción de verdad por correspondencia.\n\nHay, por lo tanto, dos aspectos que conviene no confundir:\n\n- La verdad y la falsedad se dan en el pensamiento o enunciado que compone o divide.\n- La verdad de ese pensamiento depende de que lo afirmado concuerde con lo que ocurre en la realidad.\n\nEl material también señala que este sentido veritativo de «ser» no es el objeto central de la filosofía primera: remite al plano lógico o al estudio de los procesos cognitivos. La metafísica lo distingue de los sentidos primordiales que investiga, como el ser por sí y el ser en potencia y en acto.\n\n## 6. Ser en potencia y ser en acto\n\nEl cuarto sentido distingue lo que algo puede llegar a ser de aquello que ya es efectivamente. Aristóteles dice que «ser» significa tanto lo que **«es en potencia»** como lo que está **«ya plenamente realizado»**.\n\n- La **potencia** (*dýnamis*) es una capacidad o posibilidad determinada.\n- El **acto** (*enérgeia*) es su realización efectiva.\n\nLa relación no es una posibilidad indeterminada: una potencia siempre es capacidad de algo. Una piedra puede ser una estatua de Hermes si puede recibir esa forma mediante la actividad del escultor. Algo de trigo que aún no maduró es trigo en potencia; quien puede ver tiene la capacidad de ver, mientras quien ve está ejerciendo esa capacidad.\n\nEsta distinción permite pensar el cambio sin afirmar que algo surge de la nada o que ya está completamente realizado antes del cambio. El movimiento puede comprenderse como actualización de una potencia: algo llega efectivamente a ser aquello para lo cual tenía una capacidad.\n\nEl material señala que las capacidades pueden ser innatas o adquiridas. La percepción es un ejemplo de capacidad innata; ser músico, en cambio, requiere aprendizaje y ejercicio. También puede haber distintos grados de actualización: alguien puede poseer el conocimiento musical y no estar tocando, o estar ejerciendo efectivamente esa capacidad al interpretar un instrumento.\n\n## 7. Prioridad del acto\n\nEn el orden cronológico de un individuo, a veces aparece primero la potencia y luego su actualización: la piedra precede a la estatua, por ejemplo. Sin embargo, eso no significa que la potencia sea siempre primera. Aristóteles atribuye prioridad al acto en el orden de la definición y la explicación.\n\nPara entender qué significa «poder ver», hay que saber qué es ver; para entender la capacidad de construir, hay que conocer la actividad de construir y el resultado al que se orienta. El acto determina qué capacidad está en juego y cuál es su realización. Así, aunque la potencia pueda preceder temporalmente al acto en un caso particular, es el acto el que permite explicar plenamente esa potencia.\n\nEn los seres vivos, esta prioridad se vincula con la forma y con las actividades características de cada especie. Las capacidades de un viviente se comprenden por aquello que puede realizar según su forma. Por eso acto y potencia no son solo nombres para dos momentos cronológicos: constituyen herramientas para explicar la estructura de las entidades naturales y el movimiento.\n\n## 8. Unidad de la investigación metafísica\n\nLa distinción entre los sentidos de ser evita tratar como idénticos problemas distintos. Permite separar lo necesario de lo contingente, la entidad de sus determinaciones, la verdad de las cosas de la verdad de los enunciados y la capacidad de su realización efectiva.\n\nLa pluralidad de sentidos no impide la unidad de la metafísica. Los significados están relacionados y la *ousía* funciona como su referencia central. La tarea de la filosofía primera consiste, en parte, en explicar esa articulación: investigar lo que es en tanto que es, sin reducir todos los sentidos de «ser» a una significación indiferenciada.\n\nAsí, *Metafísica* V, 7 no ofrece solamente un inventario de usos lingüísticos. Propone distinciones que permiten comprender la realidad y formular con mayor precisión los problemas heredados de la filosofía anterior.",
+      "created": "2026-10-19T14:33:41.729Z",
+      "updated": "2026-10-19T14:33:41.729Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "a3caa5ee-ea9c-4e6c-93cf-cde94e1a61da",
+      "type": "highlight",
+      "quote": "Aristóteles no usó el término «metafísica». La expresión griega tà metà tà physiká aparece en la compilación de Andrónico.",
+      "prefix": "iencia que desarrolla en esos escritos.\n",
+      "suffix": " La preposición metá admite varias inter",
+      "parent_id": "c406e33e-a4c5-4dbe-9549-f68d881fa25e",
+      "created": "2026-10-26T13:53:41.583Z",
+      "updated": "2026-10-26T13:53:41.583Z"
+    },
+    {
+      "id": "30ade7ea-3a82-4ae2-aa13-a16505f0e2b6",
+      "type": "highlight",
+      "quote": "Aristóteles caracteriza esa ciencia con nombres como sophía —sabiduría—, «ciencia buscada», «ciencia que investiga lo que es en tanto que es», filosofía primera y teología.",
+      "prefix": "n la unidad de la ciencia aristotélica. ",
+      "suffix": "\n2. La pluralidad de sentidos de «ser»\nA",
+      "parent_id": "c406e33e-a4c5-4dbe-9549-f68d881fa25e",
+      "created": "2026-10-26T13:54:09.545Z",
+      "updated": "2026-10-26T13:54:09.545Z"
+    },
+    {
+      "id": "6e2a289a-db82-4e80-a1b1-9abcd2b12d73",
+      "type": "highlight",
+      "quote": "Que algo pueda predicarse de todo no significa que «ser» tenga siempre el mismo significado. Para Aristóteles, si se lo pensara de forma completamente unívoca y sin determinaciones, perdería sentido.",
+      "prefix": "Metafísica IV, 2; V, 7; VI, 2; VII, 1).\n",
+      "suffix": " Pero la diversidad de significados tamp",
+      "parent_id": "c406e33e-a4c5-4dbe-9549-f68d881fa25e",
+      "created": "2026-10-26T13:54:30.296Z",
+      "updated": "2026-10-26T13:54:30.296Z"
+    },
+    {
+      "id": "60add946-de02-4a18-b58d-e5c6260910f4",
+      "type": "highlight",
+      "quote": "La clasificación es a la vez lingüística y ontológica: examina cómo se dice «ser» y qué modos de ser corresponden a esas expresiones.\n",
+      "prefix": " falso.\nSer en potencia y ser en acto.\n\n",
+      "suffix": "3. Ser por accidente\nAristóteles afirma:",
+      "parent_id": "c406e33e-a4c5-4dbe-9549-f68d881fa25e",
+      "created": "2026-10-26T13:54:44.162Z",
+      "updated": "2026-10-26T13:54:44.162Z"
+    },
+    {
+      "id": "8675048e-de94-46c0-8b95-705c6aba8c60",
+      "type": "highlight",
+      "quote": "Inherencia: existe en otra cosa y depende de ella como de un sujeto o sustrato.\nContingencia: puede estar o no estar sin que eso altere qué es esencialmente el sujeto.",
+      "prefix": " symbebekós, tiene dos rasgos básicos:\n\n",
+      "suffix": "\n\nPor eso el accidente no tiene autonomí",
+      "parent_id": "c406e33e-a4c5-4dbe-9549-f68d881fa25e",
+      "created": "2026-10-26T13:54:55.613Z",
+      "updated": "2026-10-26T13:54:55.613Z"
+    },
+    {
+      "id": "b4644e82-80d3-4493-a65d-1af95cf8a02f",
+      "type": "highlight",
+      "quote": "Por eso el accidente no tiene autonomía ontológica.",
+      "prefix": "altere qué es esencialmente el sujeto.\n\n",
+      "suffix": " El material lo ilustra con ejemplos com",
+      "parent_id": "c406e33e-a4c5-4dbe-9549-f68d881fa25e",
+      "created": "2026-10-26T13:55:00.038Z",
+      "updated": "2026-10-26T13:55:00.038Z"
+    },
+    {
+      "id": "ed38a938-1070-481a-b2dc-e9f21b2fcec7",
+      "type": "highlight",
+      "quote": "Como el accidente carece de conexión necesaria o universal con la entidad, no puede haber ciencia estricta de él.",
+      "prefix": "ión necesita un soporte y puede variar.\n",
+      "suffix": " La metafísica puede distinguir este sen",
+      "parent_id": "c406e33e-a4c5-4dbe-9549-f68d881fa25e",
+      "created": "2026-10-26T13:55:35.196Z",
+      "updated": "2026-10-26T13:55:35.196Z"
+    },
+    {
+      "id": "425b7b8c-9b34-422b-87d4-5e4dd93a937c",
+      "type": "comment",
+      "quote": "Al ser accidental se opone el ser por sí. Aristóteles sostiene: «se dice que son por sí mismas todas las cosas significadas por las distintas figuras de la predicación». Esas figuras son las categorías: modos básicos en los que se puede decir que algo es.\n",
+      "prefix": "aria.\n4. Ser por sí, categorías y ousía\n",
+      "suffix": "Las categorías expresan predicados gener",
+      "group_id": "603af36a-0a22-4dc0-9af5-ae2091d5b477",
+      "title": "Respuesta del chat",
+      "tags": [
+        "chat"
+      ],
+      "order": 0,
+      "pinned": false,
+      "comment": "En esta parte, Aristóteles diferencia entre dos formas de \"ser\": el ser \"por sí\" (o sustancial) y el ser \"accidental\". \n\nCuando dice que \"se dice que son por sí mismas todas las cosas significadas por las distintas figuras de la predicación\", se refiere a que las cosas que existen \"por sí mismas\" corresponden a las categorías, que son las maneras fundamentales de predicar o afirmar algo sobre algo.\n\nLas categorías son como clases básicas o modos en los que se puede decir que algo es. Por ejemplo, algo puede ser una sustancia (como un ser humano o un caballo), que es el ser \"por sí\" porque existe en sí mismo, no depende de otra cosa para ser. O puede tener propiedades o accidentes (como ser negro, ser grande, estar sentado), que son \"seres accidentales\" porque no existen por sí, sino que dependen de la sustancia a la que pertenecen.\n\nEntonces, cuando Aristóteles habla de las categorías, están vinculadas con los seres \"por sí\", porque representan las formas fundamentales en que algo existe y puede ser predicado verdadero sobre algo, no meras propiedades accidentales que no definen la esencia del ser.\n\nEn resumen: el ser \"por sí\" apunta a la sustancia, que es la categoría principal y básica, mientras que el ser \"accidental\" es cualquier característica o propiedad que sólo existe en relación con una sustancia. Las categorías son las figuras básicas para predicar o decir qué es algo \"por sí mismo\". \n\nTemas relacionados: categorías aristotélicas, sustancia (ousía), accidente, metafísica, predicación.",
+      "created": "2026-10-26T13:56:44.207Z",
+      "updated": "2026-10-26T13:56:44.207Z",
+      "provenance": {
+        "kind": "ai",
+        "source": "chat"
+      },
+      "concept_map": null,
+      "media": [],
+      "parent_id": "c406e33e-a4c5-4dbe-9549-f68d881fa25e"
+    },
+    {
+      "id": "fdc8e143-c3f8-4661-88e7-d051fee66bec",
+      "type": "highlight",
+      "quote": "La ousía ocupa un lugar primero. Las demás categorías se dan en entidades o se relacionan con ellas: lo que está en un lugar, dura un tiempo, posee una cualidad o mantiene una relación es algo que es. Por eso Aristóteles puede investigar «lo que es en tanto que es» sin convertir el ser en un género uniforme: sus significaciones se organizan alrededor de un sentido principal.",
+      "prefix": "stá paseando» expresan la misma acción.\n",
+      "suffix": "\nEl texto presenta esta relación como la",
+      "parent_id": "c406e33e-a4c5-4dbe-9549-f68d881fa25e",
+      "created": "2026-10-26T14:01:42.000Z",
+      "updated": "2026-10-26T14:01:42.000Z"
+    },
+    {
+      "id": "f26391aa-a39c-41f6-8f7b-cc752e79f32a",
+      "type": "highlight",
+      "quote": "El texto presenta esta relación como la ousía en cuanto unidad referencial o «significado focal» de los sentidos de ser.",
+      "prefix": "izan alrededor de un sentido principal.\n",
+      "suffix": " No todos los significados son iguales n",
+      "parent_id": "c406e33e-a4c5-4dbe-9549-f68d881fa25e",
+      "created": "2026-10-26T14:01:49.650Z",
+      "updated": "2026-10-26T14:01:49.650Z"
+    },
+    {
+      "id": "e9506c64-0d5d-4032-ab27-e8bc36258968",
+      "type": "highlight",
+      "quote": "La ousía es así la categoría primera y el centro de referencia que articula la pluralidad de sentidos.",
+      "prefix": "de lo que dependen sus determinaciones. ",
+      "suffix": "\n5. Ser como verdadero y no ser como fal",
+      "parent_id": "c406e33e-a4c5-4dbe-9549-f68d881fa25e",
+      "created": "2026-10-26T14:02:05.284Z",
+      "updated": "2026-10-26T14:02:05.284Z"
+    },
+    {
+      "id": "523b01ca-d95c-4c10-a02f-d234be02a945",
+      "type": "highlight",
+      "quote": "La verdad y la falsedad no son propiedades de términos aislados como «Sócrates» o «blanco». Surgen cuando el pensamiento o el enunciado une o separa términos: por ejemplo, al afirmar que Sócrates es blanco, o negar que lo sea.",
+      "prefix": "la falsedad de una afirmación concreta.\n",
+      "suffix": " El material recoge la formulación arist",
+      "parent_id": "c406e33e-a4c5-4dbe-9549-f68d881fa25e",
+      "created": "2026-10-26T14:02:49.268Z",
+      "updated": "2026-10-26T14:02:49.268Z"
+    },
+    {
+      "id": "88b60e0d-355e-496d-8884-2aedf0a72eba",
+      "type": "highlight",
+      "quote": "La relación con la realidad importa para evaluar esa composición. Aristóteles afirma: «tú no eres blanco porque sea verdadero nuestro juicio de que tú eres blanco, sino, al contrario, porque tú eres blanco, nosotros decimos algo verdadero al afirmarlo». La cosa no se vuelve blanca porque la juzguemos así; el juicio es verdadero porque se ajusta a cómo son las cosas. El material presenta esto como una noción de verdad por correspondencia.",
+      "prefix": "o división puede acertar o equivocarse.\n",
+      "suffix": "\nHay, por lo tanto, dos aspectos que con",
+      "parent_id": "c406e33e-a4c5-4dbe-9549-f68d881fa25e",
+      "created": "2026-10-26T14:03:12.851Z",
+      "updated": "2026-10-26T14:03:12.851Z"
+    },
+    {
+      "id": "62c362dc-c529-48ed-a96b-a51098f7038e",
+      "type": "highlight",
+      "quote": "El movimiento puede comprenderse como actualización de una potencia: algo llega efectivamente a ser aquello para lo cual tenía una capacidad.",
+      "prefix": "mpletamente realizado antes del cambio. ",
+      "suffix": "\nEl material señala que las capacidades ",
+      "parent_id": "c406e33e-a4c5-4dbe-9549-f68d881fa25e",
+      "created": "2026-10-26T14:03:58.960Z",
+      "updated": "2026-10-26T14:03:58.960Z"
+    },
+    {
+      "id": "17d6ecd3-f9be-40c9-a037-eb385fa94971",
+      "type": "highlight",
+      "quote": "La distinción entre los sentidos de ser evita tratar como idénticos problemas distintos. Permite separar lo necesario de lo contingente, la entidad de sus determinaciones, la verdad de las cosas de la verdad de los enunciados y la capacidad de su realización efectiva.\nLa pluralidad de sentidos no impide la unidad de la metafísica. Los significados están relacionados y la ousía funciona como su referencia central. La tarea de la filosofía primera consiste, en parte, en explicar esa articulación: investigar lo que es en tanto que es, sin reducir todos los sentidos de «ser» a una significación indiferenciada.",
+      "prefix": ". Unidad de la investigación metafísica\n",
+      "suffix": "\nAsí, Metafísica V, 7 no ofrece solament",
+      "parent_id": "c406e33e-a4c5-4dbe-9549-f68d881fa25e",
+      "created": "2026-10-26T14:05:05.656Z",
+      "updated": "2026-10-26T14:05:05.656Z"
+    }
+  ]
+}

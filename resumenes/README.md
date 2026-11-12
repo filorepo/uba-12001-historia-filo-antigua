@@ -2,12 +2,16 @@
 
 ## Mapas de estudio
 
+- **Segundo parcial:** [20 preguntas probables y respuestas modelo](veinte_preguntas_segundo_parcial/guia.html) · [Versión Markdown](veinte_preguntas_segundo_parcial/preguntas_y_respuestas.md).
+
 - **Primer parcial:** [Cuadro / resumen interactivo de Historia Antigua](cuadro_sinoptico_primer_parcial/cuadro_sinoptico.html) — mapa desplegable con búsqueda. [Versión Markdown](cuadro_sinoptico_primer_parcial/cuadro_sinoptico.md). Corte: 15/09/2026.
+- **Segundo parcial:** [Guía interactiva de textos de Platón y Aristóteles](mapa_textos_segundo_parcial/guia.html) — 95 pasajes explicados y grafo de relaciones con conceptos etiquetados. [Archivo único para compartir](mapa_textos_segundo_parcial/guia_platon_aristoteles_para_compartir.html).
 
 ## Índice
 
 | Fuente | Artefacto |
 | --- | --- |
+| Recomendaciones del audio del Vie 30/10/26 para el segundo parcial | [Guía visual](recomendaciones_parcial_31_10_2026/guia.html) · [Guía Markdown](recomendaciones_parcial_31_10_2026/guia.md) · [Transcripción completa y audio](recomendaciones_parcial_31_10_2026/transcripcion.md) |
 | Periodización de la filosofía antigua (2ºc 2026) | [`periodizacion_…/periodizacion.md`](periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva/periodizacion.md) · audio/say en la misma carpeta |
 | Platón, *Menón* (Losada) | fuente [PDF](../bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class="ocr-md" href="../bibliografia/practica/primario/platon_menon_laques_losada.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [`menon_185_210.md`](platon_menon_laques_losada/menon_185_210.md) (70b–80a · PDF pp. 185–210) · extracto/audio [`menon_185_266.*`](platon_menon_laques_losada/) (pp. 185–266) |
 | Canto-Sperber / Brisson (anexo fuentes) | [`787_a_805.md`](canto_sperber_y_brisson/787_a_805.md) · [`819_a_826.md`](canto_sperber_y_brisson/819_a_826.md) |

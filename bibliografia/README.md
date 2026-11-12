@@ -107,6 +107,12 @@ Fuente obligatoria del segundo parcial, prioridad ★★★, incorporada desde e
 
 - Selección de textos de Platón (2c. 2026), completa, 24 páginas: [PDF](teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.pdf) · [MD](teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md). [Procedencia y control](teorico/unidad_4/README.md).
 
+## Teórico · Unidad 5 · Clase del 02/11/2026
+
+Material de lectura obligatoria anunciado por la cátedra para la clase del 2/11, de 14 a 16 hs.: [FICHA: 02/11/2026 - Clasificación de las ciencias y método diaporemático](teorico/unidad_5/FICHA_de_clase_clasificacion_de_las_ciencias_y_metodo_diaporematico_02_11_2026.pdf) · <a class="ocr-md" href="teorico/unidad_5/FICHA_de_clase_clasificacion_de_las_ciencias_y_metodo_diaporematico_02_11_2026.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [Aubenque, “Sobre la noción aristotélica de aporía”, pp. 89–101](teorico/unidad_5/aubenque_sobre_la_nocion_aristotelica_de_aporia.pdf) · <a class="ocr-md" href="teorico/unidad_5/aubenque_sobre_la_nocion_aristotelica_de_aporia.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. [Cotejo y QA](../administracion/auditorias/2026-11-05-aristoteles-metodo-diaporematico.md).
+
+Material de lectura obligatoria anunciado por Lucas Soares para la clase del 2/11, de 16 a 18 hs.: [FICHA: 02/11/2026 - Caracterizaciones de la filosofía primera (primera parte)](teorico/unidad_5/FICHA_caracterizaciones_de_la_filosofia_primera_1ra_parte_02_11_2026.pdf) · <a class="ocr-md" href="teorico/unidad_5/FICHA_caracterizaciones_de_la_filosofia_primera_1ra_parte_02_11_2026.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. Bibliografía secundaria obligatoria: Cristina Rossitto, “Metafísica”, *Lecturas sobre Platón y Aristóteles* I, OPFyL, 2000, pp. 71–88 (PDF pendiente de incorporar). [Cotejo y faltante](../administracion/auditorias/2026-11-07-caracterizaciones-filosofia-primera.md).
+
 ## Teórico · Unidad 5 — Clase del 15/10/2026 — segundo parcial
 
 - **FICHA: 15/10/2026 - Sentidos de ser** — [PDF](teorico/unidad_5/FICHA_sentidos_de_ser_15_10_2026.pdf) · [MD](teorico/unidad_5/FICHA_sentidos_de_ser_15_10_2026.md).

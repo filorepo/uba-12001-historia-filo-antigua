@@ -37,6 +37,115 @@
         "bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_categorias_19_10_2026.md",
         "bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md"
       ]
+    },
+    {
+      "id": "466147b8-663b-42c9-b982-88f2d24ca5f6",
+      "title": "Repaso del 30/10: recomendaciones para el segundo parcial",
+      "path": "resumenes/recomendaciones_parcial_31_10_2026/guia.html",
+      "type": "interactive",
+      "fallback_path": "resumenes/recomendaciones_parcial_31_10_2026/guia.md",
+      "description": "Audio de 11:44 transcrito íntegramente y depurado. Guía visual con matrices de Categorías, extensión de las Ideas, tercer hombre, línea dividida, precisiones cotejadas y referencias primarias. Incluye audio original y versión Markdown anotable.",
+      "updated_at": "2026-10-30T15:50:18.917272+00:00",
+      "topics": [
+        "Platón",
+        "Aristóteles",
+        "Parménides",
+        "Categorías",
+        "Metafísica",
+        "reminiscencia",
+        "línea dividida",
+        "repaso"
+      ],
+      "exam_ids": [
+        "segundo_parcial"
+      ],
+      "related_sources": [
+        "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_pregunta_socratica_y_definicion_universal_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_criticas_a_las_ideas_en_el_parmenides_de_platon_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_el_simil_de_la_caverna_2c_2026.md",
+        "bibliografia/teorico/unidad_4/FICHA_reminiscencia_2c_2026.md",
+        "bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md",
+        "bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_categorias_19_10_2026.md",
+        "bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md"
+      ]
+    },
+    {
+      "id": "7296220c-d2d2-4f76-afbb-70b0b0017d58",
+      "title": "Mapa de textos de Platón y Aristóteles — segundo parcial",
+      "path": "resumenes/mapa_textos_segundo_parcial/guia.html",
+      "type": "interactive",
+      "fallback_path": null,
+      "description": "Guía de estudio de 95 pasajes con explicaciones y un grafo interactivo de 141 relaciones conceptuales; permite buscar, resaltar conexiones y acercar el mapa.",
+      "updated_at": "2026-10-30T20:03:25.184149+00:00",
+      "topics": [
+        "Platón",
+        "Aristóteles",
+        "Fedón",
+        "Fedro",
+        "República",
+        "Tópicos",
+        "Metafísica",
+        "Categorías"
+      ],
+      "exam_ids": [
+        "segundo_parcial"
+      ],
+      "related_sources": [
+        "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+        "bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md"
+      ]
+    },
+    {
+      "id": "34ec8aad-54d9-4071-8b19-116c5a05d2f9",
+      "title": "Segundo parcial: 20 preguntas y respuestas modelo",
+      "path": "resumenes/veinte_preguntas_segundo_parcial/guia.html",
+      "type": "interactive",
+      "fallback_path": "resumenes/veinte_preguntas_segundo_parcial/preguntas_y_respuestas.md",
+      "description": "20 consignas priorizadas con respuestas desarrolladas como en un parcial escrito. Incluye búsqueda e impresión.",
+      "updated_at": "2026-10-31T03:45:32.536028+00:00",
+      "topics": [
+        "Platón",
+        "Aristóteles",
+        "Categorías",
+        "Metafísica",
+        "dialéctica",
+        "reminiscencia"
+      ],
+      "exam_ids": [
+        "segundo_parcial"
+      ],
+      "related_sources": []
     }
+  ],
+  "order": [
+    "39adcd4b71f058b211fc",
+    "34ec8aad-54d9-4071-8b19-116c5a05d2f9",
+    "466147b8-663b-42c9-b982-88f2d24ca5f6",
+    "7296220c-d2d2-4f76-afbb-70b0b0017d58",
+    "ec9fede6a5864d624832",
+    "64cb51c3-670b-4072-906d-caa244c52747",
+    "05732956a92713add3eb",
+    "4e7a97d54b4356507a0e",
+    "9a4870feca5f755a9dc6",
+    "e11d8e584ad675dfd869",
+    "df40030c508b19bab682",
+    "ff86ce04e3280039a00c",
+    "4f7d0138b4fc6e10b52e",
+    "9b10737dbb17354e4e78",
+    "22dbd38e4493ccd594ae",
+    "2e30aa32ffdc71528785",
+    "7918a4ba6cba13de9ec4",
+    "d5d130abc98435b91e3c",
+    "6cb9cfae5370c4e7a818",
+    "6e9fdcf3b53532854a98",
+    "b8ba7d8b4529006dbea9",
+    "84df7408d988a35a4069",
+    "30f1ca642c48e44b6b04",
+    "ddb3b759f73bc5032c1a",
+    "fa3ba03e3ed013aaaf15",
+    "3d094ab7e31dfa59c291"
   ]
 }

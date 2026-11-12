@@ -1,0 +1,23 @@
+{
+  "source_filename": "WhatsApp Ptt 2026-10-30 at 12.15.16 PM.ogg",
+  "audio_date": "2026-10-30",
+  "duration_seconds": 704.0065,
+  "audio_sha256": "6417e327cf0ed2a8f8f99fb4b86838ca17401545d212b90101a03d67acfd9663",
+  "transcription_engine": "mlx-community/whisper-large-v3-turbo",
+  "language": "es",
+  "condition_on_previous_text": false,
+  "speaker": "No identificado; relato de una clase de repaso",
+  "editorial_policy": "Transcripción depurada completa; dudas preservadas; precisiones académicas separadas en la guía.",
+  "diagrams": "Esquemas SVG originales basados en las fuentes citadas; onda calculada del audio.",
+  "unclear_intervals_seconds": [
+    [
+      360.96,
+      363.92
+    ],
+    [
+      454.44,
+      455.62
+    ]
+  ],
+  "quality_review": "Cobertura completa hasta 703.78 s sobre 704.0065 s; segunda pasada acelerada de los tramos dudosos; dos fragmentos breves no resueltos señalados en la transcripción."
+}

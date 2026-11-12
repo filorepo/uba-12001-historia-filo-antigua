@@ -558,7 +558,7 @@ La ficha también prescribe el texto 1 de la [selección de Platón](bibliografi
   - (externo) n/a
 - Reale, Giovanni, *Guía de lectura de la “Metafísica” de Aristóteles*, Barcelona, Herder, 1999, pp. 146-155 (“Categorías”) y 155-170 (“Metafísica”).
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/giovanni_reale/guia_de_lectura_de_la_metafisica_de_aristoteles.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-- Rossitto, Cristina, “Metafísica”, *Lecturas sobre Platón y Aristóteles I*, OPFyL, 2000, pp. 71-88.
+- Rossitto, Cristina, “Metafísica”, *Lecturas sobre Platón y Aristóteles I*, OPFyL, 2000, pp. 71-88 (lectura secundaria obligatoria para la clase del 2/11; copia del Campus pendiente).
   - (externo) n/a
 - Vigo, Alejandro G., *Estudios Aristotélicos*, Pamplona, EUNSA, 2006, pp. 107-154.
   - (externo) n/a
@@ -744,6 +744,14 @@ Para el segundo parcial: [FICHA: 15/10/2026 - Sentidos de ser](bibliografia/teor
 - La ficha enumera como fuentes primarias obligatorias los textos 15 y 27–30 de la [selección de Aristóteles](bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
 
 [PDFs, cotejo, paginación y límites](administracion/auditorias/2026-10-22-ousia-en-categorias.md).
+
+## Material obligatorio del 02/11/2026 — Clasificación de las ciencias y método diaporemático
+
+Anunciado por María Elena Díaz para la clase del lunes 2/11, de 14 a 16 hs. [FICHA: 02/11/2026 - Clasificación de las ciencias y método diaporemático](bibliografia/teorico/unidad_5/FICHA_de_clase_clasificacion_de_las_ciencias_y_metodo_diaporematico_02_11_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/FICHA_de_clase_clasificacion_de_las_ciencias_y_metodo_diaporematico_02_11_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. Bibliografía secundaria obligatoria: Aubenque, “Sobre la noción aristotélica de aporía”, traducción de Graciela E. Marcos, *Lecturas sobre Platón y Aristóteles*, vol. I, pp. 89–101 — [PDF](bibliografia/teorico/unidad_5/aubenque_sobre_la_nocion_aristotelica_de_aporia.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/aubenque_sobre_la_nocion_aristotelica_de_aporia.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. [Cotejo y alcance](administracion/auditorias/2026-11-05-aristoteles-metodo-diaporematico.md).
+
+## Material obligatorio del 02/11/2026 — Caracterizaciones de la filosofía primera
+
+Anunciado por Lucas Soares para la clase del lunes 2/11, de 16 a 18 hs. [FICHA: 02/11/2026 - Caracterizaciones de la filosofía primera (primera parte)](bibliografia/teorico/unidad_5/FICHA_caracterizaciones_de_la_filosofia_primera_1ra_parte_02_11_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/FICHA_caracterizaciones_de_la_filosofia_primera_1ra_parte_02_11_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. La ficha prescribe como bibliografía secundaria obligatoria a Cristina Rossitto, “Metafísica”, *Lecturas sobre Platón y Aristóteles* I, OPFyL, 2000, pp. 71–88; falta incorporar el PDF. [Cotejo y faltante](administracion/auditorias/2026-11-07-caracterizaciones-filosofia-primera.md).
 
 ## Material obligatorio del 22/10/2026 — Ousía en Metafísica
 
