@@ -1719,6 +1719,70 @@
       "full": true,
       "ranges": [],
       "title": "FICHA: 02/11/2026 - Caracterizaciones de la filosofía primera (primera parte)"
+    },
+    {
+      "id": "campus-20261113-FICHA_caracterizaciones_de_la_filosofia_primera_2da_parte_05_11_2026-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_5/FICHA_caracterizaciones_de_la_filosofia_primera_2da_parte_05_11_2026.md",
+      "full": true,
+      "ranges": [],
+      "title": "FICHA: 05/11/2026 - Caracterizaciones de la filosofía primera (segunda parte)"
+    },
+    {
+      "id": "campus-20261113-FICHA_caracterizaciones_de_la_filosofia_primera_2da_parte_05_11_2026-segundo_parcial",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/unidad_5/FICHA_caracterizaciones_de_la_filosofia_primera_2da_parte_05_11_2026.md",
+      "full": true,
+      "ranges": [],
+      "title": "FICHA: 05/11/2026 - Caracterizaciones de la filosofía primera (segunda parte)"
+    },
+    {
+      "id": "campus-20261113-gomez_lobo_exposicion_breve_de_la_metafisica_aristotelica-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_5/gomez_lobo_exposicion_breve_de_la_metafisica_aristotelica.md",
+      "full": true,
+      "ranges": [],
+      "title": "Exposición breve de la metafísica aristotélica - Alfonso Gómez-Lobo"
+    },
+    {
+      "id": "campus-20261113-gomez_lobo_exposicion_breve_de_la_metafisica_aristotelica-segundo_parcial",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/unidad_5/gomez_lobo_exposicion_breve_de_la_metafisica_aristotelica.md",
+      "full": true,
+      "ranges": [],
+      "title": "Exposición breve de la metafísica aristotélica - Alfonso Gómez-Lobo"
+    },
+    {
+      "id": "campus-20261113-reale_guia_metafisica_caracterizaciones_filosofia_primera-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_5/reale_guia_metafisica_caracterizaciones_filosofia_primera.md",
+      "full": true,
+      "ranges": [],
+      "title": "Guía de lectura de la Metafísica de Aristóteles, pp. 209–231 - Giovanni Reale"
+    },
+    {
+      "id": "campus-20261113-reale_guia_metafisica_caracterizaciones_filosofia_primera-segundo_parcial",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/unidad_5/reale_guia_metafisica_caracterizaciones_filosofia_primera.md",
+      "full": true,
+      "ranges": [],
+      "title": "Guía de lectura de la Metafísica de Aristóteles, pp. 209–231 - Giovanni Reale"
+    },
+    {
+      "id": "campus-20261113-seleccion_de_textos_de_epicuro_2c_2026-primaria",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/unidad_6/seleccion_de_textos_de_epicuro_2c_2026.md",
+      "full": true,
+      "ranges": [],
+      "title": "Selección de textos de Epicuro (2.º cuatrimestre 2026)"
+    },
+    {
+      "id": "campus-20261113-seleccion_de_textos_de_epicuro_2c_2026-segundo_parcial",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/unidad_6/seleccion_de_textos_de_epicuro_2c_2026.md",
+      "full": true,
+      "ranges": [],
+      "title": "Selección de textos de Epicuro (2.º cuatrimestre 2026)"
     }
   ]
 }

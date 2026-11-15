@@ -1,0 +1,58 @@
+{
+  "subject": "12001",
+  "folder": "uba-12001-historia-filo-antigua",
+  "indices": [
+    {
+      "path": "BIBLIOGRAFIA.md",
+      "sha256": "707e143ac4adf0cec7883a0edf742a7334c13e1222b4943368ad342682bd814c",
+      "bytes": 91516,
+      "equivalence": "not proven; keep original"
+    },
+    {
+      "path": "CALIFICACIONES.md",
+      "sha256": "c8f417c246bf9d95c4f5864551335a176dfde286cb232afc964de69ab2b3c097",
+      "bytes": 1019,
+      "equivalence": "structured equality"
+    },
+    {
+      "path": "CRONOGRAMA.md",
+      "sha256": "551a4586817d7f7264d64c65c0dd0a9ee97abd8281344a4501c03fd3ce950237",
+      "bytes": 33398,
+      "equivalence": "structured equality"
+    },
+    {
+      "path": "README.md",
+      "sha256": "07b2cafc9fb303f10007a1e2e120ed04bbb1582d93965b501d2bc91f39aaf218",
+      "bytes": 15579,
+      "equivalence": "exact content"
+    },
+    {
+      "path": "TODO.md",
+      "sha256": "1e768cdc3259766eee204536f50a6bedd8efb3e9a8e16245878310e234fcd0ac",
+      "bytes": 13719,
+      "equivalence": "structured equality"
+    },
+    {
+      "path": "cursada/README.md",
+      "sha256": "fd7c6eef7431c4ce4d9057e0ecbcf6a40c7365de93e851b103f4095014353461",
+      "bytes": 33431,
+      "equivalence": "not proven; keep original"
+    },
+    {
+      "path": "examenes/fechas.md",
+      "sha256": "26110f908f701392e893edd9ee8479108f5df00646d6bd34d42c4ae7ded551db",
+      "bytes": 651,
+      "equivalence": "not proven; keep original"
+    },
+    {
+      "path": "tps/README.md",
+      "sha256": "f769dc85c60bcd2c21275c2af44d59c55c7f43bc385c1cd0926df293848f4ded",
+      "bytes": 3278,
+      "equivalence": "not proven; keep original"
+    }
+  ],
+  "inventory_rows_removed": 4,
+  "applied": true,
+  "physical_files_deleted": 0,
+  "archive": ".meta/retired-data-indices/9eddc0dbe95ddb377a30ce8b45075e3453a3c4e0c8165488265162e1d6ab74cd"
+}

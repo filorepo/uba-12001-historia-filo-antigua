@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "12001",
+  "name": "Historia Antigua",
+  "institution": "Universidad de Buenos Aires",
+  "sections": [
+    "home",
+    "progress",
+    "evaluate",
+    "todo",
+    "readme",
+    "schedule",
+    "coursework",
+    "assignments",
+    "resources",
+    "exams",
+    "library",
+    "admin"
+  ],
+  "data": "subject.json",
+  "readme": "README.md",
+  "content_format": "json-v2",
+  "appearance": {
+    "banner": "12001",
+    "icon": "book"
+  }
+}

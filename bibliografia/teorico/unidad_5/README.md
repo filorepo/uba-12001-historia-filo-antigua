@@ -40,3 +40,13 @@ Material de lectura obligatoria anunciado por Lucas Soares para la clase del lun
 - **FICHA: 02/11/2026 - Caracterizaciones de la filosofía primera (primera parte)**, 16 páginas PDF — [PDF](FICHA_caracterizaciones_de_la_filosofia_primera_1ra_parte_02_11_2026.pdf) · [MD](FICHA_caracterizaciones_de_la_filosofia_primera_1ra_parte_02_11_2026.md).
 - **Cristina Rossitto, “Metafísica”**, *Lecturas sobre Platón y Aristóteles* I, OPFyL, 2000, pp. 71–88 — copia PDF pendiente; el material no estaba en Descargas al cotejar.
 - [Cotejo del Campus, OCR y faltante](../../../administracion/auditorias/2026-11-07-caracterizaciones-filosofia-primera.md).
+
+## Clase del 05/11/2026 — Caracterizaciones de la filosofía primera (segunda parte)
+
+Ficha de Lucas Soares, jueves 05/11/2026, 14–16 h. Bibliografía secundaria obligatoria: Gómez-Lobo, pp. 309–327, y Reale, pp. 209–231. La ficha indica además los textos 13, 16, 17, 18, 19, 21, 23, 24, 25 y 26 de la selección de Aristóteles.
+
+- FICHA: 05/11/2026 - Caracterizaciones de la filosofía primera (segunda parte) — [PDF](FICHA_caracterizaciones_de_la_filosofia_primera_2da_parte_05_11_2026.pdf) · <a class="ocr-md" href="FICHA_caracterizaciones_de_la_filosofia_primera_2da_parte_05_11_2026.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+- Exposición breve de la metafísica aristotélica - Alfonso Gómez-Lobo — [PDF](gomez_lobo_exposicion_breve_de_la_metafisica_aristotelica.pdf) · <a class="ocr-md" href="gomez_lobo_exposicion_breve_de_la_metafisica_aristotelica.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+- Guía de lectura de la Metafísica de Aristóteles, pp. 209–231 - Giovanni Reale — [PDF](reale_guia_metafisica_caracterizaciones_filosofia_primera.pdf) · <a class="ocr-md" href="reale_guia_metafisica_caracterizaciones_filosofia_primera.md"><img src="../../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+
+Incluidos en el segundo parcial por pedido del estudiante; se conserva íntegra la copia del Campus, sin extender los extractos a los libros completos.

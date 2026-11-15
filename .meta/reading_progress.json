@@ -143,23 +143,23 @@
     },
     "bibliografia/teorico/unidad_4/FICHA_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md": {
       "state": "Incorporado",
-      "priority": "Sin marcar"
+      "priority": "★★★"
     },
     "bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md": {
       "state": "Incorporado",
-      "priority": "Sin marcar"
+      "priority": "★"
     },
     "bibliografia/teorico/unidad_4/canto_sperber_platon.md": {
       "state": "Incorporado",
-      "priority": "Sin marcar"
+      "priority": "★★★"
     },
     "bibliografia/teorico-practico/cassin_el_numero_de_las_vias.md": {
       "state": "Incorporado",
-      "priority": "Sin marcar"
+      "priority": "★★★"
     },
     "bibliografia/teorico-practico/gomez_lobo_parmenides_y_la_diosa.md": {
       "state": "Incorporado",
-      "priority": "Sin marcar"
+      "priority": "★★"
     },
     "bibliografia/practica/secundario/zanatta_m_2002_dialectica_y_ciencia_en_aristoteles.md": {
       "state": "Incorporado",
@@ -315,6 +315,62 @@
     },
     "bibliografia/teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.md": {
       "state": "Aprendido",
+      "priority": "★★★"
+    },
+    "bibliografia/practica/complementario/clase_01_apunte_de_clase_1_temas_centrales.md": {
+      "state": "Aprendido",
+      "priority": "★"
+    },
+    "bibliografia/practica/complementario/clase_01_apunte_de_clase_2_anexo_bravo_2004.md": {
+      "state": "Aprendido",
+      "priority": "★"
+    },
+    "bibliografia/practica/complementario/clase_01_ppt_1_introduccion_a_platon.md": {
+      "state": "Aprendido",
+      "priority": "★"
+    },
+    "bibliografia/practica/complementario/clase_01_ppt_2_menon_70a_79e.md": {
+      "state": "Aprendido",
+      "priority": "★"
+    },
+    "bibliografia/practica/complementario/clase_02_ppt_1_menon_79e_84d.md": {
+      "state": "Aprendido",
+      "priority": "★"
+    },
+    "bibliografia/practica/complementario/clase_04_ppt_menon_85b_96c.md": {
+      "state": "Aprendido",
+      "priority": "★"
+    },
+    "bibliografia/practica/complementario/clase_05_ppt_menon_96d_100b.md": {
+      "state": "Aprendido",
+      "priority": "★"
+    },
+    "bibliografia/practica/complementario/guia_tipos_de_pregunta_hfa2026.md": {
+      "state": "Aprendido",
+      "priority": "★"
+    },
+    "bibliografia/teorico/unidad_5/FICHA_de_clase_clasificacion_de_las_ciencias_y_metodo_diaporematico_02_11_2026.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_5/aubenque_sobre_la_nocion_aristotelica_de_aporia.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_5/FICHA_caracterizaciones_de_la_filosofia_primera_2da_parte_05_11_2026.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_5/gomez_lobo_exposicion_breve_de_la_metafisica_aristotelica.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_5/reale_guia_metafisica_caracterizaciones_filosofia_primera.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_6/seleccion_de_textos_de_epicuro_2c_2026.md": {
+      "state": "Por leer",
       "priority": "★★★"
     }
   },

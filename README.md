@@ -149,3 +149,7 @@ Vigo: extracto pp. 54–63; apéndice: tres pasajes del *Fedro*. La ficha prescr
 ## Material obligatorio del 01/10 y 05/10/2026 — Críticas a las Ideas en el Parménides
 
 Ficha de Lucas Soares y Cordero, *Platón contra Platón*, pp. 61–88, incorporados para el segundo parcial. La ficha indica además los textos 19–22 de la selección de Platón. [PDFs, Markdown y alcance](bibliografia/teorico/unidad_4/README.md#clases-del-0110-y-05102026--cr%C3%ADticas-a-las-ideas-en-el-parm%C3%A9nides) · [Informe de incorporación](administracion/auditorias/2026-10-07-parmenides.md).
+
+## Material anunciado el 10 y 11/11/2026 — Aristóteles y Epicuro
+
+Ficha de Lucas Soares del 05/11 y bibliografía de Gómez-Lobo y Reale: [materiales de la clase](cursada/teorico/2026-11-05/notas.md). Selección de Epicuro anunciada por Gabriela Müller para el 12/11: [materiales de la clase](cursada/teorico/2026-11-12/notas.md). Incorporados a la lista personal del segundo parcial a pedido del estudiante; no se modifican fechas de examen ni progreso de lectura.

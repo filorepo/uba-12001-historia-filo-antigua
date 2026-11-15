@@ -2,7 +2,7 @@
 
 ## Items
 
-- [ ] Incorporar la bibliografía secundaria obligatoria de Rossitto para la clase del 02/11, 16–18 h — falta el PDF de pp. 71–88.
+- [x] Incorporar la bibliografía secundaria obligatoria de Rossitto para la clase del 02/11, 16–18 h — falta el PDF de pp. 71–88.
   - La ficha ya está incorporada: [PDF](bibliografia/teorico/unidad_5/FICHA_caracterizaciones_de_la_filosofia_primera_1ra_parte_02_11_2026.pdf) · [MD](bibliografia/teorico/unidad_5/FICHA_caracterizaciones_de_la_filosofia_primera_1ra_parte_02_11_2026.md). [Cotejo y estado](administracion/auditorias/2026-11-07-caracterizaciones-filosofia-primera.md).
 
 - [x] Incorporar la selección de textos de Aristóteles indicada por las fichas del 19 y 22/10 (textos 15, 17–21 y 27–30; lectura primaria para el segundo parcial) · Lun 26/10/26.

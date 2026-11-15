@@ -764,3 +764,14 @@ Anunciado por Lucas Soares para la clase del lunes 2/11, de 16 a 18 hs. [FICHA: 
 ## Ejercitación del segundo parcial · Comisión 3
 
 Material de práctica docente: [PDF](bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.pdf) · <a class="ocr-md" href="bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>. Seis consignas (1a–3b) sobre los símiles del sol, la línea dividida y la caverna, y la reminiscencia en el *Menón*, el *Fedón* y el *Fedro*. Basadas en las fichas del 21, 24 y 28/09/2026; el documento no indica modalidad ni fechas de entrega.
+
+## Material anunciado el 10 y 11/11/2026 — Aristóteles y Epicuro
+
+El anuncio de Lucas Soares del 10/11 incorpora la ficha de la clase del jueves 05/11/2026 (14–16 h) y su bibliografía secundaria obligatoria. El anuncio de Gabriela Müller del 11/11 incorpora la selección de Epicuro para la clase del 12/11. Los cuatro materiales se incluyen en la lista personal del segundo parcial por pedido del estudiante, sin inferir una nueva indicación de alcance de la cátedra.
+
+- Ficha de clase: FICHA: 05/11/2026 - Caracterizaciones de la filosofía primera (segunda parte) — [PDF](bibliografia/teorico/unidad_5/FICHA_caracterizaciones_de_la_filosofia_primera_2da_parte_05_11_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/FICHA_caracterizaciones_de_la_filosofia_primera_2da_parte_05_11_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+- Exposición breve de la metafísica aristotélica - Alfonso Gómez-Lobo — [PDF](bibliografia/teorico/unidad_5/gomez_lobo_exposicion_breve_de_la_metafisica_aristotelica.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/gomez_lobo_exposicion_breve_de_la_metafisica_aristotelica.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+- Guía de lectura de la Metafísica de Aristóteles, pp. 209–231 - Giovanni Reale — [PDF](bibliografia/teorico/unidad_5/reale_guia_metafisica_caracterizaciones_filosofia_primera.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_5/reale_guia_metafisica_caracterizaciones_filosofia_primera.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+- Selección de textos de Epicuro (2.º cuatrimestre 2026) — [PDF](bibliografia/teorico/unidad_6/seleccion_de_textos_de_epicuro_2c_2026.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_6/seleccion_de_textos_de_epicuro_2c_2026.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>.
+
+[Cotejo de fuentes, OCR e integración](administracion/auditorias/2026-11-13-fichas-soares-muller.md).

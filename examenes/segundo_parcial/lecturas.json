@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "Lista curada para evitar una fila casi repetida: el apéndice de reminiscencia en Fedro conserva su PDF/MD y su etiqueta académica, pero sus tres pasajes están transcritos en la ficha de reminiscencia y los dos primeros se solapan con la selección general de Platón. El estado personal de lectura se conserva en .meta/reading_progress.json. Al incorporar nuevas lecturas del segundo parcial, agregar sus rutas también a este catálogo. A pedido del estudiante, la ficha y la lectura de Aubenque de la clase del 02/11 se agregaron a esta lista curada personal; esto no cambia la asignación académica ni el alcance confirmado por la cátedra.",
+  "note": "Lista curada para evitar una fila casi repetida: el apéndice de reminiscencia en Fedro conserva su PDF/MD y su etiqueta académica, pero sus tres pasajes están transcritos en la ficha de reminiscencia y los dos primeros se solapan con la selección general de Platón. El estado personal de lectura se conserva en .meta/reading_progress.json. Al incorporar nuevas lecturas del segundo parcial, agregar sus rutas también a este catálogo. A pedido del estudiante, la ficha y la lectura de Aubenque de la clase del 02/11 se agregaron a esta lista curada personal; esto no cambia la asignación académica ni el alcance confirmado por la cátedra. Las lecturas anunciadas por Lucas Soares el 10/11/2026 (clase del 05/11 y bibliografía) y por Gabriela Müller el 11/11/2026 (selección de Epicuro para el 12/11) se incorporan al segundo parcial por pedido del estudiante; no implica una nueva confirmación de alcance por la cátedra.",
   "items": [
     {
       "title": "Selección de textos de Platón (2.º cuatrimestre 2026)",
@@ -205,6 +205,26 @@
     {
       "title": "Sobre la noción aristotélica de aporía - Pierre Aubenque",
       "path": "bibliografia/teorico/unidad_5/aubenque_sobre_la_nocion_aristotelica_de_aporia.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "FICHA: 05/11/2026 - Caracterizaciones de la filosofía primera (segunda parte)",
+      "path": "bibliografia/teorico/unidad_5/FICHA_caracterizaciones_de_la_filosofia_primera_2da_parte_05_11_2026.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Exposición breve de la metafísica aristotélica - Alfonso Gómez-Lobo",
+      "path": "bibliografia/teorico/unidad_5/gomez_lobo_exposicion_breve_de_la_metafisica_aristotelica.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Guía de lectura de la Metafísica de Aristóteles, pp. 209–231 - Giovanni Reale",
+      "path": "bibliografia/teorico/unidad_5/reale_guia_metafisica_caracterizaciones_filosofia_primera.md",
+      "group": "Materiales del parcial"
+    },
+    {
+      "title": "Selección de textos de Epicuro (2.º cuatrimestre 2026)",
+      "path": "bibliografia/teorico/unidad_6/seleccion_de_textos_de_epicuro_2c_2026.md",
       "group": "Materiales del parcial"
     }
   ]

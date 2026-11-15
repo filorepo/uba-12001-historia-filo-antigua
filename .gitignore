@@ -145,3 +145,6 @@ vite.config.ts.timestamp-*
 # Symlink local a My Drive/books (no versionar)
 books
 .DS_Store
+
+# Local generated read-aloud cache (FILO)
+/.meta/read_aloud/
