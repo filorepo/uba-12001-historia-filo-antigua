@@ -3,8 +3,7 @@
   "course": {
     "name": "Historia de la Filosofía Antigua",
     "institution": "Universidad de Buenos Aires",
-    "career": "Filosofía",
-    "presentation": "# Historia de la Filosofía Antigua\n\n> Repositorio personal de cursada. Actualizar con programa oficial, bibliografía definitiva, links del campus, notas de clase y evaluaciones a medida que avance el cuatrimestre.\n\n\nTema del programa (2º cuatrimestre 2026): **conocimiento y opinión en la filosofía griega**. El curso está organizado en seis unidades y sigue ese eje desde los presocráticos hasta el helenismo (Epicuro). En teórico y teórico-práctico se trabajan Heráclito, Parménides, Demócrito, Protágoras, Gorgias, Platón, Aristóteles y Epicuro; los prácticos se concentran en textos de Platón (*Menón*) y Aristóteles (selección de *Tópicos*, *Refutaciones sofísticas*, *Ética Nicomáquea* y *Metafísica*).\n\n## Datos generales\n\n| Campo | Dato |\n| --- | --- |\n| Materia | Historia de la Filosofía Antigua |\n| Código | 12001 |\n| Carrera | Licenciatura en Filosofía, FI |\n| Período lectivo | 2º Cuatrimestre 2026 |\n| Modalidad / régimen | Presencial / Examen final (EF) |\n| Cátedra / profesores | Fierro, María Angélica / Soares, Lucas |\n| Carga horaria | 128 hs |\n\n## Evaluación y regularidad\n\nFuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/programa/programa_2026.pdf). Reglamento Académico Res. (CD) Nº 4428/17.\n\n**Regularización**\n\n- Asistir al 75% de las clases de trabajos prácticos.\n- Aprobar 2 parciales (o recuperatorios) con mínimo 4 en cada uno.\n\n**Aprobación**\n\n- Examen final con mínimo 4.\n\n**Vigencia de la regularidad**\n\n- Hasta 3 mesas en 3 turnos alternativos (no necesariamente consecutivos), dentro de 4 años.\n- En la 3ª presentación se puede optar por escrito u oral.\n\n**Recuperatorio (programa)**\n\n- 1 recuperatorio por ausencia o desaprobación de un parcial.\n- Desaprobar más de un parcial = pérdida de regularidad.\n\n## Docentes y comisiones\n\n**Teórico / teórico-práctico** (asistencia optativa): Fierro / Soares; JTPs: Díaz, Spangenberg, Müller, Seggiaro, Martino, Álvarez, Gardella Hueso.\n\n**Prácticos** (asistencia obligatoria):\n\n| Comisión | Día / horario | Aula | Docentes | Inicio |\n| --- | --- | --- | --- | --- |\n| 1 | Lunes 12-14 | 344 | Martino – Gardella | Lun 10/08/26 |\n| 2 | Lunes 18-20 | 347 | Seggiaro | Lun 10/08/26 |\n| 3 | Jueves 10-12 | B-402 | Mg. Julián Macías ([jmacias@uba.ar](mailto:jmacias@uba.ar)) | Jue 13/08/26 |\n| 4 | Jueves 16-18 | 234 | Forciniti | Jue 13/08/26 |\n\n- **Práctico elegido:** **Comisión 3**, jueves 10-12, aula B-402 — **Mg. Julián Macías** ([jmacias@uba.ar](mailto:jmacias@uba.ar)). Confirmado.\n- Alternativa (no cursada): Comisión 4, jueves 16-18, aula 234 (Forciniti).\n- Cronograma del práctico (Macías): [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf). Textos: [`bibliografia/practica/`](bibliografia/practica/).\n- **Segundo parcial:** [Guías de Lectura Aristóteles 2](bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.md), obligatorias según indicación del estudiante ([PDF](bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.pdf)).\n\n## Calendario de la materia\n\nHorario semanal, fechas de clases/parciales y PDFs de cronograma: [`CRONOGRAMA.md`](CRONOGRAMA.md).\n\n## Trabajos prácticos\n\n**Ejercitación – 2.º Parcial (comisión 3, Macías):** [PDF](bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a>. Seis consignas (1a–3b) sobre los símiles del sol, la línea dividida y la caverna, y la reminiscencia en el *Menón*, el *Fedón* y el *Fedro*. Basadas en las fichas del 21, 24 y 28/09/2026; el documento no indica modalidad ni fechas de entrega.\n\nCuadernillo de *Menón* cotejado el 15/09/2026: ya estaba incorporado en PDF y MD. Se completó la [respuesta de la consigna 4](tps/01_bloque_i_platon/consigna_04.md) como borrador para revisar; respuestas 1–3 conservadas. Ver [índice de TPs](tps/README.md) para la discordancia entre fecha y día de entrega del original.\n\nCuadernillo y consignas: [`tps/README.md`](tps/README.md). Bloque I (Platón · *Menón*): [`tps/01_bloque_i_platon/`](tps/01_bloque_i_platon/). Notas: [`CALIFICACIONES.md`](CALIFICACIONES.md).\n\n## Exámenes de ejemplo\n\nLa vista **EXÁMENES** del viewer reúne originales PDF y transcripciones Markdown anotables guardados bajo `examenes/<instancia>/`. Esas transcripciones también calibran el nivel predeterminado del generador de preguntas, sin reemplazar al programa vigente ni copiar consignas.\n\n## Super Guía\n\n[`super_guia/README.md`](super_guia/README.md) organiza los 14 núcleos del programa oficial como banco exhaustivo de preguntas de examen y respuestas trazables a bibliografía, fichas, resúmenes y clases. La forma de las consignas se calibra con los exámenes de ejemplo; su contenido se fundamenta solo en fuentes locales. Cada consigna admite respuesta oral: se transcribe, se evalúa con la rúbrica estricta de [`prompts/study_questions.json`](prompts/study_questions.json) y se registra en PROGRESO como Nivel parcial. Los prompts independientes y versionados están en [`prompts/super_guia.json`](prompts/super_guia.json).\n\n- Primer parcial: [Tema 2, comisión 2 (MD)](examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md) · [PDF](examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.pdf).\n- Segundo parcial: [Tema 1, comisión 2 (MD)](examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.md) · [PDF](examenes/segundo_parcial/parcial_de_ejemplo_tema_1_comision_2.pdf).\n\n## Lecturas por parcial\n\nCada página de parcial permite abrir los materiales y elegir **Por leer → Iniciado → Leído → Aprendido → Incorporado**, además de criticidad **★★★ / ★★ / ★** (inicialmente sin marcar). Son estados personales, no evaluaciones automáticas. La tecla `'` abre los bookmarks de la materia; HOME y popup permiten quitarlos sin borrar el documento. [Persistencia y mantenimiento](../uba-filo-base/docs/agent-contratos/lecturas-parcial.md).\n\n## Bibliografía\n\n**Práctico Aristóteles, segundo parcial:** [*Tópicos* I](bibliografia/practica/primario/aristoteles_topicos_i.md) · [*Metafísica* IV](bibliografia/practica/primario/aristoteles_metafisica_iv.md). **Clases 7–8, material docente obligatorio:** [*Tópicos* I, 1–2](bibliografia/practica/complementario/clase_07_aristoteles_topicos_i_1_2.md) · [Método diaporemático](bibliografia/practica/complementario/clase_07_aristoteles_metodo_diaporematico.md) · [Eje conocimiento y opinión](bibliografia/practica/complementario/clase_07_eje_conocimiento_y_opinion.md) · [apunte *Tópicos* I, 3–9](bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md). Clase del **01/10**: [apunte, desgrabado y audio](cursada/practico/2026-10-01/notas.md), sobre *Tópicos* I, 10–12. [Detalle y originales](bibliografia/practica/README.md).\n\n**Teórico Aristóteles, clase del 02/11/2026:** [ficha sobre clasificación de las ciencias y método diaporemático](bibliografia/teorico/unidad_5/FICHA_de_clase_clasificacion_de_las_ciencias_y_metodo_diaporematico_02_11_2026.md) · [Aubenque, “Sobre la noción aristotélica de aporía”, pp. 89–101](bibliografia/teorico/unidad_5/aubenque_sobre_la_nocion_aristotelica_de_aporia.md). Lectura obligatoria anunciada por la cátedra; [PDFs y cotejo](bibliografia/teorico/unidad_5/README.md#clase-del-02112026--clasificaci%C3%B3n-de-las-ciencias-y-m%C3%A9todo-diaporem%C3%A1tico).\n\n**Teórico Aristóteles, segundo parcial, clases del 19 y 22/10/2026:** [ficha sobre *Categorías*](bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_categorias_19_10_2026.md) · [ficha sobre *Metafísica*](bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md) · [selección de Aristóteles](bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md), textos 15, 17–21 y 27–30 · [Vigo, pp. 149–164](bibliografia/teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.md). [Originales, alcance y OCR](bibliografia/teorico/unidad_5/README.md).\n\n\nMaterial obligatorio de la clase teórica del **24/09/2026**, para el **segundo parcial**: [ficha sobre el símil de la caverna](bibliografia/teorico/unidad_4/FICHA_el_simil_de_la_caverna_2c_2026.md) y [Guthrie IV, pp. 492–506](bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.md). La ficha indica también los textos 15 y 16 de la selección de Platón. [PDFs y alcance](bibliografia/teorico/unidad_4/README.md#clase-del-24092026--segundo-parcial).\n\nMaterial obligatorio de la clase teórica del **21/09/2026**, para el **segundo parcial**: [ficha de los símiles del sol y la línea dividida](bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.md) y [Vallejo Campos, pp. 182–202](bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.md). [PDFs y controles](bibliografia/teorico/unidad_4/README.md#clase-del-21092026--segundo-parcial). No hay audio de esa clase.\n\nMaterial obligatorio de la clase teórica del **14/09/2026**, para el **segundo parcial**: dos fichas (pregunta socrática y caracterización de las Ideas), Vlastos y Grube, pp. 19–48. [PDFs, Markdown y alcance](bibliografia/teorico/unidad_4/README.md#clase-del-14092026--segundo-parcial).\n\nMaterial del 10/09 para el **primer parcial**: [ficha de periodización e influencias de Platón](bibliografia/teorico/unidad_4/FICHA_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md), [Ross, capítulo X](bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md) y [Canto-Sperber, Platón](bibliografia/teorico/unidad_4/canto_sperber_platon.md). Originales y alcance en el [informe de incorporación](administracion/auditorias/2026-09-11-platon.md).\n\nNueva fuente obligatoria para el **segundo parcial**, prioridad ★★★: Selección de textos de Platón (2c. 2026), 24 páginas — [Markdown](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md) · [PDF](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.pdf).\n\nListado del programa (fuentes / obligatoria / complementaria) y links a PDFs: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).\nÍndice de archivos en [`bibliografia/README.md`](bibliografia/README.md).\n\nCotejo del Campus (08/09/2026): [32 recursos de lectura para el primer parcial](administracion/auditorias/2026-09-08-campus-bibliografia.md), con originales, Markdown y advertencias de alcance. Procedimiento reutilizable: [incorporación y QA de bibliografía](prompts/CAMPUS_BIBLIOGRAFIA_PROMPT.md).\n\nAmpliación del 09/09/2026: [Gorgias II y Spangenberg, capítulo VII](administracion/auditorias/2026-09-09-gorgias.md), con PDF/MD, clasificación obligatoria, lecturas del primer parcial y vínculos a la clase del 07/09. Gorgias I y Mársico ya estaban disponibles.\n\n## Links útiles\n\n- [Filo UBA](https://www.filo.uba.ar/)\n- [Campus Virtual Filo UBA](https://campus.filo.uba.ar/)\n- [SUIGA / inscripción a materias](https://www.filo.uba.ar/)\n- [Departamento de Filosofía](https://www.filo.uba.ar/contenidos/carreras/filosofia)\n- [Contacto SUIGA / Actas](mailto:departamentodeactas@filo.uba.ar)\n\n## Criterio de organización de apuntes\n\nClase teórica del **14/09/2026**: [Platón: eîdos, refutación, mayéutica y teoría de las Ideas](cursada/teorico/2026-09-14/teorico_platon_eidos_refutacion_mayeutica_ideas.md). Dos grabaciones unidas en un único audio y desgrabado; sin lecture por pedido expreso. [Procedencia y controles](cursada/teorico/2026-09-14/notas.md).\n\nClases del **10/09/2026**, incorporadas sin lectures por pedido expreso: [práctico — Menón, dóxa y epistḗmē](cursada/practico/2026-09-10/practico_menon_doxa_episteme.md) y [teórico — Platón, universal socrático e Ideas](cursada/teorico/2026-09-10/teorico_platon_universal_socratico_ideas.md). Cada clase conserva audio completo, desgrabado TXT, apunte MD y notas con procedencia; recursos en [CURSADA](cursada/README.md).\n\nÍndice: [`cursada/README.md`](cursada/README.md).  \nLos artefactos de una clase van en `cursada/<tipo>/<YYYY-MM-DD>/`: audio, `.txt` desgrabado, `.md` apunte, `notas.md` corto y, cuando corresponda, `.mp4` lecture con `.vtt` homónimo obligatorio y verificado. `assets/` es opcional. Las grabaciones cortadas de la misma clase se unen antes de transcribir: un audio y un apunte, no una clase por parte. Se conservan originales y procedencia. El viewer detecta el `.vtt` automáticamente. No hay carpeta `apuntes/` en la raíz.\n\nContrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md). Cada apunte: objetivo de la clase, conceptos centrales, autores/textos, dudas, citas relevantes, tareas para la próxima clase y vínculo con parciales/final.\n\nPrimer parcial personal, tema 2, 2c. 2026: [PDF original de seis hojas](examenes/primer_parcial/primer_parcial_2c_2026_tema_2_cancela.pdf) · [transcripción MD](examenes/primer_parcial/primer_parcial_2c_2026_tema_2_cancela.md), con rúbrica, respuestas y devolución docente (8/10). [Proceso para futuros exámenes](examenes/README.md).\n\n## Material obligatorio del 28/09/2026 — Reminiscencia\n\nAviso de María Angélica Fierro; incorporado desde Campus el 01/10/2026 para el segundo parcial.\n\n- **FICHA: 28/09/2026 - Reminiscencia**, 25 páginas PDF — [MD](bibliografia/teorico/unidad_4/FICHA_reminiscencia_2c_2026.md) · [PDF](bibliografia/teorico/unidad_4/FICHA_reminiscencia_2c_2026.pdf).\n- **Argumento a partir de la reminiscencia - Alejandro G. Vigo**, 6 páginas PDF — [MD](bibliografia/teorico/unidad_4/bibliografia_sobre_reminiscencia_vigo.md) · [PDF](bibliografia/teorico/unidad_4/bibliografia_sobre_reminiscencia_vigo.pdf).\n- **Selección de textos de Platón II - Apéndice: Reminiscencia en el Fedro**, 1 páginas PDF — [MD](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026_apendice.md) · [PDF](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026_apendice.pdf).\n\nVigo: extracto pp. 54–63; apéndice: tres pasajes del *Fedro*. La ficha prescribe además los textos 8–10 de la selección general.\n\n## Grabaciones del 01/10/2026\n\n[Práctico: proposición dialéctica, problema y tesis](cursada/practico/2026-10-01/notas.md) · [Teórico: Platón, Parménides, lo uno y lo múltiple](cursada/teorico/2026-10-01/notas.md). Audios originales, desgrabados y apuntes incorporados en CURSADA; sin lectures.\n\n## Material obligatorio del 01/10 y 05/10/2026 — Críticas a las Ideas en el Parménides\n\nFicha de Lucas Soares y Cordero, *Platón contra Platón*, pp. 61–88, incorporados para el segundo parcial. La ficha indica además los textos 19–22 de la selección de Platón. [PDFs, Markdown y alcance](bibliografia/teorico/unidad_4/README.md#clases-del-0110-y-05102026--cr%C3%ADticas-a-las-ideas-en-el-parm%C3%A9nides) · [Informe de incorporación](administracion/auditorias/2026-10-07-parmenides.md).\n\n## Material anunciado el 10 y 11/11/2026 — Aristóteles y Epicuro\n\nFicha de Lucas Soares del 05/11 y bibliografía de Gómez-Lobo y Reale: [materiales de la clase](cursada/teorico/2026-11-05/notas.md). Selección de Epicuro anunciada por Gabriela Müller para el 12/11: [materiales de la clase](cursada/teorico/2026-11-12/notas.md). Incorporados a la lista personal del segundo parcial a pedido del estudiante; no se modifican fechas de examen ni progreso de lectura.\n"
+    "career": "Filosofía"
   },
   "tasks": [
     {
@@ -332,22 +331,7 @@
         "anchor": "",
         "label": "notas.md"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-11-12",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico",
-        "folder": "cursada/teorico/2026-11-12",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-11-12/notas.md",
-            "ext": ".md"
-          }
-        ]
-      }
+      "audio": []
     },
     {
       "id": "2026-11-05/teorico",
@@ -388,22 +372,7 @@
         "anchor": "",
         "label": "notas.md"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-11-05",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico",
-        "folder": "cursada/teorico/2026-11-05",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-11-05/notas.md",
-            "ext": ".md"
-          }
-        ]
-      }
+      "audio": []
     },
     {
       "id": "2026-11-05/practico",
@@ -461,37 +430,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-11-05",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico aristoteles defensa elenctica no contradiccion",
-        "folder": "cursada/practico/2026-11-05",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/practico/2026-11-05/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_aristoteles_defensa_elenctica_no_contradiccion.m4a",
-            "path": "cursada/practico/2026-11-05/practico_aristoteles_defensa_elenctica_no_contradiccion.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "practico_aristoteles_defensa_elenctica_no_contradiccion.md",
-            "path": "cursada/practico/2026-11-05/practico_aristoteles_defensa_elenctica_no_contradiccion.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_aristoteles_defensa_elenctica_no_contradiccion.txt",
-            "path": "cursada/practico/2026-11-05/practico_aristoteles_defensa_elenctica_no_contradiccion.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-10-22/teorico",
@@ -532,22 +471,7 @@
         "anchor": "",
         "label": "notas.md"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-10-22",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico",
-        "folder": "cursada/teorico/2026-10-22",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-10-22/notas.md",
-            "ext": ".md"
-          }
-        ]
-      }
+      "audio": []
     },
     {
       "id": "2026-10-19/teorico",
@@ -613,37 +537,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-10-19",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico aristoteles homonimia sentidos ser",
-        "folder": "cursada/teorico/2026-10-19",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-10-19/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_aristoteles_homonimia_sentidos_ser.m4a",
-            "path": "cursada/teorico/2026-10-19/teorico_aristoteles_homonimia_sentidos_ser.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico_aristoteles_homonimia_sentidos_ser.md",
-            "path": "cursada/teorico/2026-10-19/teorico_aristoteles_homonimia_sentidos_ser.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_aristoteles_homonimia_sentidos_ser.txt",
-            "path": "cursada/teorico/2026-10-19/teorico_aristoteles_homonimia_sentidos_ser.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-10-15/teorico",
@@ -670,34 +564,9 @@
       ],
       "notes": null,
       "audio": [],
-      "calendar_visible": false
-    },
-    {
-      "id": "2026-10-15/",
-      "date": "2026-10-15",
-      "tipo": "Sin tipo",
-      "title": "Sentidos de ser en Metafísica V, 7",
-      "resources": [
-        {
-          "path": "bibliografia/teorico/unidad_5/FICHA_sentidos_de_ser_15_10_2026.md",
-          "ext": ".md",
-          "missing": false,
-          "directory": false,
-          "anchor": "",
-          "label": "ficha: Sentidos de ser"
-        },
-        {
-          "path": "bibliografia/teorico/unidad_5/reale_guia_metafisica_significados_del_ser_pp_137_141.md",
-          "ext": ".md",
-          "missing": false,
-          "directory": false,
-          "anchor": "",
-          "label": "Reale, pp. 137–141"
-        }
-      ],
-      "notes": null,
-      "audio": [],
-      "calendar_visible": false
+      "legacy_ids": [
+        "2026-10-15/"
+      ]
     },
     {
       "id": "2026-10-08/teorico-practico",
@@ -771,37 +640,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-10-08",
-        "kind": "clase",
-        "tipo": "teorico-practico",
-        "title": "teorico-practico aristoteles critica ideas platon",
-        "folder": "cursada/teorico-practico/2026-10-08",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico-practico/2026-10-08/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico-practico_aristoteles_critica_ideas_platon.m4a",
-            "path": "cursada/teorico-practico/2026-10-08/teorico-practico_aristoteles_critica_ideas_platon.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico-practico_aristoteles_critica_ideas_platon.md",
-            "path": "cursada/teorico-practico/2026-10-08/teorico-practico_aristoteles_critica_ideas_platon.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico-practico_aristoteles_critica_ideas_platon.txt",
-            "path": "cursada/teorico-practico/2026-10-08/teorico-practico_aristoteles_critica_ideas_platon.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-10-08/practico",
@@ -851,37 +690,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-10-08",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico aristoteles ser no contradiccion",
-        "folder": "cursada/practico/2026-10-08",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/practico/2026-10-08/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_aristoteles_ser_no_contradiccion.m4a",
-            "path": "cursada/practico/2026-10-08/practico_aristoteles_ser_no_contradiccion.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "practico_aristoteles_ser_no_contradiccion.md",
-            "path": "cursada/practico/2026-10-08/practico_aristoteles_ser_no_contradiccion.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_aristoteles_ser_no_contradiccion.txt",
-            "path": "cursada/practico/2026-10-08/practico_aristoteles_ser_no_contradiccion.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-10-05/teorico",
@@ -931,37 +740,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-10-05",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico platon parmenides y aristoteles",
-        "folder": "cursada/teorico/2026-10-05",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-10-05/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_clase_completa.m4a",
-            "path": "cursada/teorico/2026-10-05/teorico_clase_completa.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico_platon_parmenides_critica_teoria_formas.txt",
-            "path": "cursada/teorico/2026-10-05/teorico_platon_parmenides_critica_teoria_formas.txt",
-            "ext": ".txt"
-          },
-          {
-            "name": "teorico_platon_parmenides_y_aristoteles.md",
-            "path": "cursada/teorico/2026-10-05/teorico_platon_parmenides_y_aristoteles.md",
-            "ext": ".md"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-10-01/teorico",
@@ -1011,37 +790,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-10-01",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico platon parmenides uno multiple ideas",
-        "folder": "cursada/teorico/2026-10-01",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-10-01/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_platon_parmenides_uno_multiple_ideas.m4a",
-            "path": "cursada/teorico/2026-10-01/teorico_platon_parmenides_uno_multiple_ideas.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico_platon_parmenides_uno_multiple_ideas.md",
-            "path": "cursada/teorico/2026-10-01/teorico_platon_parmenides_uno_multiple_ideas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_platon_parmenides_uno_multiple_ideas.txt",
-            "path": "cursada/teorico/2026-10-01/teorico_platon_parmenides_uno_multiple_ideas.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-10-01/practico",
@@ -1107,37 +856,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-10-01",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico aristoteles topicos proposicion problema tesis",
-        "folder": "cursada/practico/2026-10-01",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/practico/2026-10-01/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_aristoteles_topicos_proposicion_problema_tesis.m4a",
-            "path": "cursada/practico/2026-10-01/practico_aristoteles_topicos_proposicion_problema_tesis.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "practico_aristoteles_topicos_proposicion_problema_tesis.md",
-            "path": "cursada/practico/2026-10-01/practico_aristoteles_topicos_proposicion_problema_tesis.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_aristoteles_topicos_proposicion_problema_tesis.txt",
-            "path": "cursada/practico/2026-10-01/practico_aristoteles_topicos_proposicion_problema_tesis.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-09-28/teorico",
@@ -1211,37 +930,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-09-28",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico platon reminiscencia menon fedon fedro",
-        "folder": "cursada/teorico/2026-09-28",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-09-28/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_platon_reminiscencia_menon_fedon_fedro.m4a",
-            "path": "cursada/teorico/2026-09-28/teorico_platon_reminiscencia_menon_fedon_fedro.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico_platon_reminiscencia_menon_fedon_fedro.md",
-            "path": "cursada/teorico/2026-09-28/teorico_platon_reminiscencia_menon_fedon_fedro.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_platon_reminiscencia_menon_fedon_fedro.txt",
-            "path": "cursada/teorico/2026-09-28/teorico_platon_reminiscencia_menon_fedon_fedro.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-09-24/teorico",
@@ -1282,22 +971,7 @@
         "anchor": "",
         "label": "notas.md"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-09-24",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico",
-        "folder": "cursada/teorico/2026-09-24",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-09-24/notas.md",
-            "ext": ".md"
-          }
-        ]
-      }
+      "audio": []
     },
     {
       "id": "2026-09-24/practico",
@@ -1338,22 +1012,7 @@
         "anchor": "",
         "label": "notas.md"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-09-24",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico",
-        "folder": "cursada/practico/2026-09-24",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/practico/2026-09-24/notas.md",
-            "ext": ".md"
-          }
-        ]
-      }
+      "audio": []
     },
     {
       "id": "2026-09-21/teorico",
@@ -1386,22 +1045,7 @@
         "anchor": "",
         "label": "notas.md"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-09-21",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico",
-        "folder": "cursada/teorico/2026-09-21",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-09-21/notas.md",
-            "ext": ".md"
-          }
-        ]
-      }
+      "audio": []
     },
     {
       "id": "2026-09-14/teorico",
@@ -1483,37 +1127,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-09-14",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico platon eidos refutacion mayeutica ideas",
-        "folder": "cursada/teorico/2026-09-14",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-09-14/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_platon_eidos_refutacion_mayeutica_ideas.m4a",
-            "path": "cursada/teorico/2026-09-14/teorico_platon_eidos_refutacion_mayeutica_ideas.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico_platon_eidos_refutacion_mayeutica_ideas.md",
-            "path": "cursada/teorico/2026-09-14/teorico_platon_eidos_refutacion_mayeutica_ideas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_platon_eidos_refutacion_mayeutica_ideas.txt",
-            "path": "cursada/teorico/2026-09-14/teorico_platon_eidos_refutacion_mayeutica_ideas.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-09-10/teorico",
@@ -1587,37 +1201,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-09-10",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico platon universal socratico ideas",
-        "folder": "cursada/teorico/2026-09-10",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-09-10/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_platon_universal_socratico_ideas.m4a",
-            "path": "cursada/teorico/2026-09-10/teorico_platon_universal_socratico_ideas.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico_platon_universal_socratico_ideas.md",
-            "path": "cursada/teorico/2026-09-10/teorico_platon_universal_socratico_ideas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_platon_universal_socratico_ideas.txt",
-            "path": "cursada/teorico/2026-09-10/teorico_platon_universal_socratico_ideas.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-09-10/practico",
@@ -1675,37 +1259,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-09-10",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico menon doxa episteme",
-        "folder": "cursada/practico/2026-09-10",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/practico/2026-09-10/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_menon_doxa_episteme.m4a",
-            "path": "cursada/practico/2026-09-10/practico_menon_doxa_episteme.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "practico_menon_doxa_episteme.md",
-            "path": "cursada/practico/2026-09-10/practico_menon_doxa_episteme.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_menon_doxa_episteme.txt",
-            "path": "cursada/practico/2026-09-10/practico_menon_doxa_episteme.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-09-07/teorico",
@@ -1779,42 +1333,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-09-07",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico gorgias no ser",
-        "folder": "cursada/teorico/2026-09-07",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-09-07/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_gorgias_no_ser.m4a",
-            "path": "cursada/teorico/2026-09-07/teorico_gorgias_no_ser.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico_gorgias_no_ser.md",
-            "path": "cursada/teorico/2026-09-07/teorico_gorgias_no_ser.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_gorgias_no_ser.mp4",
-            "path": "cursada/teorico/2026-09-07/teorico_gorgias_no_ser.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "teorico_gorgias_no_ser.txt",
-            "path": "cursada/teorico/2026-09-07/teorico_gorgias_no_ser.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-09-03/teorico-practico",
@@ -1880,42 +1399,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-09-03",
-        "kind": "clase",
-        "tipo": "teorico-practico",
-        "title": "teorico-practico gorgias tratado sobre el no ser",
-        "folder": "cursada/teorico-practico/2026-09-03",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico-practico/2026-09-03/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico-practico_gorgias_tratado_sobre_el_no_ser.m4a",
-            "path": "cursada/teorico-practico/2026-09-03/teorico-practico_gorgias_tratado_sobre_el_no_ser.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico-practico_gorgias_tratado_sobre_el_no_ser.md",
-            "path": "cursada/teorico-practico/2026-09-03/teorico-practico_gorgias_tratado_sobre_el_no_ser.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico-practico_gorgias_tratado_sobre_el_no_ser.mp4",
-            "path": "cursada/teorico-practico/2026-09-03/teorico-practico_gorgias_tratado_sobre_el_no_ser.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "teorico-practico_gorgias_tratado_sobre_el_no_ser.txt",
-            "path": "cursada/teorico-practico/2026-09-03/teorico-practico_gorgias_tratado_sobre_el_no_ser.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-09-03/practico",
@@ -1989,42 +1473,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-09-03",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico menon metodo hipotetico ensenabilidad virtud",
-        "folder": "cursada/practico/2026-09-03",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/practico/2026-09-03/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_menon_metodo_hipotetico_ensenabilidad_virtud.m4a",
-            "path": "cursada/practico/2026-09-03/practico_menon_metodo_hipotetico_ensenabilidad_virtud.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "practico_menon_metodo_hipotetico_ensenabilidad_virtud.md",
-            "path": "cursada/practico/2026-09-03/practico_menon_metodo_hipotetico_ensenabilidad_virtud.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_menon_metodo_hipotetico_ensenabilidad_virtud.mp4",
-            "path": "cursada/practico/2026-09-03/practico_menon_metodo_hipotetico_ensenabilidad_virtud.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "practico_menon_metodo_hipotetico_ensenabilidad_virtud.txt",
-            "path": "cursada/practico/2026-09-03/practico_menon_metodo_hipotetico_ensenabilidad_virtud.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-08-31/teorico",
@@ -2130,47 +1579,7 @@
           "anchor": "",
           "label": "p2"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-31",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico protagoras relativismo y verdad",
-        "folder": "cursada/teorico/2026-08-31",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-08-31/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_protagoras_relativismo_y_verdad.md",
-            "path": "cursada/teorico/2026-08-31/teorico_protagoras_relativismo_y_verdad.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_protagoras_relativismo_y_verdad.mp4",
-            "path": "cursada/teorico/2026-08-31/teorico_protagoras_relativismo_y_verdad.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "teorico_protagoras_relativismo_y_verdad.txt",
-            "path": "cursada/teorico/2026-08-31/teorico_protagoras_relativismo_y_verdad.txt",
-            "ext": ".txt"
-          },
-          {
-            "name": "teorico_protagoras_relativismo_y_verdad_parte1.m4a",
-            "path": "cursada/teorico/2026-08-31/teorico_protagoras_relativismo_y_verdad_parte1.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico_protagoras_relativismo_y_verdad_parte2.m4a",
-            "path": "cursada/teorico/2026-08-31/teorico_protagoras_relativismo_y_verdad_parte2.m4a",
-            "ext": ".m4a"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-08-27/teorico-practico",
@@ -2236,42 +1645,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-27",
-        "kind": "clase",
-        "tipo": "teorico-practico",
-        "title": "teorico-practico democrito aristoteles lectura presocraticos",
-        "folder": "cursada/teorico-practico/2026-08-27",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico-practico/2026-08-27/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico-practico_27_08_2026.m4a",
-            "path": "cursada/teorico-practico/2026-08-27/teorico-practico_27_08_2026.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico-practico_democrito_aristoteles_lectura_presocraticos.md",
-            "path": "cursada/teorico-practico/2026-08-27/teorico-practico_democrito_aristoteles_lectura_presocraticos.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico-practico_democrito_aristoteles_lectura_presocraticos.mp4",
-            "path": "cursada/teorico-practico/2026-08-27/teorico-practico_democrito_aristoteles_lectura_presocraticos.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "teorico-practico_democrito_aristoteles_lectura_presocraticos.txt",
-            "path": "cursada/teorico-practico/2026-08-27/teorico-practico_democrito_aristoteles_lectura_presocraticos.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-08-27/practico",
@@ -2320,22 +1694,7 @@
         "anchor": "",
         "label": "notas.md"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-27",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico",
-        "folder": "cursada/practico/2026-08-27",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/practico/2026-08-27/notas.md",
-            "ext": ".md"
-          }
-        ]
-      }
+      "audio": []
     },
     {
       "id": "2026-08-24/teorico",
@@ -2384,48 +1743,16 @@
           "directory": false,
           "anchor": "",
           "label": "teorico_parmenides.m4a"
+        },
+        {
+          "path": "cursada/teorico/2026-08-24/teorico_parmenides_parte1.m4a",
+          "label": "teorico_parmenides_parte1.m4a"
+        },
+        {
+          "path": "cursada/teorico/2026-08-24/teorico_parmenides_parte2.m4a",
+          "label": "teorico_parmenides_parte2.m4a"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-24",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico parmenides",
-        "folder": "cursada/teorico/2026-08-24",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-08-24/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_parmenides.m4a",
-            "path": "cursada/teorico/2026-08-24/teorico_parmenides.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico_parmenides.md",
-            "path": "cursada/teorico/2026-08-24/teorico_parmenides.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_parmenides.txt",
-            "path": "cursada/teorico/2026-08-24/teorico_parmenides.txt",
-            "ext": ".txt"
-          },
-          {
-            "name": "teorico_parmenides_parte1.m4a",
-            "path": "cursada/teorico/2026-08-24/teorico_parmenides_parte1.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico_parmenides_parte2.m4a",
-            "path": "cursada/teorico/2026-08-24/teorico_parmenides_parte2.m4a",
-            "ext": ".m4a"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-08-20/teorico-practico",
@@ -2466,32 +1793,7 @@
         "anchor": "",
         "label": "notas.md"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-20",
-        "kind": "clase",
-        "tipo": "teorico-practico",
-        "title": "teorico-practico razon y mito presocraticos",
-        "folder": "cursada/teorico-practico/2026-08-20",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico-practico/2026-08-20/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico-practico_razon_y_mito_presocraticos.md",
-            "path": "cursada/teorico-practico/2026-08-20/teorico-practico_razon_y_mito_presocraticos.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico-practico_razon_y_mito_presocraticos.txt",
-            "path": "cursada/teorico-practico/2026-08-20/teorico-practico_razon_y_mito_presocraticos.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      "audio": []
     },
     {
       "id": "2026-08-20/practico",
@@ -2524,32 +1826,7 @@
         "anchor": "",
         "label": "notas.md"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-20",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico menon virtud justicia",
-        "folder": "cursada/practico/2026-08-20",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/practico/2026-08-20/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_menon_virtud_justicia.md",
-            "path": "cursada/practico/2026-08-20/practico_menon_virtud_justicia.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_menon_virtud_justicia.txt",
-            "path": "cursada/practico/2026-08-20/practico_menon_virtud_justicia.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      "audio": []
     },
     {
       "id": "2026-08-13/teorico-practico",
@@ -2599,37 +1876,7 @@
           "anchor": "",
           "label": "teorico-practico_heraclito_logos_y_lo_comun.m4a"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-13",
-        "kind": "clase",
-        "tipo": "teorico-practico",
-        "title": "teorico practico",
-        "folder": "cursada/teorico-practico/2026-08-13",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico-practico/2026-08-13/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico-practico_heraclito_logos_y_lo_comun.m4a",
-            "path": "cursada/teorico-practico/2026-08-13/teorico-practico_heraclito_logos_y_lo_comun.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico-practico_heraclito_logos_y_lo_comun.mp4",
-            "path": "cursada/teorico-practico/2026-08-13/teorico-practico_heraclito_logos_y_lo_comun.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "teorico-practico_heraclito_logos_y_lo_comun.txt",
-            "path": "cursada/teorico-practico/2026-08-13/teorico-practico_heraclito_logos_y_lo_comun.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-08-13/practico",
@@ -2645,22 +1892,7 @@
         "anchor": "",
         "label": "Material docente clase 1"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-13",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico",
-        "folder": "cursada/practico/2026-08-13",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/practico/2026-08-13/notas.md",
-            "ext": ".md"
-          }
-        ]
-      }
+      "audio": []
     },
     {
       "id": "2026-08-10/teorico",
@@ -2734,47 +1966,7 @@
           "anchor": "",
           "label": "teorico_fuentes_y_heraclito.m4a"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-10",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico",
-        "folder": "cursada/teorico/2026-08-10",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-08-10/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_fuentes_y_heraclito.m4a",
-            "path": "cursada/teorico/2026-08-10/teorico_fuentes_y_heraclito.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico_fuentes_y_heraclito.txt",
-            "path": "cursada/teorico/2026-08-10/teorico_fuentes_y_heraclito.txt",
-            "ext": ".txt"
-          },
-          {
-            "name": "teorico_fuentes_y_heraclito_completo.txt",
-            "path": "cursada/teorico/2026-08-10/teorico_fuentes_y_heraclito_completo.txt",
-            "ext": ".txt"
-          },
-          {
-            "name": "teorico_fuentes_y_heraclito_parte1.mp4",
-            "path": "cursada/teorico/2026-08-10/teorico_fuentes_y_heraclito_parte1.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "teorico_fuentes_y_heraclito_parte2.mp4",
-            "path": "cursada/teorico/2026-08-10/teorico_fuentes_y_heraclito_parte2.mp4",
-            "ext": ".mp4"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-08-06/teorico-practico",
@@ -2807,22 +1999,7 @@
         "anchor": "",
         "label": "notas.md"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-06",
-        "kind": "clase",
-        "tipo": "teorico-practico",
-        "title": "teorico practico",
-        "folder": "cursada/teorico-practico/2026-08-06",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico-practico/2026-08-06/notas.md",
-            "ext": ".md"
-          }
-        ]
-      }
+      "audio": []
     },
     {
       "id": "2026-08-06/practico",
@@ -2879,37 +2056,7 @@
         "anchor": "",
         "label": "notas.md"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-06",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico transmision traduccion textos antiguos",
-        "folder": "cursada/practico/2026-08-06",
-        "files": [
-          {
-            "name": "practico_transmision_traduccion_textos_antiguos.md",
-            "path": "cursada/practico/2026-08-06/practico_transmision_traduccion_textos_antiguos.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_transmision_traduccion_textos_antiguos.mp4",
-            "path": "cursada/practico/2026-08-06/practico_transmision_traduccion_textos_antiguos.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "practico_transmision_traduccion_textos_antiguos.txt",
-            "path": "cursada/practico/2026-08-06/practico_transmision_traduccion_textos_antiguos.txt",
-            "ext": ".txt"
-          },
-          {
-            "name": "practico_transmision_traduccion_textos_antiguos_fuente.mp4",
-            "path": "cursada/practico/2026-08-06/practico_transmision_traduccion_textos_antiguos_fuente.mp4",
-            "ext": ".mp4"
-          }
-        ]
-      }
+      "audio": []
     }
   ],
   "assignments": [
@@ -9770,7 +8917,8 @@
       "status": "confirmada",
       "days_until": -56,
       "id": "date-0",
-      "title": "1º parcial"
+      "title": "1º parcial",
+      "exam_id": "primer_parcial"
     },
     {
       "instance": "2º parcial",
@@ -9780,7 +8928,8 @@
       "status": "confirmada",
       "days_until": -14,
       "id": "date-1",
-      "title": "2º parcial"
+      "title": "2º parcial",
+      "exam_id": "segundo_parcial"
     },
     {
       "instance": "Recuperatorios",
@@ -9807,22 +8956,6 @@
     {
       "id": "primer_parcial",
       "label": "1º parcial",
-      "date": {
-        "instance": "1º parcial",
-        "date": "2026-09-19",
-        "date_raw": "2026-09-19",
-        "kind": "parcial",
-        "status": "confirmada",
-        "days_until": -56,
-        "academic_result": {
-          "instance": "1º parcial",
-          "type": "parcial",
-          "date": "Sáb 19/09/26",
-          "grade": "8/10",
-          "observations": "[Devolución docente: tema 2, 2c. 2026](examenes/primer_parcial/primer_parcial_2c_2026_tema_2_cancela.md); fecha según cronograma, no impresa en el examen",
-          "graded": true
-        }
-      },
       "has_tag": true,
       "tag": {
         "id": "primer_parcial",
@@ -10113,27 +9246,12 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "parcial"
     },
     {
       "id": "segundo_parcial",
       "label": "2º parcial",
-      "date": {
-        "instance": "2º parcial",
-        "date": "2026-10-31",
-        "date_raw": "2026-10-31",
-        "kind": "parcial",
-        "status": "confirmada",
-        "days_until": -14,
-        "academic_result": {
-          "instance": "2º parcial",
-          "type": "parcial",
-          "date": "Sáb 31/10/26",
-          "grade": "8/10",
-          "observations": "Confirmada",
-          "graded": true
-        }
-      },
       "has_tag": true,
       "tag": {
         "id": "segundo_parcial",
@@ -10394,7 +9512,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "parcial"
     }
   ],
   "program": [
@@ -10427,9 +9546,10 @@
         "14-18",
         "Teórico",
         "347",
-        "Asistencia optativa"
+        ""
       ],
-      "title": "Lunes"
+      "title": "Lunes",
+      "observations": "Asistencia optativa"
     },
     {
       "id": "table-1-8",
@@ -10446,9 +9566,10 @@
         "10-12",
         "Práctico",
         "B-402",
-        "Comisión 3 (Macías; obligatoria)"
+        ""
       ],
-      "title": "Jueves"
+      "title": "Jueves",
+      "observations": "Comisión 3 (Macías; obligatoria)"
     },
     {
       "id": "table-1-9",
@@ -10465,9 +9586,10 @@
         "14-16",
         "Teórico-práctico",
         "347",
-        "Asistencia optativa"
+        ""
       ],
-      "title": "Jueves"
+      "title": "Jueves",
+      "observations": "Asistencia optativa"
     },
     {
       "id": "text-4",
@@ -10889,11 +10011,12 @@
         "Fuente"
       ],
       "cells": [
-        "1º parcial",
-        "Sáb 19/09/26",
+        "",
+        "",
         "Ficha presentación · cronograma Macías"
       ],
-      "title": "1º parcial"
+      "title": "1º parcial",
+      "date_id": "date-0"
     },
     {
       "id": "table-2-47",
@@ -10919,11 +10042,12 @@
         "Fuente"
       ],
       "cells": [
-        "2º parcial",
-        "Sáb 31/10/26",
+        "",
+        "",
         "Ficha presentación · cronograma Macías"
       ],
-      "title": "2º parcial"
+      "title": "2º parcial",
+      "date_id": "date-1"
     },
     {
       "id": "table-2-49",
@@ -10949,11 +10073,12 @@
         "Fuente"
       ],
       "cells": [
-        "Recuperatorios",
-        "Mar 10/11/26",
+        "",
+        "",
         "Cronograma Macías"
       ],
-      "title": "Recuperatorios"
+      "title": "Recuperatorios",
+      "date_id": "date-2"
     },
     {
       "id": "table-2-51",
@@ -13548,7 +12673,8 @@
         "date": "Sáb 19/09/26",
         "grade": "8/10",
         "observations": "[Devolución docente: tema 2, 2c. 2026](examenes/primer_parcial/primer_parcial_2c_2026_tema_2_cancela.md); fecha según cronograma, no impresa en el examen",
-        "graded": true
+        "graded": true,
+        "exam_id": "primer_parcial"
       },
       {
         "instance": "2º parcial",
@@ -13556,7 +12682,8 @@
         "date": "Sáb 31/10/26",
         "grade": "8/10",
         "observations": "Confirmada",
-        "graded": true
+        "graded": true,
+        "exam_id": "segundo_parcial"
       },
       {
         "instance": "Final",
@@ -13927,5 +13054,61 @@
         "instruction": "Generá una pregunta breve de recuperación activa exclusivamente sobre el fragmento escuchado incluido como AUDIO. No preguntes sobre partes posteriores ni sobre información que el fragmento no aporta. Pedí reconstruir la idea o relación central con palabras propias. El resto de fuentes sólo ayuda a contrastar, no amplía el alcance de la consigna."
       }
     }
+  },
+  "presentation": {
+    "sections": [
+      {
+        "id": "resumen",
+        "title": "Resumen",
+        "body": "Tema del programa (2º cuatrimestre 2026): **conocimiento y opinión en la filosofía griega**. El curso está organizado en seis unidades y sigue ese eje desde los presocráticos hasta el helenismo (Epicuro). En teórico y teórico-práctico se trabajan Heráclito, Parménides, Demócrito, Protágoras, Gorgias, Platón, Aristóteles y Epicuro; los prácticos se concentran en textos de Platón (*Menón*) y Aristóteles (selección de *Tópicos*, *Refutaciones sofísticas*, *Ética Nicomáquea* y *Metafísica*)."
+      },
+      {
+        "id": "datos-generales",
+        "title": "Datos generales",
+        "body": "| Campo | Dato |\n| --- | --- |\n| Materia | Historia de la Filosofía Antigua |\n| Código | 12001 |\n| Carrera | Licenciatura en Filosofía, FI |\n| Período lectivo | 2º Cuatrimestre 2026 |\n| Modalidad / régimen | Presencial / Examen final (EF) |\n| Cátedra / profesores | Fierro, María Angélica / Soares, Lucas |\n| Carga horaria | 128 hs |"
+      },
+      {
+        "id": "evaluacion-y-regularidad",
+        "title": "Evaluación y regularidad",
+        "body": "Fuente: campus (últ. mod. 20/07/2026) y [programa oficial](administracion/programa/programa_2026.pdf). Reglamento Académico Res. (CD) Nº 4428/17.\n\n**Regularización**\n\n- Asistir al 75% de las clases de trabajos prácticos.\n- Aprobar 2 parciales (o recuperatorios) con mínimo 4 en cada uno.\n\n**Aprobación**\n\n- Examen final con mínimo 4.\n\n**Vigencia de la regularidad**\n\n- Hasta 3 mesas en 3 turnos alternativos (no necesariamente consecutivos), dentro de 4 años.\n- En la 3ª presentación se puede optar por escrito u oral.\n\n**Recuperatorio (programa)**\n\n- 1 recuperatorio por ausencia o desaprobación de un parcial.\n- Desaprobar más de un parcial = pérdida de regularidad.",
+        "exam_ids": [
+          "primer_parcial",
+          "segundo_parcial"
+        ]
+      },
+      {
+        "id": "docentes-y-comisiones",
+        "title": "Docentes y comisiones",
+        "body": "**Teórico / teórico-práctico** (asistencia optativa): Fierro / Soares; JTPs: Díaz, Spangenberg, Müller, Seggiaro, Martino, Álvarez, Gardella Hueso.\n\n**Prácticos** (asistencia obligatoria):\n\n| Comisión | Día / horario | Aula | Docentes | Inicio |\n| --- | --- | --- | --- | --- |\n| 1 | Lunes 12-14 | 344 | Martino – Gardella | Lun 10/08/26 |\n| 2 | Lunes 18-20 | 347 | Seggiaro | Lun 10/08/26 |\n| 3 | Jueves 10-12 | B-402 | Mg. Julián Macías ([jmacias@uba.ar](mailto:jmacias@uba.ar)) | Jue 13/08/26 |\n| 4 | Jueves 16-18 | 234 | Forciniti | Jue 13/08/26 |\n\n- **Práctico elegido:** **Comisión 3**, jueves 10-12, aula B-402 — **Mg. Julián Macías** ([jmacias@uba.ar](mailto:jmacias@uba.ar)). Confirmado.\n- Alternativa (no cursada): Comisión 4, jueves 16-18, aula 234 (Forciniti).\n- Cronograma del práctico (Macías): [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf). Textos: [`bibliografia/practica/`](bibliografia/practica/).\n- **Segundo parcial:** [Guías de Lectura Aristóteles 2](bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.md), obligatorias según indicación del estudiante ([PDF](bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.pdf))."
+      },
+      {
+        "id": "calendario-de-la-materia",
+        "title": "Calendario de la materia",
+        "body": "Horario semanal, fechas de clases/parciales y PDFs de cronograma: [`CRONOGRAMA.md`](CRONOGRAMA.md)."
+      },
+      {
+        "id": "trabajos-practicos",
+        "title": "Trabajos prácticos",
+        "body": "**Ejercitación – 2.º Parcial (comisión 3, Macías):** [PDF](bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/complementario/ejercitacion_2do_parcial_hfa_2026.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a>. Seis consignas (1a–3b) sobre los símiles del sol, la línea dividida y la caverna, y la reminiscencia en el *Menón*, el *Fedón* y el *Fedro*. Basadas en las fichas del 21, 24 y 28/09/2026; el documento no indica modalidad ni fechas de entrega.\n\nCuadernillo de *Menón* cotejado el 15/09/2026: ya estaba incorporado en PDF y MD. Se completó la [respuesta de la consigna 4](tps/01_bloque_i_platon/consigna_04.md) como borrador para revisar; respuestas 1–3 conservadas. Ver [índice de TPs](__tps__) para la discordancia entre fecha y día de entrega del original.\n\nCuadernillo y consignas: [TPs](__tps__). Bloque I (Platón · *Menón*): [`tps/01_bloque_i_platon/`](tps/01_bloque_i_platon/). Notas: [Calificaciones](__subject_data__/grades)."
+      },
+      {
+        "id": "bibliografia",
+        "title": "Bibliografía",
+        "body": "**Práctico Aristóteles, segundo parcial:** [*Tópicos* I](bibliografia/practica/primario/aristoteles_topicos_i.md) · [*Metafísica* IV](bibliografia/practica/primario/aristoteles_metafisica_iv.md). **Clases 7–8, material docente obligatorio:** [*Tópicos* I, 1–2](bibliografia/practica/complementario/clase_07_aristoteles_topicos_i_1_2.md) · [Método diaporemático](bibliografia/practica/complementario/clase_07_aristoteles_metodo_diaporematico.md) · [Eje conocimiento y opinión](bibliografia/practica/complementario/clase_07_eje_conocimiento_y_opinion.md) · [apunte *Tópicos* I, 3–9](bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md). Clase del **01/10**: [apunte, desgrabado y audio](cursada/practico/2026-10-01/notas.md), sobre *Tópicos* I, 10–12. [Detalle y originales](bibliografia/practica/README.md).\n\n**Teórico Aristóteles, clase del 02/11/2026:** [ficha sobre clasificación de las ciencias y método diaporemático](bibliografia/teorico/unidad_5/FICHA_de_clase_clasificacion_de_las_ciencias_y_metodo_diaporematico_02_11_2026.md) · [Aubenque, “Sobre la noción aristotélica de aporía”, pp. 89–101](bibliografia/teorico/unidad_5/aubenque_sobre_la_nocion_aristotelica_de_aporia.md). Lectura obligatoria anunciada por la cátedra; [PDFs y cotejo](bibliografia/teorico/unidad_5/README.md#clase-del-02112026--clasificaci%C3%B3n-de-las-ciencias-y-m%C3%A9todo-diaporem%C3%A1tico).\n\n**Teórico Aristóteles, segundo parcial, clases del 19 y 22/10/2026:** [ficha sobre *Categorías*](bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_categorias_19_10_2026.md) · [ficha sobre *Metafísica*](bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md) · [selección de Aristóteles](bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md), textos 15, 17–21 y 27–30 · [Vigo, pp. 149–164](bibliografia/teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.md). [Originales, alcance y OCR](bibliografia/teorico/unidad_5/README.md).\n\n\nMaterial obligatorio de la clase teórica del **24/09/2026**, para el **segundo parcial**: [ficha sobre el símil de la caverna](bibliografia/teorico/unidad_4/FICHA_el_simil_de_la_caverna_2c_2026.md) y [Guthrie IV, pp. 492–506](bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.md). La ficha indica también los textos 15 y 16 de la selección de Platón. [PDFs y alcance](bibliografia/teorico/unidad_4/README.md#clase-del-24092026--segundo-parcial).\n\nMaterial obligatorio de la clase teórica del **21/09/2026**, para el **segundo parcial**: [ficha de los símiles del sol y la línea dividida](bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.md) y [Vallejo Campos, pp. 182–202](bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.md). [PDFs y controles](bibliografia/teorico/unidad_4/README.md#clase-del-21092026--segundo-parcial). No hay audio de esa clase.\n\nMaterial obligatorio de la clase teórica del **14/09/2026**, para el **segundo parcial**: dos fichas (pregunta socrática y caracterización de las Ideas), Vlastos y Grube, pp. 19–48. [PDFs, Markdown y alcance](bibliografia/teorico/unidad_4/README.md#clase-del-14092026--segundo-parcial).\n\nMaterial del 10/09 para el **primer parcial**: [ficha de periodización e influencias de Platón](bibliografia/teorico/unidad_4/FICHA_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md), [Ross, capítulo X](bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md) y [Canto-Sperber, Platón](bibliografia/teorico/unidad_4/canto_sperber_platon.md). Originales y alcance en el [informe de incorporación](administracion/auditorias/2026-09-11-platon.md).\n\nNueva fuente obligatoria para el **segundo parcial**, prioridad ★★★: Selección de textos de Platón (2c. 2026), 24 páginas — [Markdown](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md) · [PDF](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.pdf).\n\nListado del programa (fuentes / obligatoria / complementaria) y links a PDFs: [Bibliografía](__biblioteca__).\nÍndice de archivos en [`bibliografia/README.md`](bibliografia/README.md).\n\nCotejo del Campus (08/09/2026): [32 recursos de lectura para el primer parcial](administracion/auditorias/2026-09-08-campus-bibliografia.md), con originales, Markdown y advertencias de alcance. Procedimiento reutilizable: [incorporación y QA de bibliografía](prompts/CAMPUS_BIBLIOGRAFIA_PROMPT.md).\n\nAmpliación del 09/09/2026: [Gorgias II y Spangenberg, capítulo VII](administracion/auditorias/2026-09-09-gorgias.md), con PDF/MD, clasificación obligatoria, lecturas del primer parcial y vínculos a la clase del 07/09. Gorgias I y Mársico ya estaban disponibles.",
+        "style": "bibliography"
+      },
+      {
+        "id": "links-utiles",
+        "title": "Links útiles",
+        "body": "- [Filo UBA](https://www.filo.uba.ar/)\n- [Campus Virtual Filo UBA](https://campus.filo.uba.ar/)\n- [SUIGA / inscripción a materias](https://www.filo.uba.ar/)\n- [Departamento de Filosofía](https://www.filo.uba.ar/contenidos/carreras/filosofia)\n- [Contacto SUIGA / Actas](mailto:departamentodeactas@filo.uba.ar)"
+      }
+    ],
+    "shortcuts": []
+  },
+  "schedule_options": {
+    "practical_heading": "Práctico com. 3 (Macías) — clases",
+    "practical_label": "Práctico (Macías)",
+    "strip_source_paragraphs": true,
+    "practical_pdf_placement": "header"
   }
 }
