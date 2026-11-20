@@ -5857,6 +5857,45 @@
         "start": 1795140677.485,
         "end": 1795140691.197
       }
+    },
+    {
+      "event_id": "465ecdf4-53dc-4725-9946-c0bcf6b56b7e",
+      "session_id": "7b2b9358-1af6-4d27-90cd-00c4d3cd5202",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-20T02:44:47.534Z",
+      "server_timestamp": "2026-11-20T02:44:50.700935+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "d9425f7a-ca7c-4cb1-ae7e-eedebeea3211",
+      "session_id": "7b2b9358-1af6-4d27-90cd-00c4d3cd5202",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-20T02:44:53.942Z",
+      "server_timestamp": "2026-11-20T02:44:54.842480+00:00",
+      "payload": {
+        "start": 1795142687.534,
+        "end": 1795142693.942
+      }
+    },
+    {
+      "event_id": "e07c27a5-20ca-486f-9eaf-eb848c9207bc",
+      "session_id": "7b2b9358-1af6-4d27-90cd-00c4d3cd5202",
+      "repo": "12001",
+      "path": "bibliografia/practica/secundario/zanatta_m_2002_dialectica_y_ciencia_en_aristoteles.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-20T02:44:57.533Z",
+      "server_timestamp": "2026-11-20T02:44:59.957901+00:00",
+      "payload": {}
     }
   ]
 }
