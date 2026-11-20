@@ -5773,6 +5773,90 @@
         "start": 1794963812.435,
         "end": 1794963817.797
       }
+    },
+    {
+      "event_id": "4cabb950-ad94-4934-97e4-82f3fc81f3e5",
+      "session_id": "7b2b9358-1af6-4d27-90cd-00c4d3cd5202",
+      "repo": "12001",
+      "path": "resumenes/README.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-20T02:10:40.242Z",
+      "server_timestamp": "2026-11-20T02:10:44.220275+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "a6aacfb4-001a-4426-ac71-29b98efbdc33",
+      "session_id": "7b2b9358-1af6-4d27-90cd-00c4d3cd5202",
+      "repo": "12001",
+      "path": "resumenes/README.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-20T02:10:43.713Z",
+      "server_timestamp": "2026-11-20T02:10:44.220389+00:00",
+      "payload": {
+        "start": 1795140638.473,
+        "end": 1795140643.713
+      }
+    },
+    {
+      "event_id": "32d6095a-0297-4eb8-bc2c-6aa4d3daf026",
+      "session_id": "7b2b9358-1af6-4d27-90cd-00c4d3cd5202",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/FICHA_pregunta_socratica_y_definicion_universal_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-20T02:10:59.911Z",
+      "server_timestamp": "2026-11-20T02:11:17.628127+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "88aa3e03-c9bb-43a6-9754-ab93cd28b7d9",
+      "session_id": "7b2b9358-1af6-4d27-90cd-00c4d3cd5202",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/FICHA_pregunta_socratica_y_definicion_universal_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-20T02:11:02.483Z",
+      "server_timestamp": "2026-11-20T02:11:17.628187+00:00",
+      "payload": {
+        "start": 1795140659.911,
+        "end": 1795140662.483
+      }
+    },
+    {
+      "event_id": "2c277fa1-e984-4e72-904a-8c1abec3ccf7",
+      "session_id": "7b2b9358-1af6-4d27-90cd-00c4d3cd5202",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/FICHA_pregunta_socratica_y_definicion_universal_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-20T02:11:17.485Z",
+      "server_timestamp": "2026-11-20T02:11:31.640427+00:00",
+      "payload": {
+        "start": 1795140662.483,
+        "end": 1795140677.485
+      }
+    },
+    {
+      "event_id": "4a2bb976-e269-4049-a4f9-83cc0c243dd9",
+      "session_id": "7b2b9358-1af6-4d27-90cd-00c4d3cd5202",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/FICHA_pregunta_socratica_y_definicion_universal_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-20T02:11:31.197Z",
+      "server_timestamp": "2026-11-20T02:11:31.640776+00:00",
+      "payload": {
+        "start": 1795140677.485,
+        "end": 1795140691.197
+      }
     }
   ]
 }
