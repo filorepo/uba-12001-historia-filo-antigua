@@ -13110,5 +13110,21 @@
     "practical_label": "Práctico (Macías)",
     "strip_source_paragraphs": true,
     "practical_pdf_placement": "header"
-  }
+  },
+  "schedule_information": [
+    {
+      "title": "Cronograma de Prácticas",
+      "path": "administracion/cronograma_practicos_macias_hfa_2026.pdf"
+    },
+    {
+      "title": "test1",
+      "type": "text",
+      "text": "Test2"
+    },
+    {
+      "title": "dfgdgf",
+      "type": "text",
+      "text": "Sdfsdfs"
+    }
+  ]
 }
