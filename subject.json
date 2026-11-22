@@ -9532,12 +9532,6 @@
   ],
   "schedule": [
     {
-      "id": "text-0",
-      "type": "text",
-      "title": "Contexto",
-      "content": "# Cronograma\n\n\n## Horario semanal y fechas\n"
-    },
-    {
       "id": "table-1-7",
       "table_id": "1",
       "headers": [
@@ -9598,12 +9592,6 @@
       "observations": "Asistencia optativa"
     },
     {
-      "id": "text-4",
-      "type": "text",
-      "title": "Contexto",
-      "content": "\nCronograma práctico com. 3: [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf) (14 clases; Bloque I *Menón*, Bloque II *Tópicos* / *Met.* IV).\n\n### Fechas clave (ficha de presentación + notificación campus + cronograma Macías)\n\nFuente parseable (viewer HOME): [`examenes/fechas.md`](examenes/fechas.md). TPs: [`tps/README.md`](tps/README.md). Notas: [`CALIFICACIONES.md`](CALIFICACIONES.md).\n"
-    },
-    {
       "id": "table-2-19",
       "table_id": "2",
       "headers": [
@@ -9613,7 +9601,7 @@
       ],
       "cells": [
         "Teórico: selección de textos de Epicuro",
-        "Jue 12/11/26",
+        "2026-11-12",
         "[selección de textos de Epicuro](bibliografia/teorico/unidad_6/seleccion_de_textos_de_epicuro_2c_2026.md) · [notas](cursada/teorico/2026-11-12/notas.md)"
       ],
       "title": "Teórico: selección de textos de Epicuro"
@@ -9628,7 +9616,7 @@
       ],
       "cells": [
         "Teórico: caracterizaciones de la filosofía primera (segunda parte)",
-        "Jue 05/11/26",
+        "2026-11-05",
         "[ficha Caracterizaciones de la filosofía primera (segunda parte)](bibliografia/teorico/unidad_5/FICHA_caracterizaciones_de_la_filosofia_primera_2da_parte_05_11_2026.md) · [Gómez-Lobo, pp. 309–327](bibliografia/teorico/unidad_5/gomez_lobo_exposicion_breve_de_la_metafisica_aristotelica.md) · [Reale, pp. 209–231](bibliografia/teorico/unidad_5/reale_guia_metafisica_caracterizaciones_filosofia_primera.md) · [notas](cursada/teorico/2026-11-05/notas.md)"
       ],
       "title": "Teórico: caracterizaciones de la filosofía primera (segunda parte)"
@@ -9643,7 +9631,7 @@
       ],
       "cells": [
         "Teórico: Aristóteles, clasificación de las ciencias y método diaporemático",
-        "Lun 02/11/26",
+        "2026-11-02",
         "[ficha de María Elena Díaz](bibliografia/teorico/unidad_5/FICHA_de_clase_clasificacion_de_las_ciencias_y_metodo_diaporematico_02_11_2026.md) · [Aubenque, “Sobre la noción aristotélica de aporía”](bibliografia/teorico/unidad_5/aubenque_sobre_la_nocion_aristotelica_de_aporia.md) · [Ficha de Lucas Soares, 16–18 h](bibliografia/teorico/unidad_5/FICHA_caracterizaciones_de_la_filosofia_primera_1ra_parte_02_11_2026.md) · [Rossitto, pp. 71–88 (PDF pendiente)](administracion/auditorias/2026-11-07-caracterizaciones-filosofia-primera.md) · [PDFs, OCR y cotejo](bibliografia/teorico/unidad_5/README.md#clase-del-02112026--clasificaci%C3%B3n-de-las-ciencias-y-m%C3%A9todo-diaporem%C3%A1tico)"
       ],
       "title": "Teórico: Aristóteles, clasificación de las ciencias y método diaporemático"
@@ -9658,7 +9646,7 @@
       ],
       "cells": [
         "Teórico: Aristóteles, *ousía* en *Metafísica* VII",
-        "Jue 22/10/26",
+        "2026-10-22",
         "[ficha de María Elena Díaz](bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md) · [selección de Aristóteles, textos 17–21](bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md) · [Vigo, pp. 149–164](bibliografia/teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.md) · [notas](cursada/teorico/2026-10-22/notas.md)"
       ],
       "title": "Teórico: Aristóteles, *ousía* en *Metafísica* VII"
@@ -9673,7 +9661,7 @@
       ],
       "cells": [
         "Teórico-práctico: Aristóteles, críticas a las Ideas de Platón",
-        "Jue 08/10/26",
+        "2026-10-08",
         "[apunte](cursada/teorico-practico/2026-10-08/teorico-practico_aristoteles_critica_ideas_platon.md) · [desgrabado](cursada/teorico-practico/2026-10-08/teorico-practico_aristoteles_critica_ideas_platon.txt) · [audio](cursada/teorico-practico/2026-10-08/teorico-practico_aristoteles_critica_ideas_platon.m4a) · [notas](cursada/teorico-practico/2026-10-08/notas.md) · [ficha I](bibliografia/teorico-practico/FICHA_introduccion_a_aristoteles_08_10_2026.md) · [Vigo, pp. 1–13](bibliografia/teorico-practico/vigo_aristoteles_una_introduccion_pp_1_13.md) · [ficha II](bibliografia/teorico-practico/FICHA_criticas_a_los_platonicos_ii_08_10_2026.md) · [Di Camillo, pp. 105–141 y 173–179](bibliografia/teorico-practico/di_camillo_aristoteles_historiador_criticas_a_los_platonicos.md). *Metafísica* I, 6 y 9; *Sobre las Ideas*."
       ],
       "title": "Teórico-práctico: Aristóteles, críticas a las Ideas de Platón"
@@ -9688,7 +9676,7 @@
       ],
       "cells": [
         "Teórico: Platón, *Parménides*, lo uno y lo múltiple; extensión de las Ideas",
-        "Jue 01/10/26",
+        "2026-10-01",
         "[apunte](cursada/teorico/2026-10-01/teorico_platon_parmenides_uno_multiple_ideas.md) · [desgrabado](cursada/teorico/2026-10-01/teorico_platon_parmenides_uno_multiple_ideas.txt) · [audio](cursada/teorico/2026-10-01/teorico_platon_parmenides_uno_multiple_ideas.m4a) · [notas](cursada/teorico/2026-10-01/notas.md) · [ficha Críticas a las Ideas](bibliografia/teorico/unidad_4/FICHA_criticas_a_las_ideas_en_el_parmenides_de_platon_2c_2026.md) · [Cordero, pp. 61–88](bibliografia/teorico/unidad_4/cordero_la_autocritica_del_parmenides_2016_pp_61_88.pdf)"
       ],
       "title": "Teórico: Platón, *Parménides*, lo uno y lo múltiple; extensión de las Ideas"
@@ -9703,7 +9691,7 @@
       ],
       "cells": [
         "Teórico: Platón y la reminiscencia en *Menón*, *Fedón* y *Fedro*",
-        "Lun 28/09/26",
+        "2026-09-28",
         "[apunte](cursada/teorico/2026-09-28/teorico_platon_reminiscencia_menon_fedon_fedro.md) · [desgrabado](cursada/teorico/2026-09-28/teorico_platon_reminiscencia_menon_fedon_fedro.txt) · [audio](cursada/teorico/2026-09-28/teorico_platon_reminiscencia_menon_fedon_fedro.m4a) · [notas](cursada/teorico/2026-09-28/notas.md) · [ficha: Reminiscencia](bibliografia/teorico/unidad_4/FICHA_reminiscencia_2c_2026.md) · [Vigo](bibliografia/teorico/unidad_4/bibliografia_sobre_reminiscencia_vigo.md) · [apéndice del Fedro](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026_apendice.md) · [selección de Platón, textos 8–10 y 17–18](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md)"
       ],
       "title": "Teórico: Platón y la reminiscencia en *Menón*, *Fedón* y *Fedro*"
@@ -9718,7 +9706,7 @@
       ],
       "cells": [
         "Teórico: el símil de la caverna",
-        "Jue 24/09/26",
+        "2026-09-24",
         "[ficha PDF](bibliografia/teorico/unidad_4/FICHA_el_simil_de_la_caverna_2c_2026.pdf) · [ficha MD](bibliografia/teorico/unidad_4/FICHA_el_simil_de_la_caverna_2c_2026.md) · [Guthrie PDF](bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.pdf) · [Guthrie MD](bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.md) · [notas](cursada/teorico/2026-09-24/notas.md) · [selección de Platón, textos 15 y 16](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md)"
       ],
       "title": "Teórico: el símil de la caverna"
@@ -9733,7 +9721,7 @@
       ],
       "cells": [
         "Teórico: los símiles del sol y la línea dividida",
-        "Lun 21/09/26",
+        "2026-09-21",
         "[ficha PDF](bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.pdf) · [ficha MD](bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.md) · [Vallejo Campos PDF](bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.pdf) · [Vallejo Campos MD](bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.md) · [notas](cursada/teorico/2026-09-21/notas.md) · [selección de Platón, textos 13, 14 y 16](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md)"
       ],
       "title": "Teórico: los símiles del sol y la línea dividida"
@@ -9748,7 +9736,7 @@
       ],
       "cells": [
         "Teórico: Platón, eîdos, refutación, mayéutica y teoría de las Ideas",
-        "Lun 14/09/26",
+        "2026-09-14",
         "[apunte](cursada/teorico/2026-09-14/teorico_platon_eidos_refutacion_mayeutica_ideas.md) · [desgrabado](cursada/teorico/2026-09-14/teorico_platon_eidos_refutacion_mayeutica_ideas.txt) · [audio](cursada/teorico/2026-09-14/teorico_platon_eidos_refutacion_mayeutica_ideas.m4a) · [notas](cursada/teorico/2026-09-14/notas.md) · [selección de Platón](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md) · [ficha pregunta socrática](bibliografia/teorico/unidad_4/FICHA_pregunta_socratica_y_definicion_universal_2c_2026.md) · [ficha Ideas](bibliografia/teorico/unidad_4/FICHA_caracterizacion_de_las_ideas_en_los_dialogos_de_madurez_soares_2c_2026.md) · [Vlastos](bibliografia/teorico/unidad_4/bibliografia_vlastos.md) · [Grube pp. 19–48](bibliografia/teorico/unidad_4/grube_el_pensamiento_de_platon_cap_1.md)"
       ],
       "title": "Teórico: Platón, eîdos, refutación, mayéutica y teoría de las Ideas"
@@ -9763,7 +9751,7 @@
       ],
       "cells": [
         "Platón: universal socrático e Ideas (registrado como teórico por indicación del usuario)",
-        "Jue 10/09/26",
+        "2026-09-10",
         "[apunte](cursada/teorico/2026-09-10/teorico_platon_universal_socratico_ideas.md) · [desgrabado](cursada/teorico/2026-09-10/teorico_platon_universal_socratico_ideas.txt) · [audio](cursada/teorico/2026-09-10/teorico_platon_universal_socratico_ideas.m4a) · [notas](cursada/teorico/2026-09-10/notas.md) · [selección de Platón, texto 1](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md) · [ficha Platón](bibliografia/teorico/unidad_4/FICHA_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md) · [Ross cap. X](bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md) · [Canto-Sperber](bibliografia/teorico/unidad_4/canto_sperber_platon.md)"
       ],
       "title": "Platón: universal socrático e Ideas (registrado como teórico por indicación del usuario)"
@@ -9778,7 +9766,7 @@
       ],
       "cells": [
         "Teórico: Gorgias, ser, pensamiento, lenguaje y *Encomio de Helena*",
-        "Lun 07/09/26",
+        "2026-09-07",
         "[apunte](cursada/teorico/2026-09-07/teorico_gorgias_no_ser.md) · [lecture](cursada/teorico/2026-09-07/teorico_gorgias_no_ser.mp4) · [desgrabado](cursada/teorico/2026-09-07/teorico_gorgias_no_ser.txt) · [audio](cursada/teorico/2026-09-07/teorico_gorgias_no_ser.m4a) · [notas](cursada/teorico/2026-09-07/notas.md) · [ficha Gorgias II](bibliografia/teorico/unidad_3/FICHA_gorgias_2_2026.md) · [bibliografía Spangenberg](bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.md) · [selección de Gorgias](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md)"
       ],
       "title": "Teórico: Gorgias, ser, pensamiento, lenguaje y *Encomio de Helena*"
@@ -9793,7 +9781,7 @@
       ],
       "cells": [
         "Fichas iniciales (presentación + periodización)",
-        "Lun 03/08/26",
+        "2026-08-03",
         "Campus / [presentación](administracion/ficha_presentacion_materia_2c2026.pdf) · [periodización](bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a>"
       ],
       "title": "Fichas iniciales (presentación + periodización)"
@@ -9808,8 +9796,8 @@
       ],
       "cells": [
         "Inscripción a comisiones de prácticos (formulario Campus)",
-        "Lun 3 – jue Jue 06/08/26 (ficha: hasta mié 5)",
-        "Notificación Fierro / ficha presentación"
+        "2026-08-03",
+        ""
       ],
       "title": "Inscripción a comisiones de prácticos (formulario Campus)"
     },
@@ -9823,8 +9811,8 @@
       ],
       "cells": [
         "Resultados inscripción a prácticos",
-        "Vie 07/08/26",
-        "Notificación Fierro"
+        "2026-08-07",
+        ""
       ],
       "title": "Resultados inscripción a prácticos"
     },
@@ -9838,7 +9826,7 @@
       ],
       "cells": [
         "Teórico-práctico: unidad “Fuentes…” + llevar selección preplatónica",
-        "Jue 06/08/26",
+        "2026-08-06",
         "Notificación Fierro · [selección](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [ficha Fuentes](bibliografia/teorico-practico/FICHA_fuentes_2c_2026.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico-practico/FICHA_fuentes_2c_2026.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [Canto-Sperber/Brisson](bibliografia/teorico-practico/canto_sperber_y_brisson.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico-practico/canto_sperber_y_brisson.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> ([787–805](bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [819–826](bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md)) · [Avena/Gardella · PPT](bibliografia/teorico-practico/bibliografia_sobre_fuentes_y_transmision_de_textos_avena_y_gardella.ppt)"
       ],
       "title": "Teórico-práctico: unidad “Fuentes…” + llevar selección preplatónica"
@@ -9853,7 +9841,7 @@
       ],
       "cells": [
         "Teórico: fuentes + Heráclito",
-        "Lun 10/08/26",
+        "2026-08-10",
         "[ficha Fuentes](bibliografia/teorico-practico/FICHA_fuentes_2c_2026.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico-practico/FICHA_fuentes_2c_2026.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [ficha Heráclito I](bibliografia/teorico-practico/FICHA_heraclito_i_2c_2026.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico-practico/FICHA_heraclito_i_2c_2026.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · Kahn [lectura](bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [lo sabio](bibliografia/teorico-practico/kahn_lo_sabio_en_heraclito.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico-practico/kahn_lo_sabio_en_heraclito.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · Canto-Sperber [787–805](bibliografia/teorico-practico/canto_sperber_y_brisson_787_a_805.md) · [819–826](bibliografia/teorico-practico/canto_sperber_y_brisson_819_a_826.md) · lecture [p1](cursada/teorico/2026-08-10/teorico_fuentes_y_heraclito_parte1.mp4) · [p2](cursada/teorico/2026-08-10/teorico_fuentes_y_heraclito_parte2.mp4) · [notas](cursada/teorico/2026-08-10/notas.md)"
       ],
       "title": "Teórico: fuentes + Heráclito"
@@ -9868,7 +9856,7 @@
       ],
       "cells": [
         "Teórico-práctico: Heráclito (*lógos* / lo común)",
-        "Jue 13/08/26",
+        "2026-08-13",
         "[ficha Heráclito II](bibliografia/teorico-practico/FICHA_heraclito_ii.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico-practico/FICHA_heraclito_ii.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · Kahn [armonía](bibliografia/teorico-practico/kahn_la_armonia_heraclitea.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · KRS [cap. IV](bibliografia/teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico-practico/kirk_raven_schofield_los_filosofos_presocraticos_cap_iv_heraclito.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [lecture](cursada/teorico-practico/2026-08-13/teorico-practico_heraclito_logos_y_lo_comun.mp4) · [notas](cursada/teorico-practico/2026-08-13/notas.md) · [selección](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md)"
       ],
       "title": "Teórico-práctico: Heráclito (*lógos* / lo común)"
@@ -9883,7 +9871,7 @@
       ],
       "cells": [
         "Teórico-práctico: racionalidad/mito · Parménides (verdad / opinión)",
-        "Jue 20/08/26",
+        "2026-08-20",
         "[apunte](cursada/teorico-practico/2026-08-20/teorico-practico_razon_y_mito_presocraticos.md) · [notas](cursada/teorico-practico/2026-08-20/notas.md) · [ficha Parménides I](bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico-practico/FICHA_parmenides_1_20_08_26.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · Cordero [*Siendo, se es*](bibliografia/teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf) · [resumen](resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md) · [selección](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md)"
       ],
       "title": "Teórico-práctico: racionalidad/mito · Parménides (verdad / opinión)"
@@ -9898,7 +9886,7 @@
       ],
       "cells": [
         "Teórico: Parménides (vías, ser / doxa)",
-        "Lun 24/08/26",
+        "2026-08-24",
         "[apunte](cursada/teorico/2026-08-24/teorico_parmenides.md) · [notas](cursada/teorico/2026-08-24/notas.md) · [ficha Parménides II](bibliografia/teorico-practico/FICHA_parmenides_2_24_08_26.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico-practico/FICHA_parmenides_2_24_08_26.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · Cassin [“El número de las vías”](bibliografia/teorico-practico/cassin_el_numero_de_las_vias.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico-practico/cassin_el_numero_de_las_vias.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · Cordero [“Acerca de la inexistencia…”](bibliografia/teorico-practico/cordero_acerca_de_la_inexistencia_de_una_tercera_via.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico-practico/cordero_acerca_de_la_inexistencia_de_una_tercera_via.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · Cordero [*Siendo, se es*](bibliografia/teorico-practico/siendo_se_es_la_tesis_de_parmenides.pdf) · [resumen](resumenes/siendo_se_es_la_tesis_de_parmenides/resumen.md) · [selección](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a>"
       ],
       "title": "Teórico: Parménides (vías, ser / doxa)"
@@ -9913,7 +9901,7 @@
       ],
       "cells": [
         "Teórico-práctico: Demócrito, atomismo y lectura aristotélica de los presocráticos",
-        "Jue 27/08/26",
+        "2026-08-27",
         "[apunte](cursada/teorico-practico/2026-08-27/teorico-practico_democrito_aristoteles_lectura_presocraticos.md) · [lecture](cursada/teorico-practico/2026-08-27/teorico-practico_democrito_aristoteles_lectura_presocraticos.mp4) · [desgrabado](cursada/teorico-practico/2026-08-27/teorico-practico_democrito_aristoteles_lectura_presocraticos.txt) · [audio](cursada/teorico-practico/2026-08-27/teorico-practico_27_08_2026.m4a) · [notas](cursada/teorico-practico/2026-08-27/notas.md) · **obligatoria:** [ficha Atomismo PDF](bibliografia/teorico/unidad_2/FICHA_atomismo_27_08_2026.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico/unidad_2/FICHA_atomismo_27_08_2026.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [KRS cap. XV PDF](bibliografia/teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico/unidad_2/kirk_raven_schofield_los_filosofos_presocraticos_cap_xv_los_atomistas.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [fuentes de atomismo](bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.pdf) · <a class=\"ocr-md\" href=\"bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a>"
       ],
       "title": "Teórico-práctico: Demócrito, atomismo y lectura aristotélica de los presocráticos"
@@ -9928,7 +9916,7 @@
       ],
       "cells": [
         "Teórico: Protágoras, *homo mensura*, relativismo y verdad",
-        "Lun 31/08/26",
+        "2026-08-31",
         "[apunte](cursada/teorico/2026-08-31/teorico_protagoras_relativismo_y_verdad.md) · [lecture](cursada/teorico/2026-08-31/teorico_protagoras_relativismo_y_verdad.mp4) · [desgrabado](cursada/teorico/2026-08-31/teorico_protagoras_relativismo_y_verdad.txt) · [notas](cursada/teorico/2026-08-31/notas.md) · [selección preplatónicos](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md) · [ficha Introducción a la sofística](bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md) · [ficha Protágoras I](bibliografia/teorico/unidad_3/FICHA_protagoras_i_2026.md) · [ficha Protágoras II](bibliografia/teorico/unidad_3/FICHA_protagoras_ii_2026.md) · [bibliografía Kerferd](bibliografia/teorico/unidad_3/kerferd_el_relativismo_sofistico.md) · [bibliografía Bostock](bibliografia/teorico/unidad_3/bostock_protagoras.md) · [bibliografía Brisson](bibliografia/teorico/unidad_3/brisson_sofistica.md)"
       ],
       "title": "Teórico: Protágoras, *homo mensura*, relativismo y verdad"
@@ -9943,7 +9931,7 @@
       ],
       "cells": [
         "Práctico: *Menón*, método hipotético y enseñabilidad de la virtud",
-        "Jue 03/09/26",
+        "2026-09-03",
         "[apunte](cursada/practico/2026-09-03/practico_menon_metodo_hipotetico_ensenabilidad_virtud.md) · [lecture](cursada/practico/2026-09-03/practico_menon_metodo_hipotetico_ensenabilidad_virtud.mp4) · [desgrabado](cursada/practico/2026-09-03/practico_menon_metodo_hipotetico_ensenabilidad_virtud.txt) · [audio](cursada/practico/2026-09-03/practico_menon_metodo_hipotetico_ensenabilidad_virtud.m4a) · [notas](cursada/practico/2026-09-03/notas.md) · [Devereux 1978](bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.md) · [guía clase 4](bibliografia/practica/complementario/clase_04_guia_preguntas_devereux_1978.md)"
       ],
       "title": "Práctico: *Menón*, método hipotético y enseñabilidad de la virtud"
@@ -9958,7 +9946,7 @@
       ],
       "cells": [
         "Teórico-práctico: Gorgias y el *Tratado sobre el no ser*",
-        "Jue 03/09/26",
+        "2026-09-03",
         "[apunte](cursada/teorico-practico/2026-09-03/teorico-practico_gorgias_tratado_sobre_el_no_ser.md) · [lecture](cursada/teorico-practico/2026-09-03/teorico-practico_gorgias_tratado_sobre_el_no_ser.mp4) · [desgrabado](cursada/teorico-practico/2026-09-03/teorico-practico_gorgias_tratado_sobre_el_no_ser.txt) · [audio](cursada/teorico-practico/2026-09-03/teorico-practico_gorgias_tratado_sobre_el_no_ser.m4a) · [notas](cursada/teorico-practico/2026-09-03/notas.md) · [selección preplatónicos](bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md) · [ficha Gorgias I](bibliografia/teorico/unidad_3/FICHA_gorgias_1_2026.md)"
       ],
       "title": "Teórico-práctico: Gorgias y el *Tratado sobre el no ser*"
@@ -9973,8 +9961,8 @@
       ],
       "cells": [
         "Inicio prácticos lun / jue",
-        "10/08 y Jue 13/08/26",
-        "Ficha presentación · cronograma Macías (clase 1: 13/08)"
+        "2026-08-10",
+        ""
       ],
       "title": "Inicio prácticos lun / jue"
     },
@@ -9988,13 +9976,14 @@
       ],
       "cells": [
         "Cuadernillo Bloque I (Campus)",
-        "Mar 18/08/26",
-        "Mail Macías · [`tps/01_bloque_i_platon/`](tps/01_bloque_i_platon/)"
+        "2026-08-18",
+        ""
       ],
       "title": "Cuadernillo Bloque I (Campus)"
     },
     {
       "id": "table-2-45",
+      "date_raw": "Mié 26/08/26, 23:59",
       "table_id": "2",
       "headers": [
         "Instancia",
@@ -10003,8 +9992,8 @@
       ],
       "cells": [
         "TP Bloque I · consigna 1 (entrega)",
-        "Mié 26/08/26, 23:59",
-        "Optativa · formulario Campus · [`tps/README.md`](tps/README.md)"
+        "2026-08-26",
+        ""
       ],
       "title": "TP Bloque I · consigna 1 (entrega)"
     },
@@ -10019,10 +10008,14 @@
       "cells": [
         "",
         "",
-        "Ficha presentación · cronograma Macías"
+        ""
       ],
       "title": "1º parcial",
-      "date_id": "date-0"
+      "date_id": "date-0",
+      "schedule_tag_ids": [
+        "theory",
+        "practical"
+      ]
     },
     {
       "id": "table-2-47",
@@ -10034,8 +10027,8 @@
       ],
       "cells": [
         "Entrega notas 1º parcial",
-        "Lun 28/09 – jue Jue 01/10/26",
-        "Cronograma Macías"
+        "2026-09-29",
+        ""
       ],
       "title": "Entrega notas 1º parcial"
     },
@@ -10050,10 +10043,14 @@
       "cells": [
         "",
         "",
-        "Ficha presentación · cronograma Macías"
+        ""
       ],
       "title": "2º parcial",
-      "date_id": "date-1"
+      "date_id": "date-1",
+      "schedule_tag_ids": [
+        "theory",
+        "practical"
+      ]
     },
     {
       "id": "table-2-49",
@@ -10065,8 +10062,8 @@
       ],
       "cells": [
         "Entrega notas 2º parcial",
-        "Vie 06/11/26",
-        "Cronograma Macías"
+        "2026-11-06",
+        ""
       ],
       "title": "Entrega notas 2º parcial"
     },
@@ -10081,10 +10078,14 @@
       "cells": [
         "",
         "",
-        "Cronograma Macías"
+        ""
       ],
       "title": "Recuperatorios",
-      "date_id": "date-2"
+      "date_id": "date-2",
+      "schedule_tag_ids": [
+        "theory",
+        "practical"
+      ]
     },
     {
       "id": "table-2-51",
@@ -10096,8 +10097,8 @@
       ],
       "cells": [
         "Entrega notas recuperatorios",
-        "Mar 17/11/26",
-        "Cronograma Macías"
+        "2026-11-17",
+        ""
       ],
       "title": "Entrega notas recuperatorios"
     },
@@ -10111,16 +10112,10 @@
       ],
       "cells": [
         "Cierre de actas",
-        "18–Vie 20/11/26",
-        "Cronograma Macías"
+        "2026-11-20",
+        ""
       ],
       "title": "Cierre de actas"
-    },
-    {
-      "id": "text-39",
-      "type": "text",
-      "title": "Contexto",
-      "content": "\nOrganización de la cursada: [administracion/ficha_presentacion_materia_2c2026.pdf](administracion/ficha_presentacion_materia_2c2026.pdf). Índice de PDFs: [`bibliografia/README.md`](bibliografia/README.md) · práctico: [`bibliografia/practica/README.md`](bibliografia/practica/README.md) · listado: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).\n\n## Práctico com. 3 (Macías) — clases\n\nFuente: [administracion/cronograma_practicos_macias_hfa_2026.pdf](administracion/cronograma_practicos_macias_hfa_2026.pdf). Contacto: Mg. Julián Macías · [jmacias@uba.ar](mailto:jmacias@uba.ar). Pack: [`bibliografia/practica/`](bibliografia/practica/).\n\n### Bloque I — Platón (*Menón*)\n"
     },
     {
       "id": "table-3-64",
@@ -10134,12 +10129,12 @@
       ],
       "cells": [
         "1",
-        "Jue 13/08/26",
+        "2026-08-13",
         "Pregunta por la virtud; definición",
         "*Menón* 70a–79e · [PDF](bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/primario/platon_menon_laques_losada.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [resumen](resumenes/platon_menon_laques_losada/menon_185_210.md)",
         "[Bravo 2004 · teoría de la definición](bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [resumen](resumenes/bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md) · [guía](bibliografia/practica/complementario/clase_01_guia_preguntas_bravo_2004.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/complementario/clase_01_guia_preguntas_bravo_2004.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a><br>Material docente: [clase_01_apunte_de_clase_1_temas_centrales](bibliografia/practica/complementario/clase_01_apunte_de_clase_1_temas_centrales.md) · [clase_01_apunte_de_clase_2_anexo_bravo_2004](bibliografia/practica/complementario/clase_01_apunte_de_clase_2_anexo_bravo_2004.md) · [clase_01_ppt_1_introduccion_a_platon](bibliografia/practica/complementario/clase_01_ppt_1_introduccion_a_platon.md) · [clase_01_ppt_2_menon_70a_79e](bibliografia/practica/complementario/clase_01_ppt_2_menon_70a_79e.md)"
       ],
-      "title": "1"
+      "title": "Clase 1 · Prácticos"
     },
     {
       "id": "table-3-65",
@@ -10153,12 +10148,12 @@
       ],
       "cells": [
         "2",
-        "Jue 20/08/26",
+        "2026-08-20",
         "Aporía / paradoja del conocimiento",
         "*Menón* 79e–84d · [PDF](bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/primario/platon_menon_laques_losada.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [apunte](cursada/practico/2026-08-20/practico_menon_virtud_justicia.md)",
         "[Benavides 2025](bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/secundario/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [resumen](resumenes/benavides_c_2025_la_memoria_como_saber_olvidado_notas_sobre_la_anamnesis_platonica/resumen.md) · [guía](bibliografia/practica/complementario/clase_02_guia_preguntas_benavides_2025.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/complementario/clase_02_guia_preguntas_benavides_2025.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · **TP C1** (entrega mar 26/08) [`tps/01_bloque_i_platon/`](tps/01_bloque_i_platon/)<br>Material docente: [clase_02_ppt_1_menon_79e_84d](bibliografia/practica/complementario/clase_02_ppt_1_menon_79e_84d.md)"
       ],
-      "title": "2"
+      "title": "Clase 2 · Prácticos"
     },
     {
       "id": "table-3-66",
@@ -10172,12 +10167,12 @@
       ],
       "cells": [
         "3",
-        "Jue 27/08/26",
+        "2026-08-27",
         "Reminiscencia; esclavo geómetra. **Clase presencial no dictada (paro); reemplazada por material autónomo del Campus.**",
         "*Menón* 81a–86c · [PDF](bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/primario/platon_menon_laques_losada.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a>",
         "**Clase 3:** [apunte PDF](bibliografia/practica/complementario/clase_03_apunte_de_clase.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/complementario/clase_03_apunte_de_clase.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [PPTX](bibliografia/practica/complementario/clase_03_ppt_menon_81a_86c.pptx) · <a class=\"ocr-md\" href=\"bibliografia/practica/complementario/clase_03_ppt_menon_81a_86c.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [notas](cursada/practico/2026-08-27/notas.md)<br>[Correa Rosell 2025](bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [resumen](resumenes/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica/resumen.md) · [guía](bibliografia/practica/complementario/clase_03_guia_preguntas_correa_rosell_2025.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/complementario/clase_03_guia_preguntas_correa_rosell_2025.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · **TP C2** (entrega mar 02/09) [`tps/01_bloque_i_platon/`](tps/01_bloque_i_platon/)"
       ],
-      "title": "3"
+      "title": "Clase 3 · Prácticos"
     },
     {
       "id": "table-3-67",
@@ -10191,12 +10186,12 @@
       ],
       "cells": [
         "4",
-        "Jue 03/09/26",
+        "2026-09-03",
         "Naturaleza y enseñanza",
         "*Menón* 86c–96d · [PDF](bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/primario/platon_menon_laques_losada.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [apunte](cursada/practico/2026-09-03/practico_menon_metodo_hipotetico_ensenabilidad_virtud.md) · [lecture](cursada/practico/2026-09-03/practico_menon_metodo_hipotetico_ensenabilidad_virtud.mp4) · [desgrabado](cursada/practico/2026-09-03/practico_menon_metodo_hipotetico_ensenabilidad_virtud.txt) · [audio](cursada/practico/2026-09-03/practico_menon_metodo_hipotetico_ensenabilidad_virtud.m4a) · [notas](cursada/practico/2026-09-03/notas.md)",
         "[Devereux 1978](bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [resumen](resumenes/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad/resumen.md) · [guía](bibliografia/practica/complementario/clase_04_guia_preguntas_devereux_1978.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/complementario/clase_04_guia_preguntas_devereux_1978.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · **TP C3** (entrega mar 09/09) [`tps/01_bloque_i_platon/`](tps/01_bloque_i_platon/)<br>Material docente: [clase_04_ppt_menon_85b_96c](bibliografia/practica/complementario/clase_04_ppt_menon_85b_96c.md)"
       ],
-      "title": "4"
+      "title": "Clase 4 · Prácticos"
     },
     {
       "id": "table-3-68",
@@ -10210,12 +10205,12 @@
       ],
       "cells": [
         "5",
-        "Jue 10/09/26",
+        "2026-09-10",
         "Dóxa y epistêmê",
         "*Menón* 96d–100b · [PDF](bibliografia/practica/primario/platon_menon_laques_losada.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/primario/platon_menon_laques_losada.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [apunte](cursada/practico/2026-09-10/practico_menon_doxa_episteme.md) · [desgrabado](cursada/practico/2026-09-10/practico_menon_doxa_episteme.txt) · [audio](cursada/practico/2026-09-10/practico_menon_doxa_episteme.m4a) · [notas](cursada/practico/2026-09-10/notas.md)",
         "[Bravo 2009 · dóxa/epistêmê](bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · [resumen](resumenes/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica/resumen.md) · [guía](bibliografia/practica/complementario/clase_05_guia_preguntas_bravo_2009.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/complementario/clase_05_guia_preguntas_bravo_2009.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a> · **TP C4** (entrega mar 16/09) [`tps/01_bloque_i_platon/`](tps/01_bloque_i_platon/)<br>Material docente: [clase_05_ppt_menon_96d_100b](bibliografia/practica/complementario/clase_05_ppt_menon_96d_100b.md) · [guía de tipos de pregunta](bibliografia/practica/complementario/guia_tipos_de_pregunta_hfa2026.md)"
       ],
-      "title": "5"
+      "title": "Clase 5 · Prácticos"
     },
     {
       "id": "table-3-69",
@@ -10229,18 +10224,12 @@
       ],
       "cells": [
         "6",
-        "Jue 17/09/26",
+        "2026-09-17",
         "Repaso 1º parcial",
         "—",
         "—"
       ],
-      "title": "6"
-    },
-    {
-      "id": "text-46",
-      "type": "text",
-      "title": "Contexto",
-      "content": "\n### Bloque II — Aristóteles (*Tópicos* / *Metafísica* IV)\n"
+      "title": "Clase 6 · Prácticos"
     },
     {
       "id": "table-4-75",
@@ -10254,12 +10243,12 @@
       ],
       "cells": [
         "7",
-        "Jue 24/09/26",
+        "2026-09-24",
         "Dialéctica: objeto y utilidad",
         "[*Tópicos* I, 1–2](bibliografia/practica/primario/aristoteles_topicos_i.md)",
         "[Zanatta 2002](bibliografia/practica/secundario/zanatta_m_2002_dialectica_y_ciencia_en_aristoteles.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/secundario/zanatta_m_2002_dialectica_y_ciencia_en_aristoteles.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a><br>Presentaciones: [*Tópicos* I, 1–2](bibliografia/practica/complementario/clase_07_aristoteles_topicos_i_1_2.md) · [Método diaporemático](bibliografia/practica/complementario/clase_07_aristoteles_metodo_diaporematico.md) · [Eje conocimiento y opinión](bibliografia/practica/complementario/clase_07_eje_conocimiento_y_opinion.md) · [notas](cursada/practico/2026-09-24/notas.md)"
       ],
-      "title": "7"
+      "title": "Clase 7 · Prácticos"
     },
     {
       "id": "table-4-76",
@@ -10273,12 +10262,12 @@
       ],
       "cells": [
         "8",
-        "Jue 01/10/26",
+        "2026-10-01",
         "Proposición, problema, tesis",
         "[*Tópicos* I, 10–12](bibliografia/practica/primario/aristoteles_topicos_i.md) (indicación docente del 28/09)",
         "[Mié 2009](bibliografia/practica/secundario/mie_f_2009_dialectica_y_ciencia_en_aristoteles.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/secundario/mie_f_2009_dialectica_y_ciencia_en_aristoteles.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a><br>[Apunte I, 3–9](bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md) · [guías Aristóteles](bibliografia/practica/complementario/guias_de_lectura_aristoteles_2.md) · [apunte](cursada/practico/2026-10-01/practico_aristoteles_topicos_proposicion_problema_tesis.md) · [desgrabado](cursada/practico/2026-10-01/practico_aristoteles_topicos_proposicion_problema_tesis.txt) · [audio](cursada/practico/2026-10-01/practico_aristoteles_topicos_proposicion_problema_tesis.m4a) · [notas](cursada/practico/2026-10-01/notas.md)"
       ],
-      "title": "8"
+      "title": "Clase 8 · Prácticos"
     },
     {
       "id": "table-4-77",
@@ -10292,12 +10281,12 @@
       ],
       "cells": [
         "9",
-        "Jue 08/10/26",
+        "2026-10-08",
         "**Dictado:** ser en cuanto ser, sentidos del ser y principio de no contradicción. **Previsto:** inducción (epagogé).",
         "[*Metafísica* IV](bibliografia/practica/primario/aristoteles_metafisica_iv.md). Lectura originalmente prevista: *Tópicos* I, 12.",
         "[apunte](cursada/practico/2026-10-08/practico_aristoteles_ser_no_contradiccion.md) · [desgrabado](cursada/practico/2026-10-08/practico_aristoteles_ser_no_contradiccion.txt) · [audio](cursada/practico/2026-10-08/practico_aristoteles_ser_no_contradiccion.m4a) · [notas](cursada/practico/2026-10-08/notas.md). Bibliografía originalmente prevista: Mié (2016), faltante en el pack."
       ],
-      "title": "9"
+      "title": "Clase 9 · Prácticos"
     },
     {
       "id": "table-4-78",
@@ -10311,12 +10300,12 @@
       ],
       "cells": [
         "10",
-        "Jue 15/10/26",
+        "2026-10-15",
         "PNC: ser, lenguaje, ciencia",
         "*Met.* IV, 1–2",
         "[Zagal 1992](bibliografia/practica/secundario/zagal_arreguin_h_1992_la_defensa_pragmatica_del_principio_de_no_contradiccion_comentarios_a_metafisica_iv.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/secundario/zagal_arreguin_h_1992_la_defensa_pragmatica_del_principio_de_no_contradiccion_comentarios_a_metafisica_iv.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a>"
       ],
-      "title": "10"
+      "title": "Clase 10 · Prácticos"
     },
     {
       "id": "table-4-79",
@@ -10330,12 +10319,12 @@
       ],
       "cells": [
         "11",
-        "Jue 22/10/26",
+        "2026-10-22",
         "Defensa elenctiva del PNC",
         "*Met.* IV, 3–4",
         "[Marcos de Pinotti 2013](bibliografia/practica/secundario/marcos_de_pinotti_g_e_2013_persuasion_y_coercion_a_proposito_de_la_estrategia_aristotelica_en_defensa_del_principio_de_no_contradiccion_en_metafisica_iv.pdf) · <a class=\"ocr-md\" href=\"bibliografia/practica/secundario/marcos_de_pinotti_g_e_2013_persuasion_y_coercion_a_proposito_de_la_estrategia_aristotelica_en_defensa_del_principio_de_no_contradiccion_en_metafisica_iv.md\"><img src=\"assets/ai-sparkle.svg\" alt=\"\" width=\"14\" height=\"14\"> MD</a>"
       ],
-      "title": "11"
+      "title": "Clase 11 · Prácticos"
     },
     {
       "id": "table-4-80",
@@ -10349,12 +10338,12 @@
       ],
       "cells": [
         "12",
-        "Jue 29/10/26",
+        "2026-10-29",
         "Repaso 2º parcial",
         "—",
         "—"
       ],
-      "title": "12"
+      "title": "Clase 12 · Prácticos"
     },
     {
       "id": "table-4-81",
@@ -10368,12 +10357,12 @@
       ],
       "cells": [
         "13",
-        "Jue 05/11/26",
+        "2026-11-05",
         "**Dictado:** defensa refutativa del principio de no contradicción. **Previsto:** síntesis Platón / Aristóteles, postergada.",
         "[*Metafísica* IV, 3–4](bibliografia/practica/primario/aristoteles_metafisica_iv.md)",
         "[apunte](cursada/practico/2026-11-05/practico_aristoteles_defensa_elenctica_no_contradiccion.md) · [desgrabado](cursada/practico/2026-11-05/practico_aristoteles_defensa_elenctica_no_contradiccion.txt) · [audio](cursada/practico/2026-11-05/practico_aristoteles_defensa_elenctica_no_contradiccion.m4a) · [notas](cursada/practico/2026-11-05/notas.md)"
       ],
-      "title": "13"
+      "title": "Clase 13 · Prácticos"
     },
     {
       "id": "table-4-82",
@@ -10387,12 +10376,12 @@
       ],
       "cells": [
         "14",
-        "Jue 12/11/26",
+        "2026-11-12",
         "Cierre",
         "—",
         "—"
       ],
-      "title": "14"
+      "title": "Clase 14 · Prácticos"
     }
   ],
   "files": [
