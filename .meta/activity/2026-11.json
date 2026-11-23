@@ -6166,6 +6166,771 @@
         "start": 1795394885.565,
         "end": 1795394895.196
       }
+    },
+    {
+      "event_id": "4611b231-4f0b-4202-9ff0-5502f2203471",
+      "session_id": "f0ed78ad-b796-4b1e-ab97-1c9a2251ad9d",
+      "repo": "12001",
+      "path": "bibliografia/practica/secundario/zagal_arreguin_h_1992_la_defensa_pragmatica_del_principio_de_no_contradiccion_comentarios_a_metafisica_iv.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-23T14:37:49.827Z",
+      "server_timestamp": "2026-11-23T14:37:53.891695+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "3f584d18-5dec-470b-bf3d-98548fef7631",
+      "session_id": "f0ed78ad-b796-4b1e-ab97-1c9a2251ad9d",
+      "repo": "12001",
+      "path": "bibliografia/practica/secundario/zagal_arreguin_h_1992_la_defensa_pragmatica_del_principio_de_no_contradiccion_comentarios_a_metafisica_iv.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T14:37:53.002Z",
+      "server_timestamp": "2026-11-23T14:37:53.893720+00:00",
+      "payload": {
+        "start": 1795444668.008,
+        "end": 1795444673.002
+      }
+    },
+    {
+      "event_id": "f918b6f4-d257-4880-89b2-51671490348d",
+      "session_id": "ff8cf731-a2ab-4400-b1c7-a0aadbc766f5",
+      "repo": "12001",
+      "path": "bibliografia/teorico/externos/platon/dialogos_iii.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-23T18:42:40.391Z",
+      "server_timestamp": "2026-11-23T18:42:43.689084+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "312703b3-77fe-40d5-a914-e75e07b324c0",
+      "session_id": "ff8cf731-a2ab-4400-b1c7-a0aadbc766f5",
+      "repo": "12001",
+      "path": "bibliografia/teorico/externos/platon/dialogos_iii.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T18:42:43.723Z",
+      "server_timestamp": "2026-11-23T18:42:50.862936+00:00",
+      "payload": {
+        "start": 1795459356.351,
+        "end": 1795459363.723
+      }
+    },
+    {
+      "event_id": "2be8c241-47c3-42fc-93b8-bdfe3a05a48d",
+      "session_id": "ff8cf731-a2ab-4400-b1c7-a0aadbc766f5",
+      "repo": "12001",
+      "path": "bibliografia/teorico/externos/platon/dialogos_iii.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T18:42:50.396Z",
+      "server_timestamp": "2026-11-23T18:42:50.863080+00:00",
+      "payload": {
+        "start": 1795459363.723,
+        "end": 1795459370.396
+      }
+    },
+    {
+      "event_id": "a5897e0a-4c51-4e7d-a627-2513c2b7e70e",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/practica/complementario/clase_01_ppt_2_menon_70a_79e.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:06.258Z",
+      "server_timestamp": "2026-11-23T20:34:26.173921+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "2328c159-77e1-4b82-b970-eac76023c19c",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_3/FICHA_gorgias_1_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:11.021Z",
+      "server_timestamp": "2026-11-23T20:34:26.173986+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "c4771bf8-09e2-458b-b9ca-bead534f3de4",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_3/FICHA_gorgias_2_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:12.638Z",
+      "server_timestamp": "2026-11-23T20:34:26.174035+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "05bfee57-e9e2-48bb-9bc7-49ea0322fd8c",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/canto_sperber_platon.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:14.020Z",
+      "server_timestamp": "2026-11-23T20:34:26.174081+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "99c0bbf5-0c1b-466a-a405-98b6a51f2d53",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_3/FICHA_protagoras_ii_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:15.407Z",
+      "server_timestamp": "2026-11-23T20:34:26.174125+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "791c7aaa-e3a5-4141-a7b4-c00163840cc8",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:17.598Z",
+      "server_timestamp": "2026-11-23T20:34:26.174171+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "ba6ae0ca-60a4-4f62-ac3f-4c4738bbbe5f",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_5/reale_guia_metafisica_significados_del_ser_pp_137_141.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:18.924Z",
+      "server_timestamp": "2026-11-23T20:34:26.174218+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "312c307a-4469-43a9-ab80-da56d711713a",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_i.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:20.537Z",
+      "server_timestamp": "2026-11-23T20:34:26.174270+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "6a445cb3-7ae0-42cc-af27-df7a2dcd64cc",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:21.976Z",
+      "server_timestamp": "2026-11-23T20:34:26.174316+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "ac58b8ce-4252-49c8-b545-49596e0d4295",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:24.875Z",
+      "server_timestamp": "2026-11-23T20:34:26.174366+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "37d3e3b1-76cc-4bc3-a05a-c270bd6e379f",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/cordero_la_autocritica_del_parmenides_2016_pp_61_88.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-23T20:34:26.193Z",
+      "server_timestamp": "2026-11-23T20:34:28.731610+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "2abce861-8403-4ea8-a0bd-3300c6a2f38c",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/cordero_la_autocritica_del_parmenides_2016_pp_61_88.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T20:34:27.237Z",
+      "server_timestamp": "2026-11-23T20:34:28.732076+00:00",
+      "payload": {
+        "start": 1795466066.193,
+        "end": 1795466067.237
+      }
+    },
+    {
+      "event_id": "83d70ec4-dd49-41e1-b017-140f56e7c4cb",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/cordero_la_autocritica_del_parmenides_2016_pp_61_88.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:39.658Z",
+      "server_timestamp": "2026-11-23T20:35:06.352202+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "be4b1701-7efa-4932-9be6-7882ee11d1c7",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/practica/secundario/zagal_arreguin_h_1992_la_defensa_pragmatica_del_principio_de_no_contradiccion_comentarios_a_metafisica_iv.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:41.091Z",
+      "server_timestamp": "2026-11-23T20:35:06.352261+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "5950a927-2d03-4925-b3fa-5167a7af50d0",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/externos/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:42.489Z",
+      "server_timestamp": "2026-11-23T20:35:06.352310+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "a1cc136f-3d9a-4ac0-ac47-eb20c1a6fa50",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/practica/primario/aristoteles_metafisica_iv.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:43.959Z",
+      "server_timestamp": "2026-11-23T20:35:06.352355+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "a395a146-d5d3-45a2-818c-41f476804061",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico-practico/kahn_acerca_de_la_lectura_de_heraclito.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:45.373Z",
+      "server_timestamp": "2026-11-23T20:35:06.352394+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "3ef951ff-3946-4e45-993a-ffca5f5d8f2c",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/externos/geoffrey_stephen_kirk/los_filosofos_presocraticos.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:46.641Z",
+      "server_timestamp": "2026-11-23T20:35:06.352438+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "19f85ab4-f03e-4192-b9ac-cae089ebcd49",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:49.264Z",
+      "server_timestamp": "2026-11-23T20:35:06.352482+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "b663c224-bb56-4ce0-bab6-2d2c59b8b573",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_3/FICHA_introduccion_a_la_sofistica_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:51.707Z",
+      "server_timestamp": "2026-11-23T20:35:06.352523+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "72209cfc-4ee4-4f6a-8246-0fdea995d31d",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:53.034Z",
+      "server_timestamp": "2026-11-23T20:35:06.352562+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "194d8fe4-5995-498a-af73-0b36db1ed1f9",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/externos/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:54.500Z",
+      "server_timestamp": "2026-11-23T20:35:06.352605+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "278550fd-f690-47fe-8ba2-a5d3baf934e3",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/practica/secundario/marcos_de_pinotti_g_e_2013_persuasion_y_coercion_a_proposito_de_la_estrategia_aristotelica_en_defensa_del_principio_de_no_contradiccion_en_metafisica_iv.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:56.116Z",
+      "server_timestamp": "2026-11-23T20:35:06.352646+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "87ce5c33-2e79-4b70-908a-3f7fafe5d112",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:58.062Z",
+      "server_timestamp": "2026-11-23T20:35:06.352688+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "c7781c45-7fe0-476c-8dcc-e99c36efd238",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico-practico/gomez_lobo_parmenides_y_la_diosa.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:34:59.930Z",
+      "server_timestamp": "2026-11-23T20:35:06.352725+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "06162cb7-0856-4449-95be-60bfa8792b7b",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/practica/secundario/correa_rosell_j_p_2025_recordar_lo_eterno_una_propuesta_interpretativa_de_la_anamnesis_platonica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:35:02.380Z",
+      "server_timestamp": "2026-11-23T20:35:06.352765+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "bdeb6933-0bb1-4734-a3df-cf3284f94bc7",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:35:05.101Z",
+      "server_timestamp": "2026-11-23T20:35:06.352805+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "91236185-930a-4f87-8645-d0f4bd302e6d",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_5/FICHA_sentidos_de_ser_15_10_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:35:07.026Z",
+      "server_timestamp": "2026-11-23T20:35:22.987854+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "1c324e94-c587-470c-99ae-52d18207e1e2",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026_apendice.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:35:08.400Z",
+      "server_timestamp": "2026-11-23T20:35:22.987915+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "49cbf7b1-3ac9-4715-951c-5a01d7b8298b",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:35:10.804Z",
+      "server_timestamp": "2026-11-23T20:35:22.987964+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "b8a442c3-7771-49eb-a2a4-c0c4fa116da6",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:35:12.339Z",
+      "server_timestamp": "2026-11-23T20:35:22.988006+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "42042c8f-1d31-4c0f-b2c6-dd93232c658c",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/externos/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:35:14.087Z",
+      "server_timestamp": "2026-11-23T20:35:22.988056+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "c877f946-a9dc-4403-bbdd-e9e82079db58",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:35:16.323Z",
+      "server_timestamp": "2026-11-23T20:35:22.988103+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "5c091c29-5d1b-43b1-a6a0-85ba4ea6a10a",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/practica/primario/aristoteles_topicos_i.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:35:17.659Z",
+      "server_timestamp": "2026-11-23T20:35:22.988145+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "2d83b7dd-1212-486a-9dbe-efea55dadbe2",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:35:18.978Z",
+      "server_timestamp": "2026-11-23T20:35:22.988186+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "7561ad20-06cd-4acb-9446-a401552c9d3d",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico-practico/FICHA_heraclito_i_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:35:20.479Z",
+      "server_timestamp": "2026-11-23T20:35:22.988226+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "6741198a-27fa-4f09-ad90-c2ac8f2a1e64",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico-practico/vigo_aristoteles_una_introduccion_pp_1_13.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:35:21.802Z",
+      "server_timestamp": "2026-11-23T20:35:22.988265+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "2f249bf5-b162-41ed-babc-fe71bcb4deeb",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/practica/complementario/guia_tipos_de_pregunta_hfa2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-23T20:35:23.007Z",
+      "server_timestamp": "2026-11-23T20:35:25.286010+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "db57846e-e2bf-4d87-8487-dbbcffe7da73",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/practica/complementario/guia_tipos_de_pregunta_hfa2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T20:35:23.770Z",
+      "server_timestamp": "2026-11-23T20:35:25.286312+00:00",
+      "payload": {
+        "start": 1795466123.007,
+        "end": 1795466123.77
+      }
+    },
+    {
+      "event_id": "1123be90-0567-4351-8b9f-b6ce10daa579",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/practica/complementario/guia_tipos_de_pregunta_hfa2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-23T20:35:30.622Z",
+      "server_timestamp": "2026-11-23T20:35:36.373499+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "5ef071ee-1880-4a93-912b-4b1d2462e30a",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico-practico/FICHA_criticas_a_los_platonicos_ii_08_10_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-23T20:37:37.919Z",
+      "server_timestamp": "2026-11-23T20:37:53.126022+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "37e8c59b-2c95-43c4-bf52-5f90e5be99a2",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico-practico/FICHA_criticas_a_los_platonicos_ii_08_10_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T20:37:45.167Z",
+      "server_timestamp": "2026-11-23T20:37:53.126284+00:00",
+      "payload": {
+        "start": 1795466257.919,
+        "end": 1795466265.167
+      }
+    },
+    {
+      "event_id": "112787d6-85f1-42b1-be4a-8df8181d4ec8",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico-practico/FICHA_criticas_a_los_platonicos_ii_08_10_2026.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T20:37:52.290Z",
+      "server_timestamp": "2026-11-23T20:37:53.126579+00:00",
+      "payload": {
+        "start": 1795466265.167,
+        "end": 1795466272.29
+      }
+    },
+    {
+      "event_id": "e6ee0530-5e5d-42ab-b4c8-04529de1c1de",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico-practico/FICHA_criticas_a_los_platonicos_ii_08_10_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-23T20:37:57.752Z",
+      "server_timestamp": "2026-11-23T20:38:06.599266+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "2cc5eddb-d3f2-45c3-80e9-79055a1e3690",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico-practico/FICHA_criticas_a_los_platonicos_ii_08_10_2026.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T20:38:00.170Z",
+      "server_timestamp": "2026-11-23T20:38:06.599691+00:00",
+      "payload": {
+        "start": 1795466277.752,
+        "end": 1795466280.17
+      }
+    },
+    {
+      "event_id": "dd637553-2340-4cb5-a324-d2df0b4b23b7",
+      "session_id": "4c658e94-8342-47ee-8801-0ef3aee45b25",
+      "repo": "12001",
+      "path": "bibliografia/teorico-practico/FICHA_criticas_a_los_platonicos_ii_08_10_2026.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T20:38:05.776Z",
+      "server_timestamp": "2026-11-23T20:38:06.600005+00:00",
+      "payload": {
+        "start": 1795466280.17,
+        "end": 1795466285.776
+      }
+    },
+    {
+      "event_id": "9df359b4-2a7e-4ddd-9580-69616a5da2a2",
+      "session_id": "d0dbea27-652a-4a09-92b1-0008b1cdc47a",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-23T21:25:12.045Z",
+      "server_timestamp": "2026-11-23T21:25:14.313787+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "205117d8-23fd-4e5b-9081-ce000098e853",
+      "session_id": "d0dbea27-652a-4a09-92b1-0008b1cdc47a",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T21:25:13.352Z",
+      "server_timestamp": "2026-11-23T21:25:14.313968+00:00",
+      "payload": {
+        "start": 1795469109.948,
+        "end": 1795469113.352
+      }
+    },
+    {
+      "event_id": "dfc2bd7e-8199-44bd-8f72-3875c25e21cd",
+      "session_id": "f7251872-0088-4ccb-80fa-5dd5d2b7cfe4",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-23T22:12:08.910Z",
+      "server_timestamp": "2026-11-23T22:12:12.372369+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "b34e92de-aa34-43b2-97d3-ba98079d2916",
+      "session_id": "f7251872-0088-4ccb-80fa-5dd5d2b7cfe4",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T22:12:11.426Z",
+      "server_timestamp": "2026-11-23T22:12:12.372573+00:00",
+      "payload": {
+        "start": 1795471928.91,
+        "end": 1795471931.426
+      }
     }
   ]
 }
