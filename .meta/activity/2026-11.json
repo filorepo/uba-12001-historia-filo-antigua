@@ -5896,6 +5896,276 @@
       "client_timestamp": "2026-11-20T02:44:57.533Z",
       "server_timestamp": "2026-11-20T02:44:59.957901+00:00",
       "payload": {}
+    },
+    {
+      "event_id": "1a09655b-e080-42e9-bb1c-b2cebf7f9669",
+      "session_id": "b7972cfb-8f3a-4cc6-948c-e76bb29dfdf5",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-23T00:25:41.728Z",
+      "server_timestamp": "2026-11-23T00:26:00.349309+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "b97d9636-9686-457d-91fc-fcf5a1bad240",
+      "session_id": "b7972cfb-8f3a-4cc6-948c-e76bb29dfdf5",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T00:25:44.875Z",
+      "server_timestamp": "2026-11-23T00:26:00.349383+00:00",
+      "payload": {
+        "start": 1795393541.685,
+        "end": 1795393544.875
+      }
+    },
+    {
+      "event_id": "a6734f16-2920-477a-b876-4d1f05c2be58",
+      "session_id": "b7972cfb-8f3a-4cc6-948c-e76bb29dfdf5",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T00:25:59.875Z",
+      "server_timestamp": "2026-11-23T00:26:03.594263+00:00",
+      "payload": {
+        "start": 1795393544.875,
+        "end": 1795393559.875
+      }
+    },
+    {
+      "event_id": "e05819de-1c43-40e8-8034-d4ff82745fdf",
+      "session_id": "b7972cfb-8f3a-4cc6-948c-e76bb29dfdf5",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T00:26:29.875Z",
+      "server_timestamp": "2026-11-23T00:26:31.654713+00:00",
+      "payload": {
+        "start": 1795393574.875,
+        "end": 1795393589.875
+      }
+    },
+    {
+      "event_id": "7ced3518-d17b-49aa-bd9e-5f8c8844c41b",
+      "session_id": "b7972cfb-8f3a-4cc6-948c-e76bb29dfdf5",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T00:32:27.389Z",
+      "server_timestamp": "2026-11-23T00:32:27.597289+00:00",
+      "payload": {
+        "start": 1795393934.961,
+        "end": 1795393947.389
+      }
+    },
+    {
+      "event_id": "2efb650a-43e7-4b4b-88a9-49521afc77d3",
+      "session_id": "9e5fcde5-0a71-4abf-8542-4a1d03bc4c47",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-23T00:32:29.957Z",
+      "server_timestamp": "2026-11-23T00:32:57.661272+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "f9d676b6-1770-4669-8173-511d38a25f27",
+      "session_id": "9e5fcde5-0a71-4abf-8542-4a1d03bc4c47",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T00:32:42.488Z",
+      "server_timestamp": "2026-11-23T00:32:57.661340+00:00",
+      "payload": {
+        "start": 1795393948.034,
+        "end": 1795393962.488
+      }
+    },
+    {
+      "event_id": "838d82f0-f9aa-414d-83b3-b45c1d5249c9",
+      "session_id": "9e5fcde5-0a71-4abf-8542-4a1d03bc4c47",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T00:32:57.488Z",
+      "server_timestamp": "2026-11-23T00:33:03.036673+00:00",
+      "payload": {
+        "start": 1795393962.488,
+        "end": 1795393977.488
+      }
+    },
+    {
+      "event_id": "cb91f4bd-0618-4dea-8539-2ce316dc52e7",
+      "session_id": "9e5fcde5-0a71-4abf-8542-4a1d03bc4c47",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T00:33:34.630Z",
+      "server_timestamp": "2026-11-23T00:33:35.124286+00:00",
+      "payload": {
+        "start": 1795394007.49,
+        "end": 1795394014.63
+      }
+    },
+    {
+      "event_id": "7cdd663a-31e8-416d-9a0a-4480f092cd69",
+      "session_id": "6d93b5b9-4c7a-4a5c-bc87-46fc068a29c2",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-23T00:44:45.073Z",
+      "server_timestamp": "2026-11-23T00:44:50.653747+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "93d9aed4-b45d-4289-9e08-4155ddb68e89",
+      "session_id": "6d93b5b9-4c7a-4a5c-bc87-46fc068a29c2",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T00:44:50.513Z",
+      "server_timestamp": "2026-11-23T00:44:56.432577+00:00",
+      "payload": {
+        "start": 1795394685.073,
+        "end": 1795394690.513
+      }
+    },
+    {
+      "event_id": "488db822-5012-40d9-8e45-b841407b588c",
+      "session_id": "6d93b5b9-4c7a-4a5c-bc87-46fc068a29c2",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T00:45:05.517Z",
+      "server_timestamp": "2026-11-23T00:45:08.470664+00:00",
+      "payload": {
+        "start": 1795394701.055,
+        "end": 1795394705.517
+      }
+    },
+    {
+      "event_id": "cdd1adee-a5dd-4401-804f-57b3968e2c25",
+      "session_id": "6d93b5b9-4c7a-4a5c-bc87-46fc068a29c2",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T00:45:07.971Z",
+      "server_timestamp": "2026-11-23T00:45:08.470766+00:00",
+      "payload": {
+        "start": 1795394705.517,
+        "end": 1795394707.971
+      }
+    },
+    {
+      "event_id": "179caba4-cdff-4e6c-9d0f-8589da951f90",
+      "session_id": "6d93b5b9-4c7a-4a5c-bc87-46fc068a29c2",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-23T00:45:28.444Z",
+      "server_timestamp": "2026-11-23T00:45:31.366311+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "2153f800-2edb-4ff2-b6b2-d7d0be5385ca",
+      "session_id": "6d93b5b9-4c7a-4a5c-bc87-46fc068a29c2",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T00:45:30.517Z",
+      "server_timestamp": "2026-11-23T00:45:31.366590+00:00",
+      "payload": {
+        "start": 1795394728.444,
+        "end": 1795394730.517
+      }
+    },
+    {
+      "event_id": "813b370e-7ff3-4126-8928-b6a0b5f1a4d8",
+      "session_id": "6d93b5b9-4c7a-4a5c-bc87-46fc068a29c2",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-23T00:47:43.843Z",
+      "server_timestamp": "2026-11-23T00:47:50.692914+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "50d4befb-a808-40e7-90f2-207ae2fd2ae3",
+      "session_id": "6d93b5b9-4c7a-4a5c-bc87-46fc068a29c2",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T00:47:50.561Z",
+      "server_timestamp": "2026-11-23T00:48:01.824419+00:00",
+      "payload": {
+        "start": 1795394863.843,
+        "end": 1795394870.561
+      }
+    },
+    {
+      "event_id": "cc6e7302-18de-403f-9626-4795eeb9b4a4",
+      "session_id": "6d93b5b9-4c7a-4a5c-bc87-46fc068a29c2",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T00:48:05.565Z",
+      "server_timestamp": "2026-11-23T00:48:15.636362+00:00",
+      "payload": {
+        "start": 1795394881.584,
+        "end": 1795394885.565
+      }
+    },
+    {
+      "event_id": "33286f6c-2eb8-4696-aa27-df1681806e9d",
+      "session_id": "6d93b5b9-4c7a-4a5c-bc87-46fc068a29c2",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_3/2012_ps_capitulo_vii.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T00:48:15.196Z",
+      "server_timestamp": "2026-11-23T00:48:15.636442+00:00",
+      "payload": {
+        "start": 1795394885.565,
+        "end": 1795394895.196
+      }
     }
   ]
 }
