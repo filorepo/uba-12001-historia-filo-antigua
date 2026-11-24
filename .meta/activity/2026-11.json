@@ -6985,6 +6985,536 @@
         "start": 1795483374.212,
         "end": 1795483376.105
       }
+    },
+    {
+      "event_id": "f7944e86-a581-463c-854f-8cbd540a5c6f",
+      "session_id": "4b999f84-a4dc-4104-93ea-6f8f771744e7",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-24T03:35:09.319Z",
+      "server_timestamp": "2026-11-24T03:35:15.514022+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "4a91b6b3-0219-4ebd-83c0-bcb25d5a0026",
+      "session_id": "4b999f84-a4dc-4104-93ea-6f8f771744e7",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T03:35:14.426Z",
+      "server_timestamp": "2026-11-24T03:35:15.514112+00:00",
+      "payload": {
+        "start": 1795491307.437,
+        "end": 1795491314.426
+      }
+    },
+    {
+      "event_id": "6f41bdaf-0fd6-4311-95ab-31ef1e1c3b6d",
+      "session_id": "4b999f84-a4dc-4104-93ea-6f8f771744e7",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-24T03:35:22.207Z",
+      "server_timestamp": "2026-11-24T03:35:23.091860+00:00",
+      "payload": {
+        "state": "Aprendido"
+      }
+    },
+    {
+      "event_id": "03b77678-0d33-4da8-a685-b90bce8a80ea",
+      "session_id": "4b999f84-a4dc-4104-93ea-6f8f771744e7",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-24T03:35:30.074Z",
+      "server_timestamp": "2026-11-24T03:35:33.232009+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "e3f4adf1-3933-4b66-af5e-f788a089ce2b",
+      "session_id": "4b999f84-a4dc-4104-93ea-6f8f771744e7",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T03:35:31.865Z",
+      "server_timestamp": "2026-11-24T03:35:33.232429+00:00",
+      "payload": {
+        "start": 1795491330.074,
+        "end": 1795491331.865
+      }
+    },
+    {
+      "event_id": "b346a457-f43a-438f-a44c-ef0dd9bfeebd",
+      "session_id": "4b999f84-a4dc-4104-93ea-6f8f771744e7",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-24T03:36:03.823Z",
+      "server_timestamp": "2026-11-24T03:36:07.741205+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "3370c8a8-7b0e-4629-8ac0-43c5509e513f",
+      "session_id": "4b999f84-a4dc-4104-93ea-6f8f771744e7",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T03:36:06.797Z",
+      "server_timestamp": "2026-11-24T03:36:07.741331+00:00",
+      "payload": {
+        "start": 1795491363.823,
+        "end": 1795491366.797
+      }
+    },
+    {
+      "event_id": "bad55cb5-8b88-4391-b1a7-bb7e2fd102bc",
+      "session_id": "4b999f84-a4dc-4104-93ea-6f8f771744e7",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-24T03:36:10.732Z",
+      "server_timestamp": "2026-11-24T03:36:18.169797+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "bc2fa846-253c-4932-99fa-abea4464a2d0",
+      "session_id": "4b999f84-a4dc-4104-93ea-6f8f771744e7",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T03:36:17.333Z",
+      "server_timestamp": "2026-11-24T03:36:18.170062+00:00",
+      "payload": {
+        "start": 1795491370.732,
+        "end": 1795491377.333
+      }
+    },
+    {
+      "event_id": "4ebccaf3-ddbc-489e-9d37-9b844562fa24",
+      "session_id": "d0c79d53-10e4-4182-bb01-a70c69ce0073",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-24T03:40:53.762Z",
+      "server_timestamp": "2026-11-24T03:41:06.990910+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "fc9e6424-244e-40ac-ab94-46ec6e7386f3",
+      "session_id": "d0c79d53-10e4-4182-bb01-a70c69ce0073",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T03:41:03.757Z",
+      "server_timestamp": "2026-11-24T03:41:06.991108+00:00",
+      "payload": {
+        "start": 1795491651.915,
+        "end": 1795491663.757
+      }
+    },
+    {
+      "event_id": "d05baacc-c216-4352-bd5e-ed7060f0d732",
+      "session_id": "d0c79d53-10e4-4182-bb01-a70c69ce0073",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T03:41:06.067Z",
+      "server_timestamp": "2026-11-24T03:41:06.992723+00:00",
+      "payload": {
+        "start": 1795491663.757,
+        "end": 1795491666.067
+      }
+    },
+    {
+      "event_id": "09026cd1-77bf-4038-8fd7-37ebadffc1a2",
+      "session_id": "d0c79d53-10e4-4182-bb01-a70c69ce0073",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-24T03:41:42.557Z",
+      "server_timestamp": "2026-11-24T03:41:48.915763+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "4e218e02-aeff-435b-a78d-4f6da6ea827d",
+      "session_id": "d0c79d53-10e4-4182-bb01-a70c69ce0073",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T03:41:48.769Z",
+      "server_timestamp": "2026-11-24T03:42:00.468598+00:00",
+      "payload": {
+        "start": 1795491702.557,
+        "end": 1795491708.769
+      }
+    },
+    {
+      "event_id": "ef46ecaf-fa85-42fa-828a-970da691ca8e",
+      "session_id": "d0c79d53-10e4-4182-bb01-a70c69ce0073",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T03:43:03.790Z",
+      "server_timestamp": "2026-11-24T03:43:18.908164+00:00",
+      "payload": {
+        "start": 1795491768.786,
+        "end": 1795491783.79
+      }
+    },
+    {
+      "event_id": "224edfc5-038f-408e-9d1b-96e7640b1445",
+      "session_id": "d0c79d53-10e4-4182-bb01-a70c69ce0073",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T03:43:18.793Z",
+      "server_timestamp": "2026-11-24T03:43:37.476453+00:00",
+      "payload": {
+        "start": 1795491783.79,
+        "end": 1795491798.793
+      }
+    },
+    {
+      "event_id": "e62846a8-e222-421d-a4a2-dfd493115ac9",
+      "session_id": "d0c79d53-10e4-4182-bb01-a70c69ce0073",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T03:43:33.798Z",
+      "server_timestamp": "2026-11-24T03:43:37.476505+00:00",
+      "payload": {
+        "start": 1795491798.793,
+        "end": 1795491813.798
+      }
+    },
+    {
+      "event_id": "b3c48f44-7916-438b-be17-e28722ae28f5",
+      "session_id": "d0c79d53-10e4-4182-bb01-a70c69ce0073",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T03:44:59.996Z",
+      "server_timestamp": "2026-11-24T03:45:00.512459+00:00",
+      "payload": {
+        "start": 1795491889.608,
+        "end": 1795491899.996
+      }
+    },
+    {
+      "event_id": "187dfcb6-0edf-4265-95fc-ae6242e10fa5",
+      "session_id": "ef720918-94d4-4385-beb4-dba14b0af69f",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-24T04:13:52.093Z",
+      "server_timestamp": "2026-11-24T04:14:12.472477+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "e5904bbf-0ff2-470d-8f9a-25e5bc5dbdf3",
+      "session_id": "ef720918-94d4-4385-beb4-dba14b0af69f",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-24T04:13:56.141Z",
+      "server_timestamp": "2026-11-24T04:14:12.472547+00:00",
+      "payload": {
+        "state": "Iniciado"
+      }
+    },
+    {
+      "event_id": "6b290258-2c8c-4ee4-91b3-c2a73cc9fd0c",
+      "session_id": "ef720918-94d4-4385-beb4-dba14b0af69f",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-24T04:13:56.930Z",
+      "server_timestamp": "2026-11-24T04:14:12.472596+00:00",
+      "payload": {
+        "state": "Aprendido"
+      }
+    },
+    {
+      "event_id": "52837004-2388-4bda-978b-7bca95c883ca",
+      "session_id": "ef720918-94d4-4385-beb4-dba14b0af69f",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-24T04:13:57.656Z",
+      "server_timestamp": "2026-11-24T04:14:12.472647+00:00",
+      "payload": {
+        "state": "Omitido"
+      }
+    },
+    {
+      "event_id": "0ef112bc-4854-4288-9ce5-a4d76a1c05ed",
+      "session_id": "ef720918-94d4-4385-beb4-dba14b0af69f",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-24T04:13:58.306Z",
+      "server_timestamp": "2026-11-24T04:14:12.472695+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "37bc9c7d-c218-4efa-9209-df6fa6222c2e",
+      "session_id": "ef720918-94d4-4385-beb4-dba14b0af69f",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-24T04:13:58.998Z",
+      "server_timestamp": "2026-11-24T04:14:12.472743+00:00",
+      "payload": {
+        "state": "Iniciado"
+      }
+    },
+    {
+      "event_id": "6bf15225-d616-4822-a8d0-9ecae3a07d1e",
+      "session_id": "ef720918-94d4-4385-beb4-dba14b0af69f",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T04:13:59.049Z",
+      "server_timestamp": "2026-11-24T04:14:12.472790+00:00",
+      "payload": {
+        "start": 1795493629.885,
+        "end": 1795493639.049
+      }
+    },
+    {
+      "event_id": "21837266-28ef-44b9-8bcd-06230a8b6fc2",
+      "session_id": "ef720918-94d4-4385-beb4-dba14b0af69f",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-24T04:13:59.617Z",
+      "server_timestamp": "2026-11-24T04:14:12.472831+00:00",
+      "payload": {
+        "state": "Aprendido"
+      }
+    },
+    {
+      "event_id": "28ef0c91-32c6-4284-9509-7b25f3c79303",
+      "session_id": "ef720918-94d4-4385-beb4-dba14b0af69f",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-24T04:14:00.250Z",
+      "server_timestamp": "2026-11-24T04:14:12.472879+00:00",
+      "payload": {
+        "state": "Omitido"
+      }
+    },
+    {
+      "event_id": "af64e3f8-a4bb-46b2-8538-945c463232eb",
+      "session_id": "ef720918-94d4-4385-beb4-dba14b0af69f",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-24T04:14:00.815Z",
+      "server_timestamp": "2026-11-24T04:14:12.472920+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "774fa008-e166-41cf-b449-534e1eec076d",
+      "session_id": "ef720918-94d4-4385-beb4-dba14b0af69f",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T04:15:12.090Z",
+      "server_timestamp": "2026-11-24T04:15:12.592117+00:00",
+      "payload": {
+        "start": 1795493699.065,
+        "end": 1795493712.09
+      }
+    },
+    {
+      "event_id": "9cdefb01-bc28-4719-9f7e-7ea039a5d8e0",
+      "session_id": "ef720918-94d4-4385-beb4-dba14b0af69f",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-24T04:15:41.317Z",
+      "server_timestamp": "2026-11-24T04:15:44.903801+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "fce2c468-cb20-47f4-9cfe-c4f680c4bf3a",
+      "session_id": "ef720918-94d4-4385-beb4-dba14b0af69f",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T04:15:44.076Z",
+      "server_timestamp": "2026-11-24T04:15:52.247093+00:00",
+      "payload": {
+        "start": 1795493741.317,
+        "end": 1795493744.076
+      }
+    },
+    {
+      "event_id": "a42fd6c5-5b96-4896-82da-59f7b770e1c5",
+      "session_id": "ef720918-94d4-4385-beb4-dba14b0af69f",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T04:15:51.375Z",
+      "server_timestamp": "2026-11-24T04:15:52.248105+00:00",
+      "payload": {
+        "start": 1795493744.076,
+        "end": 1795493751.375
+      }
+    },
+    {
+      "event_id": "4cbaca42-5671-4f92-8eea-07cb0278b2e7",
+      "session_id": "bbd97789-cea2-4a0a-8990-4616f795804a",
+      "repo": "12001",
+      "path": "bibliografia/teorico/externos/platon/dialogos_iii.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-24T04:22:03.711Z",
+      "server_timestamp": "2026-11-24T04:22:09.709215+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "672cc909-42d5-4f48-b9ae-47f3ff0c502e",
+      "session_id": "bbd97789-cea2-4a0a-8990-4616f795804a",
+      "repo": "12001",
+      "path": "bibliografia/teorico/externos/platon/dialogos_iii.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T04:22:09.237Z",
+      "server_timestamp": "2026-11-24T04:22:09.709401+00:00",
+      "payload": {
+        "start": 1795494122.833,
+        "end": 1795494129.237
+      }
+    },
+    {
+      "event_id": "e3d09dd5-4ca5-4dec-9104-67d0cdb5bbf2",
+      "session_id": "bbd97789-cea2-4a0a-8990-4616f795804a",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-24T04:22:12.161Z",
+      "server_timestamp": "2026-11-24T04:22:29.848634+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "0f26abef-beec-4e6c-9e07-b4a71f27cc61",
+      "session_id": "bbd97789-cea2-4a0a-8990-4616f795804a",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T04:22:17.834Z",
+      "server_timestamp": "2026-11-24T04:22:29.848782+00:00",
+      "payload": {
+        "start": 1795494132.161,
+        "end": 1795494137.834
+      }
+    },
+    {
+      "event_id": "7179ccda-2abc-401c-bc94-6dc05c3d20f0",
+      "session_id": "bbd97789-cea2-4a0a-8990-4616f795804a",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-11-24T04:22:20.052Z",
+      "server_timestamp": "2026-11-24T04:22:29.849059+00:00",
+      "payload": {
+        "state": "Iniciado"
+      }
+    },
+    {
+      "event_id": "4eeabeb8-aa9e-49a2-814b-499e2e762608",
+      "session_id": "bbd97789-cea2-4a0a-8990-4616f795804a",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T04:22:29.398Z",
+      "server_timestamp": "2026-11-24T04:22:29.849263+00:00",
+      "payload": {
+        "start": 1795494137.834,
+        "end": 1795494149.398
+      }
     }
   ]
 }

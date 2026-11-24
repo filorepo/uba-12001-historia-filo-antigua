@@ -6,7 +6,7 @@
       "priority": "★★★"
     },
     "bibliografia/teorico/unidad_1/FICHA_periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md": {
-      "state": "Por leer",
+      "state": "Iniciado",
       "priority": "★★★"
     },
     "bibliografia/teorico-practico/FICHA_fuentes_2c_2026.md": {
@@ -372,6 +372,14 @@
     "bibliografia/teorico/unidad_6/seleccion_de_textos_de_epicuro_2c_2026.md": {
       "state": "Por leer",
       "priority": "★★★"
+    },
+    "administracion/ficha_presentacion_materia_2c2026.md": {
+      "state": "Aprendido",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.md": {
+      "state": "Por leer",
+      "priority": "Sin marcar"
     }
   },
   "orders": {
