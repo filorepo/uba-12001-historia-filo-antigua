@@ -6931,6 +6931,60 @@
         "start": 1795471928.91,
         "end": 1795471931.426
       }
+    },
+    {
+      "event_id": "925a4402-0e27-4b77-bfdb-d6744345f292",
+      "session_id": "ab1da1b6-e60f-4966-8536-f4a219285d0e",
+      "repo": "12001",
+      "path": "bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-23T22:57:13.780Z",
+      "server_timestamp": "2026-11-23T22:57:15.847590+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "4ea8fad8-94d3-45c7-9c01-a401ec55e4eb",
+      "session_id": "ab1da1b6-e60f-4966-8536-f4a219285d0e",
+      "repo": "12001",
+      "path": "bibliografia/teorico-practico/kahn_la_armonia_heraclitea.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-23T22:57:14.710Z",
+      "server_timestamp": "2026-11-23T22:57:15.847842+00:00",
+      "payload": {
+        "start": 1795474631.894,
+        "end": 1795474634.709
+      }
+    },
+    {
+      "event_id": "c24567d1-dbfe-476e-bdb5-861887a17a50",
+      "session_id": "56269735-dafc-45b8-a64b-6de4cb5eb3b0",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-24T01:22:54.212Z",
+      "server_timestamp": "2026-11-24T01:22:57.047951+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "96fdfbd6-b286-46ec-b227-90da9a3add3f",
+      "session_id": "56269735-dafc-45b8-a64b-6de4cb5eb3b0",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T01:22:56.105Z",
+      "server_timestamp": "2026-11-24T01:22:57.048233+00:00",
+      "payload": {
+        "start": 1795483374.212,
+        "end": 1795483376.105
+      }
     }
   ]
 }
