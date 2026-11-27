@@ -111,6 +111,8 @@ Cotejo del Campus (08/09/2026): [32 recursos de lectura para el primer parcial](
 
 Ampliación del 09/09/2026: [Gorgias II y Spangenberg, capítulo VII](administracion/auditorias/2026-09-09-gorgias.md), con PDF/MD, clasificación obligatoria, lecturas del primer parcial y vínculos a la clase del 07/09. Gorgias I y Mársico ya estaban disponibles.
 
+**Clase del 23/11/2026, Unidad 6.** [Ficha y lecturas sobre helenismo y epicureísmo](cursada/teorico/2026-11-23/notas.md). La ficha de Gabriela Müller lleva fecha del 12/11/2026. Los cuatro archivos se vinculan aquí a la clase del 23/11 según la indicación del estudiante.
+
 ## Links útiles
 
 - [Filo UBA](https://www.filo.uba.ar/)

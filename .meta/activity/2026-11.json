@@ -7515,6 +7515,531 @@
         "start": 1795494137.834,
         "end": 1795494149.398
       }
+    },
+    {
+      "event_id": "bfd2ab07-8a87-41e3-8c68-61060758ef87",
+      "session_id": "3e31a270-8687-4ef2-94ff-bd3e31f0244b",
+      "repo": "12001",
+      "path": "tps/01_bloque_i_platon/consigna_01.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-24T12:01:20.502Z",
+      "server_timestamp": "2026-11-24T12:01:22.517010+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "d6a67338-f366-4896-9fd8-2bf645cf685f",
+      "session_id": "3e31a270-8687-4ef2-94ff-bd3e31f0244b",
+      "repo": "12001",
+      "path": "tps/01_bloque_i_platon/consigna_01.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T12:01:21.607Z",
+      "server_timestamp": "2026-11-24T12:01:22.517348+00:00",
+      "payload": {
+        "start": 1795521678.6,
+        "end": 1795521681.607
+      }
+    },
+    {
+      "event_id": "e2ee5579-edfb-42d3-8aae-7bfb915a0b28",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-24T16:00:59.190Z",
+      "server_timestamp": "2026-11-24T16:01:03.547207+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "ab996d16-6416-476b-8cf4-8b930fbaa01e",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:01:00.978Z",
+      "server_timestamp": "2026-11-24T16:01:03.547537+00:00",
+      "payload": {
+        "start": 1795536059.19,
+        "end": 1795536060.978
+      }
+    },
+    {
+      "event_id": "fb79d5d3-487f-4e25-b3d6-7334df690a8d",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:01:02.608Z",
+      "server_timestamp": "2026-11-24T16:01:03.558951+00:00",
+      "payload": {
+        "start": 1795536060.978,
+        "end": 1795536062.608
+      }
+    },
+    {
+      "event_id": "55c4a942-73d6-4725-baff-0aa93972ab0f",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-24T16:01:08.817Z",
+      "server_timestamp": "2026-11-24T16:01:16.163425+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "bfd7e5e7-99fa-4245-875d-9af62653d17e",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:01:15.978Z",
+      "server_timestamp": "2026-11-24T16:01:46.170414+00:00",
+      "payload": {
+        "start": 1795536068.817,
+        "end": 1795536075.978
+      }
+    },
+    {
+      "event_id": "a0fc3ab1-8916-4b14-89b3-fa28e45baadc",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:01:30.979Z",
+      "server_timestamp": "2026-11-24T16:01:46.170469+00:00",
+      "payload": {
+        "start": 1795536075.978,
+        "end": 1795536090.978
+      }
+    },
+    {
+      "event_id": "f96bc888-fefd-497a-bd44-3a5750fa876a",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:01:45.979Z",
+      "server_timestamp": "2026-11-24T16:02:03.863913+00:00",
+      "payload": {
+        "start": 1795536090.978,
+        "end": 1795536105.979
+      }
+    },
+    {
+      "event_id": "a1310d0e-7a7c-4b01-b221-a7978bb0b039",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:02:00.984Z",
+      "server_timestamp": "2026-11-24T16:02:03.863969+00:00",
+      "payload": {
+        "start": 1795536105.979,
+        "end": 1795536120.984
+      }
+    },
+    {
+      "event_id": "1a0550c9-2529-4d10-b670-32687bddca2a",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:02:15.987Z",
+      "server_timestamp": "2026-11-24T16:02:46.158080+00:00",
+      "payload": {
+        "start": 1795536123.681,
+        "end": 1795536135.987
+      }
+    },
+    {
+      "event_id": "08323f30-ceda-40ce-b7cf-3c4a74f1343d",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:02:30.991Z",
+      "server_timestamp": "2026-11-24T16:02:46.158137+00:00",
+      "payload": {
+        "start": 1795536135.987,
+        "end": 1795536150.991
+      }
+    },
+    {
+      "event_id": "83925b6f-2a9e-44e6-bcca-bcaa77a2875f",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:02:45.996Z",
+      "server_timestamp": "2026-11-24T16:03:16.161055+00:00",
+      "payload": {
+        "start": 1795536150.991,
+        "end": 1795536165.996
+      }
+    },
+    {
+      "event_id": "6fa51478-c5f0-4b79-b193-88264d7bb1e4",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:03:01.000Z",
+      "server_timestamp": "2026-11-24T16:03:16.161112+00:00",
+      "payload": {
+        "start": 1795536165.996,
+        "end": 1795536181
+      }
+    },
+    {
+      "event_id": "0e2282b9-2b51-43a1-aa29-992fba3afae2",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:03:16.004Z",
+      "server_timestamp": "2026-11-24T16:03:22.800282+00:00",
+      "payload": {
+        "start": 1795536181,
+        "end": 1795536196.004
+      }
+    },
+    {
+      "event_id": "d972896e-851d-480a-a4b8-9f46ada73993",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:03:22.318Z",
+      "server_timestamp": "2026-11-24T16:03:22.800365+00:00",
+      "payload": {
+        "start": 1795536196.004,
+        "end": 1795536202.318
+      }
+    },
+    {
+      "event_id": "49b5eb2b-a7bb-4867-b414-7f4f57d182f1",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-24T16:03:22.825Z",
+      "server_timestamp": "2026-11-24T16:03:46.168503+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "5fcbeb42-231a-43fe-9759-f9cad8e3380c",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:03:31.007Z",
+      "server_timestamp": "2026-11-24T16:03:46.168564+00:00",
+      "payload": {
+        "start": 1795536202.825,
+        "end": 1795536211.007
+      }
+    },
+    {
+      "event_id": "acb913ce-cf07-48f0-bd37-701b0caba6c4",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:03:46.012Z",
+      "server_timestamp": "2026-11-24T16:04:16.238638+00:00",
+      "payload": {
+        "start": 1795536211.007,
+        "end": 1795536226.012
+      }
+    },
+    {
+      "event_id": "f8ac883e-28b1-49c5-b687-d6543f61e5cf",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:04:01.016Z",
+      "server_timestamp": "2026-11-24T16:04:16.238696+00:00",
+      "payload": {
+        "start": 1795536226.012,
+        "end": 1795536241.016
+      }
+    },
+    {
+      "event_id": "ffdfad57-d9ce-4c7d-8513-85356eb0d9ad",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:04:16.020Z",
+      "server_timestamp": "2026-11-24T16:04:46.176752+00:00",
+      "payload": {
+        "start": 1795536241.016,
+        "end": 1795536256.02
+      }
+    },
+    {
+      "event_id": "32e33f44-a658-4485-bdb8-425cef4a63ef",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:04:31.024Z",
+      "server_timestamp": "2026-11-24T16:04:46.176813+00:00",
+      "payload": {
+        "start": 1795536256.02,
+        "end": 1795536271.024
+      }
+    },
+    {
+      "event_id": "b4da371d-1b88-41ea-bdc1-077e7c31940c",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:04:46.028Z",
+      "server_timestamp": "2026-11-24T16:05:16.180332+00:00",
+      "payload": {
+        "start": 1795536271.024,
+        "end": 1795536286.028
+      }
+    },
+    {
+      "event_id": "2898b30e-e0f2-46fc-8200-3d48ac8bb1db",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:05:01.031Z",
+      "server_timestamp": "2026-11-24T16:05:16.180390+00:00",
+      "payload": {
+        "start": 1795536286.028,
+        "end": 1795536301.031
+      }
+    },
+    {
+      "event_id": "c536fc19-20ed-43ba-9169-ff5571e5512a",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:05:16.840Z",
+      "server_timestamp": "2026-11-24T16:05:46.184423+00:00",
+      "payload": {
+        "start": 1795536301.031,
+        "end": 1795536316.84
+      }
+    },
+    {
+      "event_id": "e66ab028-b945-43af-a487-61808cbc437f",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:05:31.844Z",
+      "server_timestamp": "2026-11-24T16:05:46.184480+00:00",
+      "payload": {
+        "start": 1795536316.84,
+        "end": 1795536331.844
+      }
+    },
+    {
+      "event_id": "724a4143-4d15-4543-9650-78c3319db48f",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:05:46.848Z",
+      "server_timestamp": "2026-11-24T16:06:16.187923+00:00",
+      "payload": {
+        "start": 1795536331.844,
+        "end": 1795536346.848
+      }
+    },
+    {
+      "event_id": "13ffdf71-c1e7-4849-9d4d-b7d7fa642ab5",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:06:01.852Z",
+      "server_timestamp": "2026-11-24T16:06:16.187980+00:00",
+      "payload": {
+        "start": 1795536346.848,
+        "end": 1795536361.851
+      }
+    },
+    {
+      "event_id": "948ffb3e-3cb1-441b-8cb5-2834143f4340",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:06:16.856Z",
+      "server_timestamp": "2026-11-24T16:06:46.191283+00:00",
+      "payload": {
+        "start": 1795536361.851,
+        "end": 1795536376.856
+      }
+    },
+    {
+      "event_id": "91187113-11e6-4d1f-a398-cac438041da6",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:06:31.861Z",
+      "server_timestamp": "2026-11-24T16:06:46.191342+00:00",
+      "payload": {
+        "start": 1795536376.856,
+        "end": 1795536391.861
+      }
+    },
+    {
+      "event_id": "56be909d-e0a9-4f45-9671-86894b970ed0",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:06:47.840Z",
+      "server_timestamp": "2026-11-24T16:07:17.021388+00:00",
+      "payload": {
+        "start": 1795536391.861,
+        "end": 1795536407.84
+      }
+    },
+    {
+      "event_id": "8a205709-780f-4f73-b25e-89d03784f776",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:07:03.840Z",
+      "server_timestamp": "2026-11-24T16:07:17.021447+00:00",
+      "payload": {
+        "start": 1795536407.84,
+        "end": 1795536423.84
+      }
+    },
+    {
+      "event_id": "f11ce163-6473-47f9-a6d1-3eb7bca4a28e",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:07:19.840Z",
+      "server_timestamp": "2026-11-24T16:07:35.298396+00:00",
+      "payload": {
+        "start": 1795536423.84,
+        "end": 1795536439.84
+      }
+    },
+    {
+      "event_id": "3356f0ba-48eb-49b5-8cd8-090d41781d7d",
+      "session_id": "ec7414e3-90b3-4031-948d-0d4cf9ed8bf1",
+      "repo": "12001",
+      "path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-24T16:07:34.806Z",
+      "server_timestamp": "2026-11-24T16:07:35.298779+00:00",
+      "payload": {
+        "start": 1795536439.84,
+        "end": 1795536454.806
+      }
+    },
+    {
+      "event_id": "64a882f1-c559-4829-85b7-313f566696c8",
+      "session_id": "78d8528c-b0db-461a-9cc9-2ee76ab5c807",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-27T03:33:48.917Z",
+      "server_timestamp": "2026-11-27T03:33:53.596655+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "7c9d9fa9-463a-4e32-b1a1-8f1ad89bf99e",
+      "session_id": "78d8528c-b0db-461a-9cc9-2ee76ab5c807",
+      "repo": "12001",
+      "path": "administracion/ficha_presentacion_materia_2c2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-27T03:33:52.673Z",
+      "server_timestamp": "2026-11-27T03:33:53.596936+00:00",
+      "payload": {
+        "start": 1795750426.71,
+        "end": 1795750432.673
+      }
     }
   ]
 }

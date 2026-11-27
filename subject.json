@@ -309,6 +309,60 @@
   ],
   "classes": [
     {
+      "id": "2026-11-23/teorico",
+      "date": "2026-11-23",
+      "tipo": "teorico",
+      "title": "Filosofías helenísticas y epicureísmo",
+      "resources": [
+        {
+          "path": "bibliografia/teorico/unidad_6/ficha_de_clase_filosofias_helenisticas_epicureismo.md",
+          "ext": ".md",
+          "label": "Ficha de Gabriela Müller (12/11)"
+        },
+        {
+          "path": "bibliografia/teorico/unidad_6/ficha_de_clase_filosofias_helenisticas_epicureismo.pdf",
+          "ext": ".pdf",
+          "label": "Ficha de Gabriela Müller (12/11) (PDF)"
+        },
+        {
+          "path": "bibliografia/teorico/unidad_6/bieda_epicuro_estudio_preliminar_seleccion_y_traduccion_de_textos_pp_19_45_y_99_123.md",
+          "ext": ".md",
+          "label": "Bieda, pp. 19–45 y 99–123"
+        },
+        {
+          "path": "bibliografia/teorico/unidad_6/bieda_epicuro_estudio_preliminar_seleccion_y_traduccion_de_textos_pp_19_45_y_99_123.pdf",
+          "ext": ".pdf",
+          "label": "Bieda, pp. 19–45 y 99–123 (PDF)"
+        },
+        {
+          "path": "bibliografia/teorico/unidad_6/hadot_que_es_la_filosofia_antigua_pp_105_123.md",
+          "ext": ".md",
+          "label": "Hadot, pp. 105–123"
+        },
+        {
+          "path": "bibliografia/teorico/unidad_6/hadot_que_es_la_filosofia_antigua_pp_105_123.pdf",
+          "ext": ".pdf",
+          "label": "Hadot, pp. 105–123 (PDF)"
+        },
+        {
+          "path": "bibliografia/teorico/unidad_6/long_la_filosofia_helenistica_caps_1_y_2.md",
+          "ext": ".md",
+          "label": "Long, capítulos 1 y 2"
+        },
+        {
+          "path": "bibliografia/teorico/unidad_6/long_la_filosofia_helenistica_caps_1_y_2.pdf",
+          "ext": ".pdf",
+          "label": "Long, capítulos 1 y 2 (PDF)"
+        }
+      ],
+      "notes": {
+        "path": "cursada/teorico/2026-11-23/notas.md",
+        "ext": ".md",
+        "label": "Notas sobre los materiales"
+      },
+      "audio": []
+    },
+    {
       "id": "2026-11-12/teorico",
       "date": "2026-11-12",
       "tipo": "teorico",
@@ -7120,6 +7174,152 @@
       "cover": null,
       "warnings": [],
       "thumbnail_path": "bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia_hadot.pdf"
+    },
+    {
+      "id": "57ea4297698d5726ba0c214b",
+      "edition": "bibliografia/teorico/unidad_6/ficha_de_clase_filosofias_helenisticas_epicureismo",
+      "title": "Filosofías helenísticas: Epicureísmo",
+      "author": "Gabriela Müller",
+      "files": [
+        {
+          "path": "bibliografia/teorico/unidad_6/ficha_de_clase_filosofias_helenisticas_epicureismo.md",
+          "ext": ".md"
+        },
+        {
+          "path": "bibliografia/teorico/unidad_6/ficha_de_clase_filosofias_helenisticas_epicureismo.pdf",
+          "ext": ".pdf"
+        }
+      ],
+      "kinds": [
+        "ficha"
+      ],
+      "requirements": [],
+      "exams": [],
+      "topics": [
+        "Unidad 6"
+      ],
+      "scope_notes": [
+        "Ficha fechada el 12/11/2026, vinculada al lote del 23/11."
+      ],
+      "cover": null,
+      "warnings": [],
+      "thumbnail_path": "bibliografia/teorico/unidad_6/ficha_de_clase_filosofias_helenisticas_epicureismo.pdf",
+      "handout": {
+        "stem": "ficha_de_clase_filosofias_helenisticas_epicureismo",
+        "title": "FICHA: 12/11/2026 - Filosofías helenísticas: Epicureísmo",
+        "path": "bibliografia/teorico/unidad_6/ficha_de_clase_filosofias_helenisticas_epicureismo.md",
+        "folder": "bibliografia/teorico/unidad_6",
+        "files": [
+          {
+            "path": "bibliografia/teorico/unidad_6/ficha_de_clase_filosofias_helenisticas_epicureismo.md",
+            "ext": ".md",
+            "name": "ficha_de_clase_filosofias_helenisticas_epicureismo.md"
+          },
+          {
+            "path": "bibliografia/teorico/unidad_6/ficha_de_clase_filosofias_helenisticas_epicureismo.pdf",
+            "ext": ".pdf",
+            "name": "ficha_de_clase_filosofias_helenisticas_epicureismo.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4f0f5b76db2544cd9ce856bd",
+      "edition": "bibliografia/teorico/unidad_6/bieda_epicuro_estudio_preliminar_seleccion_y_traduccion_de_textos_pp_19_45_y_99_123",
+      "title": "Epicuro. Estudio preliminar, selección y traducción de textos",
+      "author": "Esteban Bieda",
+      "files": [
+        {
+          "path": "bibliografia/teorico/unidad_6/bieda_epicuro_estudio_preliminar_seleccion_y_traduccion_de_textos_pp_19_45_y_99_123.md",
+          "ext": ".md"
+        },
+        {
+          "path": "bibliografia/teorico/unidad_6/bieda_epicuro_estudio_preliminar_seleccion_y_traduccion_de_textos_pp_19_45_y_99_123.pdf",
+          "ext": ".pdf"
+        }
+      ],
+      "kinds": [
+        "secundaria"
+      ],
+      "requirements": [
+        "required"
+      ],
+      "exams": [],
+      "topics": [
+        "Unidad 6"
+      ],
+      "scope_notes": [
+        "Lectura obligatoria indicada en la ficha: pp. 19–45 y 99–123. El PDF también conserva las páginas impresas 124–127."
+      ],
+      "cover": null,
+      "warnings": [],
+      "thumbnail_path": "bibliografia/teorico/unidad_6/bieda_epicuro_estudio_preliminar_seleccion_y_traduccion_de_textos_pp_19_45_y_99_123.pdf"
+    },
+    {
+      "id": "c914ce5db8dd55104e2593c8",
+      "edition": "bibliografia/teorico/unidad_6/hadot_que_es_la_filosofia_antigua_pp_105_123",
+      "title": "¿Qué es la filosofía antigua? · Las escuelas helenísticas",
+      "author": "Pierre Hadot",
+      "files": [
+        {
+          "path": "bibliografia/teorico/unidad_6/hadot_que_es_la_filosofia_antigua_pp_105_123.md",
+          "ext": ".md"
+        },
+        {
+          "path": "bibliografia/teorico/unidad_6/hadot_que_es_la_filosofia_antigua_pp_105_123.pdf",
+          "ext": ".pdf"
+        }
+      ],
+      "kinds": [
+        "secundaria"
+      ],
+      "requirements": [
+        "required"
+      ],
+      "exams": [],
+      "topics": [
+        "Unidad 6"
+      ],
+      "scope_notes": [
+        "Capítulo VII, pp. 105–123 según la ficha. El PDF conserva asimismo la p. 104, que comparte hoja con la p. 105."
+      ],
+      "cover": null,
+      "warnings": [],
+      "thumbnail_path": "bibliografia/teorico/unidad_6/hadot_que_es_la_filosofia_antigua_pp_105_123.pdf"
+    },
+    {
+      "id": "222e4fc6428073060415d62b",
+      "edition": "bibliografia/teorico/unidad_6/long_la_filosofia_helenistica_caps_1_y_2",
+      "title": "La filosofía helenística · capítulos 1 y 2",
+      "author": "Anthony A. Long",
+      "files": [
+        {
+          "path": "bibliografia/teorico/unidad_6/long_la_filosofia_helenistica_caps_1_y_2.md",
+          "ext": ".md"
+        },
+        {
+          "path": "bibliografia/teorico/unidad_6/long_la_filosofia_helenistica_caps_1_y_2.pdf",
+          "ext": ".pdf"
+        }
+      ],
+      "kinds": [
+        "secundaria",
+        "optativa"
+      ],
+      "requirements": [
+        "required",
+        "optional"
+      ],
+      "exams": [],
+      "topics": [
+        "Unidad 6"
+      ],
+      "scope_notes": [
+        "Capítulo 1 obligatorio (págs. 2–15 del PDF); capítulo 2 optativo (págs. 16–80 del PDF)."
+      ],
+      "cover": null,
+      "warnings": [],
+      "thumbnail_path": "bibliografia/teorico/unidad_6/long_la_filosofia_helenistica_caps_1_y_2.pdf"
     }
   ],
   "tag_definitions": [
@@ -8906,6 +9106,62 @@
       "full": true,
       "ranges": [],
       "title": "Selección de textos de Epicuro (2.º cuatrimestre 2026)"
+    },
+    {
+      "id": "cursada-20261123-bieda-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_6/bieda_epicuro_estudio_preliminar_seleccion_y_traduccion_de_textos_pp_19_45_y_99_123.md",
+      "full": false,
+      "ranges": [
+        [
+          3,
+          16
+        ],
+        [
+          17,
+          29
+        ]
+      ],
+      "title": "Epicuro. Estudio preliminar, selección y traducción de textos - Esteban Bieda"
+    },
+    {
+      "id": "cursada-20261123-hadot-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_6/hadot_que_es_la_filosofia_antigua_pp_105_123.md",
+      "full": false,
+      "ranges": [
+        [
+          3,
+          12
+        ]
+      ],
+      "title": "¿Qué es la filosofía antigua? · Las escuelas helenísticas - Pierre Hadot"
+    },
+    {
+      "id": "cursada-20261123-long-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_6/long_la_filosofia_helenistica_caps_1_y_2.md",
+      "full": false,
+      "ranges": [
+        [
+          2,
+          15
+        ]
+      ],
+      "title": "La filosofía helenística · capítulos 1 y 2 - Anthony A. Long"
+    },
+    {
+      "id": "cursada-20261123-long-optativa",
+      "tag_id": "optativa",
+      "path": "bibliografia/teorico/unidad_6/long_la_filosofia_helenistica_caps_1_y_2.md",
+      "full": false,
+      "ranges": [
+        [
+          16,
+          80
+        ]
+      ],
+      "title": "La filosofía helenística · capítulos 1 y 2 - Anthony A. Long"
     }
   ],
   "dates": [
@@ -13237,6 +13493,56 @@
       "id": "78d7026a9b86310093c8",
       "title": "README",
       "path": "tps/README.md"
+    },
+    {
+      "id": "f884b2fcb478c835c5d9",
+      "title": "Filosofías helenísticas: Epicureísmo",
+      "path": "bibliografia/teorico/unidad_6/ficha_de_clase_filosofias_helenisticas_epicureismo.md"
+    },
+    {
+      "id": "c695e17c71b51f31c084",
+      "title": "Filosofías helenísticas: Epicureísmo",
+      "path": "bibliografia/teorico/unidad_6/ficha_de_clase_filosofias_helenisticas_epicureismo.pdf"
+    },
+    {
+      "id": "75b6367ba5afa1963194",
+      "title": "Epicuro. Estudio preliminar, selección y traducción de textos",
+      "path": "bibliografia/teorico/unidad_6/bieda_epicuro_estudio_preliminar_seleccion_y_traduccion_de_textos_pp_19_45_y_99_123.md"
+    },
+    {
+      "id": "74a0e739114e873534e1",
+      "title": "Epicuro. Estudio preliminar, selección y traducción de textos",
+      "path": "bibliografia/teorico/unidad_6/bieda_epicuro_estudio_preliminar_seleccion_y_traduccion_de_textos_pp_19_45_y_99_123.pdf"
+    },
+    {
+      "id": "f5f94878df38cdbb990a",
+      "title": "¿Qué es la filosofía antigua? · Las escuelas helenísticas",
+      "path": "bibliografia/teorico/unidad_6/hadot_que_es_la_filosofia_antigua_pp_105_123.md"
+    },
+    {
+      "id": "e8c53f951d9a9f6c6283",
+      "title": "¿Qué es la filosofía antigua? · Las escuelas helenísticas",
+      "path": "bibliografia/teorico/unidad_6/hadot_que_es_la_filosofia_antigua_pp_105_123.pdf"
+    },
+    {
+      "id": "6c640356f4b9924c4b5a",
+      "title": "La filosofía helenística · capítulos 1 y 2",
+      "path": "bibliografia/teorico/unidad_6/long_la_filosofia_helenistica_caps_1_y_2.md"
+    },
+    {
+      "id": "214449f9796fa19ba9b1",
+      "title": "La filosofía helenística · capítulos 1 y 2",
+      "path": "bibliografia/teorico/unidad_6/long_la_filosofia_helenistica_caps_1_y_2.pdf"
+    },
+    {
+      "id": "933de40ea476bdbb2fef",
+      "title": "Filosofías helenísticas y epicureísmo · Notas",
+      "path": "cursada/teorico/2026-11-23/notas.md"
+    },
+    {
+      "id": "c56c3d1af361bec406c4",
+      "title": "Cotejo de materiales de helenismo y epicureísmo",
+      "path": "administracion/auditorias/2026-11-24-helenismo-epicureismo.md"
     }
   ],
   "grades": {
@@ -13692,7 +13998,7 @@
       {
         "id": "bibliografia",
         "title": "Bibliografía",
-        "body": "**Práctico Aristóteles, segundo parcial:** [*Tópicos* I](bibliografia/practica/primario/aristoteles_topicos_i.md) · [*Metafísica* IV](bibliografia/practica/primario/aristoteles_metafisica_iv.md). **Clases 7–8, material docente obligatorio:** [*Tópicos* I, 1–2](bibliografia/practica/complementario/clase_07_aristoteles_topicos_i_1_2.md) · [Método diaporemático](bibliografia/practica/complementario/clase_07_aristoteles_metodo_diaporematico.md) · [Eje conocimiento y opinión](bibliografia/practica/complementario/clase_07_eje_conocimiento_y_opinion.md) · [apunte *Tópicos* I, 3–9](bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md). Clase del **01/10**: [apunte, desgrabado y audio](cursada/practico/2026-10-01/notas.md), sobre *Tópicos* I, 10–12. [Detalle y originales](bibliografia/practica/README.md).\n\n**Teórico Aristóteles, clase del 02/11/2026:** [ficha sobre clasificación de las ciencias y método diaporemático](bibliografia/teorico/unidad_5/FICHA_de_clase_clasificacion_de_las_ciencias_y_metodo_diaporematico_02_11_2026.md) · [Aubenque, “Sobre la noción aristotélica de aporía”, pp. 89–101](bibliografia/teorico/unidad_5/aubenque_sobre_la_nocion_aristotelica_de_aporia.md). Lectura obligatoria anunciada por la cátedra; [PDFs y cotejo](bibliografia/teorico/unidad_5/README.md#clase-del-02112026--clasificaci%C3%B3n-de-las-ciencias-y-m%C3%A9todo-diaporem%C3%A1tico).\n\n**Teórico Aristóteles, segundo parcial, clases del 19 y 22/10/2026:** [ficha sobre *Categorías*](bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_categorias_19_10_2026.md) · [ficha sobre *Metafísica*](bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md) · [selección de Aristóteles](bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md), textos 15, 17–21 y 27–30 · [Vigo, pp. 149–164](bibliografia/teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.md). [Originales, alcance y OCR](bibliografia/teorico/unidad_5/README.md).\n\n\nMaterial obligatorio de la clase teórica del **24/09/2026**, para el **segundo parcial**: [ficha sobre el símil de la caverna](bibliografia/teorico/unidad_4/FICHA_el_simil_de_la_caverna_2c_2026.md) y [Guthrie IV, pp. 492–506](bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.md). La ficha indica también los textos 15 y 16 de la selección de Platón. [PDFs y alcance](bibliografia/teorico/unidad_4/README.md#clase-del-24092026--segundo-parcial).\n\nMaterial obligatorio de la clase teórica del **21/09/2026**, para el **segundo parcial**: [ficha de los símiles del sol y la línea dividida](bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.md) y [Vallejo Campos, pp. 182–202](bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.md). [PDFs y controles](bibliografia/teorico/unidad_4/README.md#clase-del-21092026--segundo-parcial). No hay audio de esa clase.\n\nMaterial obligatorio de la clase teórica del **14/09/2026**, para el **segundo parcial**: dos fichas (pregunta socrática y caracterización de las Ideas), Vlastos y Grube, pp. 19–48. [PDFs, Markdown y alcance](bibliografia/teorico/unidad_4/README.md#clase-del-14092026--segundo-parcial).\n\nMaterial del 10/09 para el **primer parcial**: [ficha de periodización e influencias de Platón](bibliografia/teorico/unidad_4/FICHA_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md), [Ross, capítulo X](bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md) y [Canto-Sperber, Platón](bibliografia/teorico/unidad_4/canto_sperber_platon.md). Originales y alcance en el [informe de incorporación](administracion/auditorias/2026-09-11-platon.md).\n\nNueva fuente obligatoria para el **segundo parcial**, prioridad ★★★: Selección de textos de Platón (2c. 2026), 24 páginas — [Markdown](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md) · [PDF](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.pdf).\n\nListado del programa (fuentes / obligatoria / complementaria) y links a PDFs: [Bibliografía](__biblioteca__).\nÍndice de archivos en [`bibliografia/README.md`](bibliografia/README.md).\n\nCotejo del Campus (08/09/2026): [32 recursos de lectura para el primer parcial](administracion/auditorias/2026-09-08-campus-bibliografia.md), con originales, Markdown y advertencias de alcance. Procedimiento reutilizable: [incorporación y QA de bibliografía](prompts/CAMPUS_BIBLIOGRAFIA_PROMPT.md).\n\nAmpliación del 09/09/2026: [Gorgias II y Spangenberg, capítulo VII](administracion/auditorias/2026-09-09-gorgias.md), con PDF/MD, clasificación obligatoria, lecturas del primer parcial y vínculos a la clase del 07/09. Gorgias I y Mársico ya estaban disponibles.",
+        "body": "**Práctico Aristóteles, segundo parcial:** [*Tópicos* I](bibliografia/practica/primario/aristoteles_topicos_i.md) · [*Metafísica* IV](bibliografia/practica/primario/aristoteles_metafisica_iv.md). **Clases 7–8, material docente obligatorio:** [*Tópicos* I, 1–2](bibliografia/practica/complementario/clase_07_aristoteles_topicos_i_1_2.md) · [Método diaporemático](bibliografia/practica/complementario/clase_07_aristoteles_metodo_diaporematico.md) · [Eje conocimiento y opinión](bibliografia/practica/complementario/clase_07_eje_conocimiento_y_opinion.md) · [apunte *Tópicos* I, 3–9](bibliografia/practica/complementario/clase_08_apunte_resumen_topicos_i_3_9.md). Clase del **01/10**: [apunte, desgrabado y audio](cursada/practico/2026-10-01/notas.md), sobre *Tópicos* I, 10–12. [Detalle y originales](bibliografia/practica/README.md).\n\n**Teórico Aristóteles, clase del 02/11/2026:** [ficha sobre clasificación de las ciencias y método diaporemático](bibliografia/teorico/unidad_5/FICHA_de_clase_clasificacion_de_las_ciencias_y_metodo_diaporematico_02_11_2026.md) · [Aubenque, “Sobre la noción aristotélica de aporía”, pp. 89–101](bibliografia/teorico/unidad_5/aubenque_sobre_la_nocion_aristotelica_de_aporia.md). Lectura obligatoria anunciada por la cátedra; [PDFs y cotejo](bibliografia/teorico/unidad_5/README.md#clase-del-02112026--clasificaci%C3%B3n-de-las-ciencias-y-m%C3%A9todo-diaporem%C3%A1tico).\n\n**Teórico Aristóteles, segundo parcial, clases del 19 y 22/10/2026:** [ficha sobre *Categorías*](bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_categorias_19_10_2026.md) · [ficha sobre *Metafísica*](bibliografia/teorico/unidad_5/FICHA_de_clase_ousia_en_metafisica.md) · [selección de Aristóteles](bibliografia/teorico/unidad_5/seleccion_de_textos_aristotelicos_2_2026.md), textos 15, 17–21 y 27–30 · [Vigo, pp. 149–164](bibliografia/teorico/unidad_5/bibliografia_sobre_ousia_en_metafisica_vigo.md). [Originales, alcance y OCR](bibliografia/teorico/unidad_5/README.md).\n\n\nMaterial obligatorio de la clase teórica del **24/09/2026**, para el **segundo parcial**: [ficha sobre el símil de la caverna](bibliografia/teorico/unidad_4/FICHA_el_simil_de_la_caverna_2c_2026.md) y [Guthrie IV, pp. 492–506](bibliografia/teorico/unidad_4/guthrie_hist_filo_griega_iv_la_caverna.md). La ficha indica también los textos 15 y 16 de la selección de Platón. [PDFs y alcance](bibliografia/teorico/unidad_4/README.md#clase-del-24092026--segundo-parcial).\n\nMaterial obligatorio de la clase teórica del **21/09/2026**, para el **segundo parcial**: [ficha de los símiles del sol y la línea dividida](bibliografia/teorico/unidad_4/FICHA_similes_del_sol_y_la_linea_dividida_2c_2026.md) y [Vallejo Campos, pp. 182–202](bibliografia/teorico/unidad_4/vallejo_campos_sol_y_linea_dividida.md). [PDFs y controles](bibliografia/teorico/unidad_4/README.md#clase-del-21092026--segundo-parcial). No hay audio de esa clase.\n\nMaterial obligatorio de la clase teórica del **14/09/2026**, para el **segundo parcial**: dos fichas (pregunta socrática y caracterización de las Ideas), Vlastos y Grube, pp. 19–48. [PDFs, Markdown y alcance](bibliografia/teorico/unidad_4/README.md#clase-del-14092026--segundo-parcial).\n\nMaterial del 10/09 para el **primer parcial**: [ficha de periodización e influencias de Platón](bibliografia/teorico/unidad_4/FICHA_periodizacion_e_influencias_en_el_pensamiento_platonico_1c_2026.md), [Ross, capítulo X](bibliografia/teorico/unidad_4/ross_teoria_de_las_ideas_de_platon_cap_x.md) y [Canto-Sperber, Platón](bibliografia/teorico/unidad_4/canto_sperber_platon.md). Originales y alcance en el [informe de incorporación](administracion/auditorias/2026-09-11-platon.md).\n\nNueva fuente obligatoria para el **segundo parcial**, prioridad ★★★: Selección de textos de Platón (2c. 2026), 24 páginas — [Markdown](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.md) · [PDF](bibliografia/teorico/unidad_4/seleccion_de_textos_de_platon_2c_2026.pdf).\n\nListado del programa (fuentes / obligatoria / complementaria) y links a PDFs: [Bibliografía](__biblioteca__).\nÍndice de archivos en [`bibliografia/README.md`](bibliografia/README.md).\n\nCotejo del Campus (08/09/2026): [32 recursos de lectura para el primer parcial](administracion/auditorias/2026-09-08-campus-bibliografia.md), con originales, Markdown y advertencias de alcance. Procedimiento reutilizable: [incorporación y QA de bibliografía](prompts/CAMPUS_BIBLIOGRAFIA_PROMPT.md).\n\nAmpliación del 09/09/2026: [Gorgias II y Spangenberg, capítulo VII](administracion/auditorias/2026-09-09-gorgias.md), con PDF/MD, clasificación obligatoria, lecturas del primer parcial y vínculos a la clase del 07/09. Gorgias I y Mársico ya estaban disponibles.\n\n**Clase del 23/11/2026, Unidad 6.** [Ficha y lecturas sobre helenismo y epicureísmo](cursada/teorico/2026-11-23/notas.md). La ficha de Gabriela Müller lleva fecha del 12/11/2026. Los cuatro archivos se vinculan aquí a la clase del 23/11 según la indicación del estudiante.",
         "style": "bibliography"
       },
       {
