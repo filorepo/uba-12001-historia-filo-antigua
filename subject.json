@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "course": {
+    "name": "Historia Antigua",
+    "institution": "Universidad de Buenos Aires",
+    "career": "Filosofía"
+  },
+  "dates": [
+    {
+      "id": "evaluacion-1",
+      "title": "1º parcial",
+      "instance": "1º parcial",
+      "date": "2026-09-19",
+      "kind": "parcial",
+      "status": "pendiente"
+    },
+    {
+      "id": "evaluacion-2",
+      "title": "2º parcial",
+      "instance": "2º parcial",
+      "date": "2026-10-31",
+      "kind": "parcial",
+      "status": "pendiente"
+    },
+    {
+      "id": "evaluacion-3",
+      "title": "Recuperatorios",
+      "instance": "Recuperatorios",
+      "date": "2026-11-10",
+      "kind": "recuperatorio",
+      "status": "pendiente"
+    },
+    {
+      "id": "evaluacion-4",
+      "title": "Final",
+      "instance": "Final",
+      "date": null,
+      "kind": "final",
+      "status": "pendiente"
+    }
+  ]
+}
