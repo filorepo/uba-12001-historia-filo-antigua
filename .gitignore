@@ -148,3 +148,8 @@ books
 
 # Local generated read-aloud cache (FILO)
 /.meta/read_aloud/
+
+# Estado de estudio local de FILOstudio
+/.meta/activity/
+/.meta/reading_progress.json
+/.meta/bookmarks.json
